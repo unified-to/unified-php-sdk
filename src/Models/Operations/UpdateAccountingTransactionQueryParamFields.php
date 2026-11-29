@@ -35,5 +35,6 @@ enum UpdateAccountingTransactionQueryParamFields: string
     case ExchangeRate = 'exchange_rate';
     case Status = 'status';
     case Metadata = 'metadata';
+    case ReconcileStatus = 'reconcile_status';
     case Raw = 'raw';
 }

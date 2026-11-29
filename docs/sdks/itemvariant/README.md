@@ -40,7 +40,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
         createdAt: Utils\Utils::parseDateTime('2022-01-20T13:49:12.968Z'),
         description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
         height: 54,
-        id: '08935593-8768-40a3-aa1c-02960548704f',
+        id: '414687c9-ed52-40d0-9ab8-271c4da65c5e',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -49,10 +49,10 @@ $request = new Operations\CreateCommerceItemvariantRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Calcar delibero cursim summisse.',
                 height: 961,
-                id: '4d366b77-5e20-4305-853d-8ffd9f3fb0ce',
+                id: 'd7d85140-2fde-475e-b347-c7db5d313872',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'a62310ca-6e33-4478-a777-568735070a5f',
+                        id: 'a79124bc-eeb9-4f2f-b619-3e89a34d347e',
                         slug: 'illo',
                         value: 'quia',
                     ),
@@ -69,7 +69,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: 'dddfe6d7-8659-4fe3-b081-84d59cd6132f',
+                id: '160cabbe-f0e1-4554-9d77-5dc1e9bd3780',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'colligo',
@@ -78,7 +78,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
         name: 'Table',
         options: [
             new Shared\CommerceItemOption(
-                id: '528cac4f-1fb3-4b94-b491-acde585dbd92',
+                id: 'acefa5d7-51f2-4e96-9ab4-9a67bd7eac6b',
                 name: 'Color',
                 position: 1,
                 values: [
@@ -86,7 +86,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
                 ],
             ),
             new Shared\CommerceItemOption(
-                id: 'cc4af086-6ab2-4ed8-b9d0-184ff70fefbe',
+                id: '9cdf28f7-3c30-4c51-949a-61ebb80f58b5',
                 name: 'Size',
                 position: 2,
                 values: [
@@ -109,7 +109,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
             'labore',
         ],
         totalStock: 436,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-11T18:02:54.307Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-12T15:05:39.685Z'),
         weight: 46,
         weightUnit: Shared\CommerceItemvariantWeightUnit::Oz,
         width: 40,
@@ -272,7 +272,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
         createdAt: Utils\Utils::parseDateTime('2022-01-20T13:49:12.968Z'),
         description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
         height: 54,
-        id: 'c02317bd-4ad9-4ca1-a116-0087da141996',
+        id: 'f2fa2156-49a0-4151-aac3-078a0e304e86',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -281,10 +281,10 @@ $request = new Operations\PatchCommerceItemvariantRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Calcar delibero cursim summisse.',
                 height: 961,
-                id: '3f5ba19e-a44b-4348-bd6d-b96ccd287a07',
+                id: '8a4d3e55-a38b-4f46-b6b5-49b55ac9a1db',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'bb50eab0-4427-428b-a16e-ee03874088bd',
+                        id: '9361cc29-65a9-4afd-a1cc-d60a62d4b441',
                         slug: 'illo',
                         value: 'quia',
                     ),
@@ -301,7 +301,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: 'ba903446-bd33-4129-9319-6621aa4d8fd9',
+                id: '2126e47c-2f13-49dd-bc35-a66923d8045b',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'colligo',
@@ -310,7 +310,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
         name: 'Table',
         options: [
             new Shared\CommerceItemOption(
-                id: '36854b1f-2993-4e60-a66c-e0e937f9bfdd',
+                id: '0331a953-c65c-4541-a819-a6f67bdb02e3',
                 name: 'Color',
                 position: 1,
                 values: [
@@ -318,7 +318,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
                 ],
             ),
             new Shared\CommerceItemOption(
-                id: '9129e291-b79c-4b1e-aaca-31b8c59a4009',
+                id: 'b0498b3a-aeaf-49ca-a020-3f7ae83cd777',
                 name: 'Size',
                 position: 2,
                 values: [
@@ -341,7 +341,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
             'labore',
         ],
         totalStock: 436,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-11T18:02:54.332Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-12T15:05:39.714Z'),
         weight: 46,
         weightUnit: Shared\CommerceItemvariantWeightUnit::Oz,
         width: 40,
@@ -455,7 +455,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
         createdAt: Utils\Utils::parseDateTime('2022-01-20T13:49:12.968Z'),
         description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
         height: 54,
-        id: 'c02317bd-4ad9-4ca1-a116-0087da141996',
+        id: 'f2fa2156-49a0-4151-aac3-078a0e304e86',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -464,10 +464,10 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Calcar delibero cursim summisse.',
                 height: 961,
-                id: '3f5ba19e-a44b-4348-bd6d-b96ccd287a07',
+                id: '8a4d3e55-a38b-4f46-b6b5-49b55ac9a1db',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'bb50eab0-4427-428b-a16e-ee03874088bd',
+                        id: '9361cc29-65a9-4afd-a1cc-d60a62d4b441',
                         slug: 'illo',
                         value: 'quia',
                     ),
@@ -484,7 +484,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: 'ba903446-bd33-4129-9319-6621aa4d8fd9',
+                id: '2126e47c-2f13-49dd-bc35-a66923d8045b',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'colligo',
@@ -493,7 +493,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
         name: 'Table',
         options: [
             new Shared\CommerceItemOption(
-                id: '36854b1f-2993-4e60-a66c-e0e937f9bfdd',
+                id: '0331a953-c65c-4541-a819-a6f67bdb02e3',
                 name: 'Color',
                 position: 1,
                 values: [
@@ -501,7 +501,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
                 ],
             ),
             new Shared\CommerceItemOption(
-                id: '9129e291-b79c-4b1e-aaca-31b8c59a4009',
+                id: 'b0498b3a-aeaf-49ca-a020-3f7ae83cd777',
                 name: 'Size',
                 position: 2,
                 values: [
@@ -524,7 +524,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
             'labore',
         ],
         totalStock: 436,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-11T18:02:54.332Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-12T15:05:39.714Z'),
         weight: 46,
         weightUnit: Shared\CommerceItemvariantWeightUnit::Oz,
         width: 40,

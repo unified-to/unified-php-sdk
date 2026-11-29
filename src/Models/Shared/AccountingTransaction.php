@@ -154,6 +154,16 @@ class AccountingTransaction
     public ?array $raw = null;
 
     /**
+     * Bank reconciliation state of the transaction
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ReconcileStatus $reconcileStatus
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('reconcile_status')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ReconcileStatus|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ReconcileStatus $reconcileStatus = null;
+
+    /**
      *
      * @var ?string $reference
      */
@@ -249,6 +259,7 @@ class AccountingTransaction
      * @param  ?string  $paymentTerms
      * @param  ?string  $projectId
      * @param  ?array<string, mixed>  $raw
+     * @param  ?\Unified\Unified_to\Models\Shared\ReconcileStatus  $reconcileStatus
      * @param  ?string  $reference
      * @param  ?string  $splitAccountId
      * @param  ?\Unified\Unified_to\Models\Shared\AccountingTransactionStatus  $status
@@ -260,7 +271,7 @@ class AccountingTransaction
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $accountId = null, ?array $categoryIds = null, ?array $contacts = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $customerMessage = null, ?float $exchangeRate = null, ?string $id = null, ?array $lineitems = null, ?string $memo = null, ?array $metadata = null, ?string $organizationId = null, ?string $paymentMethod = null, ?string $paymentTerms = null, ?string $projectId = null, ?array $raw = null, ?string $reference = null, ?string $splitAccountId = null, ?AccountingTransactionStatus $status = null, ?float $subTotalAmount = null, ?float $taxAmount = null, ?float $totalAmount = null, ?\DateTime $transactionAt = null, ?string $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $accountId = null, ?array $categoryIds = null, ?array $contacts = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $customerMessage = null, ?float $exchangeRate = null, ?string $id = null, ?array $lineitems = null, ?string $memo = null, ?array $metadata = null, ?string $organizationId = null, ?string $paymentMethod = null, ?string $paymentTerms = null, ?string $projectId = null, ?array $raw = null, ?ReconcileStatus $reconcileStatus = null, ?string $reference = null, ?string $splitAccountId = null, ?AccountingTransactionStatus $status = null, ?float $subTotalAmount = null, ?float $taxAmount = null, ?float $totalAmount = null, ?\DateTime $transactionAt = null, ?string $type = null, ?\DateTime $updatedAt = null)
     {
         $this->accountId = $accountId;
         $this->categoryIds = $categoryIds;
@@ -278,6 +289,7 @@ class AccountingTransaction
         $this->paymentTerms = $paymentTerms;
         $this->projectId = $projectId;
         $this->raw = $raw;
+        $this->reconcileStatus = $reconcileStatus;
         $this->reference = $reference;
         $this->splitAccountId = $splitAccountId;
         $this->status = $status;

@@ -39,7 +39,7 @@ $request = new Operations\CreateMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: 'dab4eb9c-b410-4c82-b1af-e8a140a5fe6c',
+        id: 'bef2bd42-2db3-447b-ae6d-b48ae7cf34b7',
         isRequired: false,
         name: 'tollo',
         objectType: 'healthcare_document',
@@ -49,7 +49,7 @@ $request = new Operations\CreateMetadataMetadataRequest(
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-18T04:24:10.347Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-18T21:43:25.121Z'),
     ),
     connectionId: '<id>',
 );
@@ -257,7 +257,7 @@ $request = new Operations\PatchMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: '0b948f5b-d14b-48c3-9db2-a21359b30eb7',
+        id: 'ec4b65c1-03e3-4fd9-940d-2b4551f7f0e8',
         isRequired: false,
         name: 'tollo',
         objectType: 'healthcare_document',
@@ -267,7 +267,7 @@ $request = new Operations\PatchMetadataMetadataRequest(
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-18T04:24:10.350Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-18T21:43:25.136Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -376,7 +376,7 @@ $request = new Operations\UpdateMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: '0b948f5b-d14b-48c3-9db2-a21359b30eb7',
+        id: 'ec4b65c1-03e3-4fd9-940d-2b4551f7f0e8',
         isRequired: false,
         name: 'tollo',
         objectType: 'healthcare_document',
@@ -386,7 +386,7 @@ $request = new Operations\UpdateMetadataMetadataRequest(
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-18T04:24:10.350Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-18T21:43:25.136Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

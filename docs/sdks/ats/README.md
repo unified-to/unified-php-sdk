@@ -82,7 +82,7 @@ $request = new Operations\CreateAtsActivityRequest(
     atsActivity: new Shared\AtsActivity(
         createdAt: Utils\Utils::parseDateTime('2022-08-07T03:16:43.865Z'),
         description: 'Reprehenderit.',
-        id: 'bd73ae46-d838-46a4-b434-1c85188a6451',
+        id: '55fdeb46-183e-49c5-8ff9-eac8d7e14d12',
         isPrivate: false,
         metadata: [
             new Shared\AtsMetadata(
@@ -90,7 +90,7 @@ $request = new Operations\CreateAtsActivityRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: 'eb4aa9ad-6e54-4d1d-b8bb-d2f92e567e76',
+                id: '543cb158-0f1f-4c83-9633-f2385d9a0cb7',
                 namespace: 'activity',
                 slug: 'verto',
                 value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.',
@@ -99,7 +99,7 @@ $request = new Operations\CreateAtsActivityRequest(
         subType: 'TASK',
         title: 'Amplus sapiente cimentarius.',
         type: Shared\AtsActivityType::Task,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-07T08:13:23.232Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-08T05:15:56.202Z'),
     ),
     connectionId: '<id>',
 );
@@ -155,17 +155,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAtsApplicationRequest(
     atsApplication: new Shared\AtsApplication(
         answers: [],
-        appliedAt: Utils\Utils::parseDateTime('2025-10-24T10:31:55.978Z'),
+        appliedAt: Utils\Utils::parseDateTime('2025-10-25T02:13:30.762Z'),
         createdAt: Utils\Utils::parseDateTime('2023-10-17T07:19:48.787Z'),
-        hiredAt: Utils\Utils::parseDateTime('2026-06-14T04:58:50.053Z'),
-        id: '0a8b932c-7639-41c6-adad-3df2fa2ee6f4',
+        hiredAt: Utils\Utils::parseDateTime('2026-06-15T01:37:20.337Z'),
+        id: '8dd0bb80-ce54-45c0-8daf-7648d05aaa70',
         metadata: [
             new Shared\AtsMetadata(
                 extraData: [
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '0270e7ac-e401-4258-b875-29adf64e198f',
+                id: 'f9068536-3dbe-4243-8560-14f1495a32cb',
                 namespace: 'application',
                 slug: 'arguo',
                 value: 'Defessus occaecati adflicto caecus claustrum annus addo.',
@@ -174,12 +174,12 @@ $request = new Operations\CreateAtsApplicationRequest(
         offers: [],
         originalStatus: 'caput',
         originalSubstatus: 'admiratio',
-        rejectedAt: Utils\Utils::parseDateTime('2026-11-18T05:29:19.640Z'),
+        rejectedAt: Utils\Utils::parseDateTime('2026-11-19T05:28:07.910Z'),
         rejectedReason: 'Talio credo vomica allatus stella.',
         source: 'alii',
         status: Shared\AtsApplicationStatus::Reviewing,
         summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-25T07:24:11.610Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-26T07:32:01.748Z'),
     ),
     connectionId: '<id>',
 );
@@ -286,7 +286,7 @@ $request = new Operations\CreateAtsCandidateRequest(
         ],
         firstName: 'Alyce',
         hasDoNotContact: false,
-        id: 'fd7a98b1-6052-4872-b069-36b8e5deb388',
+        id: 'e365a7b8-ce34-4cba-8b71-0c25554c5732',
         imageUrl: 'https://avatars.githubusercontent.com/u/99913246',
         isPrivate: true,
         jobIds: [],
@@ -300,7 +300,7 @@ $request = new Operations\CreateAtsCandidateRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: 'db74e68c-8677-4027-af62-f7e03855d1a4',
+                id: '07566b09-982c-4ec8-a5ce-183f24969dbe',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'chirographum',
@@ -327,7 +327,7 @@ $request = new Operations\CreateAtsCandidateRequest(
             ),
         ],
         title: 'Internal Paradigm Consultant',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-05T11:48:28.048Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-05T16:06:13.495Z'),
         webUrl: 'https://light-meander.com/',
     ),
     connectionId: '<id>',
@@ -390,10 +390,10 @@ $request = new Operations\CreateAtsCompanyRequest(
                 type: Shared\AtsFeeType::Contingency,
             ),
         ],
-        id: '9ec529c0-7329-4c57-a885-d1e5f870b552',
+        id: '5a8cb77e-de73-4596-9e13-45e08c83a582',
         name: 'Streich, Mohr and Barton',
         phone: '245-586-5728 x0090',
-        updatedAt: Utils\Utils::parseDateTime('2020-10-08T12:04:07.801Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-10-08T16:43:55.041Z'),
         websiteUrl: 'https://www.streichmohr.com',
     ),
     connectionId: '<id>',
@@ -452,10 +452,10 @@ $request = new Operations\CreateAtsDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2021-08-20T08:00:27.437Z'),
         documentUrl: 'https://thin-video.org/',
         filename: 'reggie_langosh_resume.pdf',
-        id: 'a1b1569f-4188-4ff6-bef9-8ccaaaf17852',
+        id: 'b29d02ae-b440-4201-8e67-0ccb7e4097ed',
         metadata: [],
         type: Shared\AtsDocumentType::CoverLetter,
-        updatedAt: Utils\Utils::parseDateTime('2022-12-16T17:59:48.247Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-12-17T00:04:07.655Z'),
     ),
     connectionId: '<id>',
 );
@@ -512,13 +512,13 @@ $request = new Operations\CreateAtsInterviewRequest(
     atsInterview: new Shared\AtsInterview(
         createdAt: Utils\Utils::parseDateTime('2021-11-28T03:14:47.774Z'),
         endAt: Utils\Utils::parseDateTime('2021-12-08T06:33:19.583Z'),
-        id: '8729436e-cf78-46a4-8c50-01fa5e7e4330',
+        id: '18b0a8a1-0472-4d48-8807-b8f735db368d',
         location: '9604 S Pine Street',
         meetingUrl: 'https://gummy-battle.name/',
         metadata: [],
         startAt: Utils\Utils::parseDateTime('2021-12-08T06:03:19.583Z'),
         status: Shared\AtsInterviewStatus::Scheduled,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-07T19:43:32.369Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-08T04:42:59.105Z'),
     ),
     connectionId: '<id>',
 );
@@ -610,7 +610,7 @@ $request = new Operations\CreateAtsJobRequest(
             ),
         ],
         hiringManagers: [],
-        id: '2ee02cfa-1c6c-4837-8b69-d290941e3c45',
+        id: 'cb964887-b0bc-4622-8290-188182aa8f27',
         industry: 'Refined Ceramic Keyboard',
         languageLocale: 'en',
         metadata: [
@@ -619,7 +619,7 @@ $request = new Operations\CreateAtsJobRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '6e504da3-bc77-46fa-a210-4f2f337d3f1d',
+                id: '6d70dc67-4588-41e6-8a9e-94570bd47664',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'cursus',
@@ -632,7 +632,7 @@ $request = new Operations\CreateAtsJobRequest(
         openings: [
             new Shared\AtsJobOpening(
                 closeReason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-                openedAt: Utils\Utils::parseDateTime('2026-07-11T16:51:48.124Z'),
+                openedAt: Utils\Utils::parseDateTime('2026-07-12T14:22:41.140Z'),
                 status: Shared\AtsJobOpeningStatus::Open,
             ),
         ],
@@ -646,14 +646,14 @@ $request = new Operations\CreateAtsJobRequest(
                     region: 'Utah',
                     regionCode: 'NE',
                 ),
-                createdAt: Utils\Utils::parseDateTime('2026-09-06T13:01:13.639Z'),
+                createdAt: Utils\Utils::parseDateTime('2026-09-07T11:37:33.298Z'),
                 description: 'Sublime.',
-                id: 'fed1e520-6d44-47ae-acae-d41fe8504213',
+                id: '600ddb27-31dc-411f-bc06-0d385f4cd0c0',
                 isActive: false,
                 location: '5699 Purdy Motorway',
                 name: 'Legacy Implementation Orchestrator',
                 postingUrl: 'https://elementary-privilege.com/',
-                updatedAt: Utils\Utils::parseDateTime('2026-10-03T16:02:04.534Z'),
+                updatedAt: Utils\Utils::parseDateTime('2026-10-04T15:09:38.097Z'),
             ),
         ],
         publicJobUrls: [
@@ -663,7 +663,7 @@ $request = new Operations\CreateAtsJobRequest(
         questions: [
             new Shared\AtsJobQuestion(
                 description: 'Capitulus.',
-                id: '0f50341b-5a4d-43b7-a534-bc20024366e6',
+                id: '4f2e2eef-c3a2-4abb-8460-b1cdf358299e',
                 maxLength: 214,
                 minLength: 1,
                 options: [
@@ -676,7 +676,7 @@ $request = new Operations\CreateAtsJobRequest(
                 type: Shared\AtsJobQuestionType::Text,
             ),
             new Shared\AtsJobQuestion(
-                id: 'f8b1d3cc-777f-4c18-87d0-e23b81ddc33f',
+                id: '2b59a116-d9ed-4cfe-a64b-15f8d8da4805',
                 maxLength: 309,
                 minLength: 1,
                 options: [
@@ -689,7 +689,7 @@ $request = new Operations\CreateAtsJobRequest(
             ),
             new Shared\AtsJobQuestion(
                 description: 'Confero trepide.',
-                id: 'f72a49f7-340a-444f-a0e7-806408623927',
+                id: 'b5861728-4798-45ec-96e3-b4b23ef44b57',
                 maxLength: 428,
                 minLength: 1,
                 options: [
@@ -707,7 +707,7 @@ $request = new Operations\CreateAtsJobRequest(
         ],
         status: Shared\AtsJobStatus::Archived,
         summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-30T02:11:56.460Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-30T21:43:31.767Z'),
     ),
     connectionId: '<id>',
 );
@@ -764,7 +764,7 @@ $request = new Operations\CreateAtsScorecardRequest(
     atsScorecard: new Shared\AtsScorecard(
         comment: 'Aliquam.',
         createdAt: Utils\Utils::parseDateTime('2022-02-20T17:09:45.498Z'),
-        id: '6d3ca928-b06f-4707-8506-a0543b40873d',
+        id: 'a1ee2df8-6273-464d-9227-32cd9520eaf8',
         metadata: [],
         questions: [
             new Shared\AtsScorecardQuestion(
@@ -778,7 +778,7 @@ $request = new Operations\CreateAtsScorecardRequest(
             ),
         ],
         recommendation: Shared\Recommendation::StrongYes,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-16T01:18:08.137Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-16T07:58:28.337Z'),
     ),
     connectionId: '<id>',
 );
@@ -1744,7 +1744,7 @@ $request = new Operations\PatchAtsActivityRequest(
     atsActivity: new Shared\AtsActivity(
         createdAt: Utils\Utils::parseDateTime('2022-08-07T03:16:43.865Z'),
         description: 'Reprehenderit.',
-        id: '1ad19719-dd1b-44fa-b95f-18acc70b2bbe',
+        id: '8733123e-f2ef-45d8-ba34-b5ca04acc54d',
         isPrivate: false,
         metadata: [
             new Shared\AtsMetadata(
@@ -1752,7 +1752,7 @@ $request = new Operations\PatchAtsActivityRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: 'd0c7a7ad-3083-4e87-b761-0bb2caf59321',
+                id: '327b8766-2db9-4eb1-97c9-67885a54f346',
                 namespace: 'activity',
                 slug: 'verto',
                 value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.',
@@ -1761,7 +1761,7 @@ $request = new Operations\PatchAtsActivityRequest(
         subType: 'TASK',
         title: 'Amplus sapiente cimentarius.',
         type: Shared\AtsActivityType::Task,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-07T08:13:23.243Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-08T05:15:56.224Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1818,17 +1818,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAtsApplicationRequest(
     atsApplication: new Shared\AtsApplication(
         answers: [],
-        appliedAt: Utils\Utils::parseDateTime('2025-10-24T10:31:55.990Z'),
+        appliedAt: Utils\Utils::parseDateTime('2025-10-25T02:13:30.775Z'),
         createdAt: Utils\Utils::parseDateTime('2023-10-17T07:19:48.787Z'),
-        hiredAt: Utils\Utils::parseDateTime('2026-06-14T04:58:50.068Z'),
-        id: 'aa6756ef-7c09-43fd-9393-35d55c912e7b',
+        hiredAt: Utils\Utils::parseDateTime('2026-06-15T01:37:20.354Z'),
+        id: '04156234-ab73-4227-86ef-16353819e743',
         metadata: [
             new Shared\AtsMetadata(
                 extraData: [
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: 'c7b1ada9-e108-42cf-af64-dfe31a9b8eb1',
+                id: '1964abb7-113b-4d72-84f1-1dac39fabace',
                 namespace: 'application',
                 slug: 'arguo',
                 value: 'Defessus occaecati adflicto caecus claustrum annus addo.',
@@ -1837,12 +1837,12 @@ $request = new Operations\PatchAtsApplicationRequest(
         offers: [],
         originalStatus: 'caput',
         originalSubstatus: 'admiratio',
-        rejectedAt: Utils\Utils::parseDateTime('2026-11-18T05:29:19.657Z'),
+        rejectedAt: Utils\Utils::parseDateTime('2026-11-19T05:28:07.930Z'),
         rejectedReason: 'Talio credo vomica allatus stella.',
         source: 'alii',
         status: Shared\AtsApplicationStatus::Reviewing,
         summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-25T07:24:11.628Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-26T07:32:01.768Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1950,7 +1950,7 @@ $request = new Operations\PatchAtsCandidateRequest(
         ],
         firstName: 'Alyce',
         hasDoNotContact: false,
-        id: '97d7cf7e-9987-4244-aaac-b40b8c3987d6',
+        id: '910fe9bb-682d-4c12-8e00-2fa97c51a3d1',
         imageUrl: 'https://avatars.githubusercontent.com/u/99913246',
         isPrivate: true,
         jobIds: [],
@@ -1964,7 +1964,7 @@ $request = new Operations\PatchAtsCandidateRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '39f1a4f0-5228-4da8-b475-dfa39cc32e6b',
+                id: '0eddf78f-0b44-4e01-bd17-3fe1e856f1f2',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'chirographum',
@@ -1991,7 +1991,7 @@ $request = new Operations\PatchAtsCandidateRequest(
             ),
         ],
         title: 'Internal Paradigm Consultant',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-05T11:48:28.052Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-05T16:06:13.502Z'),
         webUrl: 'https://light-meander.com/',
     ),
     connectionId: '<id>',
@@ -2055,10 +2055,10 @@ $request = new Operations\PatchAtsCompanyRequest(
                 type: Shared\AtsFeeType::Contingency,
             ),
         ],
-        id: 'add0fbcf-8361-4449-9354-37322a78f0a6',
+        id: 'a9627ab3-f373-48b1-8287-d26d19325be0',
         name: 'Streich, Mohr and Barton',
         phone: '245-586-5728 x0090',
-        updatedAt: Utils\Utils::parseDateTime('2020-10-08T12:04:07.803Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-10-08T16:43:55.044Z'),
         websiteUrl: 'https://www.streichmohr.com',
     ),
     connectionId: '<id>',
@@ -2118,10 +2118,10 @@ $request = new Operations\PatchAtsDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2021-08-20T08:00:27.437Z'),
         documentUrl: 'https://thin-video.org/',
         filename: 'reggie_langosh_resume.pdf',
-        id: '36a8ced3-77ab-465c-987a-9d7dfc851690',
+        id: '866e7863-0b9d-4410-bf26-0fc970b8e541',
         metadata: [],
         type: Shared\AtsDocumentType::CoverLetter,
-        updatedAt: Utils\Utils::parseDateTime('2022-12-16T17:59:48.249Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-12-17T00:04:07.659Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2179,13 +2179,13 @@ $request = new Operations\PatchAtsInterviewRequest(
     atsInterview: new Shared\AtsInterview(
         createdAt: Utils\Utils::parseDateTime('2021-11-28T03:14:47.774Z'),
         endAt: Utils\Utils::parseDateTime('2021-12-08T06:33:19.583Z'),
-        id: '2831beb9-f51c-4e5a-9d50-82038d4043a9',
+        id: '6f3219c9-17e9-4d4e-a3ce-d2c829464123',
         location: '9604 S Pine Street',
         meetingUrl: 'https://gummy-battle.name/',
         metadata: [],
         startAt: Utils\Utils::parseDateTime('2021-12-08T06:03:19.583Z'),
         status: Shared\AtsInterviewStatus::Scheduled,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-07T19:43:32.372Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-08T04:42:59.110Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2278,7 +2278,7 @@ $request = new Operations\PatchAtsJobRequest(
             ),
         ],
         hiringManagers: [],
-        id: '0be88470-11f7-4f8e-81b4-c9b21cd860d6',
+        id: '59ed81b0-bb00-4aa0-b411-5befbc28af8e',
         industry: 'Refined Ceramic Keyboard',
         languageLocale: 'en',
         metadata: [
@@ -2287,7 +2287,7 @@ $request = new Operations\PatchAtsJobRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '344f2dd2-8137-4b4b-b751-87b5b94c557a',
+                id: '86c158b6-4658-4d46-8a4f-b5e1eae30b41',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'cursus',
@@ -2300,7 +2300,7 @@ $request = new Operations\PatchAtsJobRequest(
         openings: [
             new Shared\AtsJobOpening(
                 closeReason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-                openedAt: Utils\Utils::parseDateTime('2026-07-11T16:51:48.153Z'),
+                openedAt: Utils\Utils::parseDateTime('2026-07-12T14:22:41.186Z'),
                 status: Shared\AtsJobOpeningStatus::Open,
             ),
         ],
@@ -2314,14 +2314,14 @@ $request = new Operations\PatchAtsJobRequest(
                     region: 'Utah',
                     regionCode: 'NE',
                 ),
-                createdAt: Utils\Utils::parseDateTime('2026-09-06T13:01:13.669Z'),
+                createdAt: Utils\Utils::parseDateTime('2026-09-07T11:37:33.345Z'),
                 description: 'Sublime.',
-                id: 'f5f0503b-b7cd-4b84-a664-32bc48e7bd9c',
+                id: 'c426461b-cce5-4977-b969-4051acbb8466',
                 isActive: false,
                 location: '5699 Purdy Motorway',
                 name: 'Legacy Implementation Orchestrator',
                 postingUrl: 'https://elementary-privilege.com/',
-                updatedAt: Utils\Utils::parseDateTime('2026-10-03T16:02:04.565Z'),
+                updatedAt: Utils\Utils::parseDateTime('2026-10-04T15:09:38.145Z'),
             ),
         ],
         publicJobUrls: [
@@ -2331,7 +2331,7 @@ $request = new Operations\PatchAtsJobRequest(
         questions: [
             new Shared\AtsJobQuestion(
                 description: 'Capitulus.',
-                id: '3a219aea-4d27-4423-b3d1-b49a712f1531',
+                id: '1c709d94-60ee-45ae-8747-d08688d1478c',
                 maxLength: 214,
                 minLength: 1,
                 options: [
@@ -2344,7 +2344,7 @@ $request = new Operations\PatchAtsJobRequest(
                 type: Shared\AtsJobQuestionType::Text,
             ),
             new Shared\AtsJobQuestion(
-                id: '7d34f71f-c281-4ab6-9806-b93dbee51c88',
+                id: '3344dad2-69ed-4932-bcbf-a3bc1918a77a',
                 maxLength: 309,
                 minLength: 1,
                 options: [
@@ -2357,7 +2357,7 @@ $request = new Operations\PatchAtsJobRequest(
             ),
             new Shared\AtsJobQuestion(
                 description: 'Confero trepide.',
-                id: '3f6361c4-eee9-4d54-b3ad-1527e828ebfa',
+                id: '4203a72a-a6a3-4363-8960-336686e07b76',
                 maxLength: 428,
                 minLength: 1,
                 options: [
@@ -2375,7 +2375,7 @@ $request = new Operations\PatchAtsJobRequest(
         ],
         status: Shared\AtsJobStatus::Archived,
         summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-30T02:11:56.486Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-30T21:43:31.808Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2433,7 +2433,7 @@ $request = new Operations\PatchAtsScorecardRequest(
     atsScorecard: new Shared\AtsScorecard(
         comment: 'Aliquam.',
         createdAt: Utils\Utils::parseDateTime('2022-02-20T17:09:45.498Z'),
-        id: '29474ce2-cab8-4f04-a095-5bd1fea4e053',
+        id: 'e6d6f739-3b60-4f21-8bf9-bd770ae5e431',
         metadata: [],
         questions: [
             new Shared\AtsScorecardQuestion(
@@ -2447,7 +2447,7 @@ $request = new Operations\PatchAtsScorecardRequest(
             ),
         ],
         recommendation: Shared\Recommendation::StrongYes,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-16T01:18:08.139Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-16T07:58:28.340Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2913,7 +2913,7 @@ $request = new Operations\UpdateAtsActivityRequest(
     atsActivity: new Shared\AtsActivity(
         createdAt: Utils\Utils::parseDateTime('2022-08-07T03:16:43.865Z'),
         description: 'Reprehenderit.',
-        id: '1ad19719-dd1b-44fa-b95f-18acc70b2bbe',
+        id: '8733123e-f2ef-45d8-ba34-b5ca04acc54d',
         isPrivate: false,
         metadata: [
             new Shared\AtsMetadata(
@@ -2921,7 +2921,7 @@ $request = new Operations\UpdateAtsActivityRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: 'd0c7a7ad-3083-4e87-b761-0bb2caf59321',
+                id: '327b8766-2db9-4eb1-97c9-67885a54f346',
                 namespace: 'activity',
                 slug: 'verto',
                 value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.',
@@ -2930,7 +2930,7 @@ $request = new Operations\UpdateAtsActivityRequest(
         subType: 'TASK',
         title: 'Amplus sapiente cimentarius.',
         type: Shared\AtsActivityType::Task,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-07T08:13:23.243Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-08T05:15:56.224Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2987,17 +2987,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAtsApplicationRequest(
     atsApplication: new Shared\AtsApplication(
         answers: [],
-        appliedAt: Utils\Utils::parseDateTime('2025-10-24T10:31:55.990Z'),
+        appliedAt: Utils\Utils::parseDateTime('2025-10-25T02:13:30.775Z'),
         createdAt: Utils\Utils::parseDateTime('2023-10-17T07:19:48.787Z'),
-        hiredAt: Utils\Utils::parseDateTime('2026-06-14T04:58:50.068Z'),
-        id: 'aa6756ef-7c09-43fd-9393-35d55c912e7b',
+        hiredAt: Utils\Utils::parseDateTime('2026-06-15T01:37:20.354Z'),
+        id: '04156234-ab73-4227-86ef-16353819e743',
         metadata: [
             new Shared\AtsMetadata(
                 extraData: [
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: 'c7b1ada9-e108-42cf-af64-dfe31a9b8eb1',
+                id: '1964abb7-113b-4d72-84f1-1dac39fabace',
                 namespace: 'application',
                 slug: 'arguo',
                 value: 'Defessus occaecati adflicto caecus claustrum annus addo.',
@@ -3006,12 +3006,12 @@ $request = new Operations\UpdateAtsApplicationRequest(
         offers: [],
         originalStatus: 'caput',
         originalSubstatus: 'admiratio',
-        rejectedAt: Utils\Utils::parseDateTime('2026-11-18T05:29:19.657Z'),
+        rejectedAt: Utils\Utils::parseDateTime('2026-11-19T05:28:07.930Z'),
         rejectedReason: 'Talio credo vomica allatus stella.',
         source: 'alii',
         status: Shared\AtsApplicationStatus::Reviewing,
         summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-25T07:24:11.628Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-26T07:32:01.768Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3119,7 +3119,7 @@ $request = new Operations\UpdateAtsCandidateRequest(
         ],
         firstName: 'Alyce',
         hasDoNotContact: false,
-        id: '97d7cf7e-9987-4244-aaac-b40b8c3987d6',
+        id: '910fe9bb-682d-4c12-8e00-2fa97c51a3d1',
         imageUrl: 'https://avatars.githubusercontent.com/u/99913246',
         isPrivate: true,
         jobIds: [],
@@ -3133,7 +3133,7 @@ $request = new Operations\UpdateAtsCandidateRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '39f1a4f0-5228-4da8-b475-dfa39cc32e6b',
+                id: '0eddf78f-0b44-4e01-bd17-3fe1e856f1f2',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'chirographum',
@@ -3160,7 +3160,7 @@ $request = new Operations\UpdateAtsCandidateRequest(
             ),
         ],
         title: 'Internal Paradigm Consultant',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-05T11:48:28.052Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-05T16:06:13.502Z'),
         webUrl: 'https://light-meander.com/',
     ),
     connectionId: '<id>',
@@ -3224,10 +3224,10 @@ $request = new Operations\UpdateAtsCompanyRequest(
                 type: Shared\AtsFeeType::Contingency,
             ),
         ],
-        id: 'add0fbcf-8361-4449-9354-37322a78f0a6',
+        id: 'a9627ab3-f373-48b1-8287-d26d19325be0',
         name: 'Streich, Mohr and Barton',
         phone: '245-586-5728 x0090',
-        updatedAt: Utils\Utils::parseDateTime('2020-10-08T12:04:07.803Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-10-08T16:43:55.044Z'),
         websiteUrl: 'https://www.streichmohr.com',
     ),
     connectionId: '<id>',
@@ -3287,10 +3287,10 @@ $request = new Operations\UpdateAtsDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2021-08-20T08:00:27.437Z'),
         documentUrl: 'https://thin-video.org/',
         filename: 'reggie_langosh_resume.pdf',
-        id: '36a8ced3-77ab-465c-987a-9d7dfc851690',
+        id: '866e7863-0b9d-4410-bf26-0fc970b8e541',
         metadata: [],
         type: Shared\AtsDocumentType::CoverLetter,
-        updatedAt: Utils\Utils::parseDateTime('2022-12-16T17:59:48.249Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-12-17T00:04:07.659Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3348,13 +3348,13 @@ $request = new Operations\UpdateAtsInterviewRequest(
     atsInterview: new Shared\AtsInterview(
         createdAt: Utils\Utils::parseDateTime('2021-11-28T03:14:47.774Z'),
         endAt: Utils\Utils::parseDateTime('2021-12-08T06:33:19.583Z'),
-        id: '2831beb9-f51c-4e5a-9d50-82038d4043a9',
+        id: '6f3219c9-17e9-4d4e-a3ce-d2c829464123',
         location: '9604 S Pine Street',
         meetingUrl: 'https://gummy-battle.name/',
         metadata: [],
         startAt: Utils\Utils::parseDateTime('2021-12-08T06:03:19.583Z'),
         status: Shared\AtsInterviewStatus::Scheduled,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-07T19:43:32.372Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-08T04:42:59.110Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3447,7 +3447,7 @@ $request = new Operations\UpdateAtsJobRequest(
             ),
         ],
         hiringManagers: [],
-        id: '0be88470-11f7-4f8e-81b4-c9b21cd860d6',
+        id: '59ed81b0-bb00-4aa0-b411-5befbc28af8e',
         industry: 'Refined Ceramic Keyboard',
         languageLocale: 'en',
         metadata: [
@@ -3456,7 +3456,7 @@ $request = new Operations\UpdateAtsJobRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '344f2dd2-8137-4b4b-b751-87b5b94c557a',
+                id: '86c158b6-4658-4d46-8a4f-b5e1eae30b41',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'cursus',
@@ -3469,7 +3469,7 @@ $request = new Operations\UpdateAtsJobRequest(
         openings: [
             new Shared\AtsJobOpening(
                 closeReason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-                openedAt: Utils\Utils::parseDateTime('2026-07-11T16:51:48.153Z'),
+                openedAt: Utils\Utils::parseDateTime('2026-07-12T14:22:41.186Z'),
                 status: Shared\AtsJobOpeningStatus::Open,
             ),
         ],
@@ -3483,14 +3483,14 @@ $request = new Operations\UpdateAtsJobRequest(
                     region: 'Utah',
                     regionCode: 'NE',
                 ),
-                createdAt: Utils\Utils::parseDateTime('2026-09-06T13:01:13.669Z'),
+                createdAt: Utils\Utils::parseDateTime('2026-09-07T11:37:33.345Z'),
                 description: 'Sublime.',
-                id: 'f5f0503b-b7cd-4b84-a664-32bc48e7bd9c',
+                id: 'c426461b-cce5-4977-b969-4051acbb8466',
                 isActive: false,
                 location: '5699 Purdy Motorway',
                 name: 'Legacy Implementation Orchestrator',
                 postingUrl: 'https://elementary-privilege.com/',
-                updatedAt: Utils\Utils::parseDateTime('2026-10-03T16:02:04.565Z'),
+                updatedAt: Utils\Utils::parseDateTime('2026-10-04T15:09:38.145Z'),
             ),
         ],
         publicJobUrls: [
@@ -3500,7 +3500,7 @@ $request = new Operations\UpdateAtsJobRequest(
         questions: [
             new Shared\AtsJobQuestion(
                 description: 'Capitulus.',
-                id: '3a219aea-4d27-4423-b3d1-b49a712f1531',
+                id: '1c709d94-60ee-45ae-8747-d08688d1478c',
                 maxLength: 214,
                 minLength: 1,
                 options: [
@@ -3513,7 +3513,7 @@ $request = new Operations\UpdateAtsJobRequest(
                 type: Shared\AtsJobQuestionType::Text,
             ),
             new Shared\AtsJobQuestion(
-                id: '7d34f71f-c281-4ab6-9806-b93dbee51c88',
+                id: '3344dad2-69ed-4932-bcbf-a3bc1918a77a',
                 maxLength: 309,
                 minLength: 1,
                 options: [
@@ -3526,7 +3526,7 @@ $request = new Operations\UpdateAtsJobRequest(
             ),
             new Shared\AtsJobQuestion(
                 description: 'Confero trepide.',
-                id: '3f6361c4-eee9-4d54-b3ad-1527e828ebfa',
+                id: '4203a72a-a6a3-4363-8960-336686e07b76',
                 maxLength: 428,
                 minLength: 1,
                 options: [
@@ -3544,7 +3544,7 @@ $request = new Operations\UpdateAtsJobRequest(
         ],
         status: Shared\AtsJobStatus::Archived,
         summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-30T02:11:56.486Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-30T21:43:31.808Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3602,7 +3602,7 @@ $request = new Operations\UpdateAtsScorecardRequest(
     atsScorecard: new Shared\AtsScorecard(
         comment: 'Aliquam.',
         createdAt: Utils\Utils::parseDateTime('2022-02-20T17:09:45.498Z'),
-        id: '29474ce2-cab8-4f04-a095-5bd1fea4e053',
+        id: 'e6d6f739-3b60-4f21-8bf9-bd770ae5e431',
         metadata: [],
         questions: [
             new Shared\AtsScorecardQuestion(
@@ -3616,7 +3616,7 @@ $request = new Operations\UpdateAtsScorecardRequest(
             ),
         ],
         recommendation: Shared\Recommendation::StrongYes,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-16T01:18:08.139Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-16T07:58:28.340Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

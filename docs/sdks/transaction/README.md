@@ -37,12 +37,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAccountingTransactionRequest(
     accountingTransaction: new Shared\AccountingTransaction(
         createdAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        id: 'b51c5be6-b552-4531-a4b1-2faf1f6a92ac',
+        id: 'b25a3848-d519-4fc3-9d89-76ae0d14b0ef',
         lineitems: [
             new Shared\AccountingTransactionLineItem(
                 categoryIds: [],
                 description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-                id: '03746cd9-11ca-494f-aa55-be796af9e965',
+                id: 'd4be4d00-c13b-4292-a61f-e60594b408b9',
                 name: 'Table',
                 totalAmount: 10184,
                 unitAmount: 536,
@@ -50,11 +50,12 @@ $request = new Operations\CreateAccountingTransactionRequest(
             ),
         ],
         memo: 'withdrawal confirmed at Doyle, White and Conroy for FJD 391.94, card ending in ****0497 associated with account ***6676.',
+        reconcileStatus: Shared\ReconcileStatus::Cleared,
         status: Shared\AccountingTransactionStatus::Pending,
         taxAmount: 0,
         totalAmount: 10184,
         transactionAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        updatedAt: Utils\Utils::parseDateTime('2019-10-14T12:46:16.557Z'),
+        updatedAt: Utils\Utils::parseDateTime('2019-10-14T12:56:49.416Z'),
     ),
     connectionId: '<id>',
 );
@@ -211,12 +212,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAccountingTransactionRequest(
     accountingTransaction: new Shared\AccountingTransaction(
         createdAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        id: '91be13ab-0485-4fe7-a00a-429c0d608f13',
+        id: 'de4d23cb-15f0-4137-9e71-3e2293734dae',
         lineitems: [
             new Shared\AccountingTransactionLineItem(
                 categoryIds: [],
                 description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-                id: 'ef071f32-84c1-427d-a405-c7728060c83c',
+                id: '7b29fae5-5a01-42dd-b69f-20a087d8ed1b',
                 name: 'Table',
                 totalAmount: 10184,
                 unitAmount: 536,
@@ -224,11 +225,12 @@ $request = new Operations\PatchAccountingTransactionRequest(
             ),
         ],
         memo: 'withdrawal confirmed at Doyle, White and Conroy for FJD 391.94, card ending in ****0497 associated with account ***6676.',
+        reconcileStatus: Shared\ReconcileStatus::Cleared,
         status: Shared\AccountingTransactionStatus::Pending,
         taxAmount: 0,
         totalAmount: 10184,
         transactionAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        updatedAt: Utils\Utils::parseDateTime('2019-10-14T12:46:16.557Z'),
+        updatedAt: Utils\Utils::parseDateTime('2019-10-14T12:56:49.416Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -336,12 +338,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAccountingTransactionRequest(
     accountingTransaction: new Shared\AccountingTransaction(
         createdAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        id: '91be13ab-0485-4fe7-a00a-429c0d608f13',
+        id: 'de4d23cb-15f0-4137-9e71-3e2293734dae',
         lineitems: [
             new Shared\AccountingTransactionLineItem(
                 categoryIds: [],
                 description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-                id: 'ef071f32-84c1-427d-a405-c7728060c83c',
+                id: '7b29fae5-5a01-42dd-b69f-20a087d8ed1b',
                 name: 'Table',
                 totalAmount: 10184,
                 unitAmount: 536,
@@ -349,11 +351,12 @@ $request = new Operations\UpdateAccountingTransactionRequest(
             ),
         ],
         memo: 'withdrawal confirmed at Doyle, White and Conroy for FJD 391.94, card ending in ****0497 associated with account ***6676.',
+        reconcileStatus: Shared\ReconcileStatus::Cleared,
         status: Shared\AccountingTransactionStatus::Pending,
         taxAmount: 0,
         totalAmount: 10184,
         transactionAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        updatedAt: Utils\Utils::parseDateTime('2019-10-14T12:46:16.557Z'),
+        updatedAt: Utils\Utils::parseDateTime('2019-10-14T12:56:49.416Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

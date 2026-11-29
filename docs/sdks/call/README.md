@@ -35,15 +35,15 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateUcCallRequest(
     ucCall: new Shared\UcCall(
-        answerAt: Utils\Utils::parseDateTime('2025-06-05T00:19:47.530Z'),
+        answerAt: Utils\Utils::parseDateTime('2025-06-05T14:34:06.246Z'),
         contacts: [],
-        conversationIdentifier: '7a0d034f-e33c-4802-8fbf-b37d115e680e',
+        conversationIdentifier: '5a779334-4144-400e-ba10-c4f94f0d362b',
         costAmount: 2.7016,
         createdAt: Utils\Utils::parseDateTime('2023-04-22T19:05:34.882Z'),
         currency: 'USD',
         durationSeconds: 2132,
-        endAt: Utils\Utils::parseDateTime('2024-06-11T01:36:27.313Z'),
-        id: '7a0d034f-e33c-4802-8fbf-b37d115e680e',
+        endAt: Utils\Utils::parseDateTime('2024-06-11T09:14:41.216Z'),
+        id: '5a779334-4144-400e-ba10-c4f94f0d362b',
         isPrivate: false,
         metadata: [
             new Shared\UcMetadata(
@@ -51,20 +51,20 @@ $request = new Operations\CreateUcCallRequest(
 
                 ],
                 format: Shared\UcMetadataFormat::Price,
-                id: '40b0c542-9a35-4aef-900b-4ddc7683e38e',
+                id: '6438b865-e680-4009-aed5-ed22e5fce7cf',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'voluptatem',
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2023-12-24T12:27:18.416Z'),
+        startAt: Utils\Utils::parseDateTime('2023-12-24T16:58:27.043Z'),
         status: Shared\UcCallStatus::InProgress,
         telephone: new Shared\PropertyUcCallTelephone(
             telephone: '(507) 787-3877',
             type: Shared\PropertyUcCallTelephoneType::Mobile,
         ),
         type: Shared\UcCallType::Inbound,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-06T09:49:46.378Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-06T11:46:18.773Z'),
         userPhone: '1-894-431-7163 x39343',
     ),
     connectionId: '<id>',
@@ -221,15 +221,15 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchUcCallRequest(
     ucCall: new Shared\UcCall(
-        answerAt: Utils\Utils::parseDateTime('2025-06-05T00:19:47.543Z'),
+        answerAt: Utils\Utils::parseDateTime('2025-06-05T14:34:06.274Z'),
         contacts: [],
-        conversationIdentifier: '2f50a1ba-d7c6-4786-92ac-97464f004f43',
+        conversationIdentifier: 'e0ed809c-7dff-4651-bba4-d8e3f9c45f59',
         costAmount: 2.7016,
         createdAt: Utils\Utils::parseDateTime('2023-04-22T19:05:34.882Z'),
         currency: 'USD',
         durationSeconds: 2132,
-        endAt: Utils\Utils::parseDateTime('2024-06-11T01:36:27.319Z'),
-        id: '2f50a1ba-d7c6-4786-92ac-97464f004f43',
+        endAt: Utils\Utils::parseDateTime('2024-06-11T09:14:41.231Z'),
+        id: 'e0ed809c-7dff-4651-bba4-d8e3f9c45f59',
         isPrivate: false,
         metadata: [
             new Shared\UcMetadata(
@@ -237,20 +237,20 @@ $request = new Operations\PatchUcCallRequest(
 
                 ],
                 format: Shared\UcMetadataFormat::Price,
-                id: '98793ee2-2f14-4cc0-8f33-48fecdd16bd5',
+                id: 'f386f90b-d2b0-4b4b-b456-39393d4732a4',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'voluptatem',
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2023-12-24T12:27:18.420Z'),
+        startAt: Utils\Utils::parseDateTime('2023-12-24T16:58:27.052Z'),
         status: Shared\UcCallStatus::InProgress,
         telephone: new Shared\PropertyUcCallTelephone(
             telephone: '(507) 787-3877',
             type: Shared\PropertyUcCallTelephoneType::Mobile,
         ),
         type: Shared\UcCallType::Inbound,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-06T09:49:46.380Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-06T11:46:18.777Z'),
         userPhone: '1-894-431-7163 x39343',
     ),
     connectionId: '<id>',
@@ -307,15 +307,15 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateUcCallRequest(
     ucCall: new Shared\UcCall(
-        answerAt: Utils\Utils::parseDateTime('2025-06-05T00:19:47.543Z'),
+        answerAt: Utils\Utils::parseDateTime('2025-06-05T14:34:06.274Z'),
         contacts: [],
-        conversationIdentifier: '2f50a1ba-d7c6-4786-92ac-97464f004f43',
+        conversationIdentifier: 'e0ed809c-7dff-4651-bba4-d8e3f9c45f59',
         costAmount: 2.7016,
         createdAt: Utils\Utils::parseDateTime('2023-04-22T19:05:34.882Z'),
         currency: 'USD',
         durationSeconds: 2132,
-        endAt: Utils\Utils::parseDateTime('2024-06-11T01:36:27.319Z'),
-        id: '2f50a1ba-d7c6-4786-92ac-97464f004f43',
+        endAt: Utils\Utils::parseDateTime('2024-06-11T09:14:41.231Z'),
+        id: 'e0ed809c-7dff-4651-bba4-d8e3f9c45f59',
         isPrivate: false,
         metadata: [
             new Shared\UcMetadata(
@@ -323,20 +323,20 @@ $request = new Operations\UpdateUcCallRequest(
 
                 ],
                 format: Shared\UcMetadataFormat::Price,
-                id: '98793ee2-2f14-4cc0-8f33-48fecdd16bd5',
+                id: 'f386f90b-d2b0-4b4b-b456-39393d4732a4',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'voluptatem',
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2023-12-24T12:27:18.420Z'),
+        startAt: Utils\Utils::parseDateTime('2023-12-24T16:58:27.052Z'),
         status: Shared\UcCallStatus::InProgress,
         telephone: new Shared\PropertyUcCallTelephone(
             telephone: '(507) 787-3877',
             type: Shared\PropertyUcCallTelephoneType::Mobile,
         ),
         type: Shared\UcCallType::Inbound,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-06T09:49:46.380Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-06T11:46:18.777Z'),
         userPhone: '1-894-431-7163 x39343',
     ),
     connectionId: '<id>',
