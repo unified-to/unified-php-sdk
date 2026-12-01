@@ -3133,6 +3133,38 @@ class PropertyWorkspaceIntegrationOverridenScopes
 
     /**
      *
+     * @var ?string $propertyBuildingRead
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_building_read')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyBuildingRead = null;
+
+    /**
+     *
+     * @var ?string $propertyBuildingWrite
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_building_write')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyBuildingWrite = null;
+
+    /**
+     *
+     * @var ?string $propertyChargeRead
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_charge_read')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyChargeRead = null;
+
+    /**
+     *
+     * @var ?string $propertyChargeWrite
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_charge_write')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyChargeWrite = null;
+
+    /**
+     *
      * @var ?string $propertyConversationRead
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('property_conversation_read')]
@@ -3165,6 +3197,22 @@ class PropertyWorkspaceIntegrationOverridenScopes
 
     /**
      *
+     * @var ?string $propertyLeaseRead
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_lease_read')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyLeaseRead = null;
+
+    /**
+     *
+     * @var ?string $propertyLeaseWrite
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_lease_write')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyLeaseWrite = null;
+
+    /**
+     *
      * @var ?string $propertyListingRead
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('property_listing_read')]
@@ -3178,6 +3226,38 @@ class PropertyWorkspaceIntegrationOverridenScopes
     #[\Speakeasy\Serializer\Annotation\SerializedName('property_listing_write')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $propertyListingWrite = null;
+
+    /**
+     *
+     * @var ?string $propertyPaymentRead
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_payment_read')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyPaymentRead = null;
+
+    /**
+     *
+     * @var ?string $propertyPaymentWrite
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_payment_write')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyPaymentWrite = null;
+
+    /**
+     *
+     * @var ?string $propertyProspectRead
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_prospect_read')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyProspectRead = null;
+
+    /**
+     *
+     * @var ?string $propertyProspectWrite
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_prospect_write')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyProspectWrite = null;
 
     /**
      *
@@ -3213,6 +3293,22 @@ class PropertyWorkspaceIntegrationOverridenScopes
 
     /**
      *
+     * @var ?string $propertyResidentRead
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_resident_read')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyResidentRead = null;
+
+    /**
+     *
+     * @var ?string $propertyResidentWrite
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_resident_write')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyResidentWrite = null;
+
+    /**
+     *
      * @var ?string $propertyReviewRead
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('property_review_read')]
@@ -3229,11 +3325,43 @@ class PropertyWorkspaceIntegrationOverridenScopes
 
     /**
      *
+     * @var ?string $propertyUnitRead
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_unit_read')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyUnitRead = null;
+
+    /**
+     *
+     * @var ?string $propertyUnitWrite
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_unit_write')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyUnitWrite = null;
+
+    /**
+     *
      * @var ?string $propertyUnittypeRead
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('property_unittype_read')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $propertyUnittypeRead = null;
+
+    /**
+     *
+     * @var ?string $propertyWorkorderRead
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_workorder_read')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyWorkorderRead = null;
+
+    /**
+     *
+     * @var ?string $propertyWorkorderWrite
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('property_workorder_write')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $propertyWorkorderWrite = null;
 
     /**
      *
@@ -4250,19 +4378,35 @@ class PropertyWorkspaceIntegrationOverridenScopes
      * @param  ?string  $printingTemplateRead
      * @param  ?string  $printingTemplateWrite
      * @param  ?string  $propertyAvailabilityRead
+     * @param  ?string  $propertyBuildingRead
+     * @param  ?string  $propertyBuildingWrite
+     * @param  ?string  $propertyChargeRead
+     * @param  ?string  $propertyChargeWrite
      * @param  ?string  $propertyConversationRead
      * @param  ?string  $propertyConversationWrite
      * @param  ?string  $propertyGuestRead
      * @param  ?string  $propertyGuestWrite
+     * @param  ?string  $propertyLeaseRead
+     * @param  ?string  $propertyLeaseWrite
      * @param  ?string  $propertyListingRead
      * @param  ?string  $propertyListingWrite
+     * @param  ?string  $propertyPaymentRead
+     * @param  ?string  $propertyPaymentWrite
+     * @param  ?string  $propertyProspectRead
+     * @param  ?string  $propertyProspectWrite
      * @param  ?string  $propertyQuoteRead
      * @param  ?string  $propertyQuoteWrite
      * @param  ?string  $propertyReservationRead
      * @param  ?string  $propertyReservationWrite
+     * @param  ?string  $propertyResidentRead
+     * @param  ?string  $propertyResidentWrite
      * @param  ?string  $propertyReviewRead
      * @param  ?string  $propertyReviewWrite
+     * @param  ?string  $propertyUnitRead
+     * @param  ?string  $propertyUnitWrite
      * @param  ?string  $propertyUnittypeRead
+     * @param  ?string  $propertyWorkorderRead
+     * @param  ?string  $propertyWorkorderWrite
      * @param  ?string  $qmsActionRead
      * @param  ?string  $qmsActionWrite
      * @param  ?string  $qmsAuditRead
@@ -4343,7 +4487,7 @@ class PropertyWorkspaceIntegrationOverridenScopes
      * @param  ?string  $webhook
      * @phpstan-pure
      */
-    public function __construct(?string $accountingAccountRead = null, ?string $accountingAccountWrite = null, ?string $accountingAgedpayableRead = null, ?string $accountingAgedreceivableRead = null, ?string $accountingBalancesheetRead = null, ?string $accountingBalancesheetWrite = null, ?string $accountingBankfeedaccountRead = null, ?string $accountingBankfeedaccountWrite = null, ?string $accountingBankfeedtransactionRead = null, ?string $accountingBankfeedtransactionWrite = null, ?string $accountingBillRead = null, ?string $accountingBillWrite = null, ?string $accountingCashflowRead = null, ?string $accountingCashflowWrite = null, ?string $accountingCategoryRead = null, ?string $accountingCategoryWrite = null, ?string $accountingContactRead = null, ?string $accountingContactWrite = null, ?string $accountingCreditmemoRead = null, ?string $accountingCreditmemoWrite = null, ?string $accountingExpenseRead = null, ?string $accountingExpenseWrite = null, ?string $accountingExpensereportRead = null, ?string $accountingExpensereportWrite = null, ?string $accountingInvoiceRead = null, ?string $accountingInvoiceWrite = null, ?string $accountingJournalRead = null, ?string $accountingJournalWrite = null, ?string $accountingOrderRead = null, ?string $accountingOrderWrite = null, ?string $accountingOrganizationRead = null, ?string $accountingPaymenttermRead = null, ?string $accountingPaymenttermWrite = null, ?string $accountingProfitlossRead = null, ?string $accountingProfitlossWrite = null, ?string $accountingProjectRead = null, ?string $accountingProjectWrite = null, ?string $accountingPurchaseorderRead = null, ?string $accountingPurchaseorderWrite = null, ?string $accountingPurchasereceiptRead = null, ?string $accountingPurchasereceiptWrite = null, ?string $accountingQuoteRead = null, ?string $accountingQuoteWrite = null, ?string $accountingSalesorderRead = null, ?string $accountingSalesorderWrite = null, ?string $accountingSalesreceiptRead = null, ?string $accountingSalesreceiptWrite = null, ?string $accountingTaxrateRead = null, ?string $accountingTaxrateWrite = null, ?string $accountingTransactionRead = null, ?string $accountingTransactionWrite = null, ?string $accountingTrialbalanceRead = null, ?string $accountingTrialbalanceWrite = null, ?string $accountingVendorcreditRead = null, ?string $accountingVendorcreditWrite = null, ?string $adsAdRead = null, ?string $adsAdWrite = null, ?string $adsAssetRead = null, ?string $adsAssetWrite = null, ?string $adsCampaignRead = null, ?string $adsCampaignWrite = null, ?string $adsCreativeRead = null, ?string $adsCreativeWrite = null, ?string $adsGroupRead = null, ?string $adsGroupWrite = null, ?string $adsInsertionorderRead = null, ?string $adsInsertionorderWrite = null, ?string $adsInventoryRead = null, ?string $adsOrganizationRead = null, ?string $adsOrganizationWrite = null, ?string $adsPromotedRead = null, ?string $adsReportRead = null, ?string $adsTargetRead = null, ?string $analyticsEventRead = null, ?string $analyticsEventWrite = null, ?string $analyticsPropertyRead = null, ?string $analyticsPropertyWrite = null, ?string $analyticsReportRead = null, ?string $analyticsSessionRead = null, ?string $analyticsVisitorRead = null, ?string $analyticsVisitorWrite = null, ?string $assessmentOrderWrite = null, ?string $assessmentPackageRead = null, ?string $assessmentPackageWrite = null, ?string $atsActivityRead = null, ?string $atsActivityWrite = null, ?string $atsApplicationRead = null, ?string $atsApplicationWrite = null, ?string $atsApplicationstatusRead = null, ?string $atsCandidateRead = null, ?string $atsCandidateWrite = null, ?string $atsCompanyRead = null, ?string $atsCompanyWrite = null, ?string $atsDocumentRead = null, ?string $atsDocumentWrite = null, ?string $atsInterviewRead = null, ?string $atsInterviewWrite = null, ?string $atsJobRead = null, ?string $atsJobWrite = null, ?string $atsScorecardRead = null, ?string $atsScorecardWrite = null, ?string $calendarBotRead = null, ?string $calendarBotWrite = null, ?string $calendarBoteventRead = null, ?string $calendarBusyRead = null, ?string $calendarCalendarRead = null, ?string $calendarCalendarWrite = null, ?string $calendarEventRead = null, ?string $calendarEventWrite = null, ?string $calendarLinkRead = null, ?string $calendarLinkWrite = null, ?string $calendarLocationRead = null, ?string $calendarRecordingRead = null, ?string $calendarRecordingWrite = null, ?string $calendarRoomRead = null, ?string $calendarWebinarRead = null, ?string $calendarWebinarWrite = null, ?string $cdpActivationRead = null, ?string $cdpActivationWrite = null, ?string $cdpDestinationRead = null, ?string $cdpDestinationWrite = null, ?string $cdpEventRead = null, ?string $cdpEventWrite = null, ?string $cdpProfileRead = null, ?string $cdpProfileWrite = null, ?string $cdpSegmentRead = null, ?string $cdpSegmentWrite = null, ?string $cdpSourceRead = null, ?string $cdpSourceWrite = null, ?string $clubsActivityRead = null, ?string $clubsActivityWrite = null, ?string $clubsEventRead = null, ?string $clubsEventWrite = null, ?string $clubsGroupRead = null, ?string $clubsGroupWrite = null, ?string $clubsLocationRead = null, ?string $clubsLocationWrite = null, ?string $clubsMemberRead = null, ?string $clubsMemberWrite = null, ?string $commerceAvailabilityRead = null, ?string $commerceAvailabilityWrite = null, ?string $commerceCollectionRead = null, ?string $commerceCollectionWrite = null, ?string $commerceInventoryRead = null, ?string $commerceInventoryWrite = null, ?string $commerceItemRead = null, ?string $commerceItemWrite = null, ?string $commerceItemvariantRead = null, ?string $commerceItemvariantWrite = null, ?string $commerceLocationRead = null, ?string $commerceLocationWrite = null, ?string $commerceReservationRead = null, ?string $commerceReservationWrite = null, ?string $commerceReturnRead = null, ?string $commerceReturnWrite = null, ?string $commerceReviewRead = null, ?string $commerceReviewWrite = null, ?string $commerceSaleschannelRead = null, ?string $commerceSaleschannelWrite = null, ?string $commerceTableRead = null, ?string $commerceTableWrite = null, ?string $computeDeploymentRead = null, ?string $computeDeploymentWrite = null, ?string $computeDomainRead = null, ?string $computeDomainWrite = null, ?string $computeEnvvarRead = null, ?string $computeEnvvarWrite = null, ?string $computeGputypeRead = null, ?string $computeInstanceRead = null, ?string $computeInstanceWrite = null, ?string $computeKeyRead = null, ?string $computeKeyWrite = null, ?string $computeRegionRead = null, ?string $computeServiceRead = null, ?string $computeServiceWrite = null, ?string $computeSnapshotRead = null, ?string $computeSnapshotWrite = null, ?string $computeTemplateRead = null, ?string $computeTemplateWrite = null, ?string $computeUsageRead = null, ?string $computeVolumeRead = null, ?string $computeVolumeWrite = null, ?string $crmCompanyRead = null, ?string $crmCompanyWrite = null, ?string $crmContactRead = null, ?string $crmContactWrite = null, ?string $crmDealRead = null, ?string $crmDealWrite = null, ?string $crmEventRead = null, ?string $crmEventWrite = null, ?string $crmLeadRead = null, ?string $crmLeadWrite = null, ?string $crmPipelineRead = null, ?string $crmPipelineWrite = null, ?string $crmTaxonomyRead = null, ?string $datastoreDatabaseRead = null, ?string $datastoreDatabaseWrite = null, ?string $datastoreQueryRead = null, ?string $datastoreQueryWrite = null, ?string $datastoreRecordRead = null, ?string $datastoreRecordWrite = null, ?string $datastoreTableRead = null, ?string $datastoreTableWrite = null, ?string $dmsAppointmentRead = null, ?string $dmsAppointmentWrite = null, ?string $dmsOpcodeRead = null, ?string $dmsOpcodeWrite = null, ?string $dmsPartRead = null, ?string $dmsPartWrite = null, ?string $dmsPartsaleRead = null, ?string $dmsPartsaleWrite = null, ?string $dmsRepairorderRead = null, ?string $dmsRepairorderWrite = null, ?string $dmsVehicleRead = null, ?string $dmsVehicleWrite = null, ?string $dmsVehiclesaleRead = null, ?string $dmsVehiclesaleWrite = null, ?string $enrichCompanyRead = null, ?string $enrichPersonRead = null, ?string $formsFormRead = null, ?string $formsFormWrite = null, ?string $formsSubmissionRead = null, ?string $formsSubmissionWrite = null, ?string $genaiAgentRead = null, ?string $genaiAgentWrite = null, ?string $genaiEmbeddingRead = null, ?string $genaiEmbeddingWrite = null, ?string $genaiMemoryRead = null, ?string $genaiMemoryWrite = null, ?string $genaiModelRead = null, ?string $genaiOrganizationRead = null, ?string $genaiOrganizationWrite = null, ?string $genaiPromptRead = null, ?string $genaiPromptWrite = null, ?string $genaiSkillRead = null, ?string $genaiSkillWrite = null, ?string $genaiTaskRead = null, ?string $genaiTaskWrite = null, ?string $healthcareAllergyRead = null, ?string $healthcareAllergyWrite = null, ?string $healthcareAppointmentRead = null, ?string $healthcareAppointmentWrite = null, ?string $healthcareCareplanRead = null, ?string $healthcareCareplanWrite = null, ?string $healthcareConditionRead = null, ?string $healthcareConditionWrite = null, ?string $healthcareCoverageRead = null, ?string $healthcareCoverageWrite = null, ?string $healthcareDocumentRead = null, ?string $healthcareDocumentWrite = null, ?string $healthcareEncounterRead = null, ?string $healthcareEncounterWrite = null, ?string $healthcareGoalRead = null, ?string $healthcareGoalWrite = null, ?string $healthcareImmunizationRead = null, ?string $healthcareImmunizationWrite = null, ?string $healthcareLocationRead = null, ?string $healthcareLocationWrite = null, ?string $healthcareMedicationRead = null, ?string $healthcareMedicationWrite = null, ?string $healthcareObservationRead = null, ?string $healthcareObservationWrite = null, ?string $healthcarePatientRead = null, ?string $healthcarePatientWrite = null, ?string $healthcarePractitionerRead = null, ?string $healthcarePractitionerWrite = null, ?string $healthcareProcedureRead = null, ?string $healthcareProcedureWrite = null, ?string $healthcareReportRead = null, ?string $healthcareReportWrite = null, ?string $healthcareSlotRead = null, ?string $healthcareSlotWrite = null, ?string $hrisAttendanceRead = null, ?string $hrisAttendanceWrite = null, ?string $hrisBankaccountRead = null, ?string $hrisBankaccountWrite = null, ?string $hrisBenefitRead = null, ?string $hrisBenefitWrite = null, ?string $hrisCompanyRead = null, ?string $hrisCompanyWrite = null, ?string $hrisDeductionRead = null, ?string $hrisDeductionWrite = null, ?string $hrisDeviceRead = null, ?string $hrisDeviceWrite = null, ?string $hrisDocumentRead = null, ?string $hrisDocumentWrite = null, ?string $hrisEarningRead = null, ?string $hrisEarningWrite = null, ?string $hrisEmployeeRead = null, ?string $hrisEmployeeWrite = null, ?string $hrisGroupRead = null, ?string $hrisGroupWrite = null, ?string $hrisJobRead = null, ?string $hrisJobWrite = null, ?string $hrisLocationRead = null, ?string $hrisLocationWrite = null, ?string $hrisPaycodeRead = null, ?string $hrisPaycodeWrite = null, ?string $hrisPayrollRead = null, ?string $hrisPayrollWrite = null, ?string $hrisPayslipRead = null, ?string $hrisPayslipWrite = null, ?string $hrisTaxonomyRead = null, ?string $hrisTaxonomyWrite = null, ?string $hrisTaxwithholdingRead = null, ?string $hrisTaxwithholdingWrite = null, ?string $hrisTimeoffRead = null, ?string $hrisTimeoffWrite = null, ?string $hrisTimeshiftRead = null, ?string $hrisTimeshiftWrite = null, ?string $kmsCommentRead = null, ?string $kmsCommentWrite = null, ?string $kmsPageRead = null, ?string $kmsPageWrite = null, ?string $kmsSpaceRead = null, ?string $kmsSpaceWrite = null, ?string $legalExpenseRead = null, ?string $legalExpenseWrite = null, ?string $legalMatterRead = null, ?string $legalMatterWrite = null, ?string $legalPracticeareaRead = null, ?string $legalPracticeareaWrite = null, ?string $legalTimeentryRead = null, ?string $legalTimeentryWrite = null, ?string $lmsActivityRead = null, ?string $lmsActivityWrite = null, ?string $lmsClassRead = null, ?string $lmsClassWrite = null, ?string $lmsCollectionRead = null, ?string $lmsCollectionWrite = null, ?string $lmsContentRead = null, ?string $lmsContentWrite = null, ?string $lmsCourseRead = null, ?string $lmsCourseWrite = null, ?string $lmsInstructorRead = null, ?string $lmsInstructorWrite = null, ?string $lmsStudentRead = null, ?string $lmsStudentWrite = null, ?string $martechCampaignRead = null, ?string $martechCampaignWrite = null, ?string $martechListRead = null, ?string $martechListWrite = null, ?string $martechMemberRead = null, ?string $martechMemberWrite = null, ?string $martechReportRead = null, ?string $martechReportWrite = null, ?string $messagingChannelRead = null, ?string $messagingChannelWrite = null, ?string $messagingEventRead = null, ?string $messagingEventWrite = null, ?string $messagingMessageRead = null, ?string $messagingMessageWrite = null, ?string $metadataMetadataRead = null, ?string $metadataMetadataWrite = null, ?string $paymentLinkRead = null, ?string $paymentLinkWrite = null, ?string $paymentPaymentRead = null, ?string $paymentPaymentWrite = null, ?string $paymentPayoutRead = null, ?string $paymentRefundRead = null, ?string $paymentSubscriptionRead = null, ?string $paymentSubscriptionWrite = null, ?string $performanceCycleRead = null, ?string $performanceFeedbackRead = null, ?string $performanceFeedbackWrite = null, ?string $performanceGoalRead = null, ?string $performanceGoalWrite = null, ?string $performanceReviewRead = null, ?string $performanceReviewWrite = null, ?string $plmBomlineRead = null, ?string $plmBomlineWrite = null, ?string $plmCategoryRead = null, ?string $plmCategoryWrite = null, ?string $plmChangeRead = null, ?string $plmChangeWrite = null, ?string $plmDocumentRead = null, ?string $plmDocumentWrite = null, ?string $plmPartRead = null, ?string $plmPartWrite = null, ?string $printingFileRead = null, ?string $printingFileWrite = null, ?string $printingOrderRead = null, ?string $printingOrderWrite = null, ?string $printingProductRead = null, ?string $printingProductWrite = null, ?string $printingQuoteRead = null, ?string $printingQuoteWrite = null, ?string $printingTemplateRead = null, ?string $printingTemplateWrite = null, ?string $propertyAvailabilityRead = null, ?string $propertyConversationRead = null, ?string $propertyConversationWrite = null, ?string $propertyGuestRead = null, ?string $propertyGuestWrite = null, ?string $propertyListingRead = null, ?string $propertyListingWrite = null, ?string $propertyQuoteRead = null, ?string $propertyQuoteWrite = null, ?string $propertyReservationRead = null, ?string $propertyReservationWrite = null, ?string $propertyReviewRead = null, ?string $propertyReviewWrite = null, ?string $propertyUnittypeRead = null, ?string $qmsActionRead = null, ?string $qmsActionWrite = null, ?string $qmsAuditRead = null, ?string $qmsAuditWrite = null, ?string $qmsInspectionRead = null, ?string $qmsInspectionWrite = null, ?string $qmsIssueRead = null, ?string $qmsIssueWrite = null, ?string $repoBranchRead = null, ?string $repoBranchWrite = null, ?string $repoCommitRead = null, ?string $repoCommitWrite = null, ?string $repoOrganizationRead = null, ?string $repoOrganizationWrite = null, ?string $repoPullrequestRead = null, ?string $repoPullrequestWrite = null, ?string $repoRepositoryRead = null, ?string $repoRepositoryWrite = null, ?string $scimGroupsRead = null, ?string $scimGroupsWrite = null, ?string $scimUsersRead = null, ?string $scimUsersWrite = null, ?string $shippingCarrierRead = null, ?string $shippingLabelRead = null, ?string $shippingLabelWrite = null, ?string $shippingRateRead = null, ?string $shippingRateWrite = null, ?string $shippingShipmentRead = null, ?string $shippingShipmentWrite = null, ?string $shippingTrackingRead = null, ?string $signingDocumentRead = null, ?string $signingDocumentWrite = null, ?string $signingSignatoryRead = null, ?string $signingSignatoryWrite = null, ?string $signingTemplateRead = null, ?string $signingTemplateWrite = null, ?string $socialCommentRead = null, ?string $socialCommentWrite = null, ?string $socialInsightRead = null, ?string $socialInsightWrite = null, ?string $socialPostRead = null, ?string $socialPostWrite = null, ?string $socialProfileRead = null, ?string $socialProfileWrite = null, ?string $socialReviewRead = null, ?string $socialReviewWrite = null, ?string $storageFileRead = null, ?string $storageFileWrite = null, ?string $taskChangeRead = null, ?string $taskCommentRead = null, ?string $taskCommentWrite = null, ?string $taskProjectRead = null, ?string $taskProjectWrite = null, ?string $taskTaskRead = null, ?string $taskTaskWrite = null, ?string $ticketingCategoryRead = null, ?string $ticketingCategoryWrite = null, ?string $ticketingCustomerRead = null, ?string $ticketingCustomerWrite = null, ?string $ticketingNoteRead = null, ?string $ticketingNoteWrite = null, ?string $ticketingTicketRead = null, ?string $ticketingTicketWrite = null, ?string $ucCallRead = null, ?string $ucCallWrite = null, ?string $ucCommentRead = null, ?string $ucCommentWrite = null, ?string $ucContactRead = null, ?string $ucContactWrite = null, ?string $ucFaxRead = null, ?string $ucFaxWrite = null, ?string $ucRecordingRead = null, ?string $ucScorecardRead = null, ?string $ucScorecardtemplateRead = null, ?string $verificationPackageRead = null, ?string $verificationRequestRead = null, ?string $verificationRequestWrite = null, ?string $webhook = null)
+    public function __construct(?string $accountingAccountRead = null, ?string $accountingAccountWrite = null, ?string $accountingAgedpayableRead = null, ?string $accountingAgedreceivableRead = null, ?string $accountingBalancesheetRead = null, ?string $accountingBalancesheetWrite = null, ?string $accountingBankfeedaccountRead = null, ?string $accountingBankfeedaccountWrite = null, ?string $accountingBankfeedtransactionRead = null, ?string $accountingBankfeedtransactionWrite = null, ?string $accountingBillRead = null, ?string $accountingBillWrite = null, ?string $accountingCashflowRead = null, ?string $accountingCashflowWrite = null, ?string $accountingCategoryRead = null, ?string $accountingCategoryWrite = null, ?string $accountingContactRead = null, ?string $accountingContactWrite = null, ?string $accountingCreditmemoRead = null, ?string $accountingCreditmemoWrite = null, ?string $accountingExpenseRead = null, ?string $accountingExpenseWrite = null, ?string $accountingExpensereportRead = null, ?string $accountingExpensereportWrite = null, ?string $accountingInvoiceRead = null, ?string $accountingInvoiceWrite = null, ?string $accountingJournalRead = null, ?string $accountingJournalWrite = null, ?string $accountingOrderRead = null, ?string $accountingOrderWrite = null, ?string $accountingOrganizationRead = null, ?string $accountingPaymenttermRead = null, ?string $accountingPaymenttermWrite = null, ?string $accountingProfitlossRead = null, ?string $accountingProfitlossWrite = null, ?string $accountingProjectRead = null, ?string $accountingProjectWrite = null, ?string $accountingPurchaseorderRead = null, ?string $accountingPurchaseorderWrite = null, ?string $accountingPurchasereceiptRead = null, ?string $accountingPurchasereceiptWrite = null, ?string $accountingQuoteRead = null, ?string $accountingQuoteWrite = null, ?string $accountingSalesorderRead = null, ?string $accountingSalesorderWrite = null, ?string $accountingSalesreceiptRead = null, ?string $accountingSalesreceiptWrite = null, ?string $accountingTaxrateRead = null, ?string $accountingTaxrateWrite = null, ?string $accountingTransactionRead = null, ?string $accountingTransactionWrite = null, ?string $accountingTrialbalanceRead = null, ?string $accountingTrialbalanceWrite = null, ?string $accountingVendorcreditRead = null, ?string $accountingVendorcreditWrite = null, ?string $adsAdRead = null, ?string $adsAdWrite = null, ?string $adsAssetRead = null, ?string $adsAssetWrite = null, ?string $adsCampaignRead = null, ?string $adsCampaignWrite = null, ?string $adsCreativeRead = null, ?string $adsCreativeWrite = null, ?string $adsGroupRead = null, ?string $adsGroupWrite = null, ?string $adsInsertionorderRead = null, ?string $adsInsertionorderWrite = null, ?string $adsInventoryRead = null, ?string $adsOrganizationRead = null, ?string $adsOrganizationWrite = null, ?string $adsPromotedRead = null, ?string $adsReportRead = null, ?string $adsTargetRead = null, ?string $analyticsEventRead = null, ?string $analyticsEventWrite = null, ?string $analyticsPropertyRead = null, ?string $analyticsPropertyWrite = null, ?string $analyticsReportRead = null, ?string $analyticsSessionRead = null, ?string $analyticsVisitorRead = null, ?string $analyticsVisitorWrite = null, ?string $assessmentOrderWrite = null, ?string $assessmentPackageRead = null, ?string $assessmentPackageWrite = null, ?string $atsActivityRead = null, ?string $atsActivityWrite = null, ?string $atsApplicationRead = null, ?string $atsApplicationWrite = null, ?string $atsApplicationstatusRead = null, ?string $atsCandidateRead = null, ?string $atsCandidateWrite = null, ?string $atsCompanyRead = null, ?string $atsCompanyWrite = null, ?string $atsDocumentRead = null, ?string $atsDocumentWrite = null, ?string $atsInterviewRead = null, ?string $atsInterviewWrite = null, ?string $atsJobRead = null, ?string $atsJobWrite = null, ?string $atsScorecardRead = null, ?string $atsScorecardWrite = null, ?string $calendarBotRead = null, ?string $calendarBotWrite = null, ?string $calendarBoteventRead = null, ?string $calendarBusyRead = null, ?string $calendarCalendarRead = null, ?string $calendarCalendarWrite = null, ?string $calendarEventRead = null, ?string $calendarEventWrite = null, ?string $calendarLinkRead = null, ?string $calendarLinkWrite = null, ?string $calendarLocationRead = null, ?string $calendarRecordingRead = null, ?string $calendarRecordingWrite = null, ?string $calendarRoomRead = null, ?string $calendarWebinarRead = null, ?string $calendarWebinarWrite = null, ?string $cdpActivationRead = null, ?string $cdpActivationWrite = null, ?string $cdpDestinationRead = null, ?string $cdpDestinationWrite = null, ?string $cdpEventRead = null, ?string $cdpEventWrite = null, ?string $cdpProfileRead = null, ?string $cdpProfileWrite = null, ?string $cdpSegmentRead = null, ?string $cdpSegmentWrite = null, ?string $cdpSourceRead = null, ?string $cdpSourceWrite = null, ?string $clubsActivityRead = null, ?string $clubsActivityWrite = null, ?string $clubsEventRead = null, ?string $clubsEventWrite = null, ?string $clubsGroupRead = null, ?string $clubsGroupWrite = null, ?string $clubsLocationRead = null, ?string $clubsLocationWrite = null, ?string $clubsMemberRead = null, ?string $clubsMemberWrite = null, ?string $commerceAvailabilityRead = null, ?string $commerceAvailabilityWrite = null, ?string $commerceCollectionRead = null, ?string $commerceCollectionWrite = null, ?string $commerceInventoryRead = null, ?string $commerceInventoryWrite = null, ?string $commerceItemRead = null, ?string $commerceItemWrite = null, ?string $commerceItemvariantRead = null, ?string $commerceItemvariantWrite = null, ?string $commerceLocationRead = null, ?string $commerceLocationWrite = null, ?string $commerceReservationRead = null, ?string $commerceReservationWrite = null, ?string $commerceReturnRead = null, ?string $commerceReturnWrite = null, ?string $commerceReviewRead = null, ?string $commerceReviewWrite = null, ?string $commerceSaleschannelRead = null, ?string $commerceSaleschannelWrite = null, ?string $commerceTableRead = null, ?string $commerceTableWrite = null, ?string $computeDeploymentRead = null, ?string $computeDeploymentWrite = null, ?string $computeDomainRead = null, ?string $computeDomainWrite = null, ?string $computeEnvvarRead = null, ?string $computeEnvvarWrite = null, ?string $computeGputypeRead = null, ?string $computeInstanceRead = null, ?string $computeInstanceWrite = null, ?string $computeKeyRead = null, ?string $computeKeyWrite = null, ?string $computeRegionRead = null, ?string $computeServiceRead = null, ?string $computeServiceWrite = null, ?string $computeSnapshotRead = null, ?string $computeSnapshotWrite = null, ?string $computeTemplateRead = null, ?string $computeTemplateWrite = null, ?string $computeUsageRead = null, ?string $computeVolumeRead = null, ?string $computeVolumeWrite = null, ?string $crmCompanyRead = null, ?string $crmCompanyWrite = null, ?string $crmContactRead = null, ?string $crmContactWrite = null, ?string $crmDealRead = null, ?string $crmDealWrite = null, ?string $crmEventRead = null, ?string $crmEventWrite = null, ?string $crmLeadRead = null, ?string $crmLeadWrite = null, ?string $crmPipelineRead = null, ?string $crmPipelineWrite = null, ?string $crmTaxonomyRead = null, ?string $datastoreDatabaseRead = null, ?string $datastoreDatabaseWrite = null, ?string $datastoreQueryRead = null, ?string $datastoreQueryWrite = null, ?string $datastoreRecordRead = null, ?string $datastoreRecordWrite = null, ?string $datastoreTableRead = null, ?string $datastoreTableWrite = null, ?string $dmsAppointmentRead = null, ?string $dmsAppointmentWrite = null, ?string $dmsOpcodeRead = null, ?string $dmsOpcodeWrite = null, ?string $dmsPartRead = null, ?string $dmsPartWrite = null, ?string $dmsPartsaleRead = null, ?string $dmsPartsaleWrite = null, ?string $dmsRepairorderRead = null, ?string $dmsRepairorderWrite = null, ?string $dmsVehicleRead = null, ?string $dmsVehicleWrite = null, ?string $dmsVehiclesaleRead = null, ?string $dmsVehiclesaleWrite = null, ?string $enrichCompanyRead = null, ?string $enrichPersonRead = null, ?string $formsFormRead = null, ?string $formsFormWrite = null, ?string $formsSubmissionRead = null, ?string $formsSubmissionWrite = null, ?string $genaiAgentRead = null, ?string $genaiAgentWrite = null, ?string $genaiEmbeddingRead = null, ?string $genaiEmbeddingWrite = null, ?string $genaiMemoryRead = null, ?string $genaiMemoryWrite = null, ?string $genaiModelRead = null, ?string $genaiOrganizationRead = null, ?string $genaiOrganizationWrite = null, ?string $genaiPromptRead = null, ?string $genaiPromptWrite = null, ?string $genaiSkillRead = null, ?string $genaiSkillWrite = null, ?string $genaiTaskRead = null, ?string $genaiTaskWrite = null, ?string $healthcareAllergyRead = null, ?string $healthcareAllergyWrite = null, ?string $healthcareAppointmentRead = null, ?string $healthcareAppointmentWrite = null, ?string $healthcareCareplanRead = null, ?string $healthcareCareplanWrite = null, ?string $healthcareConditionRead = null, ?string $healthcareConditionWrite = null, ?string $healthcareCoverageRead = null, ?string $healthcareCoverageWrite = null, ?string $healthcareDocumentRead = null, ?string $healthcareDocumentWrite = null, ?string $healthcareEncounterRead = null, ?string $healthcareEncounterWrite = null, ?string $healthcareGoalRead = null, ?string $healthcareGoalWrite = null, ?string $healthcareImmunizationRead = null, ?string $healthcareImmunizationWrite = null, ?string $healthcareLocationRead = null, ?string $healthcareLocationWrite = null, ?string $healthcareMedicationRead = null, ?string $healthcareMedicationWrite = null, ?string $healthcareObservationRead = null, ?string $healthcareObservationWrite = null, ?string $healthcarePatientRead = null, ?string $healthcarePatientWrite = null, ?string $healthcarePractitionerRead = null, ?string $healthcarePractitionerWrite = null, ?string $healthcareProcedureRead = null, ?string $healthcareProcedureWrite = null, ?string $healthcareReportRead = null, ?string $healthcareReportWrite = null, ?string $healthcareSlotRead = null, ?string $healthcareSlotWrite = null, ?string $hrisAttendanceRead = null, ?string $hrisAttendanceWrite = null, ?string $hrisBankaccountRead = null, ?string $hrisBankaccountWrite = null, ?string $hrisBenefitRead = null, ?string $hrisBenefitWrite = null, ?string $hrisCompanyRead = null, ?string $hrisCompanyWrite = null, ?string $hrisDeductionRead = null, ?string $hrisDeductionWrite = null, ?string $hrisDeviceRead = null, ?string $hrisDeviceWrite = null, ?string $hrisDocumentRead = null, ?string $hrisDocumentWrite = null, ?string $hrisEarningRead = null, ?string $hrisEarningWrite = null, ?string $hrisEmployeeRead = null, ?string $hrisEmployeeWrite = null, ?string $hrisGroupRead = null, ?string $hrisGroupWrite = null, ?string $hrisJobRead = null, ?string $hrisJobWrite = null, ?string $hrisLocationRead = null, ?string $hrisLocationWrite = null, ?string $hrisPaycodeRead = null, ?string $hrisPaycodeWrite = null, ?string $hrisPayrollRead = null, ?string $hrisPayrollWrite = null, ?string $hrisPayslipRead = null, ?string $hrisPayslipWrite = null, ?string $hrisTaxonomyRead = null, ?string $hrisTaxonomyWrite = null, ?string $hrisTaxwithholdingRead = null, ?string $hrisTaxwithholdingWrite = null, ?string $hrisTimeoffRead = null, ?string $hrisTimeoffWrite = null, ?string $hrisTimeshiftRead = null, ?string $hrisTimeshiftWrite = null, ?string $kmsCommentRead = null, ?string $kmsCommentWrite = null, ?string $kmsPageRead = null, ?string $kmsPageWrite = null, ?string $kmsSpaceRead = null, ?string $kmsSpaceWrite = null, ?string $legalExpenseRead = null, ?string $legalExpenseWrite = null, ?string $legalMatterRead = null, ?string $legalMatterWrite = null, ?string $legalPracticeareaRead = null, ?string $legalPracticeareaWrite = null, ?string $legalTimeentryRead = null, ?string $legalTimeentryWrite = null, ?string $lmsActivityRead = null, ?string $lmsActivityWrite = null, ?string $lmsClassRead = null, ?string $lmsClassWrite = null, ?string $lmsCollectionRead = null, ?string $lmsCollectionWrite = null, ?string $lmsContentRead = null, ?string $lmsContentWrite = null, ?string $lmsCourseRead = null, ?string $lmsCourseWrite = null, ?string $lmsInstructorRead = null, ?string $lmsInstructorWrite = null, ?string $lmsStudentRead = null, ?string $lmsStudentWrite = null, ?string $martechCampaignRead = null, ?string $martechCampaignWrite = null, ?string $martechListRead = null, ?string $martechListWrite = null, ?string $martechMemberRead = null, ?string $martechMemberWrite = null, ?string $martechReportRead = null, ?string $martechReportWrite = null, ?string $messagingChannelRead = null, ?string $messagingChannelWrite = null, ?string $messagingEventRead = null, ?string $messagingEventWrite = null, ?string $messagingMessageRead = null, ?string $messagingMessageWrite = null, ?string $metadataMetadataRead = null, ?string $metadataMetadataWrite = null, ?string $paymentLinkRead = null, ?string $paymentLinkWrite = null, ?string $paymentPaymentRead = null, ?string $paymentPaymentWrite = null, ?string $paymentPayoutRead = null, ?string $paymentRefundRead = null, ?string $paymentSubscriptionRead = null, ?string $paymentSubscriptionWrite = null, ?string $performanceCycleRead = null, ?string $performanceFeedbackRead = null, ?string $performanceFeedbackWrite = null, ?string $performanceGoalRead = null, ?string $performanceGoalWrite = null, ?string $performanceReviewRead = null, ?string $performanceReviewWrite = null, ?string $plmBomlineRead = null, ?string $plmBomlineWrite = null, ?string $plmCategoryRead = null, ?string $plmCategoryWrite = null, ?string $plmChangeRead = null, ?string $plmChangeWrite = null, ?string $plmDocumentRead = null, ?string $plmDocumentWrite = null, ?string $plmPartRead = null, ?string $plmPartWrite = null, ?string $printingFileRead = null, ?string $printingFileWrite = null, ?string $printingOrderRead = null, ?string $printingOrderWrite = null, ?string $printingProductRead = null, ?string $printingProductWrite = null, ?string $printingQuoteRead = null, ?string $printingQuoteWrite = null, ?string $printingTemplateRead = null, ?string $printingTemplateWrite = null, ?string $propertyAvailabilityRead = null, ?string $propertyBuildingRead = null, ?string $propertyBuildingWrite = null, ?string $propertyChargeRead = null, ?string $propertyChargeWrite = null, ?string $propertyConversationRead = null, ?string $propertyConversationWrite = null, ?string $propertyGuestRead = null, ?string $propertyGuestWrite = null, ?string $propertyLeaseRead = null, ?string $propertyLeaseWrite = null, ?string $propertyListingRead = null, ?string $propertyListingWrite = null, ?string $propertyPaymentRead = null, ?string $propertyPaymentWrite = null, ?string $propertyProspectRead = null, ?string $propertyProspectWrite = null, ?string $propertyQuoteRead = null, ?string $propertyQuoteWrite = null, ?string $propertyReservationRead = null, ?string $propertyReservationWrite = null, ?string $propertyResidentRead = null, ?string $propertyResidentWrite = null, ?string $propertyReviewRead = null, ?string $propertyReviewWrite = null, ?string $propertyUnitRead = null, ?string $propertyUnitWrite = null, ?string $propertyUnittypeRead = null, ?string $propertyWorkorderRead = null, ?string $propertyWorkorderWrite = null, ?string $qmsActionRead = null, ?string $qmsActionWrite = null, ?string $qmsAuditRead = null, ?string $qmsAuditWrite = null, ?string $qmsInspectionRead = null, ?string $qmsInspectionWrite = null, ?string $qmsIssueRead = null, ?string $qmsIssueWrite = null, ?string $repoBranchRead = null, ?string $repoBranchWrite = null, ?string $repoCommitRead = null, ?string $repoCommitWrite = null, ?string $repoOrganizationRead = null, ?string $repoOrganizationWrite = null, ?string $repoPullrequestRead = null, ?string $repoPullrequestWrite = null, ?string $repoRepositoryRead = null, ?string $repoRepositoryWrite = null, ?string $scimGroupsRead = null, ?string $scimGroupsWrite = null, ?string $scimUsersRead = null, ?string $scimUsersWrite = null, ?string $shippingCarrierRead = null, ?string $shippingLabelRead = null, ?string $shippingLabelWrite = null, ?string $shippingRateRead = null, ?string $shippingRateWrite = null, ?string $shippingShipmentRead = null, ?string $shippingShipmentWrite = null, ?string $shippingTrackingRead = null, ?string $signingDocumentRead = null, ?string $signingDocumentWrite = null, ?string $signingSignatoryRead = null, ?string $signingSignatoryWrite = null, ?string $signingTemplateRead = null, ?string $signingTemplateWrite = null, ?string $socialCommentRead = null, ?string $socialCommentWrite = null, ?string $socialInsightRead = null, ?string $socialInsightWrite = null, ?string $socialPostRead = null, ?string $socialPostWrite = null, ?string $socialProfileRead = null, ?string $socialProfileWrite = null, ?string $socialReviewRead = null, ?string $socialReviewWrite = null, ?string $storageFileRead = null, ?string $storageFileWrite = null, ?string $taskChangeRead = null, ?string $taskCommentRead = null, ?string $taskCommentWrite = null, ?string $taskProjectRead = null, ?string $taskProjectWrite = null, ?string $taskTaskRead = null, ?string $taskTaskWrite = null, ?string $ticketingCategoryRead = null, ?string $ticketingCategoryWrite = null, ?string $ticketingCustomerRead = null, ?string $ticketingCustomerWrite = null, ?string $ticketingNoteRead = null, ?string $ticketingNoteWrite = null, ?string $ticketingTicketRead = null, ?string $ticketingTicketWrite = null, ?string $ucCallRead = null, ?string $ucCallWrite = null, ?string $ucCommentRead = null, ?string $ucCommentWrite = null, ?string $ucContactRead = null, ?string $ucContactWrite = null, ?string $ucFaxRead = null, ?string $ucFaxWrite = null, ?string $ucRecordingRead = null, ?string $ucScorecardRead = null, ?string $ucScorecardtemplateRead = null, ?string $verificationPackageRead = null, ?string $verificationRequestRead = null, ?string $verificationRequestWrite = null, ?string $webhook = null)
     {
         $this->accountingAccountRead = $accountingAccountRead;
         $this->accountingAccountWrite = $accountingAccountWrite;
@@ -4735,19 +4879,35 @@ class PropertyWorkspaceIntegrationOverridenScopes
         $this->printingTemplateRead = $printingTemplateRead;
         $this->printingTemplateWrite = $printingTemplateWrite;
         $this->propertyAvailabilityRead = $propertyAvailabilityRead;
+        $this->propertyBuildingRead = $propertyBuildingRead;
+        $this->propertyBuildingWrite = $propertyBuildingWrite;
+        $this->propertyChargeRead = $propertyChargeRead;
+        $this->propertyChargeWrite = $propertyChargeWrite;
         $this->propertyConversationRead = $propertyConversationRead;
         $this->propertyConversationWrite = $propertyConversationWrite;
         $this->propertyGuestRead = $propertyGuestRead;
         $this->propertyGuestWrite = $propertyGuestWrite;
+        $this->propertyLeaseRead = $propertyLeaseRead;
+        $this->propertyLeaseWrite = $propertyLeaseWrite;
         $this->propertyListingRead = $propertyListingRead;
         $this->propertyListingWrite = $propertyListingWrite;
+        $this->propertyPaymentRead = $propertyPaymentRead;
+        $this->propertyPaymentWrite = $propertyPaymentWrite;
+        $this->propertyProspectRead = $propertyProspectRead;
+        $this->propertyProspectWrite = $propertyProspectWrite;
         $this->propertyQuoteRead = $propertyQuoteRead;
         $this->propertyQuoteWrite = $propertyQuoteWrite;
         $this->propertyReservationRead = $propertyReservationRead;
         $this->propertyReservationWrite = $propertyReservationWrite;
+        $this->propertyResidentRead = $propertyResidentRead;
+        $this->propertyResidentWrite = $propertyResidentWrite;
         $this->propertyReviewRead = $propertyReviewRead;
         $this->propertyReviewWrite = $propertyReviewWrite;
+        $this->propertyUnitRead = $propertyUnitRead;
+        $this->propertyUnitWrite = $propertyUnitWrite;
         $this->propertyUnittypeRead = $propertyUnittypeRead;
+        $this->propertyWorkorderRead = $propertyWorkorderRead;
+        $this->propertyWorkorderWrite = $propertyWorkorderWrite;
         $this->qmsActionRead = $qmsActionRead;
         $this->qmsActionWrite = $qmsActionWrite;
         $this->qmsAuditRead = $qmsAuditRead;

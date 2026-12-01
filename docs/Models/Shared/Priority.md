@@ -1,10 +1,13 @@
 # Priority
 
+the work order priority
+
 
 ## Values
 
-| Name     | Value    |
-| -------- | -------- |
-| `High`   | HIGH     |
-| `Medium` | MEDIUM   |
-| `Low`    | LOW      |
+| Name        | Value       |
+| ----------- | ----------- |
+| `Low`       | LOW         |
+| `Medium`    | MEDIUM      |
+| `High`      | HIGH        |
+| `Emergency` | EMERGENCY   |

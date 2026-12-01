@@ -7,25 +7,31 @@
 * [createPaymentLink](#createpaymentlink) - Create a link
 * [createPaymentPayment](#createpaymentpayment) - Create a payment
 * [createPaymentSubscription](#createpaymentsubscription) - Create a subscription
+* [createPropertyPayment](#createpropertypayment) - Create a payment
 * [getPaymentLink](#getpaymentlink) - Retrieve a link
 * [getPaymentPayment](#getpaymentpayment) - Retrieve a payment
 * [getPaymentPayout](#getpaymentpayout) - Retrieve a payout
 * [getPaymentRefund](#getpaymentrefund) - Retrieve a refund
 * [getPaymentSubscription](#getpaymentsubscription) - Retrieve a subscription
+* [getPropertyPayment](#getpropertypayment) - Retrieve a payment
 * [listPaymentLinks](#listpaymentlinks) - List all links
 * [listPaymentPayments](#listpaymentpayments) - List all payments
 * [listPaymentPayouts](#listpaymentpayouts) - List all payouts
 * [listPaymentRefunds](#listpaymentrefunds) - List all refunds
 * [listPaymentSubscriptions](#listpaymentsubscriptions) - List all subscriptions
+* [listPropertyPayments](#listpropertypayments) - List all payments
 * [patchPaymentLink](#patchpaymentlink) - Update a link
 * [patchPaymentPayment](#patchpaymentpayment) - Update a payment
 * [patchPaymentSubscription](#patchpaymentsubscription) - Update a subscription
+* [patchPropertyPayment](#patchpropertypayment) - Update a payment
 * [removePaymentLink](#removepaymentlink) - Remove a link
 * [removePaymentPayment](#removepaymentpayment) - Remove a payment
 * [removePaymentSubscription](#removepaymentsubscription) - Remove a subscription
+* [removePropertyPayment](#removepropertypayment) - Remove a payment
 * [updatePaymentLink](#updatepaymentlink) - Update a link
 * [updatePaymentPayment](#updatepaymentpayment) - Update a payment
 * [updatePaymentSubscription](#updatepaymentsubscription) - Update a subscription
+* [updatePropertyPayment](#updatepropertypayment) - Update a payment
 
 ## createPaymentLink
 
@@ -59,13 +65,13 @@ $request = new Operations\CreatePaymentLinkRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
         currency: 'CAD',
         description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-        id: '05a9a273-5d71-42d1-959a-7af0f3e8c60b',
+        id: 'c1efcb17-b296-4970-83a2-aa3f448ce57e',
         isActive: true,
         isChargeableNow: true,
         lineitems: [
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '383b1d8d-912a-477c-8078-89e4d424b7a8',
+                id: '5d8bf8fe-d916-4e01-bd0c-e05bd706bd38',
                 itemDescription: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
                 itemName: 'Electronic Metal Tuna',
                 taxAmount: 0,
@@ -77,7 +83,7 @@ $request = new Operations\CreatePaymentLinkRequest(
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
                 discountAmount: 424.32,
-                id: '5ccd2df3-bdcb-464b-a4a5-99e06b910394',
+                id: '59f3dc59-35a0-4e81-9b26-047a2cc829dd',
                 itemDescription: 'Soft Computer designed with Bronze for junior performance',
                 itemName: 'Rustic Concrete Shoes',
                 notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -89,7 +95,7 @@ $request = new Operations\CreatePaymentLinkRequest(
             ),
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: 'ce987ffa-2ab9-4b53-b768-18eb6c485853',
+                id: 'ae108ba2-9bb3-4268-acd9-61e4bfc56a13',
                 itemDescription: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
                 itemName: 'Intelligent Marble Keyboard',
                 notes: 'Damnatio aut bene.',
@@ -102,8 +108,8 @@ $request = new Operations\CreatePaymentLinkRequest(
         ],
         metadata: [],
         successUrl: 'https://finished-retention.com',
-        updatedAt: Utils\Utils::parseDateTime('2024-04-23T07:31:25.523Z'),
-        url: 'https://pay.example.com/05a9a273-5d71-42d1-959a-7af0f3e8c60b',
+        updatedAt: Utils\Utils::parseDateTime('2024-04-23T19:51:00.884Z'),
+        url: 'https://pay.example.com/c1efcb17-b296-4970-83a2-aa3f448ce57e',
     ),
     connectionId: '<id>',
 );
@@ -165,7 +171,7 @@ $request = new Operations\CreatePaymentPaymentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-10T00:19:42.086Z'),
         currency: 'EUR',
         feeAmount: 2055.82,
-        id: '883e9a19-def9-4091-9fbd-f44cadbcc057',
+        id: '35748c48-8586-4cfd-9922-6cee724d58fb',
         metadata: [],
         netAmount: 68824.18,
         notes: 'Auctus patruus causa vulnus decet thymum curvo eligendi.',
@@ -177,7 +183,7 @@ $request = new Operations\CreatePaymentPaymentRequest(
         tipAmount: 0,
         totalAmount: 70880,
         type: Shared\PaymentPaymentType::Invoice,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-07T07:03:52.531Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-08T20:41:23.646Z'),
     ),
     connectionId: '<id>',
 );
@@ -238,7 +244,7 @@ $request = new Operations\CreatePaymentSubscriptionRequest(
         currentPeriodStartAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         dayOfMonth: 8,
         description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-        id: '94a77bb3-3f7a-471d-816d-f4d63debbd33',
+        id: '9900b358-5ecd-4e76-bfbc-a5bee497d51f',
         interval: 1,
         intervalUnit: Shared\IntervalUnit::Year,
         lineitems: [],
@@ -247,7 +253,7 @@ $request = new Operations\CreatePaymentSubscriptionRequest(
         startAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         status: Shared\PaymentSubscriptionStatus::Active,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-09T03:33:34.106Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-09T09:17:30.168Z'),
     ),
     connectionId: '<id>',
 );
@@ -270,6 +276,70 @@ if ($response->paymentSubscription !== null) {
 ### Response
 
 **[?Operations\CreatePaymentSubscriptionResponse](../../Models/Operations/CreatePaymentSubscriptionResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createPropertyPayment
+
+Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createPropertyPayment" method="post" path="/property/{connection_id}/payment" example="property_payment" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreatePropertyPaymentRequest(
+    propertyPayment: new Shared\PropertyPayment(
+        createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
+        currency: 'USD',
+        id: 'ee337cb7-e3b7-46e0-81f9-b690e2140ab4',
+        metadata: [],
+        method: Shared\Method::DebitCard,
+        notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
+        paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
+        status: Shared\PropertyPaymentStatus::Other,
+        totalAmount: 4484,
+        updatedAt: Utils\Utils::parseDateTime('2021-12-21T09:36:18.666Z'),
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->payment->createPropertyPayment(
+    request: $request
+);
+
+if ($response->propertyPayment !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                         | [Operations\CreatePropertyPaymentRequest](../../Models/Operations/CreatePropertyPaymentRequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+
+### Response
+
+**[?Operations\CreatePropertyPaymentResponse](../../Models/Operations/CreatePropertyPaymentResponse.md)**
 
 ### Errors
 
@@ -532,6 +602,57 @@ if ($response->paymentSubscription !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## getPropertyPayment
+
+Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getPropertyPayment" method="get" path="/property/{connection_id}/payment/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetPropertyPaymentRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->payment->getPropertyPayment(
+    request: $request
+);
+
+if ($response->propertyPayment !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `$request`                                                                                   | [Operations\GetPropertyPaymentRequest](../../Models/Operations/GetPropertyPaymentRequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+
+### Response
+
+**[?Operations\GetPropertyPaymentResponse](../../Models/Operations/GetPropertyPaymentResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## listPaymentLinks
 
 Returns a list of PaymentLinks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -782,6 +903,56 @@ if ($response->paymentSubscriptions !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## listPropertyPayments
+
+Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listPropertyPayments" method="get" path="/property/{connection_id}/payment" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListPropertyPaymentsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->payment->listPropertyPayments(
+    request: $request
+);
+
+if ($response->propertyPayments !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                       | [Operations\ListPropertyPaymentsRequest](../../Models/Operations/ListPropertyPaymentsRequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+
+### Response
+
+**[?Operations\ListPropertyPaymentsResponse](../../Models/Operations/ListPropertyPaymentsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## patchPaymentLink
 
 Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
@@ -814,13 +985,13 @@ $request = new Operations\PatchPaymentLinkRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
         currency: 'CAD',
         description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-        id: '874f8b43-3cff-4635-bc6c-a75cb58d0009',
+        id: '103165c7-2e82-4675-928e-5bd3c0a36153',
         isActive: true,
         isChargeableNow: true,
         lineitems: [
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '9bbd7a85-80c8-4dab-a309-6a6849cb4c33',
+                id: '27f4320c-1a24-43bd-9384-68f26edefff6',
                 itemDescription: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
                 itemName: 'Electronic Metal Tuna',
                 taxAmount: 0,
@@ -832,7 +1003,7 @@ $request = new Operations\PatchPaymentLinkRequest(
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
                 discountAmount: 424.32,
-                id: '235c269c-1ef4-46ea-a5cf-306d98968e18',
+                id: 'e9ad442e-e6c8-4168-a248-83befdc7a02f',
                 itemDescription: 'Soft Computer designed with Bronze for junior performance',
                 itemName: 'Rustic Concrete Shoes',
                 notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -844,7 +1015,7 @@ $request = new Operations\PatchPaymentLinkRequest(
             ),
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: 'b32e80c5-ab70-4aa7-bb43-ff7d9db8fd5a',
+                id: '15469af6-2ab5-42a6-a16d-2eb6864cfffb',
                 itemDescription: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
                 itemName: 'Intelligent Marble Keyboard',
                 notes: 'Damnatio aut bene.',
@@ -857,8 +1028,8 @@ $request = new Operations\PatchPaymentLinkRequest(
         ],
         metadata: [],
         successUrl: 'https://finished-retention.com',
-        updatedAt: Utils\Utils::parseDateTime('2024-04-23T07:31:25.529Z'),
-        url: 'https://pay.example.com/874f8b43-3cff-4635-bc6c-a75cb58d0009',
+        updatedAt: Utils\Utils::parseDateTime('2024-04-23T19:51:00.891Z'),
+        url: 'https://pay.example.com/103165c7-2e82-4675-928e-5bd3c0a36153',
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -921,7 +1092,7 @@ $request = new Operations\PatchPaymentPaymentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-10T00:19:42.086Z'),
         currency: 'EUR',
         feeAmount: 2055.82,
-        id: 'a5a2476b-5338-46ce-a185-6099bfc1c829',
+        id: 'd24fb0ec-145a-4c55-92c5-1ca30727e6e9',
         metadata: [],
         netAmount: 68824.18,
         notes: 'Auctus patruus causa vulnus decet thymum curvo eligendi.',
@@ -933,7 +1104,7 @@ $request = new Operations\PatchPaymentPaymentRequest(
         tipAmount: 0,
         totalAmount: 70880,
         type: Shared\PaymentPaymentType::Invoice,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-07T07:03:52.551Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-08T20:41:23.670Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -995,7 +1166,7 @@ $request = new Operations\PatchPaymentSubscriptionRequest(
         currentPeriodStartAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         dayOfMonth: 8,
         description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-        id: 'cf635e65-3e42-48c6-9a8a-2010e78ba1d7',
+        id: 'd5ac5363-858e-4e62-83df-75710542ff04',
         interval: 1,
         intervalUnit: Shared\IntervalUnit::Year,
         lineitems: [],
@@ -1004,7 +1175,7 @@ $request = new Operations\PatchPaymentSubscriptionRequest(
         startAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         status: Shared\PaymentSubscriptionStatus::Active,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-09T03:33:34.109Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-09T09:17:30.172Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1028,6 +1199,71 @@ if ($response->paymentSubscription !== null) {
 ### Response
 
 **[?Operations\PatchPaymentSubscriptionResponse](../../Models/Operations/PatchPaymentSubscriptionResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## patchPropertyPayment
+
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchPropertyPayment" method="patch" path="/property/{connection_id}/payment/{id}" example="property_payment" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchPropertyPaymentRequest(
+    propertyPayment: new Shared\PropertyPayment(
+        createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
+        currency: 'USD',
+        id: '636cb66c-53fc-4a1f-9a79-8ca42fcb5b1e',
+        metadata: [],
+        method: Shared\Method::DebitCard,
+        notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
+        paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
+        status: Shared\PropertyPaymentStatus::Other,
+        totalAmount: 4484,
+        updatedAt: Utils\Utils::parseDateTime('2021-12-21T09:36:18.667Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->payment->patchPropertyPayment(
+    request: $request
+);
+
+if ($response->propertyPayment !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                       | [Operations\PatchPropertyPaymentRequest](../../Models/Operations/PatchPropertyPaymentRequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+
+### Response
+
+**[?Operations\PatchPropertyPaymentResponse](../../Models/Operations/PatchPropertyPaymentResponse.md)**
 
 ### Errors
 
@@ -1188,6 +1424,57 @@ if ($response->statusCode === 200) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## removePropertyPayment
+
+Deletes the PropertyPayment identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="removePropertyPayment" method="delete" path="/property/{connection_id}/payment/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\RemovePropertyPaymentRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->payment->removePropertyPayment(
+    request: $request
+);
+
+if ($response->statusCode === 200) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                         | [Operations\RemovePropertyPaymentRequest](../../Models/Operations/RemovePropertyPaymentRequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+
+### Response
+
+**[?Operations\RemovePropertyPaymentResponse](../../Models/Operations/RemovePropertyPaymentResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## updatePaymentLink
 
 Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
@@ -1220,13 +1507,13 @@ $request = new Operations\UpdatePaymentLinkRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
         currency: 'CAD',
         description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-        id: '874f8b43-3cff-4635-bc6c-a75cb58d0009',
+        id: '103165c7-2e82-4675-928e-5bd3c0a36153',
         isActive: true,
         isChargeableNow: true,
         lineitems: [
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '9bbd7a85-80c8-4dab-a309-6a6849cb4c33',
+                id: '27f4320c-1a24-43bd-9384-68f26edefff6',
                 itemDescription: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
                 itemName: 'Electronic Metal Tuna',
                 taxAmount: 0,
@@ -1238,7 +1525,7 @@ $request = new Operations\UpdatePaymentLinkRequest(
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
                 discountAmount: 424.32,
-                id: '235c269c-1ef4-46ea-a5cf-306d98968e18',
+                id: 'e9ad442e-e6c8-4168-a248-83befdc7a02f',
                 itemDescription: 'Soft Computer designed with Bronze for junior performance',
                 itemName: 'Rustic Concrete Shoes',
                 notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -1250,7 +1537,7 @@ $request = new Operations\UpdatePaymentLinkRequest(
             ),
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: 'b32e80c5-ab70-4aa7-bb43-ff7d9db8fd5a',
+                id: '15469af6-2ab5-42a6-a16d-2eb6864cfffb',
                 itemDescription: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
                 itemName: 'Intelligent Marble Keyboard',
                 notes: 'Damnatio aut bene.',
@@ -1263,8 +1550,8 @@ $request = new Operations\UpdatePaymentLinkRequest(
         ],
         metadata: [],
         successUrl: 'https://finished-retention.com',
-        updatedAt: Utils\Utils::parseDateTime('2024-04-23T07:31:25.529Z'),
-        url: 'https://pay.example.com/874f8b43-3cff-4635-bc6c-a75cb58d0009',
+        updatedAt: Utils\Utils::parseDateTime('2024-04-23T19:51:00.891Z'),
+        url: 'https://pay.example.com/103165c7-2e82-4675-928e-5bd3c0a36153',
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1327,7 +1614,7 @@ $request = new Operations\UpdatePaymentPaymentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-10T00:19:42.086Z'),
         currency: 'EUR',
         feeAmount: 2055.82,
-        id: 'a5a2476b-5338-46ce-a185-6099bfc1c829',
+        id: 'd24fb0ec-145a-4c55-92c5-1ca30727e6e9',
         metadata: [],
         netAmount: 68824.18,
         notes: 'Auctus patruus causa vulnus decet thymum curvo eligendi.',
@@ -1339,7 +1626,7 @@ $request = new Operations\UpdatePaymentPaymentRequest(
         tipAmount: 0,
         totalAmount: 70880,
         type: Shared\PaymentPaymentType::Invoice,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-07T07:03:52.551Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-08T20:41:23.670Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1401,7 +1688,7 @@ $request = new Operations\UpdatePaymentSubscriptionRequest(
         currentPeriodStartAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         dayOfMonth: 8,
         description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-        id: 'cf635e65-3e42-48c6-9a8a-2010e78ba1d7',
+        id: 'd5ac5363-858e-4e62-83df-75710542ff04',
         interval: 1,
         intervalUnit: Shared\IntervalUnit::Year,
         lineitems: [],
@@ -1410,7 +1697,7 @@ $request = new Operations\UpdatePaymentSubscriptionRequest(
         startAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         status: Shared\PaymentSubscriptionStatus::Active,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-09T03:33:34.109Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-09T09:17:30.172Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1434,6 +1721,71 @@ if ($response->paymentSubscription !== null) {
 ### Response
 
 **[?Operations\UpdatePaymentSubscriptionResponse](../../Models/Operations/UpdatePaymentSubscriptionResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updatePropertyPayment
+
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updatePropertyPayment" method="put" path="/property/{connection_id}/payment/{id}" example="property_payment" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdatePropertyPaymentRequest(
+    propertyPayment: new Shared\PropertyPayment(
+        createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
+        currency: 'USD',
+        id: '636cb66c-53fc-4a1f-9a79-8ca42fcb5b1e',
+        metadata: [],
+        method: Shared\Method::DebitCard,
+        notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
+        paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
+        status: Shared\PropertyPaymentStatus::Other,
+        totalAmount: 4484,
+        updatedAt: Utils\Utils::parseDateTime('2021-12-21T09:36:18.667Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->payment->updatePropertyPayment(
+    request: $request
+);
+
+if ($response->propertyPayment !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                         | [Operations\UpdatePropertyPaymentRequest](../../Models/Operations/UpdatePropertyPaymentRequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+
+### Response
+
+**[?Operations\UpdatePropertyPaymentResponse](../../Models/Operations/UpdatePropertyPaymentResponse.md)**
 
 ### Errors
 

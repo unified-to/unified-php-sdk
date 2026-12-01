@@ -414,13 +414,27 @@ class UnifiedTo
 
     public Product $product;
 
+    public Building $building;
+
+    public Charge $charge;
+
     public Conversation $conversation;
 
     public Guest $guest;
 
+    public Lease $lease;
+
     public Listing $listing;
 
+    public Prospect $prospect;
+
+    public Resident $resident;
+
+    public Unit $unit;
+
     public Unittype $unittype;
+
+    public Workorder $workorder;
 
     public Qms $qms;
 
@@ -723,10 +737,17 @@ class UnifiedTo
         $this->printing = new Printing($this->sdkConfiguration);
         $this->file = new File($this->sdkConfiguration);
         $this->product = new Product($this->sdkConfiguration);
+        $this->building = new Building($this->sdkConfiguration);
+        $this->charge = new Charge($this->sdkConfiguration);
         $this->conversation = new Conversation($this->sdkConfiguration);
         $this->guest = new Guest($this->sdkConfiguration);
+        $this->lease = new Lease($this->sdkConfiguration);
         $this->listing = new Listing($this->sdkConfiguration);
+        $this->prospect = new Prospect($this->sdkConfiguration);
+        $this->resident = new Resident($this->sdkConfiguration);
+        $this->unit = new Unit($this->sdkConfiguration);
         $this->unittype = new Unittype($this->sdkConfiguration);
+        $this->workorder = new Workorder($this->sdkConfiguration);
         $this->qms = new Qms($this->sdkConfiguration);
         $this->action = new Action($this->sdkConfiguration);
         $this->audit = new Audit($this->sdkConfiguration);

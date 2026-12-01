@@ -9,9 +9,11 @@ declare(strict_types=1);
 namespace Unified\Unified_to\Models\Shared;
 
 
+/** the work order priority */
 enum Priority: string
 {
-    case High = 'HIGH';
-    case Medium = 'MEDIUM';
     case Low = 'LOW';
+    case Medium = 'MEDIUM';
+    case High = 'HIGH';
+    case Emergency = 'EMERGENCY';
 }

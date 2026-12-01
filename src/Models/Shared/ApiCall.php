@@ -60,6 +60,16 @@ class ApiCall
     public ApiCallType $type;
 
     /**
+     * How the call was authenticated
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\AuthMethod $authMethod
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('auth_method')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\AuthMethod|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?AuthMethod $authMethod = null;
+
+    /**
      *
      * @var ?string $connectionId
      */
@@ -128,6 +138,15 @@ class ApiCall
     public ?bool $isBillable = null;
 
     /**
+     * The ID of the API key that made this call (never the key itself)
+     *
+     * @var ?string $keyId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('key_id')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $keyId = null;
+
+    /**
      * Names of the query-string parameters sent with this API call (eg. updated_gte, offset). Values are not stored.
      *
      * @var ?array<string> $queryParams
@@ -163,6 +182,15 @@ class ApiCall
     public ?string $userAgent = null;
 
     /**
+     * The workspace user ID for the caller when known (omitted for service keys) (reference to HrisEmployee)
+     *
+     * @var ?string $userId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('user_id')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $userId = null;
+
+    /**
      *
      * @var ?string $webhookId
      */
@@ -194,6 +222,7 @@ class ApiCall
      * @param  string  $path
      * @param  string  $status
      * @param  \Unified\Unified_to\Models\Shared\ApiCallType  $type
+     * @param  ?\Unified\Unified_to\Models\Shared\AuthMethod  $authMethod
      * @param  ?string  $connectionId
      * @param  ?\DateTime  $createdAt
      * @param  ?float  $endapiResponseTime
@@ -203,15 +232,17 @@ class ApiCall
      * @param  ?string  $id
      * @param  ?string  $ipAddress
      * @param  ?bool  $isBillable
+     * @param  ?string  $keyId
      * @param  ?array<string>  $queryParams
      * @param  ?float  $size
      * @param  ?float  $unifiedResponseTime
      * @param  ?string  $userAgent
+     * @param  ?string  $userId
      * @param  ?string  $webhookId
      * @param  ?string  $workspaceId
      * @phpstan-pure
      */
-    public function __construct(string $integrationType, string $method, string $name, string $path, string $status, ApiCallType $type, ?string $connectionId = null, ?\DateTime $createdAt = null, ?float $endapiResponseTime = null, ?string $error = null, ?string $externalXref = null, ?string $id = null, ?string $ipAddress = null, ?bool $isBillable = null, ?array $queryParams = null, ?float $size = null, ?float $unifiedResponseTime = null, ?string $userAgent = null, ?string $webhookId = null, ?string $workspaceId = null, ?string $environment = 'Production')
+    public function __construct(string $integrationType, string $method, string $name, string $path, string $status, ApiCallType $type, ?AuthMethod $authMethod = null, ?string $connectionId = null, ?\DateTime $createdAt = null, ?float $endapiResponseTime = null, ?string $error = null, ?string $externalXref = null, ?string $id = null, ?string $ipAddress = null, ?bool $isBillable = null, ?string $keyId = null, ?array $queryParams = null, ?float $size = null, ?float $unifiedResponseTime = null, ?string $userAgent = null, ?string $userId = null, ?string $webhookId = null, ?string $workspaceId = null, ?string $environment = 'Production')
     {
         $this->integrationType = $integrationType;
         $this->method = $method;
@@ -219,6 +250,7 @@ class ApiCall
         $this->path = $path;
         $this->status = $status;
         $this->type = $type;
+        $this->authMethod = $authMethod;
         $this->connectionId = $connectionId;
         $this->createdAt = $createdAt;
         $this->endapiResponseTime = $endapiResponseTime;
@@ -227,10 +259,12 @@ class ApiCall
         $this->id = $id;
         $this->ipAddress = $ipAddress;
         $this->isBillable = $isBillable;
+        $this->keyId = $keyId;
         $this->queryParams = $queryParams;
         $this->size = $size;
         $this->unifiedResponseTime = $unifiedResponseTime;
         $this->userAgent = $userAgent;
+        $this->userId = $userId;
         $this->webhookId = $webhookId;
         $this->workspaceId = $workspaceId;
         $this->environment = $environment;

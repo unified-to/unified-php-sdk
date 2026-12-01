@@ -41,12 +41,12 @@ class PropertyCrmEventTask
 
     /**
      *
-     * @var ?\Unified\Unified_to\Models\Shared\Priority $priority
+     * @var ?\Unified\Unified_to\Models\Shared\PropertyCrmEventTaskPriority $priority
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('priority')]
-    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\Priority|null')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\PropertyCrmEventTaskPriority|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public ?Priority $priority = null;
+    public ?PropertyCrmEventTaskPriority $priority = null;
 
     /**
      * The event task's status
@@ -62,11 +62,11 @@ class PropertyCrmEventTask
      * @param  ?string  $description
      * @param  ?\DateTime  $dueAt
      * @param  ?string  $name
-     * @param  ?\Unified\Unified_to\Models\Shared\Priority  $priority
+     * @param  ?\Unified\Unified_to\Models\Shared\PropertyCrmEventTaskPriority  $priority
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyCrmEventTaskStatus  $status
      * @phpstan-pure
      */
-    public function __construct(?string $description = null, ?\DateTime $dueAt = null, ?string $name = null, ?Priority $priority = null, ?PropertyCrmEventTaskStatus $status = null)
+    public function __construct(?string $description = null, ?\DateTime $dueAt = null, ?string $name = null, ?PropertyCrmEventTaskPriority $priority = null, ?PropertyCrmEventTaskStatus $status = null)
     {
         $this->description = $description;
         $this->dueAt = $dueAt;

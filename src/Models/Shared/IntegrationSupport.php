@@ -131,6 +131,15 @@ class IntegrationSupport
 
     /**
      *
+     * @var ?\Unified\Unified_to\Models\Shared\ListBuildingId $listBuildingId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_building_id')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListBuildingId|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListBuildingId $listBuildingId = null;
+
+    /**
+     *
      * @var ?\Unified\Unified_to\Models\Shared\ListCalendarId $listCalendarId
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('list_calendar_id')]
@@ -500,6 +509,15 @@ class IntegrationSupport
 
     /**
      *
+     * @var ?\Unified\Unified_to\Models\Shared\ListLeaseId $listLeaseId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_lease_id')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListLeaseId|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListLeaseId $listLeaseId = null;
+
+    /**
+     *
      * @var ?\Unified\Unified_to\Models\Shared\ListLimit $listLimit
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('list_limit')]
@@ -797,6 +815,15 @@ class IntegrationSupport
 
     /**
      *
+     * @var ?\Unified\Unified_to\Models\Shared\ListResidentId $listResidentId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_resident_id')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListResidentId|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListResidentId $listResidentId = null;
+
+    /**
+     *
      * @var ?\Unified\Unified_to\Models\Shared\ListRoleId $listRoleId
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('list_role_id')]
@@ -1001,6 +1028,15 @@ class IntegrationSupport
     #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListType|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?ListType $listType = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ListUnitId $listUnitId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_unit_id')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListUnitId|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListUnitId $listUnitId = null;
 
     /**
      *
@@ -1439,6 +1475,15 @@ class IntegrationSupport
 
     /**
      *
+     * @var ?\Unified\Unified_to\Models\Shared\VirtualWebhookBuildingId $virtualWebhookBuildingId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('virtual_webhook_building_id')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\VirtualWebhookBuildingId|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?VirtualWebhookBuildingId $virtualWebhookBuildingId = null;
+
+    /**
+     *
      * @var ?\Unified\Unified_to\Models\Shared\VirtualWebhookCalendarId $virtualWebhookCalendarId
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('virtual_webhook_calendar_id')]
@@ -1709,6 +1754,15 @@ class IntegrationSupport
 
     /**
      *
+     * @var ?\Unified\Unified_to\Models\Shared\VirtualWebhookLeaseId $virtualWebhookLeaseId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('virtual_webhook_lease_id')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\VirtualWebhookLeaseId|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?VirtualWebhookLeaseId $virtualWebhookLeaseId = null;
+
+    /**
+     *
      * @var ?\Unified\Unified_to\Models\Shared\VirtualWebhookLimit $virtualWebhookLimit
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('virtual_webhook_limit')]
@@ -1925,6 +1979,15 @@ class IntegrationSupport
 
     /**
      *
+     * @var ?\Unified\Unified_to\Models\Shared\VirtualWebhookResidentId $virtualWebhookResidentId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('virtual_webhook_resident_id')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\VirtualWebhookResidentId|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?VirtualWebhookResidentId $virtualWebhookResidentId = null;
+
+    /**
+     *
      * @var ?\Unified\Unified_to\Models\Shared\VirtualWebhookSaleschannelId $virtualWebhookSaleschannelId
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('virtual_webhook_saleschannel_id')]
@@ -2033,6 +2096,15 @@ class IntegrationSupport
 
     /**
      *
+     * @var ?\Unified\Unified_to\Models\Shared\VirtualWebhookUnitId $virtualWebhookUnitId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('virtual_webhook_unit_id')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\VirtualWebhookUnitId|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?VirtualWebhookUnitId $virtualWebhookUnitId = null;
+
+    /**
+     *
      * @var ?\Unified\Unified_to\Models\Shared\VirtualWebhookUpdatedGte $virtualWebhookUpdatedGte
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('virtual_webhook_updated_gte')]
@@ -2099,6 +2171,7 @@ class IntegrationSupport
      * @param  ?\Unified\Unified_to\Models\Shared\ListBenefitId  $listBenefitId
      * @param  ?\Unified\Unified_to\Models\Shared\ListBillId  $listBillId
      * @param  ?\Unified\Unified_to\Models\Shared\ListBranchId  $listBranchId
+     * @param  ?\Unified\Unified_to\Models\Shared\ListBuildingId  $listBuildingId
      * @param  ?\Unified\Unified_to\Models\Shared\ListCalendarId  $listCalendarId
      * @param  ?\Unified\Unified_to\Models\Shared\ListCallId  $listCallId
      * @param  ?\Unified\Unified_to\Models\Shared\ListCampaignId  $listCampaignId
@@ -2140,6 +2213,7 @@ class IntegrationSupport
      * @param  ?\Unified\Unified_to\Models\Shared\ListJobId  $listJobId
      * @param  ?\Unified\Unified_to\Models\Shared\ListLabelId  $listLabelId
      * @param  ?\Unified\Unified_to\Models\Shared\ListLeadId  $listLeadId
+     * @param  ?\Unified\Unified_to\Models\Shared\ListLeaseId  $listLeaseId
      * @param  ?\Unified\Unified_to\Models\Shared\ListLimit  $listLimit
      * @param  ?\Unified\Unified_to\Models\Shared\ListLinkId  $listLinkId
      * @param  ?\Unified\Unified_to\Models\Shared\ListListId  $listListId
@@ -2173,6 +2247,7 @@ class IntegrationSupport
      * @param  ?\Unified\Unified_to\Models\Shared\ListRegionId  $listRegionId
      * @param  ?\Unified\Unified_to\Models\Shared\ListRepoId  $listRepoId
      * @param  ?\Unified\Unified_to\Models\Shared\ListReservationId  $listReservationId
+     * @param  ?\Unified\Unified_to\Models\Shared\ListResidentId  $listResidentId
      * @param  ?\Unified\Unified_to\Models\Shared\ListRoleId  $listRoleId
      * @param  ?\Unified\Unified_to\Models\Shared\ListRoomId  $listRoomId
      * @param  ?\Unified\Unified_to\Models\Shared\ListRootId  $listRootId
@@ -2196,6 +2271,7 @@ class IntegrationSupport
      * @param  ?\Unified\Unified_to\Models\Shared\ListTemplateId  $listTemplateId
      * @param  ?\Unified\Unified_to\Models\Shared\ListTicketId  $listTicketId
      * @param  ?\Unified\Unified_to\Models\Shared\ListType  $listType
+     * @param  ?\Unified\Unified_to\Models\Shared\ListUnitId  $listUnitId
      * @param  ?\Unified\Unified_to\Models\Shared\ListUnittypeId  $listUnittypeId
      * @param  ?\Unified\Unified_to\Models\Shared\ListUpdatedGte  $listUpdatedGte
      * @param  ?\Unified\Unified_to\Models\Shared\ListUserId  $listUserId
@@ -2244,6 +2320,7 @@ class IntegrationSupport
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookBenefitId  $virtualWebhookBenefitId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookBillId  $virtualWebhookBillId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookBranchId  $virtualWebhookBranchId
+     * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookBuildingId  $virtualWebhookBuildingId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookCalendarId  $virtualWebhookCalendarId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookCallId  $virtualWebhookCallId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookCampaignId  $virtualWebhookCampaignId
@@ -2274,6 +2351,7 @@ class IntegrationSupport
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookJobId  $virtualWebhookJobId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookLabelId  $virtualWebhookLabelId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookLeadId  $virtualWebhookLeadId
+     * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookLeaseId  $virtualWebhookLeaseId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookLimit  $virtualWebhookLimit
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookLinkId  $virtualWebhookLinkId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookListId  $virtualWebhookListId
@@ -2298,6 +2376,7 @@ class IntegrationSupport
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookReference  $virtualWebhookReference
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookRepoId  $virtualWebhookRepoId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookReservationId  $virtualWebhookReservationId
+     * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookResidentId  $virtualWebhookResidentId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookSaleschannelId  $virtualWebhookSaleschannelId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookSessionId  $virtualWebhookSessionId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookShipmentId  $virtualWebhookShipmentId
@@ -2310,6 +2389,7 @@ class IntegrationSupport
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookTemplateId  $virtualWebhookTemplateId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookTicketId  $virtualWebhookTicketId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookType  $virtualWebhookType
+     * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookUnitId  $virtualWebhookUnitId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookUpdatedGte  $virtualWebhookUpdatedGte
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookUserId  $virtualWebhookUserId
      * @param  ?\Unified\Unified_to\Models\Shared\VirtualWebhookUserMentionedId  $virtualWebhookUserMentionedId
@@ -2318,7 +2398,7 @@ class IntegrationSupport
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyIntegrationSupportWebhookEvents  $webhookEvents
      * @phpstan-pure
      */
-    public function __construct(array $rawObjects, ?FromWebhook $fromWebhook = null, ?array $inboundFields = null, ?ListAccountId $listAccountId = null, ?ListAdId $listAdId = null, ?ListAgentId $listAgentId = null, ?ListApplicationId $listApplicationId = null, ?ListApproverUserId $listApproverUserId = null, ?ListAssignedUserId $listAssignedUserId = null, ?ListBankfeedaccountId $listBankfeedaccountId = null, ?ListBenefitId $listBenefitId = null, ?ListBillId $listBillId = null, ?ListBranchId $listBranchId = null, ?ListCalendarId $listCalendarId = null, ?ListCallId $listCallId = null, ?ListCampaignId $listCampaignId = null, ?ListCandidateId $listCandidateId = null, ?ListCarrierId $listCarrierId = null, ?ListCategoryId $listCategoryId = null, ?ListChannelId $listChannelId = null, ?ListClassId $listClassId = null, ?ListCollectionId $listCollectionId = null, ?ListCompanyId $listCompanyId = null, ?ListContactId $listContactId = null, ?ListContentId $listContentId = null, ?ListCourseId $listCourseId = null, ?ListCustomerId $listCustomerId = null, ?ListCycleId $listCycleId = null, ?ListDatabaseId $listDatabaseId = null, ?ListDealId $listDealId = null, ?ListDestinationId $listDestinationId = null, ?ListDimension $listDimension = null, ?ListDocumentId $listDocumentId = null, ?ListEffectiveStatus $listEffectiveStatus = null, ?ListEmail $listEmail = null, ?ListEndLt $listEndLt = null, ?ListEventId $listEventId = null, ?ListExpand $listExpand = null, ?ListFormId $listFormId = null, ?ListFulltext $listFulltext = null, ?ListGoal $listGoal = null, ?ListGroupId $listGroupId = null, ?ListGuestId $listGuestId = null, ?ListInstanceId $listInstanceId = null, ?ListInstructorId $listInstructorId = null, ?ListInterviewId $listInterviewId = null, ?ListInvoiceId $listInvoiceId = null, ?ListIoId $listIoId = null, ?ListIssueId $listIssueId = null, ?ListItemId $listItemId = null, ?ListItemVariantId $listItemVariantId = null, ?ListJobId $listJobId = null, ?ListLabelId $listLabelId = null, ?ListLeadId $listLeadId = null, ?ListLimit $listLimit = null, ?ListLinkId $listLinkId = null, ?ListListId $listListId = null, ?ListListingId $listListingId = null, ?ListLocationId $listLocationId = null, ?ListMatterId $listMatterId = null, ?ListMedium $listMedium = null, ?ListMeetingUrl $listMeetingUrl = null, ?ListMemberId $listMemberId = null, ?ListOffset $listOffset = null, ?ListOrder $listOrder = null, ?ListOrderId $listOrderId = null, ?ListOrgId $listOrgId = null, ?ListPackageId $listPackageId = null, ?ListPageId $listPageId = null, ?ListParentId $listParentId = null, ?ListPartId $listPartId = null, ?ListPatientId $listPatientId = null, ?ListPaymentId $listPaymentId = null, ?ListPayslipId $listPayslipId = null, ?ListPipelineId $listPipelineId = null, ?ListPostId $listPostId = null, ?ListPracticeareaId $listPracticeareaId = null, ?ListPractitionerId $listPractitionerId = null, ?ListProfileId $listProfileId = null, ?ListProjectId $listProjectId = null, ?ListPropertyId $listPropertyId = null, ?ListQuery $listQuery = null, ?ListRawFields $listRawFields = null, ?ListReference $listReference = null, ?ListRegionId $listRegionId = null, ?ListRepoId $listRepoId = null, ?ListReservationId $listReservationId = null, ?ListRoleId $listRoleId = null, ?ListRoomId $listRoomId = null, ?ListRootId $listRootId = null, ?ListSaleschannelId $listSaleschannelId = null, ?ListSegmentId $listSegmentId = null, ?ListServiceId $listServiceId = null, ?ListSessionId $listSessionId = null, ?ListShipmentId $listShipmentId = null, ?ListSize $listSize = null, ?ListSortByCreatedAt $listSortByCreatedAt = null, ?ListSortByName $listSortByName = null, ?ListSortByUpdatedAt $listSortByUpdatedAt = null, ?ListSource $listSource = null, ?ListSpaceId $listSpaceId = null, ?ListStartGte $listStartGte = null, ?ListStatus $listStatus = null, ?ListStudentId $listStudentId = null, ?ListTableId $listTableId = null, ?ListTaskId $listTaskId = null, ?ListTeacherId $listTeacherId = null, ?ListTemplateId $listTemplateId = null, ?ListTicketId $listTicketId = null, ?ListType $listType = null, ?ListUnittypeId $listUnittypeId = null, ?ListUpdatedGte $listUpdatedGte = null, ?ListUserId $listUserId = null, ?ListUserMentionedId $listUserMentionedId = null, ?ListVehicleId $listVehicleId = null, ?ListVisitorId $listVisitorId = null, ?array $methods = null, ?NativeWebhookCalendarId $nativeWebhookCalendarId = null, ?NativeWebhookCarrierId $nativeWebhookCarrierId = null, ?NativeWebhookChannelId $nativeWebhookChannelId = null, ?NativeWebhookCompanyId $nativeWebhookCompanyId = null, ?NativeWebhookCourseId $nativeWebhookCourseId = null, ?NativeWebhookDatabaseId $nativeWebhookDatabaseId = null, ?NativeWebhookEventId $nativeWebhookEventId = null, ?NativeWebhookFormId $nativeWebhookFormId = null, ?NativeWebhookIoId $nativeWebhookIoId = null, ?NativeWebhookLabelId $nativeWebhookLabelId = null, ?NativeWebhookListId $nativeWebhookListId = null, ?NativeWebhookMemberId $nativeWebhookMemberId = null, ?NativeWebhookOrderId $nativeWebhookOrderId = null, ?NativeWebhookParentId $nativeWebhookParentId = null, ?NativeWebhookProjectId $nativeWebhookProjectId = null, ?NativeWebhookPropertyId $nativeWebhookPropertyId = null, ?NativeWebhookSessionId $nativeWebhookSessionId = null, ?NativeWebhookShipmentId $nativeWebhookShipmentId = null, ?NativeWebhookStudentId $nativeWebhookStudentId = null, ?NativeWebhookTableId $nativeWebhookTableId = null, ?NativeWebhookTaskId $nativeWebhookTaskId = null, ?NativeWebhookTemplateId $nativeWebhookTemplateId = null, ?NativeWebhookType $nativeWebhookType = null, ?NativeWebhookUpdatedGte $nativeWebhookUpdatedGte = null, ?NativeWebhookVisitorId $nativeWebhookVisitorId = null, ?array $outboundFields = null, ?SearchDomain $searchDomain = null, ?SearchEmail $searchEmail = null, ?SearchLinkedinurl $searchLinkedinurl = null, ?SearchName $searchName = null, ?SearchTwitter $searchTwitter = null, ?array $slowFields = null, ?VirtualWebhookAccountId $virtualWebhookAccountId = null, ?VirtualWebhookAdId $virtualWebhookAdId = null, ?VirtualWebhookApplicationId $virtualWebhookApplicationId = null, ?VirtualWebhookApproverUserId $virtualWebhookApproverUserId = null, ?VirtualWebhookAssignedUserId $virtualWebhookAssignedUserId = null, ?VirtualWebhookBankfeedaccountId $virtualWebhookBankfeedaccountId = null, ?VirtualWebhookBenefitId $virtualWebhookBenefitId = null, ?VirtualWebhookBillId $virtualWebhookBillId = null, ?VirtualWebhookBranchId $virtualWebhookBranchId = null, ?VirtualWebhookCalendarId $virtualWebhookCalendarId = null, ?VirtualWebhookCallId $virtualWebhookCallId = null, ?VirtualWebhookCampaignId $virtualWebhookCampaignId = null, ?VirtualWebhookCandidateId $virtualWebhookCandidateId = null, ?VirtualWebhookCarrierId $virtualWebhookCarrierId = null, ?VirtualWebhookChannelId $virtualWebhookChannelId = null, ?VirtualWebhookCollectionId $virtualWebhookCollectionId = null, ?VirtualWebhookCompanyId $virtualWebhookCompanyId = null, ?VirtualWebhookContactId $virtualWebhookContactId = null, ?VirtualWebhookCourseId $virtualWebhookCourseId = null, ?VirtualWebhookCustomerId $virtualWebhookCustomerId = null, ?VirtualWebhookCycleId $virtualWebhookCycleId = null, ?VirtualWebhookDatabaseId $virtualWebhookDatabaseId = null, ?VirtualWebhookDealId $virtualWebhookDealId = null, ?VirtualWebhookEffectiveStatus $virtualWebhookEffectiveStatus = null, ?VirtualWebhookEndLt $virtualWebhookEndLt = null, ?VirtualWebhookEventId $virtualWebhookEventId = null, ?VirtualWebhookExpand $virtualWebhookExpand = null, ?VirtualWebhookFields $virtualWebhookFields = null, ?VirtualWebhookFormId $virtualWebhookFormId = null, ?VirtualWebhookGroupId $virtualWebhookGroupId = null, ?VirtualWebhookGuestId $virtualWebhookGuestId = null, ?VirtualWebhookInvoiceId $virtualWebhookInvoiceId = null, ?VirtualWebhookIoId $virtualWebhookIoId = null, ?VirtualWebhookIssueId $virtualWebhookIssueId = null, ?VirtualWebhookItemId $virtualWebhookItemId = null, ?VirtualWebhookItemVariantId $virtualWebhookItemVariantId = null, ?VirtualWebhookJobId $virtualWebhookJobId = null, ?VirtualWebhookLabelId $virtualWebhookLabelId = null, ?VirtualWebhookLeadId $virtualWebhookLeadId = null, ?VirtualWebhookLimit $virtualWebhookLimit = null, ?VirtualWebhookLinkId $virtualWebhookLinkId = null, ?VirtualWebhookListId $virtualWebhookListId = null, ?VirtualWebhookListingId $virtualWebhookListingId = null, ?VirtualWebhookLocationId $virtualWebhookLocationId = null, ?VirtualWebhookMatterId $virtualWebhookMatterId = null, ?VirtualWebhookMemberId $virtualWebhookMemberId = null, ?VirtualWebhookOrderId $virtualWebhookOrderId = null, ?VirtualWebhookOrgId $virtualWebhookOrgId = null, ?VirtualWebhookPageId $virtualWebhookPageId = null, ?VirtualWebhookParentId $virtualWebhookParentId = null, ?VirtualWebhookPartId $virtualWebhookPartId = null, ?VirtualWebhookPatientId $virtualWebhookPatientId = null, ?VirtualWebhookPaymentId $virtualWebhookPaymentId = null, ?VirtualWebhookPipelineId $virtualWebhookPipelineId = null, ?VirtualWebhookPostId $virtualWebhookPostId = null, ?VirtualWebhookPracticeareaId $virtualWebhookPracticeareaId = null, ?VirtualWebhookPractitionerId $virtualWebhookPractitionerId = null, ?VirtualWebhookProfileId $virtualWebhookProfileId = null, ?VirtualWebhookProjectId $virtualWebhookProjectId = null, ?VirtualWebhookPropertyId $virtualWebhookPropertyId = null, ?VirtualWebhookReference $virtualWebhookReference = null, ?VirtualWebhookRepoId $virtualWebhookRepoId = null, ?VirtualWebhookReservationId $virtualWebhookReservationId = null, ?VirtualWebhookSaleschannelId $virtualWebhookSaleschannelId = null, ?VirtualWebhookSessionId $virtualWebhookSessionId = null, ?VirtualWebhookShipmentId $virtualWebhookShipmentId = null, ?VirtualWebhookSpaceId $virtualWebhookSpaceId = null, ?VirtualWebhookStartGte $virtualWebhookStartGte = null, ?VirtualWebhookStatus $virtualWebhookStatus = null, ?VirtualWebhookStudentId $virtualWebhookStudentId = null, ?VirtualWebhookTableId $virtualWebhookTableId = null, ?VirtualWebhookTaskId $virtualWebhookTaskId = null, ?VirtualWebhookTemplateId $virtualWebhookTemplateId = null, ?VirtualWebhookTicketId $virtualWebhookTicketId = null, ?VirtualWebhookType $virtualWebhookType = null, ?VirtualWebhookUpdatedGte $virtualWebhookUpdatedGte = null, ?VirtualWebhookUserId $virtualWebhookUserId = null, ?VirtualWebhookUserMentionedId $virtualWebhookUserMentionedId = null, ?VirtualWebhookVehicleId $virtualWebhookVehicleId = null, ?VirtualWebhookVisitorId $virtualWebhookVisitorId = null, ?PropertyIntegrationSupportWebhookEvents $webhookEvents = null)
+    public function __construct(array $rawObjects, ?FromWebhook $fromWebhook = null, ?array $inboundFields = null, ?ListAccountId $listAccountId = null, ?ListAdId $listAdId = null, ?ListAgentId $listAgentId = null, ?ListApplicationId $listApplicationId = null, ?ListApproverUserId $listApproverUserId = null, ?ListAssignedUserId $listAssignedUserId = null, ?ListBankfeedaccountId $listBankfeedaccountId = null, ?ListBenefitId $listBenefitId = null, ?ListBillId $listBillId = null, ?ListBranchId $listBranchId = null, ?ListBuildingId $listBuildingId = null, ?ListCalendarId $listCalendarId = null, ?ListCallId $listCallId = null, ?ListCampaignId $listCampaignId = null, ?ListCandidateId $listCandidateId = null, ?ListCarrierId $listCarrierId = null, ?ListCategoryId $listCategoryId = null, ?ListChannelId $listChannelId = null, ?ListClassId $listClassId = null, ?ListCollectionId $listCollectionId = null, ?ListCompanyId $listCompanyId = null, ?ListContactId $listContactId = null, ?ListContentId $listContentId = null, ?ListCourseId $listCourseId = null, ?ListCustomerId $listCustomerId = null, ?ListCycleId $listCycleId = null, ?ListDatabaseId $listDatabaseId = null, ?ListDealId $listDealId = null, ?ListDestinationId $listDestinationId = null, ?ListDimension $listDimension = null, ?ListDocumentId $listDocumentId = null, ?ListEffectiveStatus $listEffectiveStatus = null, ?ListEmail $listEmail = null, ?ListEndLt $listEndLt = null, ?ListEventId $listEventId = null, ?ListExpand $listExpand = null, ?ListFormId $listFormId = null, ?ListFulltext $listFulltext = null, ?ListGoal $listGoal = null, ?ListGroupId $listGroupId = null, ?ListGuestId $listGuestId = null, ?ListInstanceId $listInstanceId = null, ?ListInstructorId $listInstructorId = null, ?ListInterviewId $listInterviewId = null, ?ListInvoiceId $listInvoiceId = null, ?ListIoId $listIoId = null, ?ListIssueId $listIssueId = null, ?ListItemId $listItemId = null, ?ListItemVariantId $listItemVariantId = null, ?ListJobId $listJobId = null, ?ListLabelId $listLabelId = null, ?ListLeadId $listLeadId = null, ?ListLeaseId $listLeaseId = null, ?ListLimit $listLimit = null, ?ListLinkId $listLinkId = null, ?ListListId $listListId = null, ?ListListingId $listListingId = null, ?ListLocationId $listLocationId = null, ?ListMatterId $listMatterId = null, ?ListMedium $listMedium = null, ?ListMeetingUrl $listMeetingUrl = null, ?ListMemberId $listMemberId = null, ?ListOffset $listOffset = null, ?ListOrder $listOrder = null, ?ListOrderId $listOrderId = null, ?ListOrgId $listOrgId = null, ?ListPackageId $listPackageId = null, ?ListPageId $listPageId = null, ?ListParentId $listParentId = null, ?ListPartId $listPartId = null, ?ListPatientId $listPatientId = null, ?ListPaymentId $listPaymentId = null, ?ListPayslipId $listPayslipId = null, ?ListPipelineId $listPipelineId = null, ?ListPostId $listPostId = null, ?ListPracticeareaId $listPracticeareaId = null, ?ListPractitionerId $listPractitionerId = null, ?ListProfileId $listProfileId = null, ?ListProjectId $listProjectId = null, ?ListPropertyId $listPropertyId = null, ?ListQuery $listQuery = null, ?ListRawFields $listRawFields = null, ?ListReference $listReference = null, ?ListRegionId $listRegionId = null, ?ListRepoId $listRepoId = null, ?ListReservationId $listReservationId = null, ?ListResidentId $listResidentId = null, ?ListRoleId $listRoleId = null, ?ListRoomId $listRoomId = null, ?ListRootId $listRootId = null, ?ListSaleschannelId $listSaleschannelId = null, ?ListSegmentId $listSegmentId = null, ?ListServiceId $listServiceId = null, ?ListSessionId $listSessionId = null, ?ListShipmentId $listShipmentId = null, ?ListSize $listSize = null, ?ListSortByCreatedAt $listSortByCreatedAt = null, ?ListSortByName $listSortByName = null, ?ListSortByUpdatedAt $listSortByUpdatedAt = null, ?ListSource $listSource = null, ?ListSpaceId $listSpaceId = null, ?ListStartGte $listStartGte = null, ?ListStatus $listStatus = null, ?ListStudentId $listStudentId = null, ?ListTableId $listTableId = null, ?ListTaskId $listTaskId = null, ?ListTeacherId $listTeacherId = null, ?ListTemplateId $listTemplateId = null, ?ListTicketId $listTicketId = null, ?ListType $listType = null, ?ListUnitId $listUnitId = null, ?ListUnittypeId $listUnittypeId = null, ?ListUpdatedGte $listUpdatedGte = null, ?ListUserId $listUserId = null, ?ListUserMentionedId $listUserMentionedId = null, ?ListVehicleId $listVehicleId = null, ?ListVisitorId $listVisitorId = null, ?array $methods = null, ?NativeWebhookCalendarId $nativeWebhookCalendarId = null, ?NativeWebhookCarrierId $nativeWebhookCarrierId = null, ?NativeWebhookChannelId $nativeWebhookChannelId = null, ?NativeWebhookCompanyId $nativeWebhookCompanyId = null, ?NativeWebhookCourseId $nativeWebhookCourseId = null, ?NativeWebhookDatabaseId $nativeWebhookDatabaseId = null, ?NativeWebhookEventId $nativeWebhookEventId = null, ?NativeWebhookFormId $nativeWebhookFormId = null, ?NativeWebhookIoId $nativeWebhookIoId = null, ?NativeWebhookLabelId $nativeWebhookLabelId = null, ?NativeWebhookListId $nativeWebhookListId = null, ?NativeWebhookMemberId $nativeWebhookMemberId = null, ?NativeWebhookOrderId $nativeWebhookOrderId = null, ?NativeWebhookParentId $nativeWebhookParentId = null, ?NativeWebhookProjectId $nativeWebhookProjectId = null, ?NativeWebhookPropertyId $nativeWebhookPropertyId = null, ?NativeWebhookSessionId $nativeWebhookSessionId = null, ?NativeWebhookShipmentId $nativeWebhookShipmentId = null, ?NativeWebhookStudentId $nativeWebhookStudentId = null, ?NativeWebhookTableId $nativeWebhookTableId = null, ?NativeWebhookTaskId $nativeWebhookTaskId = null, ?NativeWebhookTemplateId $nativeWebhookTemplateId = null, ?NativeWebhookType $nativeWebhookType = null, ?NativeWebhookUpdatedGte $nativeWebhookUpdatedGte = null, ?NativeWebhookVisitorId $nativeWebhookVisitorId = null, ?array $outboundFields = null, ?SearchDomain $searchDomain = null, ?SearchEmail $searchEmail = null, ?SearchLinkedinurl $searchLinkedinurl = null, ?SearchName $searchName = null, ?SearchTwitter $searchTwitter = null, ?array $slowFields = null, ?VirtualWebhookAccountId $virtualWebhookAccountId = null, ?VirtualWebhookAdId $virtualWebhookAdId = null, ?VirtualWebhookApplicationId $virtualWebhookApplicationId = null, ?VirtualWebhookApproverUserId $virtualWebhookApproverUserId = null, ?VirtualWebhookAssignedUserId $virtualWebhookAssignedUserId = null, ?VirtualWebhookBankfeedaccountId $virtualWebhookBankfeedaccountId = null, ?VirtualWebhookBenefitId $virtualWebhookBenefitId = null, ?VirtualWebhookBillId $virtualWebhookBillId = null, ?VirtualWebhookBranchId $virtualWebhookBranchId = null, ?VirtualWebhookBuildingId $virtualWebhookBuildingId = null, ?VirtualWebhookCalendarId $virtualWebhookCalendarId = null, ?VirtualWebhookCallId $virtualWebhookCallId = null, ?VirtualWebhookCampaignId $virtualWebhookCampaignId = null, ?VirtualWebhookCandidateId $virtualWebhookCandidateId = null, ?VirtualWebhookCarrierId $virtualWebhookCarrierId = null, ?VirtualWebhookChannelId $virtualWebhookChannelId = null, ?VirtualWebhookCollectionId $virtualWebhookCollectionId = null, ?VirtualWebhookCompanyId $virtualWebhookCompanyId = null, ?VirtualWebhookContactId $virtualWebhookContactId = null, ?VirtualWebhookCourseId $virtualWebhookCourseId = null, ?VirtualWebhookCustomerId $virtualWebhookCustomerId = null, ?VirtualWebhookCycleId $virtualWebhookCycleId = null, ?VirtualWebhookDatabaseId $virtualWebhookDatabaseId = null, ?VirtualWebhookDealId $virtualWebhookDealId = null, ?VirtualWebhookEffectiveStatus $virtualWebhookEffectiveStatus = null, ?VirtualWebhookEndLt $virtualWebhookEndLt = null, ?VirtualWebhookEventId $virtualWebhookEventId = null, ?VirtualWebhookExpand $virtualWebhookExpand = null, ?VirtualWebhookFields $virtualWebhookFields = null, ?VirtualWebhookFormId $virtualWebhookFormId = null, ?VirtualWebhookGroupId $virtualWebhookGroupId = null, ?VirtualWebhookGuestId $virtualWebhookGuestId = null, ?VirtualWebhookInvoiceId $virtualWebhookInvoiceId = null, ?VirtualWebhookIoId $virtualWebhookIoId = null, ?VirtualWebhookIssueId $virtualWebhookIssueId = null, ?VirtualWebhookItemId $virtualWebhookItemId = null, ?VirtualWebhookItemVariantId $virtualWebhookItemVariantId = null, ?VirtualWebhookJobId $virtualWebhookJobId = null, ?VirtualWebhookLabelId $virtualWebhookLabelId = null, ?VirtualWebhookLeadId $virtualWebhookLeadId = null, ?VirtualWebhookLeaseId $virtualWebhookLeaseId = null, ?VirtualWebhookLimit $virtualWebhookLimit = null, ?VirtualWebhookLinkId $virtualWebhookLinkId = null, ?VirtualWebhookListId $virtualWebhookListId = null, ?VirtualWebhookListingId $virtualWebhookListingId = null, ?VirtualWebhookLocationId $virtualWebhookLocationId = null, ?VirtualWebhookMatterId $virtualWebhookMatterId = null, ?VirtualWebhookMemberId $virtualWebhookMemberId = null, ?VirtualWebhookOrderId $virtualWebhookOrderId = null, ?VirtualWebhookOrgId $virtualWebhookOrgId = null, ?VirtualWebhookPageId $virtualWebhookPageId = null, ?VirtualWebhookParentId $virtualWebhookParentId = null, ?VirtualWebhookPartId $virtualWebhookPartId = null, ?VirtualWebhookPatientId $virtualWebhookPatientId = null, ?VirtualWebhookPaymentId $virtualWebhookPaymentId = null, ?VirtualWebhookPipelineId $virtualWebhookPipelineId = null, ?VirtualWebhookPostId $virtualWebhookPostId = null, ?VirtualWebhookPracticeareaId $virtualWebhookPracticeareaId = null, ?VirtualWebhookPractitionerId $virtualWebhookPractitionerId = null, ?VirtualWebhookProfileId $virtualWebhookProfileId = null, ?VirtualWebhookProjectId $virtualWebhookProjectId = null, ?VirtualWebhookPropertyId $virtualWebhookPropertyId = null, ?VirtualWebhookReference $virtualWebhookReference = null, ?VirtualWebhookRepoId $virtualWebhookRepoId = null, ?VirtualWebhookReservationId $virtualWebhookReservationId = null, ?VirtualWebhookResidentId $virtualWebhookResidentId = null, ?VirtualWebhookSaleschannelId $virtualWebhookSaleschannelId = null, ?VirtualWebhookSessionId $virtualWebhookSessionId = null, ?VirtualWebhookShipmentId $virtualWebhookShipmentId = null, ?VirtualWebhookSpaceId $virtualWebhookSpaceId = null, ?VirtualWebhookStartGte $virtualWebhookStartGte = null, ?VirtualWebhookStatus $virtualWebhookStatus = null, ?VirtualWebhookStudentId $virtualWebhookStudentId = null, ?VirtualWebhookTableId $virtualWebhookTableId = null, ?VirtualWebhookTaskId $virtualWebhookTaskId = null, ?VirtualWebhookTemplateId $virtualWebhookTemplateId = null, ?VirtualWebhookTicketId $virtualWebhookTicketId = null, ?VirtualWebhookType $virtualWebhookType = null, ?VirtualWebhookUnitId $virtualWebhookUnitId = null, ?VirtualWebhookUpdatedGte $virtualWebhookUpdatedGte = null, ?VirtualWebhookUserId $virtualWebhookUserId = null, ?VirtualWebhookUserMentionedId $virtualWebhookUserMentionedId = null, ?VirtualWebhookVehicleId $virtualWebhookVehicleId = null, ?VirtualWebhookVisitorId $virtualWebhookVisitorId = null, ?PropertyIntegrationSupportWebhookEvents $webhookEvents = null)
     {
         $this->rawObjects = $rawObjects;
         $this->fromWebhook = $fromWebhook;
@@ -2333,6 +2413,7 @@ class IntegrationSupport
         $this->listBenefitId = $listBenefitId;
         $this->listBillId = $listBillId;
         $this->listBranchId = $listBranchId;
+        $this->listBuildingId = $listBuildingId;
         $this->listCalendarId = $listCalendarId;
         $this->listCallId = $listCallId;
         $this->listCampaignId = $listCampaignId;
@@ -2374,6 +2455,7 @@ class IntegrationSupport
         $this->listJobId = $listJobId;
         $this->listLabelId = $listLabelId;
         $this->listLeadId = $listLeadId;
+        $this->listLeaseId = $listLeaseId;
         $this->listLimit = $listLimit;
         $this->listLinkId = $listLinkId;
         $this->listListId = $listListId;
@@ -2407,6 +2489,7 @@ class IntegrationSupport
         $this->listRegionId = $listRegionId;
         $this->listRepoId = $listRepoId;
         $this->listReservationId = $listReservationId;
+        $this->listResidentId = $listResidentId;
         $this->listRoleId = $listRoleId;
         $this->listRoomId = $listRoomId;
         $this->listRootId = $listRootId;
@@ -2430,6 +2513,7 @@ class IntegrationSupport
         $this->listTemplateId = $listTemplateId;
         $this->listTicketId = $listTicketId;
         $this->listType = $listType;
+        $this->listUnitId = $listUnitId;
         $this->listUnittypeId = $listUnittypeId;
         $this->listUpdatedGte = $listUpdatedGte;
         $this->listUserId = $listUserId;
@@ -2478,6 +2562,7 @@ class IntegrationSupport
         $this->virtualWebhookBenefitId = $virtualWebhookBenefitId;
         $this->virtualWebhookBillId = $virtualWebhookBillId;
         $this->virtualWebhookBranchId = $virtualWebhookBranchId;
+        $this->virtualWebhookBuildingId = $virtualWebhookBuildingId;
         $this->virtualWebhookCalendarId = $virtualWebhookCalendarId;
         $this->virtualWebhookCallId = $virtualWebhookCallId;
         $this->virtualWebhookCampaignId = $virtualWebhookCampaignId;
@@ -2508,6 +2593,7 @@ class IntegrationSupport
         $this->virtualWebhookJobId = $virtualWebhookJobId;
         $this->virtualWebhookLabelId = $virtualWebhookLabelId;
         $this->virtualWebhookLeadId = $virtualWebhookLeadId;
+        $this->virtualWebhookLeaseId = $virtualWebhookLeaseId;
         $this->virtualWebhookLimit = $virtualWebhookLimit;
         $this->virtualWebhookLinkId = $virtualWebhookLinkId;
         $this->virtualWebhookListId = $virtualWebhookListId;
@@ -2532,6 +2618,7 @@ class IntegrationSupport
         $this->virtualWebhookReference = $virtualWebhookReference;
         $this->virtualWebhookRepoId = $virtualWebhookRepoId;
         $this->virtualWebhookReservationId = $virtualWebhookReservationId;
+        $this->virtualWebhookResidentId = $virtualWebhookResidentId;
         $this->virtualWebhookSaleschannelId = $virtualWebhookSaleschannelId;
         $this->virtualWebhookSessionId = $virtualWebhookSessionId;
         $this->virtualWebhookShipmentId = $virtualWebhookShipmentId;
@@ -2544,6 +2631,7 @@ class IntegrationSupport
         $this->virtualWebhookTemplateId = $virtualWebhookTemplateId;
         $this->virtualWebhookTicketId = $virtualWebhookTicketId;
         $this->virtualWebhookType = $virtualWebhookType;
+        $this->virtualWebhookUnitId = $virtualWebhookUnitId;
         $this->virtualWebhookUpdatedGte = $virtualWebhookUpdatedGte;
         $this->virtualWebhookUserId = $virtualWebhookUserId;
         $this->virtualWebhookUserMentionedId = $virtualWebhookUserMentionedId;

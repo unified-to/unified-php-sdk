@@ -5,40 +5,88 @@
 ### Available Operations
 
 * [createAnalyticsProperty](#createanalyticsproperty) - Create a property
+* [createPropertyBuilding](#createpropertybuilding) - Create a building
+* [createPropertyCharge](#createpropertycharge) - Create a charge
 * [createPropertyConversation](#createpropertyconversation) - Create a conversation
 * [createPropertyGuest](#createpropertyguest) - Create a guest
+* [createPropertyLease](#createpropertylease) - Create a lease
 * [createPropertyListing](#createpropertylisting) - Create a listing
+* [createPropertyPayment](#createpropertypayment) - Create a payment
+* [createPropertyProspect](#createpropertyprospect) - Create a prospect
 * [createPropertyQuote](#createpropertyquote) - Create a quote
 * [createPropertyReservation](#createpropertyreservation) - Create a reservation
+* [createPropertyResident](#createpropertyresident) - Create a resident
+* [createPropertyUnit](#createpropertyunit) - Create an unit
+* [createPropertyWorkorder](#createpropertyworkorder) - Create a workorder
 * [getAnalyticsProperty](#getanalyticsproperty) - Retrieve a property
+* [getPropertyBuilding](#getpropertybuilding) - Retrieve a building
+* [getPropertyCharge](#getpropertycharge) - Retrieve a charge
 * [getPropertyConversation](#getpropertyconversation) - Retrieve a conversation
 * [getPropertyGuest](#getpropertyguest) - Retrieve a guest
+* [getPropertyLease](#getpropertylease) - Retrieve a lease
 * [getPropertyListing](#getpropertylisting) - Retrieve a listing
+* [getPropertyPayment](#getpropertypayment) - Retrieve a payment
+* [getPropertyProspect](#getpropertyprospect) - Retrieve a prospect
 * [getPropertyReservation](#getpropertyreservation) - Retrieve a reservation
+* [getPropertyResident](#getpropertyresident) - Retrieve a resident
 * [getPropertyReview](#getpropertyreview) - Retrieve a review
+* [getPropertyUnit](#getpropertyunit) - Retrieve an unit
 * [getPropertyUnittype](#getpropertyunittype) - Retrieve an unittype
+* [getPropertyWorkorder](#getpropertyworkorder) - Retrieve a workorder
 * [listAnalyticsProperties](#listanalyticsproperties) - List all properties
 * [listPropertyAvailabilities](#listpropertyavailabilities) - List all availabilities
+* [listPropertyBuildings](#listpropertybuildings) - List all buildings
+* [listPropertyCharges](#listpropertycharges) - List all charges
 * [listPropertyConversations](#listpropertyconversations) - List all conversations
 * [listPropertyGuests](#listpropertyguests) - List all guests
+* [listPropertyLeases](#listpropertyleases) - List all leases
 * [listPropertyListings](#listpropertylistings) - List all listings
+* [listPropertyPayments](#listpropertypayments) - List all payments
+* [listPropertyProspects](#listpropertyprospects) - List all prospects
 * [listPropertyReservations](#listpropertyreservations) - List all reservations
+* [listPropertyResidents](#listpropertyresidents) - List all residents
 * [listPropertyReviews](#listpropertyreviews) - List all reviews
+* [listPropertyUnits](#listpropertyunits) - List all units
 * [listPropertyUnittypes](#listpropertyunittypes) - List all unittypes
+* [listPropertyWorkorders](#listpropertyworkorders) - List all workorders
 * [patchAnalyticsProperty](#patchanalyticsproperty) - Update a property
+* [patchPropertyBuilding](#patchpropertybuilding) - Update a building
+* [patchPropertyCharge](#patchpropertycharge) - Update a charge
 * [patchPropertyGuest](#patchpropertyguest) - Update a guest
+* [patchPropertyLease](#patchpropertylease) - Update a lease
 * [patchPropertyListing](#patchpropertylisting) - Update a listing
+* [patchPropertyPayment](#patchpropertypayment) - Update a payment
+* [patchPropertyProspect](#patchpropertyprospect) - Update a prospect
 * [patchPropertyReservation](#patchpropertyreservation) - Update a reservation
+* [patchPropertyResident](#patchpropertyresident) - Update a resident
 * [patchPropertyReview](#patchpropertyreview) - Update a review
+* [patchPropertyUnit](#patchpropertyunit) - Update an unit
+* [patchPropertyWorkorder](#patchpropertyworkorder) - Update a workorder
 * [removeAnalyticsProperty](#removeanalyticsproperty) - Remove a property
+* [removePropertyBuilding](#removepropertybuilding) - Remove a building
+* [removePropertyCharge](#removepropertycharge) - Remove a charge
 * [removePropertyGuest](#removepropertyguest) - Remove a guest
+* [removePropertyLease](#removepropertylease) - Remove a lease
 * [removePropertyListing](#removepropertylisting) - Remove a listing
+* [removePropertyPayment](#removepropertypayment) - Remove a payment
+* [removePropertyProspect](#removepropertyprospect) - Remove a prospect
 * [removePropertyReservation](#removepropertyreservation) - Remove a reservation
+* [removePropertyResident](#removepropertyresident) - Remove a resident
+* [removePropertyUnit](#removepropertyunit) - Remove an unit
+* [removePropertyWorkorder](#removepropertyworkorder) - Remove a workorder
 * [updateAnalyticsProperty](#updateanalyticsproperty) - Update a property
+* [updatePropertyBuilding](#updatepropertybuilding) - Update a building
+* [updatePropertyCharge](#updatepropertycharge) - Update a charge
 * [updatePropertyGuest](#updatepropertyguest) - Update a guest
+* [updatePropertyLease](#updatepropertylease) - Update a lease
 * [updatePropertyListing](#updatepropertylisting) - Update a listing
+* [updatePropertyPayment](#updatepropertypayment) - Update a payment
+* [updatePropertyProspect](#updatepropertyprospect) - Update a prospect
 * [updatePropertyReservation](#updatepropertyreservation) - Update a reservation
+* [updatePropertyResident](#updatepropertyresident) - Update a resident
 * [updatePropertyReview](#updatepropertyreview) - Update a review
+* [updatePropertyUnit](#updatepropertyunit) - Update an unit
+* [updatePropertyWorkorder](#updatepropertyworkorder) - Update a workorder
 
 ## createAnalyticsProperty
 
@@ -67,10 +115,10 @@ $request = new Operations\CreateAnalyticsPropertyRequest(
     analyticsProperty: new Shared\AnalyticsProperty(
         createdAt: Utils\Utils::parseDateTime('2021-09-05T19:04:58.430Z'),
         currency: 'USD',
-        id: '9eace4c1-9e97-4660-88a0-8d51f33535fa',
+        id: '615b1e09-570d-4341-bbd5-4b79274a1423',
         name: 'Graham - Glover',
         timezone: 'UTC',
-        updatedAt: Utils\Utils::parseDateTime('2021-09-15T00:58:13.788Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-09-15T01:12:18.799Z'),
     ),
     connectionId: '<id>',
 );
@@ -93,6 +141,163 @@ if ($response->analyticsProperty !== null) {
 ### Response
 
 **[?Operations\CreateAnalyticsPropertyResponse](../../Models/Operations/CreateAnalyticsPropertyResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createPropertyBuilding
+
+Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Returns the created PropertyBuilding.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createPropertyBuilding" method="post" path="/property/{connection_id}/building" example="property_building" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreatePropertyBuildingRequest(
+    propertyBuilding: new Shared\PropertyBuilding(
+        address: new Shared\PropertyPropertyBuildingAddress(
+            address1: '29067 West Street',
+            city: 'West Noemy',
+            country: 'United States',
+            countryCode: 'US',
+            postalCode: '72912-3359',
+            region: 'Arkansas',
+            regionCode: 'NJ',
+        ),
+        createdAt: Utils\Utils::parseDateTime('2023-05-07T18:53:59.761Z'),
+        description: 'Auctus asporto deserunt uredo vae adsidue mollitia laboriosam temeritas cerno. Venustas maiores consectetur. Cito somnus provident.',
+        emails: [
+            new Shared\PropertyEmail(
+                email: 'Nathan_Walter@gmail.com',
+                type: Shared\PropertyEmailType::Work,
+            ),
+        ],
+        id: '003c9da4-9ffb-49a2-b317-c41cdf5d59b0',
+        imageUrls: [
+            'https://picsum.photos/seed/iKwTH/3933/54',
+        ],
+        isActive: false,
+        latitude: -57.9167,
+        longitude: 167.1389,
+        metadata: [],
+        name: 'Murphy Ways Lofts',
+        telephones: [
+            new Shared\PropertyTelephone(
+                telephone: '+19309710348',
+                type: Shared\PropertyTelephoneType::Work,
+            ),
+        ],
+        timezone: 'America/Los_Angeles',
+        type: Shared\PropertyBuildingType::Student,
+        unitCount: 132,
+        updatedAt: Utils\Utils::parseDateTime('2026-09-16T23:26:08.263Z'),
+        yearBuilt: 1963,
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->createPropertyBuilding(
+    request: $request
+);
+
+if ($response->propertyBuilding !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                           | [Operations\CreatePropertyBuildingRequest](../../Models/Operations/CreatePropertyBuildingRequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+
+### Response
+
+**[?Operations\CreatePropertyBuildingResponse](../../Models/Operations/CreatePropertyBuildingResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createPropertyCharge
+
+Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Returns the created PropertyCharge.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createPropertyCharge" method="post" path="/property/{connection_id}/charge" example="property_charge" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreatePropertyChargeRequest(
+    propertyCharge: new Shared\PropertyCharge(
+        balanceAmount: 2174,
+        createdAt: Utils\Utils::parseDateTime('2020-02-13T15:06:35.052Z'),
+        currency: 'USD',
+        dueAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
+        id: 'a4766fb1-28d6-4d9a-8f4d-9767fe961859',
+        isRecurring: true,
+        metadata: [],
+        name: 'Rent',
+        postedAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
+        totalAmount: 2174,
+        type: Shared\PropertyChargeType::Rent,
+        updatedAt: Utils\Utils::parseDateTime('2021-08-04T04:28:06.298Z'),
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->createPropertyCharge(
+    request: $request
+);
+
+if ($response->propertyCharge !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                       | [Operations\CreatePropertyChargeRequest](../../Models/Operations/CreatePropertyChargeRequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+
+### Response
+
+**[?Operations\CreatePropertyChargeResponse](../../Models/Operations/CreatePropertyChargeResponse.md)**
 
 ### Errors
 
@@ -127,13 +332,13 @@ $request = new Operations\CreatePropertyConversationRequest(
     propertyConversation: new Shared\PropertyConversation(
         createdAt: Utils\Utils::parseDateTime('2022-06-20T00:02:46.530Z'),
         guestName: 'Maida Funk',
-        id: 'f325fcd9-839e-4e83-963b-eb5cfe466cd9',
+        id: '14eefaa8-fd6b-4ab9-9058-7c68e3d05eb7',
         isUnread: false,
         messages: [
             new Shared\PropertyMessage(
                 attachments: [],
-                createdAt: Utils\Utils::parseDateTime('2025-05-11T22:36:25.777Z'),
-                id: '6b1b7cba-6154-400c-9dcf-dae1b0a15a8d',
+                createdAt: Utils\Utils::parseDateTime('2025-05-13T06:11:23.603Z'),
+                id: '08a34ee1-6ac7-42c3-af22-cfe6c6a4158e',
                 isAutomatic: false,
                 message: 'Sophismata admitto colo.',
                 senderName: 'Maida Funk',
@@ -141,8 +346,8 @@ $request = new Operations\CreatePropertyConversationRequest(
             ),
             new Shared\PropertyMessage(
                 attachments: [],
-                createdAt: Utils\Utils::parseDateTime('2026-06-01T07:59:55.803Z'),
-                id: '3e68a625-0a4e-4e89-be27-f3711c02ce8a',
+                createdAt: Utils\Utils::parseDateTime('2026-06-03T03:05:51.189Z'),
+                id: '09cb137a-bdfc-47a9-bce8-98766b2d3bbd',
                 message: 'Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.',
                 senderName: 'Alysson Sanford',
                 senderType: Shared\SenderType::Host,
@@ -150,7 +355,7 @@ $request = new Operations\CreatePropertyConversationRequest(
         ],
         metadata: [],
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-06-01T07:59:55.803Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-03T03:05:51.189Z'),
     ),
     connectionId: '<id>',
 );
@@ -222,7 +427,7 @@ $request = new Operations\CreatePropertyGuestRequest(
             ),
         ],
         firstName: 'Ed',
-        id: 'ca7e1447-98f4-4be2-9077-7317eccd4a14',
+        id: 'e57b6708-b4e5-4fc1-8c55-68c158cb0f98',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
         language: 'es',
         lastName: 'Pacocha',
@@ -236,7 +441,7 @@ $request = new Operations\CreatePropertyGuestRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-07-25T16:06:36.173Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-27T03:51:23.417Z'),
     ),
     connectionId: '<id>',
 );
@@ -259,6 +464,73 @@ if ($response->propertyGuest !== null) {
 ### Response
 
 **[?Operations\CreatePropertyGuestResponse](../../Models/Operations/CreatePropertyGuestResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createPropertyLease
+
+Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Returns the created PropertyLease.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createPropertyLease" method="post" path="/property/{connection_id}/lease" example="property_lease" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreatePropertyLeaseRequest(
+    propertyLease: new Shared\PropertyLease(
+        balanceAmount: 0,
+        createdAt: Utils\Utils::parseDateTime('2023-06-18T17:26:45.443Z'),
+        currency: 'USD',
+        endAt: Utils\Utils::parseDateTime('2023-10-11T17:49:50.467Z'),
+        id: '6d72c9dd-25d3-4e7d-ab67-9698667dacdd',
+        isMonthToMonth: true,
+        metadata: [],
+        moveInAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
+        notes: 'Ascisco aliquam vulariter brevis amissio.',
+        rentAmount: 974,
+        startAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
+        status: Shared\PropertyLeaseStatus::Active,
+        updatedAt: Utils\Utils::parseDateTime('2024-01-23T12:54:41.792Z'),
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->createPropertyLease(
+    request: $request
+);
+
+if ($response->propertyLease !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\CreatePropertyLeaseRequest](../../Models/Operations/CreatePropertyLeaseRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\CreatePropertyLeaseResponse](../../Models/Operations/CreatePropertyLeaseResponse.md)**
 
 ### Errors
 
@@ -322,7 +594,7 @@ $request = new Operations\CreatePropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: 'bc297ea1-695c-491d-ba3a-553efe566d06',
+        id: '8259f31f-940b-4e54-9c87-fea3bc9d130b',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -339,7 +611,7 @@ $request = new Operations\CreatePropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-06T03:05:49.170Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-08T02:22:46.049Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',
@@ -363,6 +635,148 @@ if ($response->propertyListing !== null) {
 ### Response
 
 **[?Operations\CreatePropertyListingResponse](../../Models/Operations/CreatePropertyListingResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createPropertyPayment
+
+Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createPropertyPayment" method="post" path="/property/{connection_id}/payment" example="property_payment" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreatePropertyPaymentRequest(
+    propertyPayment: new Shared\PropertyPayment(
+        createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
+        currency: 'USD',
+        id: 'ee337cb7-e3b7-46e0-81f9-b690e2140ab4',
+        metadata: [],
+        method: Shared\Method::DebitCard,
+        notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
+        paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
+        status: Shared\PropertyPaymentStatus::Other,
+        totalAmount: 4484,
+        updatedAt: Utils\Utils::parseDateTime('2021-12-21T09:36:18.666Z'),
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->createPropertyPayment(
+    request: $request
+);
+
+if ($response->propertyPayment !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                         | [Operations\CreatePropertyPaymentRequest](../../Models/Operations/CreatePropertyPaymentRequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+
+### Response
+
+**[?Operations\CreatePropertyPaymentResponse](../../Models/Operations/CreatePropertyPaymentResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createPropertyProspect
+
+Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Returns the created PropertyProspect.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createPropertyProspect" method="post" path="/property/{connection_id}/prospect" example="property_prospect" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreatePropertyProspectRequest(
+    propertyProspect: new Shared\PropertyProspect(
+        createdAt: Utils\Utils::parseDateTime('2020-10-31T22:28:29.008Z'),
+        currency: 'USD',
+        desiredMoveInAt: Utils\Utils::parseDateTime('2024-01-28T11:44:15.995Z'),
+        emails: [
+            new Shared\PropertyEmail(
+                email: 'kristian.howe@outlook.com',
+                type: Shared\PropertyEmailType::Home,
+            ),
+        ],
+        firstName: 'Kristian',
+        id: '903a46c3-dbb5-4526-95f1-3cb59c467604',
+        lastName: 'Howe',
+        maxRentAmount: 1113,
+        metadata: [],
+        name: 'Kristian Howe',
+        source: 'Walk-in',
+        status: Shared\PropertyProspectStatus::Leased,
+        telephones: [
+            new Shared\PropertyTelephone(
+                telephone: '+12616412510',
+                type: Shared\PropertyTelephoneType::Mobile,
+            ),
+        ],
+        updatedAt: Utils\Utils::parseDateTime('2026-10-27T03:12:45.645Z'),
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->createPropertyProspect(
+    request: $request
+);
+
+if ($response->propertyProspect !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                           | [Operations\CreatePropertyProspectRequest](../../Models/Operations/CreatePropertyProspectRequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+
+### Response
+
+**[?Operations\CreatePropertyProspectResponse](../../Models/Operations/CreatePropertyProspectResponse.md)**
 
 ### Errors
 
@@ -400,9 +814,9 @@ $request = new Operations\CreatePropertyQuoteRequest(
         createdAt: Utils\Utils::parseDateTime('2020-12-18T19:14:11.415Z'),
         currency: 'USD',
         depositAmount: 594.54,
-        endAt: Utils\Utils::parseDateTime('2026-12-13'),
+        endAt: Utils\Utils::parseDateTime('2026-12-15'),
         guests: 2,
-        id: 'bc54abc3-1f9b-4f41-a073-23372e59a6c5',
+        id: '9c181b1f-6fac-43ec-8159-8fb7c6b2f812',
         lineItems: [
             new Shared\PropertyLineitem(
                 amount: 1665,
@@ -424,7 +838,7 @@ $request = new Operations\CreatePropertyQuoteRequest(
                 type: Shared\PropertyLineitemType::Tax,
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2026-12-04'),
+        startAt: Utils\Utils::parseDateTime('2026-12-06'),
         totalAmount: 1981.8,
     ),
     connectionId: '<id>',
@@ -491,7 +905,7 @@ $request = new Operations\CreatePropertyReservationRequest(
         guestEmail: 'mariam.metz@hotmail.com',
         guestName: 'Mariam Metz',
         guests: 6,
-        id: '8e03857c-d8b8-489b-9191-0ff054df9d36',
+        id: '98b70b2c-8666-48f2-b142-bed87877b3db',
         lineItems: [
             new Shared\PropertyLineitem(
                 amount: 1980,
@@ -528,7 +942,7 @@ $request = new Operations\CreatePropertyReservationRequest(
         startAt: Utils\Utils::parseDateTime('2022-09-25T17:17:08.838Z'),
         status: Shared\PropertyReservationStatus::Pending,
         totalAmount: 2181.6,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-19T13:10:38.912Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-19T18:11:22.036Z'),
         webUrl: 'https://winged-lox.name/',
     ),
     connectionId: '<id>',
@@ -552,6 +966,228 @@ if ($response->propertyReservation !== null) {
 ### Response
 
 **[?Operations\CreatePropertyReservationResponse](../../Models/Operations/CreatePropertyReservationResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createPropertyResident
+
+Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Returns the created PropertyResident.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createPropertyResident" method="post" path="/property/{connection_id}/resident" example="property_resident" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreatePropertyResidentRequest(
+    propertyResident: new Shared\PropertyResident(
+        balanceAmount: 1150,
+        createdAt: Utils\Utils::parseDateTime('2020-07-09T03:49:17.269Z'),
+        currency: 'USD',
+        emails: [
+            new Shared\PropertyEmail(
+                email: 'sallie.daniel@hotmail.com',
+                type: Shared\PropertyEmailType::Home,
+            ),
+        ],
+        firstName: 'Sallie',
+        id: '4f4cff06-40b1-49cf-9212-c2686a87ecc0',
+        lastName: 'Daniel',
+        metadata: [],
+        moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
+        name: 'Sallie Daniel',
+        notes: 'Ait canto arguo optio ventus adiuvo odio abeo.',
+        status: Shared\PropertyResidentStatus::Other,
+        telephones: [
+            new Shared\PropertyTelephone(
+                telephone: '+13365370073',
+                type: Shared\PropertyTelephoneType::Mobile,
+            ),
+        ],
+        type: Shared\PropertyResidentType::CoResident,
+        updatedAt: Utils\Utils::parseDateTime('2021-12-27T15:11:44.219Z'),
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->createPropertyResident(
+    request: $request
+);
+
+if ($response->propertyResident !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                           | [Operations\CreatePropertyResidentRequest](../../Models/Operations/CreatePropertyResidentRequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+
+### Response
+
+**[?Operations\CreatePropertyResidentResponse](../../Models/Operations/CreatePropertyResidentResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createPropertyUnit
+
+Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Returns the created PropertyUnit.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createPropertyUnit" method="post" path="/property/{connection_id}/unit" example="property_unit" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreatePropertyUnitRequest(
+    propertyUnit: new Shared\PropertyUnit(
+        amenities: [
+            'Dishwasher',
+            'In-unit laundry',
+            'Balcony',
+        ],
+        bathrooms: 3,
+        bedrooms: 2,
+        createdAt: Utils\Utils::parseDateTime('2022-05-30T23:01:41.452Z'),
+        currency: 'USD',
+        description: 'Conqueror optio vix fuga voveo.',
+        floor: '2',
+        id: 'f11971ca-350e-482a-8bc5-f4b6d0e35bb7',
+        imageUrls: [],
+        isAvailable: false,
+        marketRentAmount: 3829,
+        metadata: [],
+        name: '1946',
+        squareFeet: 598,
+        status: Shared\PropertyUnitStatus::Unavailable,
+        updatedAt: Utils\Utils::parseDateTime('2026-04-08T05:14:57.415Z'),
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->createPropertyUnit(
+    request: $request
+);
+
+if ($response->propertyUnit !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `$request`                                                                                   | [Operations\CreatePropertyUnitRequest](../../Models/Operations/CreatePropertyUnitRequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+
+### Response
+
+**[?Operations\CreatePropertyUnitResponse](../../Models/Operations/CreatePropertyUnitResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createPropertyWorkorder
+
+Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Returns the created PropertyWorkorder.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createPropertyWorkorder" method="post" path="/property/{connection_id}/workorder" example="property_workorder" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreatePropertyWorkorderRequest(
+    propertyWorkorder: new Shared\PropertyWorkorder(
+        category: 'General',
+        completedAt: Utils\Utils::parseDateTime('2021-12-10T12:53:57.171Z'),
+        costAmount: 1363,
+        createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
+        currency: 'USD',
+        description: 'Substantia confido accommodo verumtamen valetudo numquam.',
+        dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
+        id: 'efeb69de-4d26-4841-b4fe-aed5dac7cde9',
+        isEntryPermitted: false,
+        metadata: [],
+        name: 'Broken dishwasher',
+        priority: Shared\Priority::High,
+        scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
+        status: Shared\PropertyWorkorderStatus::Completed,
+        updatedAt: Utils\Utils::parseDateTime('2020-11-26T22:01:01.211Z'),
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->createPropertyWorkorder(
+    request: $request
+);
+
+if ($response->propertyWorkorder !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                              | Type                                                                                                   | Required                                                                                               | Description                                                                                            |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                             | [Operations\CreatePropertyWorkorderRequest](../../Models/Operations/CreatePropertyWorkorderRequest.md) | :heavy_check_mark:                                                                                     | The request object to use for the request.                                                             |
+
+### Response
+
+**[?Operations\CreatePropertyWorkorderResponse](../../Models/Operations/CreatePropertyWorkorderResponse.md)**
 
 ### Errors
 
@@ -603,6 +1239,108 @@ if ($response->analyticsProperty !== null) {
 ### Response
 
 **[?Operations\GetAnalyticsPropertyResponse](../../Models/Operations/GetAnalyticsPropertyResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getPropertyBuilding
+
+Retrieves a single PropertyBuilding by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getPropertyBuilding" method="get" path="/property/{connection_id}/building/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetPropertyBuildingRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->getPropertyBuilding(
+    request: $request
+);
+
+if ($response->propertyBuilding !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\GetPropertyBuildingRequest](../../Models/Operations/GetPropertyBuildingRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\GetPropertyBuildingResponse](../../Models/Operations/GetPropertyBuildingResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getPropertyCharge
+
+Retrieves a single PropertyCharge by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getPropertyCharge" method="get" path="/property/{connection_id}/charge/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetPropertyChargeRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->getPropertyCharge(
+    request: $request
+);
+
+if ($response->propertyCharge !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `$request`                                                                                 | [Operations\GetPropertyChargeRequest](../../Models/Operations/GetPropertyChargeRequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+
+### Response
+
+**[?Operations\GetPropertyChargeResponse](../../Models/Operations/GetPropertyChargeResponse.md)**
 
 ### Errors
 
@@ -712,6 +1450,57 @@ if ($response->propertyGuest !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## getPropertyLease
+
+Retrieves a single PropertyLease by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getPropertyLease" method="get" path="/property/{connection_id}/lease/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetPropertyLeaseRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->getPropertyLease(
+    request: $request
+);
+
+if ($response->propertyLease !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `$request`                                                                               | [Operations\GetPropertyLeaseRequest](../../Models/Operations/GetPropertyLeaseRequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+
+### Response
+
+**[?Operations\GetPropertyLeaseResponse](../../Models/Operations/GetPropertyLeaseResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## getPropertyListing
 
 Retrieves a single PropertyListing by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
@@ -756,6 +1545,108 @@ if ($response->propertyListing !== null) {
 ### Response
 
 **[?Operations\GetPropertyListingResponse](../../Models/Operations/GetPropertyListingResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getPropertyPayment
+
+Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getPropertyPayment" method="get" path="/property/{connection_id}/payment/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetPropertyPaymentRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->getPropertyPayment(
+    request: $request
+);
+
+if ($response->propertyPayment !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `$request`                                                                                   | [Operations\GetPropertyPaymentRequest](../../Models/Operations/GetPropertyPaymentRequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+
+### Response
+
+**[?Operations\GetPropertyPaymentResponse](../../Models/Operations/GetPropertyPaymentResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getPropertyProspect
+
+Retrieves a single PropertyProspect by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getPropertyProspect" method="get" path="/property/{connection_id}/prospect/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetPropertyProspectRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->getPropertyProspect(
+    request: $request
+);
+
+if ($response->propertyProspect !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\GetPropertyProspectRequest](../../Models/Operations/GetPropertyProspectRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\GetPropertyProspectResponse](../../Models/Operations/GetPropertyProspectResponse.md)**
 
 ### Errors
 
@@ -814,6 +1705,57 @@ if ($response->propertyReservation !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## getPropertyResident
+
+Retrieves a single PropertyResident by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getPropertyResident" method="get" path="/property/{connection_id}/resident/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetPropertyResidentRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->getPropertyResident(
+    request: $request
+);
+
+if ($response->propertyResident !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\GetPropertyResidentRequest](../../Models/Operations/GetPropertyResidentRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\GetPropertyResidentResponse](../../Models/Operations/GetPropertyResidentResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## getPropertyReview
 
 Retrieves a single PropertyReview by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
@@ -865,6 +1807,57 @@ if ($response->propertyReview !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## getPropertyUnit
+
+Retrieves a single PropertyUnit by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getPropertyUnit" method="get" path="/property/{connection_id}/unit/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetPropertyUnitRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->getPropertyUnit(
+    request: $request
+);
+
+if ($response->propertyUnit !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                              | Type                                                                                   | Required                                                                               | Description                                                                            |
+| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `$request`                                                                             | [Operations\GetPropertyUnitRequest](../../Models/Operations/GetPropertyUnitRequest.md) | :heavy_check_mark:                                                                     | The request object to use for the request.                                             |
+
+### Response
+
+**[?Operations\GetPropertyUnitResponse](../../Models/Operations/GetPropertyUnitResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## getPropertyUnittype
 
 Retrieves a single PropertyUnittype by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
@@ -909,6 +1902,57 @@ if ($response->propertyUnittype !== null) {
 ### Response
 
 **[?Operations\GetPropertyUnittypeResponse](../../Models/Operations/GetPropertyUnittypeResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getPropertyWorkorder
+
+Retrieves a single PropertyWorkorder by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getPropertyWorkorder" method="get" path="/property/{connection_id}/workorder/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetPropertyWorkorderRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->getPropertyWorkorder(
+    request: $request
+);
+
+if ($response->propertyWorkorder !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                       | [Operations\GetPropertyWorkorderRequest](../../Models/Operations/GetPropertyWorkorderRequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+
+### Response
+
+**[?Operations\GetPropertyWorkorderResponse](../../Models/Operations/GetPropertyWorkorderResponse.md)**
 
 ### Errors
 
@@ -1016,6 +2060,106 @@ if ($response->propertyAvailabilities !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## listPropertyBuildings
+
+Returns a list of PropertyBuildings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listPropertyBuildings" method="get" path="/property/{connection_id}/building" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListPropertyBuildingsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->listPropertyBuildings(
+    request: $request
+);
+
+if ($response->propertyBuildings !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                         | [Operations\ListPropertyBuildingsRequest](../../Models/Operations/ListPropertyBuildingsRequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+
+### Response
+
+**[?Operations\ListPropertyBuildingsResponse](../../Models/Operations/ListPropertyBuildingsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listPropertyCharges
+
+Returns a list of PropertyCharges. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listPropertyCharges" method="get" path="/property/{connection_id}/charge" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListPropertyChargesRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->listPropertyCharges(
+    request: $request
+);
+
+if ($response->propertyCharges !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\ListPropertyChargesRequest](../../Models/Operations/ListPropertyChargesRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\ListPropertyChargesResponse](../../Models/Operations/ListPropertyChargesResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## listPropertyConversations
 
 Returns a list of PropertyConversations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -1116,6 +2260,56 @@ if ($response->propertyGuests !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## listPropertyLeases
+
+Returns a list of PropertyLeases. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listPropertyLeases" method="get" path="/property/{connection_id}/lease" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListPropertyLeasesRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->listPropertyLeases(
+    request: $request
+);
+
+if ($response->propertyLeases !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `$request`                                                                                   | [Operations\ListPropertyLeasesRequest](../../Models/Operations/ListPropertyLeasesRequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+
+### Response
+
+**[?Operations\ListPropertyLeasesResponse](../../Models/Operations/ListPropertyLeasesResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## listPropertyListings
 
 Returns a list of PropertyListings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -1159,6 +2353,106 @@ if ($response->propertyListings !== null) {
 ### Response
 
 **[?Operations\ListPropertyListingsResponse](../../Models/Operations/ListPropertyListingsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listPropertyPayments
+
+Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listPropertyPayments" method="get" path="/property/{connection_id}/payment" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListPropertyPaymentsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->listPropertyPayments(
+    request: $request
+);
+
+if ($response->propertyPayments !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                       | [Operations\ListPropertyPaymentsRequest](../../Models/Operations/ListPropertyPaymentsRequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+
+### Response
+
+**[?Operations\ListPropertyPaymentsResponse](../../Models/Operations/ListPropertyPaymentsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listPropertyProspects
+
+Returns a list of PropertyProspects. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listPropertyProspects" method="get" path="/property/{connection_id}/prospect" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListPropertyProspectsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->listPropertyProspects(
+    request: $request
+);
+
+if ($response->propertyProspects !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                         | [Operations\ListPropertyProspectsRequest](../../Models/Operations/ListPropertyProspectsRequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+
+### Response
+
+**[?Operations\ListPropertyProspectsResponse](../../Models/Operations/ListPropertyProspectsResponse.md)**
 
 ### Errors
 
@@ -1216,6 +2510,56 @@ if ($response->propertyReservations !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## listPropertyResidents
+
+Returns a list of PropertyResidents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listPropertyResidents" method="get" path="/property/{connection_id}/resident" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListPropertyResidentsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->listPropertyResidents(
+    request: $request
+);
+
+if ($response->propertyResidents !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                         | [Operations\ListPropertyResidentsRequest](../../Models/Operations/ListPropertyResidentsRequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+
+### Response
+
+**[?Operations\ListPropertyResidentsResponse](../../Models/Operations/ListPropertyResidentsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## listPropertyReviews
 
 Returns a list of PropertyReviews. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -1259,6 +2603,56 @@ if ($response->propertyReviews !== null) {
 ### Response
 
 **[?Operations\ListPropertyReviewsResponse](../../Models/Operations/ListPropertyReviewsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listPropertyUnits
+
+Returns a list of PropertyUnits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listPropertyUnits" method="get" path="/property/{connection_id}/unit" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListPropertyUnitsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->listPropertyUnits(
+    request: $request
+);
+
+if ($response->propertyUnits !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `$request`                                                                                 | [Operations\ListPropertyUnitsRequest](../../Models/Operations/ListPropertyUnitsRequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+
+### Response
+
+**[?Operations\ListPropertyUnitsResponse](../../Models/Operations/ListPropertyUnitsResponse.md)**
 
 ### Errors
 
@@ -1316,6 +2710,56 @@ if ($response->propertyUnittypes !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## listPropertyWorkorders
+
+Returns a list of PropertyWorkorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listPropertyWorkorders" method="get" path="/property/{connection_id}/workorder" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListPropertyWorkordersRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->listPropertyWorkorders(
+    request: $request
+);
+
+if ($response->propertyWorkorders !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                           | [Operations\ListPropertyWorkordersRequest](../../Models/Operations/ListPropertyWorkordersRequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+
+### Response
+
+**[?Operations\ListPropertyWorkordersResponse](../../Models/Operations/ListPropertyWorkordersResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## patchAnalyticsProperty
 
 Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
@@ -1343,10 +2787,10 @@ $request = new Operations\PatchAnalyticsPropertyRequest(
     analyticsProperty: new Shared\AnalyticsProperty(
         createdAt: Utils\Utils::parseDateTime('2021-09-05T19:04:58.430Z'),
         currency: 'USD',
-        id: 'd0a48e86-8b80-4f57-92e1-35f74765cf33',
+        id: '22e2bef3-84b5-4282-b7b5-f0949835694c',
         name: 'Graham - Glover',
         timezone: 'UTC',
-        updatedAt: Utils\Utils::parseDateTime('2021-09-15T00:58:13.788Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-09-15T01:12:18.799Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1370,6 +2814,165 @@ if ($response->analyticsProperty !== null) {
 ### Response
 
 **[?Operations\PatchAnalyticsPropertyResponse](../../Models/Operations/PatchAnalyticsPropertyResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## patchPropertyBuilding
+
+Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchPropertyBuilding" method="patch" path="/property/{connection_id}/building/{id}" example="property_building" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchPropertyBuildingRequest(
+    propertyBuilding: new Shared\PropertyBuilding(
+        address: new Shared\PropertyPropertyBuildingAddress(
+            address1: '29067 West Street',
+            city: 'West Noemy',
+            country: 'United States',
+            countryCode: 'US',
+            postalCode: '72912-3359',
+            region: 'Arkansas',
+            regionCode: 'NJ',
+        ),
+        createdAt: Utils\Utils::parseDateTime('2023-05-07T18:53:59.761Z'),
+        description: 'Auctus asporto deserunt uredo vae adsidue mollitia laboriosam temeritas cerno. Venustas maiores consectetur. Cito somnus provident.',
+        emails: [
+            new Shared\PropertyEmail(
+                email: 'Nathan_Walter@gmail.com',
+                type: Shared\PropertyEmailType::Work,
+            ),
+        ],
+        id: '30d12f76-e324-4dc4-8325-ca1c2b4b4194',
+        imageUrls: [
+            'https://picsum.photos/seed/iKwTH/3933/54',
+        ],
+        isActive: false,
+        latitude: -57.9167,
+        longitude: 167.1389,
+        metadata: [],
+        name: 'Murphy Ways Lofts',
+        telephones: [
+            new Shared\PropertyTelephone(
+                telephone: '+19309710348',
+                type: Shared\PropertyTelephoneType::Work,
+            ),
+        ],
+        timezone: 'America/Los_Angeles',
+        type: Shared\PropertyBuildingType::Student,
+        unitCount: 132,
+        updatedAt: Utils\Utils::parseDateTime('2026-09-16T23:26:08.302Z'),
+        yearBuilt: 1963,
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->patchPropertyBuilding(
+    request: $request
+);
+
+if ($response->propertyBuilding !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                         | [Operations\PatchPropertyBuildingRequest](../../Models/Operations/PatchPropertyBuildingRequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+
+### Response
+
+**[?Operations\PatchPropertyBuildingResponse](../../Models/Operations/PatchPropertyBuildingResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## patchPropertyCharge
+
+Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchPropertyCharge" method="patch" path="/property/{connection_id}/charge/{id}" example="property_charge" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchPropertyChargeRequest(
+    propertyCharge: new Shared\PropertyCharge(
+        balanceAmount: 2174,
+        createdAt: Utils\Utils::parseDateTime('2020-02-13T15:06:35.052Z'),
+        currency: 'USD',
+        dueAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
+        id: '8af73c1a-e4da-4a23-b831-435a45e3ee9d',
+        isRecurring: true,
+        metadata: [],
+        name: 'Rent',
+        postedAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
+        totalAmount: 2174,
+        type: Shared\PropertyChargeType::Rent,
+        updatedAt: Utils\Utils::parseDateTime('2021-08-04T04:28:06.304Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->patchPropertyCharge(
+    request: $request
+);
+
+if ($response->propertyCharge !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\PatchPropertyChargeRequest](../../Models/Operations/PatchPropertyChargeRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\PatchPropertyChargeResponse](../../Models/Operations/PatchPropertyChargeResponse.md)**
 
 ### Errors
 
@@ -1419,7 +3022,7 @@ $request = new Operations\PatchPropertyGuestRequest(
             ),
         ],
         firstName: 'Ed',
-        id: '532b2b44-7fbf-4f60-b428-b081a07282ad',
+        id: '0f267fd7-06bf-4f86-915f-c08dab3fffe1',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
         language: 'es',
         lastName: 'Pacocha',
@@ -1433,7 +3036,7 @@ $request = new Operations\PatchPropertyGuestRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-07-25T16:06:36.192Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-27T03:51:23.435Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1457,6 +3060,74 @@ if ($response->propertyGuest !== null) {
 ### Response
 
 **[?Operations\PatchPropertyGuestResponse](../../Models/Operations/PatchPropertyGuestResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## patchPropertyLease
+
+Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchPropertyLease" method="patch" path="/property/{connection_id}/lease/{id}" example="property_lease" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchPropertyLeaseRequest(
+    propertyLease: new Shared\PropertyLease(
+        balanceAmount: 0,
+        createdAt: Utils\Utils::parseDateTime('2023-06-18T17:26:45.443Z'),
+        currency: 'USD',
+        endAt: Utils\Utils::parseDateTime('2023-10-11T17:49:50.467Z'),
+        id: 'fa9a2503-79db-4402-a91b-583a6a2de86d',
+        isMonthToMonth: true,
+        metadata: [],
+        moveInAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
+        notes: 'Ascisco aliquam vulariter brevis amissio.',
+        rentAmount: 974,
+        startAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
+        status: Shared\PropertyLeaseStatus::Active,
+        updatedAt: Utils\Utils::parseDateTime('2024-01-23T12:54:41.795Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->patchPropertyLease(
+    request: $request
+);
+
+if ($response->propertyLease !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `$request`                                                                                   | [Operations\PatchPropertyLeaseRequest](../../Models/Operations/PatchPropertyLeaseRequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+
+### Response
+
+**[?Operations\PatchPropertyLeaseResponse](../../Models/Operations/PatchPropertyLeaseResponse.md)**
 
 ### Errors
 
@@ -1520,7 +3191,7 @@ $request = new Operations\PatchPropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: 'cdcab620-6132-4258-b07b-aceab93c0d9a',
+        id: '5502ec6b-c027-46e2-be3c-4f16d67224d3',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -1537,7 +3208,7 @@ $request = new Operations\PatchPropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-06T03:05:49.198Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-08T02:22:46.082Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',
@@ -1562,6 +3233,150 @@ if ($response->propertyListing !== null) {
 ### Response
 
 **[?Operations\PatchPropertyListingResponse](../../Models/Operations/PatchPropertyListingResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## patchPropertyPayment
+
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchPropertyPayment" method="patch" path="/property/{connection_id}/payment/{id}" example="property_payment" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchPropertyPaymentRequest(
+    propertyPayment: new Shared\PropertyPayment(
+        createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
+        currency: 'USD',
+        id: '636cb66c-53fc-4a1f-9a79-8ca42fcb5b1e',
+        metadata: [],
+        method: Shared\Method::DebitCard,
+        notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
+        paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
+        status: Shared\PropertyPaymentStatus::Other,
+        totalAmount: 4484,
+        updatedAt: Utils\Utils::parseDateTime('2021-12-21T09:36:18.667Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->patchPropertyPayment(
+    request: $request
+);
+
+if ($response->propertyPayment !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                       | [Operations\PatchPropertyPaymentRequest](../../Models/Operations/PatchPropertyPaymentRequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+
+### Response
+
+**[?Operations\PatchPropertyPaymentResponse](../../Models/Operations/PatchPropertyPaymentResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## patchPropertyProspect
+
+Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchPropertyProspect" method="patch" path="/property/{connection_id}/prospect/{id}" example="property_prospect" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchPropertyProspectRequest(
+    propertyProspect: new Shared\PropertyProspect(
+        createdAt: Utils\Utils::parseDateTime('2020-10-31T22:28:29.008Z'),
+        currency: 'USD',
+        desiredMoveInAt: Utils\Utils::parseDateTime('2024-01-28T11:44:15.995Z'),
+        emails: [
+            new Shared\PropertyEmail(
+                email: 'kristian.howe@outlook.com',
+                type: Shared\PropertyEmailType::Home,
+            ),
+        ],
+        firstName: 'Kristian',
+        id: '3ea79ddb-bbdb-49a7-b102-54cf0b38ad19',
+        lastName: 'Howe',
+        maxRentAmount: 1113,
+        metadata: [],
+        name: 'Kristian Howe',
+        source: 'Walk-in',
+        status: Shared\PropertyProspectStatus::Leased,
+        telephones: [
+            new Shared\PropertyTelephone(
+                telephone: '+12616412510',
+                type: Shared\PropertyTelephoneType::Mobile,
+            ),
+        ],
+        updatedAt: Utils\Utils::parseDateTime('2026-10-27T03:12:45.666Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->patchPropertyProspect(
+    request: $request
+);
+
+if ($response->propertyProspect !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                         | [Operations\PatchPropertyProspectRequest](../../Models/Operations/PatchPropertyProspectRequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+
+### Response
+
+**[?Operations\PatchPropertyProspectResponse](../../Models/Operations/PatchPropertyProspectResponse.md)**
 
 ### Errors
 
@@ -1605,7 +3420,7 @@ $request = new Operations\PatchPropertyReservationRequest(
         guestEmail: 'mariam.metz@hotmail.com',
         guestName: 'Mariam Metz',
         guests: 6,
-        id: '8a8d74d1-04f9-416c-a625-6b6b181f941e',
+        id: '7679c970-de5c-4df4-9085-ac46add1f185',
         lineItems: [
             new Shared\PropertyLineitem(
                 amount: 1980,
@@ -1642,7 +3457,7 @@ $request = new Operations\PatchPropertyReservationRequest(
         startAt: Utils\Utils::parseDateTime('2022-09-25T17:17:08.838Z'),
         status: Shared\PropertyReservationStatus::Pending,
         totalAmount: 2181.6,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-19T13:10:38.915Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-19T18:11:22.038Z'),
         webUrl: 'https://winged-lox.name/',
     ),
     connectionId: '<id>',
@@ -1667,6 +3482,86 @@ if ($response->propertyReservation !== null) {
 ### Response
 
 **[?Operations\PatchPropertyReservationResponse](../../Models/Operations/PatchPropertyReservationResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## patchPropertyResident
+
+Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchPropertyResident" method="patch" path="/property/{connection_id}/resident/{id}" example="property_resident" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchPropertyResidentRequest(
+    propertyResident: new Shared\PropertyResident(
+        balanceAmount: 1150,
+        createdAt: Utils\Utils::parseDateTime('2020-07-09T03:49:17.269Z'),
+        currency: 'USD',
+        emails: [
+            new Shared\PropertyEmail(
+                email: 'sallie.daniel@hotmail.com',
+                type: Shared\PropertyEmailType::Home,
+            ),
+        ],
+        firstName: 'Sallie',
+        id: 'aa8c7ebc-5bd9-4376-a781-68cc97eb3020',
+        lastName: 'Daniel',
+        metadata: [],
+        moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
+        name: 'Sallie Daniel',
+        notes: 'Ait canto arguo optio ventus adiuvo odio abeo.',
+        status: Shared\PropertyResidentStatus::Other,
+        telephones: [
+            new Shared\PropertyTelephone(
+                telephone: '+13365370073',
+                type: Shared\PropertyTelephoneType::Mobile,
+            ),
+        ],
+        type: Shared\PropertyResidentType::CoResident,
+        updatedAt: Utils\Utils::parseDateTime('2021-12-27T15:11:44.225Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->patchPropertyResident(
+    request: $request
+);
+
+if ($response->propertyResident !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                         | [Operations\PatchPropertyResidentRequest](../../Models/Operations/PatchPropertyResidentRequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+
+### Response
+
+**[?Operations\PatchPropertyResidentResponse](../../Models/Operations/PatchPropertyResidentResponse.md)**
 
 ### Errors
 
@@ -1731,13 +3626,13 @@ $request = new Operations\PatchPropertyReviewRequest(
         ],
         content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
         createdAt: Utils\Utils::parseDateTime('2022-10-17T11:17:07.682Z'),
-        id: '68c1e8ec-649c-4628-a59f-c74ed68f23e1',
+        id: '5792ccc4-5e27-488e-8d04-94f66f0a61e5',
         isPublic: true,
         metadata: [],
         privateFeedback: 'Patria stella magni.',
         rating: 3,
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-15T05:28:13.186Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-16T21:37:14.684Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1761,6 +3656,151 @@ if ($response->propertyReview !== null) {
 ### Response
 
 **[?Operations\PatchPropertyReviewResponse](../../Models/Operations/PatchPropertyReviewResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## patchPropertyUnit
+
+Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchPropertyUnit" method="patch" path="/property/{connection_id}/unit/{id}" example="property_unit" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchPropertyUnitRequest(
+    propertyUnit: new Shared\PropertyUnit(
+        amenities: [
+            'Dishwasher',
+            'In-unit laundry',
+            'Balcony',
+        ],
+        bathrooms: 3,
+        bedrooms: 2,
+        createdAt: Utils\Utils::parseDateTime('2022-05-30T23:01:41.452Z'),
+        currency: 'USD',
+        description: 'Conqueror optio vix fuga voveo.',
+        floor: '2',
+        id: '22b8c12a-4308-483c-8583-c4a20506f797',
+        imageUrls: [],
+        isAvailable: false,
+        marketRentAmount: 3829,
+        metadata: [],
+        name: '1946',
+        squareFeet: 598,
+        status: Shared\PropertyUnitStatus::Unavailable,
+        updatedAt: Utils\Utils::parseDateTime('2026-04-08T05:14:57.435Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->patchPropertyUnit(
+    request: $request
+);
+
+if ($response->propertyUnit !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `$request`                                                                                 | [Operations\PatchPropertyUnitRequest](../../Models/Operations/PatchPropertyUnitRequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+
+### Response
+
+**[?Operations\PatchPropertyUnitResponse](../../Models/Operations/PatchPropertyUnitResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## patchPropertyWorkorder
+
+Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchPropertyWorkorder" method="patch" path="/property/{connection_id}/workorder/{id}" example="property_workorder" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchPropertyWorkorderRequest(
+    propertyWorkorder: new Shared\PropertyWorkorder(
+        category: 'General',
+        completedAt: Utils\Utils::parseDateTime('2021-12-10T12:53:57.175Z'),
+        costAmount: 1363,
+        createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
+        currency: 'USD',
+        description: 'Substantia confido accommodo verumtamen valetudo numquam.',
+        dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
+        id: '0894a1c3-d192-4aa3-a7e3-8d0d6dc34c3b',
+        isEntryPermitted: false,
+        metadata: [],
+        name: 'Broken dishwasher',
+        priority: Shared\Priority::High,
+        scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
+        status: Shared\PropertyWorkorderStatus::Completed,
+        updatedAt: Utils\Utils::parseDateTime('2020-11-26T22:01:01.213Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->patchPropertyWorkorder(
+    request: $request
+);
+
+if ($response->propertyWorkorder !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                           | [Operations\PatchPropertyWorkorderRequest](../../Models/Operations/PatchPropertyWorkorderRequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+
+### Response
+
+**[?Operations\PatchPropertyWorkorderResponse](../../Models/Operations/PatchPropertyWorkorderResponse.md)**
 
 ### Errors
 
@@ -1819,6 +3859,108 @@ if ($response->statusCode === 200) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## removePropertyBuilding
+
+Deletes the PropertyBuilding identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="removePropertyBuilding" method="delete" path="/property/{connection_id}/building/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\RemovePropertyBuildingRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->removePropertyBuilding(
+    request: $request
+);
+
+if ($response->statusCode === 200) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                           | [Operations\RemovePropertyBuildingRequest](../../Models/Operations/RemovePropertyBuildingRequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+
+### Response
+
+**[?Operations\RemovePropertyBuildingResponse](../../Models/Operations/RemovePropertyBuildingResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## removePropertyCharge
+
+Deletes the PropertyCharge identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="removePropertyCharge" method="delete" path="/property/{connection_id}/charge/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\RemovePropertyChargeRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->removePropertyCharge(
+    request: $request
+);
+
+if ($response->statusCode === 200) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                       | [Operations\RemovePropertyChargeRequest](../../Models/Operations/RemovePropertyChargeRequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+
+### Response
+
+**[?Operations\RemovePropertyChargeResponse](../../Models/Operations/RemovePropertyChargeResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## removePropertyGuest
 
 Deletes the PropertyGuest identified by `id`.
@@ -1863,6 +4005,57 @@ if ($response->statusCode === 200) {
 ### Response
 
 **[?Operations\RemovePropertyGuestResponse](../../Models/Operations/RemovePropertyGuestResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## removePropertyLease
+
+Deletes the PropertyLease identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="removePropertyLease" method="delete" path="/property/{connection_id}/lease/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\RemovePropertyLeaseRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->removePropertyLease(
+    request: $request
+);
+
+if ($response->statusCode === 200) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\RemovePropertyLeaseRequest](../../Models/Operations/RemovePropertyLeaseRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\RemovePropertyLeaseResponse](../../Models/Operations/RemovePropertyLeaseResponse.md)**
 
 ### Errors
 
@@ -1921,6 +4114,108 @@ if ($response->statusCode === 200) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## removePropertyPayment
+
+Deletes the PropertyPayment identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="removePropertyPayment" method="delete" path="/property/{connection_id}/payment/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\RemovePropertyPaymentRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->removePropertyPayment(
+    request: $request
+);
+
+if ($response->statusCode === 200) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                         | [Operations\RemovePropertyPaymentRequest](../../Models/Operations/RemovePropertyPaymentRequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+
+### Response
+
+**[?Operations\RemovePropertyPaymentResponse](../../Models/Operations/RemovePropertyPaymentResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## removePropertyProspect
+
+Deletes the PropertyProspect identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="removePropertyProspect" method="delete" path="/property/{connection_id}/prospect/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\RemovePropertyProspectRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->removePropertyProspect(
+    request: $request
+);
+
+if ($response->statusCode === 200) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                           | [Operations\RemovePropertyProspectRequest](../../Models/Operations/RemovePropertyProspectRequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+
+### Response
+
+**[?Operations\RemovePropertyProspectResponse](../../Models/Operations/RemovePropertyProspectResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## removePropertyReservation
 
 Deletes the PropertyReservation identified by `id`.
@@ -1972,6 +4267,159 @@ if ($response->statusCode === 200) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## removePropertyResident
+
+Deletes the PropertyResident identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="removePropertyResident" method="delete" path="/property/{connection_id}/resident/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\RemovePropertyResidentRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->removePropertyResident(
+    request: $request
+);
+
+if ($response->statusCode === 200) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                           | [Operations\RemovePropertyResidentRequest](../../Models/Operations/RemovePropertyResidentRequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+
+### Response
+
+**[?Operations\RemovePropertyResidentResponse](../../Models/Operations/RemovePropertyResidentResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## removePropertyUnit
+
+Deletes the PropertyUnit identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="removePropertyUnit" method="delete" path="/property/{connection_id}/unit/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\RemovePropertyUnitRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->removePropertyUnit(
+    request: $request
+);
+
+if ($response->statusCode === 200) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `$request`                                                                                   | [Operations\RemovePropertyUnitRequest](../../Models/Operations/RemovePropertyUnitRequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+
+### Response
+
+**[?Operations\RemovePropertyUnitResponse](../../Models/Operations/RemovePropertyUnitResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## removePropertyWorkorder
+
+Deletes the PropertyWorkorder identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="removePropertyWorkorder" method="delete" path="/property/{connection_id}/workorder/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\RemovePropertyWorkorderRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->removePropertyWorkorder(
+    request: $request
+);
+
+if ($response->statusCode === 200) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                              | Type                                                                                                   | Required                                                                                               | Description                                                                                            |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                             | [Operations\RemovePropertyWorkorderRequest](../../Models/Operations/RemovePropertyWorkorderRequest.md) | :heavy_check_mark:                                                                                     | The request object to use for the request.                                                             |
+
+### Response
+
+**[?Operations\RemovePropertyWorkorderResponse](../../Models/Operations/RemovePropertyWorkorderResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## updateAnalyticsProperty
 
 Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
@@ -1999,10 +4447,10 @@ $request = new Operations\UpdateAnalyticsPropertyRequest(
     analyticsProperty: new Shared\AnalyticsProperty(
         createdAt: Utils\Utils::parseDateTime('2021-09-05T19:04:58.430Z'),
         currency: 'USD',
-        id: 'd0a48e86-8b80-4f57-92e1-35f74765cf33',
+        id: '22e2bef3-84b5-4282-b7b5-f0949835694c',
         name: 'Graham - Glover',
         timezone: 'UTC',
-        updatedAt: Utils\Utils::parseDateTime('2021-09-15T00:58:13.788Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-09-15T01:12:18.799Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2026,6 +4474,165 @@ if ($response->analyticsProperty !== null) {
 ### Response
 
 **[?Operations\UpdateAnalyticsPropertyResponse](../../Models/Operations/UpdateAnalyticsPropertyResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updatePropertyBuilding
+
+Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updatePropertyBuilding" method="put" path="/property/{connection_id}/building/{id}" example="property_building" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdatePropertyBuildingRequest(
+    propertyBuilding: new Shared\PropertyBuilding(
+        address: new Shared\PropertyPropertyBuildingAddress(
+            address1: '29067 West Street',
+            city: 'West Noemy',
+            country: 'United States',
+            countryCode: 'US',
+            postalCode: '72912-3359',
+            region: 'Arkansas',
+            regionCode: 'NJ',
+        ),
+        createdAt: Utils\Utils::parseDateTime('2023-05-07T18:53:59.761Z'),
+        description: 'Auctus asporto deserunt uredo vae adsidue mollitia laboriosam temeritas cerno. Venustas maiores consectetur. Cito somnus provident.',
+        emails: [
+            new Shared\PropertyEmail(
+                email: 'Nathan_Walter@gmail.com',
+                type: Shared\PropertyEmailType::Work,
+            ),
+        ],
+        id: '30d12f76-e324-4dc4-8325-ca1c2b4b4194',
+        imageUrls: [
+            'https://picsum.photos/seed/iKwTH/3933/54',
+        ],
+        isActive: false,
+        latitude: -57.9167,
+        longitude: 167.1389,
+        metadata: [],
+        name: 'Murphy Ways Lofts',
+        telephones: [
+            new Shared\PropertyTelephone(
+                telephone: '+19309710348',
+                type: Shared\PropertyTelephoneType::Work,
+            ),
+        ],
+        timezone: 'America/Los_Angeles',
+        type: Shared\PropertyBuildingType::Student,
+        unitCount: 132,
+        updatedAt: Utils\Utils::parseDateTime('2026-09-16T23:26:08.302Z'),
+        yearBuilt: 1963,
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->updatePropertyBuilding(
+    request: $request
+);
+
+if ($response->propertyBuilding !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                           | [Operations\UpdatePropertyBuildingRequest](../../Models/Operations/UpdatePropertyBuildingRequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+
+### Response
+
+**[?Operations\UpdatePropertyBuildingResponse](../../Models/Operations/UpdatePropertyBuildingResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updatePropertyCharge
+
+Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updatePropertyCharge" method="put" path="/property/{connection_id}/charge/{id}" example="property_charge" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdatePropertyChargeRequest(
+    propertyCharge: new Shared\PropertyCharge(
+        balanceAmount: 2174,
+        createdAt: Utils\Utils::parseDateTime('2020-02-13T15:06:35.052Z'),
+        currency: 'USD',
+        dueAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
+        id: '8af73c1a-e4da-4a23-b831-435a45e3ee9d',
+        isRecurring: true,
+        metadata: [],
+        name: 'Rent',
+        postedAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
+        totalAmount: 2174,
+        type: Shared\PropertyChargeType::Rent,
+        updatedAt: Utils\Utils::parseDateTime('2021-08-04T04:28:06.304Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->updatePropertyCharge(
+    request: $request
+);
+
+if ($response->propertyCharge !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                       | [Operations\UpdatePropertyChargeRequest](../../Models/Operations/UpdatePropertyChargeRequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+
+### Response
+
+**[?Operations\UpdatePropertyChargeResponse](../../Models/Operations/UpdatePropertyChargeResponse.md)**
 
 ### Errors
 
@@ -2075,7 +4682,7 @@ $request = new Operations\UpdatePropertyGuestRequest(
             ),
         ],
         firstName: 'Ed',
-        id: '532b2b44-7fbf-4f60-b428-b081a07282ad',
+        id: '0f267fd7-06bf-4f86-915f-c08dab3fffe1',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
         language: 'es',
         lastName: 'Pacocha',
@@ -2089,7 +4696,7 @@ $request = new Operations\UpdatePropertyGuestRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-07-25T16:06:36.192Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-27T03:51:23.435Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2113,6 +4720,74 @@ if ($response->propertyGuest !== null) {
 ### Response
 
 **[?Operations\UpdatePropertyGuestResponse](../../Models/Operations/UpdatePropertyGuestResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updatePropertyLease
+
+Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updatePropertyLease" method="put" path="/property/{connection_id}/lease/{id}" example="property_lease" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdatePropertyLeaseRequest(
+    propertyLease: new Shared\PropertyLease(
+        balanceAmount: 0,
+        createdAt: Utils\Utils::parseDateTime('2023-06-18T17:26:45.443Z'),
+        currency: 'USD',
+        endAt: Utils\Utils::parseDateTime('2023-10-11T17:49:50.467Z'),
+        id: 'fa9a2503-79db-4402-a91b-583a6a2de86d',
+        isMonthToMonth: true,
+        metadata: [],
+        moveInAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
+        notes: 'Ascisco aliquam vulariter brevis amissio.',
+        rentAmount: 974,
+        startAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
+        status: Shared\PropertyLeaseStatus::Active,
+        updatedAt: Utils\Utils::parseDateTime('2024-01-23T12:54:41.795Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->updatePropertyLease(
+    request: $request
+);
+
+if ($response->propertyLease !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\UpdatePropertyLeaseRequest](../../Models/Operations/UpdatePropertyLeaseRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\UpdatePropertyLeaseResponse](../../Models/Operations/UpdatePropertyLeaseResponse.md)**
 
 ### Errors
 
@@ -2176,7 +4851,7 @@ $request = new Operations\UpdatePropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: 'cdcab620-6132-4258-b07b-aceab93c0d9a',
+        id: '5502ec6b-c027-46e2-be3c-4f16d67224d3',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -2193,7 +4868,7 @@ $request = new Operations\UpdatePropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-06T03:05:49.198Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-08T02:22:46.082Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',
@@ -2218,6 +4893,150 @@ if ($response->propertyListing !== null) {
 ### Response
 
 **[?Operations\UpdatePropertyListingResponse](../../Models/Operations/UpdatePropertyListingResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updatePropertyPayment
+
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updatePropertyPayment" method="put" path="/property/{connection_id}/payment/{id}" example="property_payment" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdatePropertyPaymentRequest(
+    propertyPayment: new Shared\PropertyPayment(
+        createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
+        currency: 'USD',
+        id: '636cb66c-53fc-4a1f-9a79-8ca42fcb5b1e',
+        metadata: [],
+        method: Shared\Method::DebitCard,
+        notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
+        paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
+        status: Shared\PropertyPaymentStatus::Other,
+        totalAmount: 4484,
+        updatedAt: Utils\Utils::parseDateTime('2021-12-21T09:36:18.667Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->updatePropertyPayment(
+    request: $request
+);
+
+if ($response->propertyPayment !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                         | [Operations\UpdatePropertyPaymentRequest](../../Models/Operations/UpdatePropertyPaymentRequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+
+### Response
+
+**[?Operations\UpdatePropertyPaymentResponse](../../Models/Operations/UpdatePropertyPaymentResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updatePropertyProspect
+
+Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updatePropertyProspect" method="put" path="/property/{connection_id}/prospect/{id}" example="property_prospect" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdatePropertyProspectRequest(
+    propertyProspect: new Shared\PropertyProspect(
+        createdAt: Utils\Utils::parseDateTime('2020-10-31T22:28:29.008Z'),
+        currency: 'USD',
+        desiredMoveInAt: Utils\Utils::parseDateTime('2024-01-28T11:44:15.995Z'),
+        emails: [
+            new Shared\PropertyEmail(
+                email: 'kristian.howe@outlook.com',
+                type: Shared\PropertyEmailType::Home,
+            ),
+        ],
+        firstName: 'Kristian',
+        id: '3ea79ddb-bbdb-49a7-b102-54cf0b38ad19',
+        lastName: 'Howe',
+        maxRentAmount: 1113,
+        metadata: [],
+        name: 'Kristian Howe',
+        source: 'Walk-in',
+        status: Shared\PropertyProspectStatus::Leased,
+        telephones: [
+            new Shared\PropertyTelephone(
+                telephone: '+12616412510',
+                type: Shared\PropertyTelephoneType::Mobile,
+            ),
+        ],
+        updatedAt: Utils\Utils::parseDateTime('2026-10-27T03:12:45.666Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->updatePropertyProspect(
+    request: $request
+);
+
+if ($response->propertyProspect !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                           | [Operations\UpdatePropertyProspectRequest](../../Models/Operations/UpdatePropertyProspectRequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+
+### Response
+
+**[?Operations\UpdatePropertyProspectResponse](../../Models/Operations/UpdatePropertyProspectResponse.md)**
 
 ### Errors
 
@@ -2261,7 +5080,7 @@ $request = new Operations\UpdatePropertyReservationRequest(
         guestEmail: 'mariam.metz@hotmail.com',
         guestName: 'Mariam Metz',
         guests: 6,
-        id: '8a8d74d1-04f9-416c-a625-6b6b181f941e',
+        id: '7679c970-de5c-4df4-9085-ac46add1f185',
         lineItems: [
             new Shared\PropertyLineitem(
                 amount: 1980,
@@ -2298,7 +5117,7 @@ $request = new Operations\UpdatePropertyReservationRequest(
         startAt: Utils\Utils::parseDateTime('2022-09-25T17:17:08.838Z'),
         status: Shared\PropertyReservationStatus::Pending,
         totalAmount: 2181.6,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-19T13:10:38.915Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-19T18:11:22.038Z'),
         webUrl: 'https://winged-lox.name/',
     ),
     connectionId: '<id>',
@@ -2323,6 +5142,86 @@ if ($response->propertyReservation !== null) {
 ### Response
 
 **[?Operations\UpdatePropertyReservationResponse](../../Models/Operations/UpdatePropertyReservationResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updatePropertyResident
+
+Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updatePropertyResident" method="put" path="/property/{connection_id}/resident/{id}" example="property_resident" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdatePropertyResidentRequest(
+    propertyResident: new Shared\PropertyResident(
+        balanceAmount: 1150,
+        createdAt: Utils\Utils::parseDateTime('2020-07-09T03:49:17.269Z'),
+        currency: 'USD',
+        emails: [
+            new Shared\PropertyEmail(
+                email: 'sallie.daniel@hotmail.com',
+                type: Shared\PropertyEmailType::Home,
+            ),
+        ],
+        firstName: 'Sallie',
+        id: 'aa8c7ebc-5bd9-4376-a781-68cc97eb3020',
+        lastName: 'Daniel',
+        metadata: [],
+        moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
+        name: 'Sallie Daniel',
+        notes: 'Ait canto arguo optio ventus adiuvo odio abeo.',
+        status: Shared\PropertyResidentStatus::Other,
+        telephones: [
+            new Shared\PropertyTelephone(
+                telephone: '+13365370073',
+                type: Shared\PropertyTelephoneType::Mobile,
+            ),
+        ],
+        type: Shared\PropertyResidentType::CoResident,
+        updatedAt: Utils\Utils::parseDateTime('2021-12-27T15:11:44.225Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->updatePropertyResident(
+    request: $request
+);
+
+if ($response->propertyResident !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                           | [Operations\UpdatePropertyResidentRequest](../../Models/Operations/UpdatePropertyResidentRequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+
+### Response
+
+**[?Operations\UpdatePropertyResidentResponse](../../Models/Operations/UpdatePropertyResidentResponse.md)**
 
 ### Errors
 
@@ -2387,13 +5286,13 @@ $request = new Operations\UpdatePropertyReviewRequest(
         ],
         content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
         createdAt: Utils\Utils::parseDateTime('2022-10-17T11:17:07.682Z'),
-        id: '68c1e8ec-649c-4628-a59f-c74ed68f23e1',
+        id: '5792ccc4-5e27-488e-8d04-94f66f0a61e5',
         isPublic: true,
         metadata: [],
         privateFeedback: 'Patria stella magni.',
         rating: 3,
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-15T05:28:13.186Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-16T21:37:14.684Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2417,6 +5316,151 @@ if ($response->propertyReview !== null) {
 ### Response
 
 **[?Operations\UpdatePropertyReviewResponse](../../Models/Operations/UpdatePropertyReviewResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updatePropertyUnit
+
+Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updatePropertyUnit" method="put" path="/property/{connection_id}/unit/{id}" example="property_unit" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdatePropertyUnitRequest(
+    propertyUnit: new Shared\PropertyUnit(
+        amenities: [
+            'Dishwasher',
+            'In-unit laundry',
+            'Balcony',
+        ],
+        bathrooms: 3,
+        bedrooms: 2,
+        createdAt: Utils\Utils::parseDateTime('2022-05-30T23:01:41.452Z'),
+        currency: 'USD',
+        description: 'Conqueror optio vix fuga voveo.',
+        floor: '2',
+        id: '22b8c12a-4308-483c-8583-c4a20506f797',
+        imageUrls: [],
+        isAvailable: false,
+        marketRentAmount: 3829,
+        metadata: [],
+        name: '1946',
+        squareFeet: 598,
+        status: Shared\PropertyUnitStatus::Unavailable,
+        updatedAt: Utils\Utils::parseDateTime('2026-04-08T05:14:57.435Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->updatePropertyUnit(
+    request: $request
+);
+
+if ($response->propertyUnit !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `$request`                                                                                   | [Operations\UpdatePropertyUnitRequest](../../Models/Operations/UpdatePropertyUnitRequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+
+### Response
+
+**[?Operations\UpdatePropertyUnitResponse](../../Models/Operations/UpdatePropertyUnitResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updatePropertyWorkorder
+
+Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updatePropertyWorkorder" method="put" path="/property/{connection_id}/workorder/{id}" example="property_workorder" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdatePropertyWorkorderRequest(
+    propertyWorkorder: new Shared\PropertyWorkorder(
+        category: 'General',
+        completedAt: Utils\Utils::parseDateTime('2021-12-10T12:53:57.175Z'),
+        costAmount: 1363,
+        createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
+        currency: 'USD',
+        description: 'Substantia confido accommodo verumtamen valetudo numquam.',
+        dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
+        id: '0894a1c3-d192-4aa3-a7e3-8d0d6dc34c3b',
+        isEntryPermitted: false,
+        metadata: [],
+        name: 'Broken dishwasher',
+        priority: Shared\Priority::High,
+        scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
+        status: Shared\PropertyWorkorderStatus::Completed,
+        updatedAt: Utils\Utils::parseDateTime('2020-11-26T22:01:01.213Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->updatePropertyWorkorder(
+    request: $request
+);
+
+if ($response->propertyWorkorder !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                              | Type                                                                                                   | Required                                                                                               | Description                                                                                            |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                             | [Operations\UpdatePropertyWorkorderRequest](../../Models/Operations/UpdatePropertyWorkorderRequest.md) | :heavy_check_mark:                                                                                     | The request object to use for the request.                                                             |
+
+### Response
+
+**[?Operations\UpdatePropertyWorkorderResponse](../../Models/Operations/UpdatePropertyWorkorderResponse.md)**
 
 ### Errors
 

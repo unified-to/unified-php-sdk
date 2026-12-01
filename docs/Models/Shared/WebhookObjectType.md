@@ -244,6 +244,14 @@ The object to return (eg. CRM "contact")
 | `PropertyQuote`                 | property_quote                  |
 | `PropertyReview`                | property_review                 |
 | `PropertyConversation`          | property_conversation           |
+| `PropertyBuilding`              | property_building               |
+| `PropertyUnit`                  | property_unit                   |
+| `PropertyResident`              | property_resident               |
+| `PropertyLease`                 | property_lease                  |
+| `PropertyCharge`                | property_charge                 |
+| `PropertyPayment`               | property_payment                |
+| `PropertyWorkorder`             | property_workorder              |
+| `PropertyProspect`              | property_prospect               |
 | `PlmPart`                       | plm_part                        |
 | `PlmBomline`                    | plm_bomline                     |
 | `PlmDocument`                   | plm_document                    |

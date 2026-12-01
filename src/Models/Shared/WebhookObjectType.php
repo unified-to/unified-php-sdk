@@ -249,6 +249,14 @@ enum WebhookObjectType: string
     case PropertyQuote = 'property_quote';
     case PropertyReview = 'property_review';
     case PropertyConversation = 'property_conversation';
+    case PropertyBuilding = 'property_building';
+    case PropertyUnit = 'property_unit';
+    case PropertyResident = 'property_resident';
+    case PropertyLease = 'property_lease';
+    case PropertyCharge = 'property_charge';
+    case PropertyPayment = 'property_payment';
+    case PropertyWorkorder = 'property_workorder';
+    case PropertyProspect = 'property_prospect';
     case PlmPart = 'plm_part';
     case PlmBomline = 'plm_bomline';
     case PlmDocument = 'plm_document';

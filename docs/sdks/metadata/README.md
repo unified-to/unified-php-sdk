@@ -39,17 +39,17 @@ $request = new Operations\CreateMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: 'bef2bd42-2db3-447b-ae6d-b48ae7cf34b7',
+        id: 'a5102578-4872-4a8e-90cc-681997eaad3a',
         isRequired: false,
         name: 'tollo',
-        objectType: 'healthcare_document',
+        objectType: 'property_unittype',
         objects: [
 
         ],
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-18T21:43:25.121Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-20T08:27:06.095Z'),
     ),
     connectionId: '<id>',
 );
@@ -257,17 +257,17 @@ $request = new Operations\PatchMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: 'ec4b65c1-03e3-4fd9-940d-2b4551f7f0e8',
+        id: '9a6022f7-c9ad-499d-bb76-30bf4753d152',
         isRequired: false,
         name: 'tollo',
-        objectType: 'healthcare_document',
+        objectType: 'property_unittype',
         objects: [
 
         ],
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-18T21:43:25.136Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-20T08:27:06.100Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -376,17 +376,17 @@ $request = new Operations\UpdateMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: 'ec4b65c1-03e3-4fd9-940d-2b4551f7f0e8',
+        id: '9a6022f7-c9ad-499d-bb76-30bf4753d152',
         isRequired: false,
         name: 'tollo',
-        objectType: 'healthcare_document',
+        objectType: 'property_unittype',
         objects: [
 
         ],
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-18T21:43:25.136Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-20T08:27:06.100Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

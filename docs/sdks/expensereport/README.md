@@ -36,16 +36,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateAccountingExpensereportRequest(
     accountingExpensereport: new Shared\AccountingExpensereport(
-        approvedAt: Utils\Utils::parseDateTime('2021-04-24T21:55:35.375Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-04-25T04:40:55.956Z'),
         attachments: [],
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         currency: 'GBP',
         externalNumber: 'ER-31240',
-        id: '61deda32-7c10-4e8a-9e60-b78748b02176',
+        id: 'c8f647ff-6a67-44bf-8389-84ec3427270a',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: '27e19426-a9f0-4bd2-859a-bb788c7a07e7',
+                id: 'a314c24f-c034-4023-a4c1-d33f62ea7d7f',
                 itemName: 'Conference ticket',
                 taxAmount: 0,
                 totalAmount: 39.9,
@@ -53,7 +53,7 @@ $request = new Operations\CreateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '55089029-3c59-45bb-8db6-5bb6cb7b9bab',
+                id: 'c0fd4aca-955e-4c19-a2f3-9076af225a4e',
                 itemName: 'Flight',
                 notes: 'Aliquam soluta omnis dolor.',
                 taxAmount: 0,
@@ -62,7 +62,7 @@ $request = new Operations\CreateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '6085dc35-b00b-4cf8-95e0-b5d0182adb73',
+                id: 'd6ad4188-8008-456a-9630-932927e2942a',
                 itemName: 'Client dinner',
                 notes: 'Altus caveo capio.',
                 taxAmount: 0,
@@ -71,7 +71,7 @@ $request = new Operations\CreateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'd54edf52-3f3d-41b1-87ec-214cf645a632',
+                id: '6bb8212d-1340-4f28-b3f1-be5f408dd2f7',
                 itemName: 'Flight',
                 taxAmount: 0,
                 totalAmount: 445.27,
@@ -83,11 +83,11 @@ $request = new Operations\CreateAccountingExpensereportRequest(
         name: 'Jamil Christiansen - October expenses',
         postedAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         reimbursedAmount: 908.46,
-        reimbursedAt: Utils\Utils::parseDateTime('2021-04-24T21:55:35.375Z'),
+        reimbursedAt: Utils\Utils::parseDateTime('2021-04-25T04:40:55.956Z'),
         status: Shared\AccountingExpensereportStatus::Paid,
         taxAmount: 0,
         totalAmount: 908.46,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-24T21:55:35.375Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-25T04:40:55.956Z'),
     ),
     connectionId: '<id>',
 );
@@ -243,16 +243,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchAccountingExpensereportRequest(
     accountingExpensereport: new Shared\AccountingExpensereport(
-        approvedAt: Utils\Utils::parseDateTime('2021-04-24T21:55:35.380Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-04-25T04:40:55.962Z'),
         attachments: [],
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         currency: 'GBP',
         externalNumber: 'ER-31240',
-        id: '0ae37f15-51c0-47a3-a1b6-8b6337a6660e',
+        id: 'ef2d7487-1c10-4473-bd8f-ef0487770f21',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: '5bbc1e1d-a926-42d8-b17b-93f6494f3cb8',
+                id: 'c9901a73-ca98-4335-bce3-e4832b2b9608',
                 itemName: 'Conference ticket',
                 taxAmount: 0,
                 totalAmount: 39.9,
@@ -260,7 +260,7 @@ $request = new Operations\PatchAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '481bf67f-9049-45f6-a0ca-061f1c13fa1e',
+                id: '3cd0fb41-bece-4885-adf3-561c0bb3e900',
                 itemName: 'Flight',
                 notes: 'Aliquam soluta omnis dolor.',
                 taxAmount: 0,
@@ -269,7 +269,7 @@ $request = new Operations\PatchAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '0f4131da-cadf-47fe-97c9-03afcc97731e',
+                id: '84d2c6cb-465c-4853-83d6-40a7b6ae887a',
                 itemName: 'Client dinner',
                 notes: 'Altus caveo capio.',
                 taxAmount: 0,
@@ -278,7 +278,7 @@ $request = new Operations\PatchAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '9297833a-dfac-4da2-82fe-60730a569546',
+                id: '7a7ed769-e2af-482c-8fe0-b27ece6aa0fe',
                 itemName: 'Flight',
                 taxAmount: 0,
                 totalAmount: 445.27,
@@ -290,11 +290,11 @@ $request = new Operations\PatchAccountingExpensereportRequest(
         name: 'Jamil Christiansen - October expenses',
         postedAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         reimbursedAmount: 908.46,
-        reimbursedAt: Utils\Utils::parseDateTime('2021-04-24T21:55:35.380Z'),
+        reimbursedAt: Utils\Utils::parseDateTime('2021-04-25T04:40:55.962Z'),
         status: Shared\AccountingExpensereportStatus::Paid,
         taxAmount: 0,
         totalAmount: 908.46,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-24T21:55:35.380Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-25T04:40:55.962Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -401,16 +401,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateAccountingExpensereportRequest(
     accountingExpensereport: new Shared\AccountingExpensereport(
-        approvedAt: Utils\Utils::parseDateTime('2021-04-24T21:55:35.380Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-04-25T04:40:55.962Z'),
         attachments: [],
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         currency: 'GBP',
         externalNumber: 'ER-31240',
-        id: '0ae37f15-51c0-47a3-a1b6-8b6337a6660e',
+        id: 'ef2d7487-1c10-4473-bd8f-ef0487770f21',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: '5bbc1e1d-a926-42d8-b17b-93f6494f3cb8',
+                id: 'c9901a73-ca98-4335-bce3-e4832b2b9608',
                 itemName: 'Conference ticket',
                 taxAmount: 0,
                 totalAmount: 39.9,
@@ -418,7 +418,7 @@ $request = new Operations\UpdateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '481bf67f-9049-45f6-a0ca-061f1c13fa1e',
+                id: '3cd0fb41-bece-4885-adf3-561c0bb3e900',
                 itemName: 'Flight',
                 notes: 'Aliquam soluta omnis dolor.',
                 taxAmount: 0,
@@ -427,7 +427,7 @@ $request = new Operations\UpdateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '0f4131da-cadf-47fe-97c9-03afcc97731e',
+                id: '84d2c6cb-465c-4853-83d6-40a7b6ae887a',
                 itemName: 'Client dinner',
                 notes: 'Altus caveo capio.',
                 taxAmount: 0,
@@ -436,7 +436,7 @@ $request = new Operations\UpdateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '9297833a-dfac-4da2-82fe-60730a569546',
+                id: '7a7ed769-e2af-482c-8fe0-b27ece6aa0fe',
                 itemName: 'Flight',
                 taxAmount: 0,
                 totalAmount: 445.27,
@@ -448,11 +448,11 @@ $request = new Operations\UpdateAccountingExpensereportRequest(
         name: 'Jamil Christiansen - October expenses',
         postedAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         reimbursedAmount: 908.46,
-        reimbursedAt: Utils\Utils::parseDateTime('2021-04-24T21:55:35.380Z'),
+        reimbursedAt: Utils\Utils::parseDateTime('2021-04-25T04:40:55.962Z'),
         status: Shared\AccountingExpensereportStatus::Paid,
         taxAmount: 0,
         totalAmount: 908.46,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-24T21:55:35.380Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-25T04:40:55.962Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

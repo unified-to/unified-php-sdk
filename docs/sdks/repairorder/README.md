@@ -36,23 +36,23 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateDmsRepairorderRequest(
     dmsRepairorder: new Shared\DmsRepairorder(
         balanceAmount: 3193.86,
-        completedAt: Utils\Utils::parseDateTime('2026-11-15T20:17:51.695Z'),
+        completedAt: Utils\Utils::parseDateTime('2026-11-17T20:22:06.332Z'),
         createdAt: Utils\Utils::parseDateTime('2022-10-25T15:50:48.007Z'),
         currency: 'USD',
         discountAmount: 0,
         estimateAmount: 3264,
-        id: '8102a26c-365b-4dd3-8ad0-085560337484',
+        id: '03db58f3-ea8e-41ac-9df8-53f25deadd1b',
         jobs: [
             new Shared\DmsRepairorderJob(
                 actualHours: 3.6,
                 cause: 'Scheduled maintenance',
                 complaint: 'Due for service',
                 correction: 'Aufero cumque vicinus aptus assumenda quis aptus.',
-                id: '5064c86f-e9cf-4ff2-8b80-b917ce291815',
+                id: '7967c105-8428-40a9-aa29-ea1f52bb5912',
                 laborAmount: 681.6,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: 'd0bc9cc9-1534-418f-8098-4967373ac713',
+                        id: '01721774-ba70-40dd-bc97-3d6b7545b70b',
                         payType: Shared\DmsRepairorderLaborPayType::Warranty,
                         rateAmount: 213,
                         soldHours: 3.2,
@@ -75,11 +75,11 @@ $request = new Operations\CreateDmsRepairorderRequest(
                 cause: 'Worn brake pads',
                 complaint: 'Vibration at highway speed',
                 correction: 'Somnus avaritia utroque vulnero ullam ancilla.',
-                id: '82ee9c18-1f6c-4072-a2f8-0b9de3dc62da',
+                id: '81160f9b-7aa1-4b75-a248-7c50c548d16d',
                 laborAmount: 446.4,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: '119a0640-07d1-4eb0-b266-8119f46a9047',
+                        id: '2d48ff1c-c698-4107-a716-89d48c7cb546',
                         payType: Shared\DmsRepairorderLaborPayType::Warranty,
                         rateAmount: 144,
                         soldHours: 3.1,
@@ -91,7 +91,7 @@ $request = new Operations\CreateDmsRepairorderRequest(
                 number: 'B',
                 parts: [
                     new Shared\DmsPartline(
-                        id: 'ad5d8cf2-2277-4f9b-a19d-1e1ec1f72500',
+                        id: '28d8ffc2-8060-47b0-9725-ef579e2e6ad3',
                         payType: Shared\DmsPartlinePayType::Warranty,
                         quantity: 4,
                         quantityOrdered: 4,
@@ -99,7 +99,7 @@ $request = new Operations\CreateDmsRepairorderRequest(
                         unitPriceAmount: 222.61,
                     ),
                     new Shared\DmsPartline(
-                        id: '86cfe712-8cf0-4af2-b167-b917c6725eca',
+                        id: 'f7a04e45-b04f-43dc-b520-49390b83d3b9',
                         payType: Shared\DmsPartlinePayType::Warranty,
                         quantity: 2,
                         quantityOrdered: 2,
@@ -119,11 +119,11 @@ $request = new Operations\CreateDmsRepairorderRequest(
                 cause: 'Scheduled maintenance',
                 complaint: 'Noise when braking',
                 correction: 'Degero theca natus.',
-                id: 'd5240407-8618-40fc-8fe0-ca1517be6ef7',
+                id: 'f1e6b507-a8f8-40f2-a81f-259fe2f0935a',
                 laborAmount: 232.4,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: 'a6cb19f1-6ad9-4c96-9d40-2b4dce194a7d',
+                        id: 'c554101a-5e46-41bb-ad74-7228175a4ced',
                         payType: Shared\DmsRepairorderLaborPayType::Customer,
                         rateAmount: 166,
                         soldHours: 1.4,
@@ -135,7 +135,7 @@ $request = new Operations\CreateDmsRepairorderRequest(
                 number: 'C',
                 parts: [
                     new Shared\DmsPartline(
-                        id: '9e790b32-6ca2-4da3-b58b-6858c2dca21c',
+                        id: '15d92c3f-d2d3-4392-b995-27dadb4180fe',
                         payType: Shared\DmsPartlinePayType::Customer,
                         quantity: 1,
                         quantityOrdered: 1,
@@ -143,7 +143,7 @@ $request = new Operations\CreateDmsRepairorderRequest(
                         unitPriceAmount: 216.02,
                     ),
                     new Shared\DmsPartline(
-                        id: '9fe4053c-d11a-4466-bba3-0e3cdad72b70',
+                        id: '8bd1b73d-a20b-4d95-890c-9f4106792643',
                         payType: Shared\DmsPartlinePayType::Customer,
                         quantity: 2,
                         quantityOrdered: 2,
@@ -166,10 +166,10 @@ $request = new Operations\CreateDmsRepairorderRequest(
         odometerIn: 7776,
         odometerOut: 7776,
         odometerUnit: Shared\DmsRepairorderOdometerUnit::Miles,
-        openedAt: Utils\Utils::parseDateTime('2025-02-09T12:29:19.068Z'),
+        openedAt: Utils\Utils::parseDateTime('2025-02-10T15:39:44.594Z'),
         partsAmount: 1680.8000000000002,
         payType: Shared\DmsRepairorderPayType::Warranty,
-        promisedAt: Utils\Utils::parseDateTime('2025-02-10T20:29:19.068Z'),
+        promisedAt: Utils\Utils::parseDateTime('2025-02-11T23:39:44.594Z'),
         purchaseOrderNumber: '182743',
         status: Shared\DmsRepairorderStatus::Completed,
         subletAmount: 0,
@@ -196,7 +196,7 @@ $request = new Operations\CreateDmsRepairorderRequest(
             ),
         ],
         transportType: Shared\DmsRepairorderTransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-30T05:49:45.059Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-01T18:31:44.570Z'),
     ),
     connectionId: '<id>',
 );
@@ -353,23 +353,23 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchDmsRepairorderRequest(
     dmsRepairorder: new Shared\DmsRepairorder(
         balanceAmount: 3193.86,
-        completedAt: Utils\Utils::parseDateTime('2026-11-15T20:17:51.746Z'),
+        completedAt: Utils\Utils::parseDateTime('2026-11-17T20:22:06.384Z'),
         createdAt: Utils\Utils::parseDateTime('2022-10-25T15:50:48.007Z'),
         currency: 'USD',
         discountAmount: 0,
         estimateAmount: 3264,
-        id: '4e3f2329-f772-44aa-a04f-816b31b96fc7',
+        id: 'dc7d9323-ee39-441f-8ab9-c91c24d0e382',
         jobs: [
             new Shared\DmsRepairorderJob(
                 actualHours: 3.6,
                 cause: 'Scheduled maintenance',
                 complaint: 'Due for service',
                 correction: 'Aufero cumque vicinus aptus assumenda quis aptus.',
-                id: '909081eb-c351-4795-a3c0-7452caa9e89c',
+                id: '88b999dc-63e9-4249-9d12-90c0bf42ee14',
                 laborAmount: 681.6,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: '67e73711-43a4-4f79-9db5-f1e783f5872d',
+                        id: 'ea0e5f24-59f3-4333-89c8-efd3eb153dc1',
                         payType: Shared\DmsRepairorderLaborPayType::Warranty,
                         rateAmount: 213,
                         soldHours: 3.2,
@@ -392,11 +392,11 @@ $request = new Operations\PatchDmsRepairorderRequest(
                 cause: 'Worn brake pads',
                 complaint: 'Vibration at highway speed',
                 correction: 'Somnus avaritia utroque vulnero ullam ancilla.',
-                id: '0dc1164e-3804-4ca9-b7d3-2872b7dadeb3',
+                id: '911de19a-2a0c-420d-aefa-154d6233d6f1',
                 laborAmount: 446.4,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: '77d412a5-c11f-404b-a59f-07c7c836d9ff',
+                        id: 'adf4402e-1eea-4f33-a3de-228dd7ce2c57',
                         payType: Shared\DmsRepairorderLaborPayType::Warranty,
                         rateAmount: 144,
                         soldHours: 3.1,
@@ -408,7 +408,7 @@ $request = new Operations\PatchDmsRepairorderRequest(
                 number: 'B',
                 parts: [
                     new Shared\DmsPartline(
-                        id: 'a506335d-fe70-4e78-a659-be6d2a6b74f2',
+                        id: 'a1a87174-8d7f-42c3-8889-713948138935',
                         payType: Shared\DmsPartlinePayType::Warranty,
                         quantity: 4,
                         quantityOrdered: 4,
@@ -416,7 +416,7 @@ $request = new Operations\PatchDmsRepairorderRequest(
                         unitPriceAmount: 222.61,
                     ),
                     new Shared\DmsPartline(
-                        id: 'bb807cfd-7cbb-43ce-9bfd-36c07421f60c',
+                        id: 'a14a7820-46e5-4486-9be5-e0373ba38f67',
                         payType: Shared\DmsPartlinePayType::Warranty,
                         quantity: 2,
                         quantityOrdered: 2,
@@ -436,11 +436,11 @@ $request = new Operations\PatchDmsRepairorderRequest(
                 cause: 'Scheduled maintenance',
                 complaint: 'Noise when braking',
                 correction: 'Degero theca natus.',
-                id: '44feab06-d67d-4044-8aea-9b6592feb71e',
+                id: '47e3d66c-ce81-4fcc-8cfe-9f5c9e05f6e3',
                 laborAmount: 232.4,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: '77e476e8-60e7-4dea-8838-67171c8e7ef2',
+                        id: 'e5e65332-fff9-4716-96cb-cb1935fe97c4',
                         payType: Shared\DmsRepairorderLaborPayType::Customer,
                         rateAmount: 166,
                         soldHours: 1.4,
@@ -452,7 +452,7 @@ $request = new Operations\PatchDmsRepairorderRequest(
                 number: 'C',
                 parts: [
                     new Shared\DmsPartline(
-                        id: '51bc950d-e384-4778-a7af-d21d2d751e6b',
+                        id: '24daca85-f08b-4bb4-9f3a-681ada7a2cc3',
                         payType: Shared\DmsPartlinePayType::Customer,
                         quantity: 1,
                         quantityOrdered: 1,
@@ -460,7 +460,7 @@ $request = new Operations\PatchDmsRepairorderRequest(
                         unitPriceAmount: 216.02,
                     ),
                     new Shared\DmsPartline(
-                        id: '0b6d4ac4-179d-4eba-94d1-9c1ada41df9f',
+                        id: 'c4036eb8-6197-403e-96cc-b68733932960',
                         payType: Shared\DmsPartlinePayType::Customer,
                         quantity: 2,
                         quantityOrdered: 2,
@@ -483,10 +483,10 @@ $request = new Operations\PatchDmsRepairorderRequest(
         odometerIn: 7776,
         odometerOut: 7776,
         odometerUnit: Shared\DmsRepairorderOdometerUnit::Miles,
-        openedAt: Utils\Utils::parseDateTime('2025-02-09T12:29:19.097Z'),
+        openedAt: Utils\Utils::parseDateTime('2025-02-10T15:39:44.624Z'),
         partsAmount: 1680.8000000000002,
         payType: Shared\DmsRepairorderPayType::Warranty,
-        promisedAt: Utils\Utils::parseDateTime('2025-02-10T20:29:19.097Z'),
+        promisedAt: Utils\Utils::parseDateTime('2025-02-11T23:39:44.624Z'),
         purchaseOrderNumber: '182743',
         status: Shared\DmsRepairorderStatus::Completed,
         subletAmount: 0,
@@ -513,7 +513,7 @@ $request = new Operations\PatchDmsRepairorderRequest(
             ),
         ],
         transportType: Shared\DmsRepairorderTransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-30T05:49:45.099Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-01T18:31:44.610Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -570,23 +570,23 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateDmsRepairorderRequest(
     dmsRepairorder: new Shared\DmsRepairorder(
         balanceAmount: 3193.86,
-        completedAt: Utils\Utils::parseDateTime('2026-11-15T20:17:51.746Z'),
+        completedAt: Utils\Utils::parseDateTime('2026-11-17T20:22:06.384Z'),
         createdAt: Utils\Utils::parseDateTime('2022-10-25T15:50:48.007Z'),
         currency: 'USD',
         discountAmount: 0,
         estimateAmount: 3264,
-        id: '4e3f2329-f772-44aa-a04f-816b31b96fc7',
+        id: 'dc7d9323-ee39-441f-8ab9-c91c24d0e382',
         jobs: [
             new Shared\DmsRepairorderJob(
                 actualHours: 3.6,
                 cause: 'Scheduled maintenance',
                 complaint: 'Due for service',
                 correction: 'Aufero cumque vicinus aptus assumenda quis aptus.',
-                id: '909081eb-c351-4795-a3c0-7452caa9e89c',
+                id: '88b999dc-63e9-4249-9d12-90c0bf42ee14',
                 laborAmount: 681.6,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: '67e73711-43a4-4f79-9db5-f1e783f5872d',
+                        id: 'ea0e5f24-59f3-4333-89c8-efd3eb153dc1',
                         payType: Shared\DmsRepairorderLaborPayType::Warranty,
                         rateAmount: 213,
                         soldHours: 3.2,
@@ -609,11 +609,11 @@ $request = new Operations\UpdateDmsRepairorderRequest(
                 cause: 'Worn brake pads',
                 complaint: 'Vibration at highway speed',
                 correction: 'Somnus avaritia utroque vulnero ullam ancilla.',
-                id: '0dc1164e-3804-4ca9-b7d3-2872b7dadeb3',
+                id: '911de19a-2a0c-420d-aefa-154d6233d6f1',
                 laborAmount: 446.4,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: '77d412a5-c11f-404b-a59f-07c7c836d9ff',
+                        id: 'adf4402e-1eea-4f33-a3de-228dd7ce2c57',
                         payType: Shared\DmsRepairorderLaborPayType::Warranty,
                         rateAmount: 144,
                         soldHours: 3.1,
@@ -625,7 +625,7 @@ $request = new Operations\UpdateDmsRepairorderRequest(
                 number: 'B',
                 parts: [
                     new Shared\DmsPartline(
-                        id: 'a506335d-fe70-4e78-a659-be6d2a6b74f2',
+                        id: 'a1a87174-8d7f-42c3-8889-713948138935',
                         payType: Shared\DmsPartlinePayType::Warranty,
                         quantity: 4,
                         quantityOrdered: 4,
@@ -633,7 +633,7 @@ $request = new Operations\UpdateDmsRepairorderRequest(
                         unitPriceAmount: 222.61,
                     ),
                     new Shared\DmsPartline(
-                        id: 'bb807cfd-7cbb-43ce-9bfd-36c07421f60c',
+                        id: 'a14a7820-46e5-4486-9be5-e0373ba38f67',
                         payType: Shared\DmsPartlinePayType::Warranty,
                         quantity: 2,
                         quantityOrdered: 2,
@@ -653,11 +653,11 @@ $request = new Operations\UpdateDmsRepairorderRequest(
                 cause: 'Scheduled maintenance',
                 complaint: 'Noise when braking',
                 correction: 'Degero theca natus.',
-                id: '44feab06-d67d-4044-8aea-9b6592feb71e',
+                id: '47e3d66c-ce81-4fcc-8cfe-9f5c9e05f6e3',
                 laborAmount: 232.4,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: '77e476e8-60e7-4dea-8838-67171c8e7ef2',
+                        id: 'e5e65332-fff9-4716-96cb-cb1935fe97c4',
                         payType: Shared\DmsRepairorderLaborPayType::Customer,
                         rateAmount: 166,
                         soldHours: 1.4,
@@ -669,7 +669,7 @@ $request = new Operations\UpdateDmsRepairorderRequest(
                 number: 'C',
                 parts: [
                     new Shared\DmsPartline(
-                        id: '51bc950d-e384-4778-a7af-d21d2d751e6b',
+                        id: '24daca85-f08b-4bb4-9f3a-681ada7a2cc3',
                         payType: Shared\DmsPartlinePayType::Customer,
                         quantity: 1,
                         quantityOrdered: 1,
@@ -677,7 +677,7 @@ $request = new Operations\UpdateDmsRepairorderRequest(
                         unitPriceAmount: 216.02,
                     ),
                     new Shared\DmsPartline(
-                        id: '0b6d4ac4-179d-4eba-94d1-9c1ada41df9f',
+                        id: 'c4036eb8-6197-403e-96cc-b68733932960',
                         payType: Shared\DmsPartlinePayType::Customer,
                         quantity: 2,
                         quantityOrdered: 2,
@@ -700,10 +700,10 @@ $request = new Operations\UpdateDmsRepairorderRequest(
         odometerIn: 7776,
         odometerOut: 7776,
         odometerUnit: Shared\DmsRepairorderOdometerUnit::Miles,
-        openedAt: Utils\Utils::parseDateTime('2025-02-09T12:29:19.097Z'),
+        openedAt: Utils\Utils::parseDateTime('2025-02-10T15:39:44.624Z'),
         partsAmount: 1680.8000000000002,
         payType: Shared\DmsRepairorderPayType::Warranty,
-        promisedAt: Utils\Utils::parseDateTime('2025-02-10T20:29:19.097Z'),
+        promisedAt: Utils\Utils::parseDateTime('2025-02-11T23:39:44.624Z'),
         purchaseOrderNumber: '182743',
         status: Shared\DmsRepairorderStatus::Completed,
         subletAmount: 0,
@@ -730,7 +730,7 @@ $request = new Operations\UpdateDmsRepairorderRequest(
             ),
         ],
         transportType: Shared\DmsRepairorderTransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-30T05:49:45.099Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-01T18:31:44.610Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
