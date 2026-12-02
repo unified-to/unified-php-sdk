@@ -28,13 +28,23 @@ class RemoveLmsCollectionRequest
     public string $id;
 
     /**
+     * Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies.
+     *
+     * @var ?bool $notify
+     */
+    #[SpeakeasyMetadata('queryParam:style=form,explode=true,name=notify')]
+    public ?bool $notify = null;
+
+    /**
      * @param  string  $connectionId
      * @param  string  $id
+     * @param  ?bool  $notify
      * @phpstan-pure
      */
-    public function __construct(string $connectionId, string $id)
+    public function __construct(string $connectionId, string $id, ?bool $notify = null)
     {
         $this->connectionId = $connectionId;
         $this->id = $id;
+        $this->notify = $notify;
     }
 }

@@ -38,9 +38,9 @@ $request = new Operations\CreateTicketingNoteRequest(
     ticketingNote: new Shared\TicketingNote(
         createdAt: Utils\Utils::parseDateTime('2019-07-23T15:05:03.241Z'),
         description: 'Vitiosus recusandae tristis.',
-        id: 'b16c190b-3fae-4cbe-9929-476faac51ab7',
+        id: 'fb3b1fe5-3cf8-4eb8-a139-8c1d59ead3d3',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2024-10-28T15:50:54.677Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-29T08:28:42.707Z'),
     ),
     connectionId: '<id>',
 );
@@ -198,9 +198,9 @@ $request = new Operations\PatchTicketingNoteRequest(
     ticketingNote: new Shared\TicketingNote(
         createdAt: Utils\Utils::parseDateTime('2019-07-23T15:05:03.241Z'),
         description: 'Vitiosus recusandae tristis.',
-        id: '5570a8c9-c831-4095-8365-e57ed13d408e',
+        id: 'b58b1c96-85a7-415b-8676-ce37bac180ae',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2024-10-28T15:50:54.683Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-29T08:28:42.711Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -309,9 +309,9 @@ $request = new Operations\UpdateTicketingNoteRequest(
     ticketingNote: new Shared\TicketingNote(
         createdAt: Utils\Utils::parseDateTime('2019-07-23T15:05:03.241Z'),
         description: 'Vitiosus recusandae tristis.',
-        id: '5570a8c9-c831-4095-8365-e57ed13d408e',
+        id: 'b58b1c96-85a7-415b-8676-ce37bac180ae',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2024-10-28T15:50:54.683Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-29T08:28:42.711Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
