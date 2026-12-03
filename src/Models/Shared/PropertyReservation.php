@@ -230,6 +230,16 @@ class PropertyReservation
     public ?float $pets = null;
 
     /**
+     * Property Rateplans the booked rooms are priced with
+     *
+     * @var ?array<string> $rateplanIds
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('rateplan_ids')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $rateplanIds = null;
+
+    /**
      * raw data from the integration
      *
      * @var ?array<string, mixed> $raw
@@ -329,6 +339,7 @@ class PropertyReservation
      * @param  ?string  $notes
      * @param  ?float  $paidAmount
      * @param  ?float  $pets
+     * @param  ?array<string>  $rateplanIds
      * @param  ?array<string, mixed>  $raw
      * @param  ?string  $source
      * @param  ?\DateTime  $startAt
@@ -339,7 +350,7 @@ class PropertyReservation
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?float $adults = null, ?float $balanceAmount = null, ?\DateTime $cancelledAt = null, ?float $children = null, ?string $confirmationCode = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?string $estimatedArrivalTime = null, ?string $estimatedDepartureTime = null, ?string $guestEmail = null, ?string $guestId = null, ?string $guestName = null, ?string $guestPhone = null, ?float $guests = null, ?string $id = null, ?float $infants = null, ?array $lineItems = null, ?string $listingId = null, ?array $metadata = null, ?float $nights = null, ?string $notes = null, ?float $paidAmount = null, ?float $pets = null, ?array $raw = null, ?string $source = null, ?\DateTime $startAt = null, ?PropertyReservationStatus $status = null, ?float $totalAmount = null, ?array $unittypeIds = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
+    public function __construct(?float $adults = null, ?float $balanceAmount = null, ?\DateTime $cancelledAt = null, ?float $children = null, ?string $confirmationCode = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?string $estimatedArrivalTime = null, ?string $estimatedDepartureTime = null, ?string $guestEmail = null, ?string $guestId = null, ?string $guestName = null, ?string $guestPhone = null, ?float $guests = null, ?string $id = null, ?float $infants = null, ?array $lineItems = null, ?string $listingId = null, ?array $metadata = null, ?float $nights = null, ?string $notes = null, ?float $paidAmount = null, ?float $pets = null, ?array $rateplanIds = null, ?array $raw = null, ?string $source = null, ?\DateTime $startAt = null, ?PropertyReservationStatus $status = null, ?float $totalAmount = null, ?array $unittypeIds = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
     {
         $this->adults = $adults;
         $this->balanceAmount = $balanceAmount;
@@ -365,6 +376,7 @@ class PropertyReservation
         $this->notes = $notes;
         $this->paidAmount = $paidAmount;
         $this->pets = $pets;
+        $this->rateplanIds = $rateplanIds;
         $this->raw = $raw;
         $this->source = $source;
         $this->startAt = $startAt;

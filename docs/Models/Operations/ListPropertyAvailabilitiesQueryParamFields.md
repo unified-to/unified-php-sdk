@@ -16,4 +16,5 @@
 | `MinNights`      | min_nights       |
 | `MaxNights`      | max_nights       |
 | `ReservationIds` | reservation_ids  |
+| `RateplanId`     | rateplan_id      |
 | `Raw`            | raw              |

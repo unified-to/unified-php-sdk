@@ -112,6 +112,15 @@ class PropertyQuote
     public ?string $promotionCode = null;
 
     /**
+     * pointer to the Property Rateplan to price the stay with
+     *
+     * @var ?string $rateplanId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('rateplan_id')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $rateplanId = null;
+
+    /**
      * raw data from the integration
      *
      * @var ?array<string, mixed> $raw
@@ -160,13 +169,14 @@ class PropertyQuote
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyLineitem>  $lineItems
      * @param  ?string  $listingId
      * @param  ?string  $promotionCode
+     * @param  ?string  $rateplanId
      * @param  ?array<string, mixed>  $raw
      * @param  ?\DateTime  $startAt
      * @param  ?float  $totalAmount
      * @param  ?string  $unittypeId
      * @phpstan-pure
      */
-    public function __construct(?float $adults = null, ?float $children = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $depositAmount = null, ?\DateTime $endAt = null, ?float $guests = null, ?string $id = null, ?array $lineItems = null, ?string $listingId = null, ?string $promotionCode = null, ?array $raw = null, ?\DateTime $startAt = null, ?float $totalAmount = null, ?string $unittypeId = null)
+    public function __construct(?float $adults = null, ?float $children = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $depositAmount = null, ?\DateTime $endAt = null, ?float $guests = null, ?string $id = null, ?array $lineItems = null, ?string $listingId = null, ?string $promotionCode = null, ?string $rateplanId = null, ?array $raw = null, ?\DateTime $startAt = null, ?float $totalAmount = null, ?string $unittypeId = null)
     {
         $this->adults = $adults;
         $this->children = $children;
@@ -179,6 +189,7 @@ class PropertyQuote
         $this->lineItems = $lineItems;
         $this->listingId = $listingId;
         $this->promotionCode = $promotionCode;
+        $this->rateplanId = $rateplanId;
         $this->raw = $raw;
         $this->startAt = $startAt;
         $this->totalAmount = $totalAmount;

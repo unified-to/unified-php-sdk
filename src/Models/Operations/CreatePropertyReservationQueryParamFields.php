@@ -41,6 +41,7 @@ enum CreatePropertyReservationQueryParamFields: string
     case Notes = 'notes';
     case CancelledAt = 'cancelled_at';
     case WebUrl = 'web_url';
+    case RateplanIds = 'rateplan_ids';
     case Metadata = 'metadata';
     case Raw = 'raw';
 }

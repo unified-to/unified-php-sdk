@@ -252,6 +252,7 @@ The object to return (eg. CRM "contact")
 | `PropertyPayment`               | property_payment                |
 | `PropertyWorkorder`             | property_workorder              |
 | `PropertyProspect`              | property_prospect               |
+| `PropertyRateplan`              | property_rateplan               |
 | `PlmPart`                       | plm_part                        |
 | `PlmBomline`                    | plm_bomline                     |
 | `PlmDocument`                   | plm_document                    |

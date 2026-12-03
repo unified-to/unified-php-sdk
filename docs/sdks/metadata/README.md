@@ -39,17 +39,17 @@ $request = new Operations\CreateMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: '95efa54a-7c62-4801-9ead-983b990a0851',
+        id: '752b2bd3-5786-42ef-8e05-a37477f9e747',
         isRequired: false,
         name: 'tollo',
-        objectType: 'property_unittype',
+        objectType: 'property_guest',
         objects: [
 
         ],
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-21T01:05:03.216Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-21T17:13:36.991Z'),
     ),
     connectionId: '<id>',
 );
@@ -257,17 +257,17 @@ $request = new Operations\PatchMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: 'f200a9a9-77d7-4cdc-9fea-fd53fd6e68ac',
+        id: '0b4f2f70-249b-4d51-a7fe-35e0be716862',
         isRequired: false,
         name: 'tollo',
-        objectType: 'property_unittype',
+        objectType: 'property_guest',
         objects: [
 
         ],
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-21T01:05:03.220Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-21T17:13:36.993Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -376,17 +376,17 @@ $request = new Operations\UpdateMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: 'f200a9a9-77d7-4cdc-9fea-fd53fd6e68ac',
+        id: '0b4f2f70-249b-4d51-a7fe-35e0be716862',
         isRequired: false,
         name: 'tollo',
-        objectType: 'property_unittype',
+        objectType: 'property_guest',
         objects: [
 
         ],
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-21T01:05:03.220Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-21T17:13:36.993Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

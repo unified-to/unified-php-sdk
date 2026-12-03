@@ -63,11 +63,11 @@ $request = new Operations\CreateGenaiAgentRequest(
     genaiAgent: new Shared\GenaiAgent(
         createdAt: Utils\Utils::parseDateTime('2020-12-18T02:23:33.723Z'),
         description: 'Sperno despecto.',
-        id: 'd11437d5-da1a-4ff7-bc91-400f02eca02d',
+        id: '086e28a4-e82c-4b1b-96db-17fe82dc92ea',
         instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
         isActive: false,
         name: 'testimonial suddenly',
-        updatedAt: Utils\Utils::parseDateTime('2025-11-19T03:46:31.781Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-19T22:24:08.633Z'),
     ),
     connectionId: '<id>',
 );
@@ -129,7 +129,7 @@ $request = new Operations\CreateGenaiEmbeddingRequest(
         dimension: 423,
         embeddings: 'Venia tutis cernuus viscus officiis utilis porro utique.',
         encodingFormat: Shared\EncodingFormat::Float,
-        id: '55e1b048-a27d-468a-8df0-dbdb982962a5',
+        id: 'a3f58471-a300-42d6-9935-7f34f2a0b80b',
         maxTokens: 223,
         tokensUsed: 836,
         type: 'classification',
@@ -189,7 +189,7 @@ $request = new Operations\CreateGenaiMemoryRequest(
     genaiMemory: new Shared\GenaiMemory(
         content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
         createdAt: Utils\Utils::parseDateTime('2021-10-22T04:14:41.668Z'),
-        id: '631d06ab-093a-40fe-978f-07a11dc1f436',
+        id: '2a767407-031b-438d-9615-9027902c5ea7',
         metadata: [
             new Shared\GenaiMetadata(
                 extraData: [
@@ -204,7 +204,7 @@ $request = new Operations\CreateGenaiMemoryRequest(
         ],
         name: 'tabella.md',
         type: Shared\GenaiMemoryType::Memory,
-        updatedAt: Utils\Utils::parseDateTime('2023-05-08T13:43:34.021Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-05-08T20:31:46.381Z'),
         userIdentifier: '70613433-847d-4db6-a8ea-96a2d7513dad',
     ),
     connectionId: '<id>',
@@ -262,10 +262,10 @@ $request = new Operations\CreateGenaiOrganizationRequest(
     genaiOrganization: new Shared\GenaiOrganization(
         createdAt: Utils\Utils::parseDateTime('2020-10-27T16:03:47.122Z'),
         description: 'Subito teneo arbor.',
-        id: 'e56d7020-af4a-4643-9f2e-97bf8f2f5868',
+        id: '36f143a7-0af2-43c0-939d-1fdf639dd87f',
         isActive: false,
         name: 'yum yuck',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-11T05:26:58.180Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-11T13:55:13.046Z'),
     ),
     connectionId: '<id>',
 );
@@ -447,10 +447,10 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateGenaiTaskRequest(
     genaiTask: new Shared\GenaiTask(
-        completedAt: Utils\Utils::parseDateTime('2025-11-04T21:22:55.868Z'),
+        completedAt: Utils\Utils::parseDateTime('2025-11-05T15:57:30.064Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-25T20:19:33.247Z'),
         filesChanged: 19,
-        id: 'e12f4409-c1f2-4e99-a227-df2c6530a7c7',
+        id: '311d6802-2c08-422f-a801-bedbcc429fdf',
         instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
         linesAdded: 244,
         linesDeleted: 118,
@@ -465,12 +465,12 @@ $request = new Operations\CreateGenaiTaskRequest(
         pullrequestUrl: 'https://github.com/felicity.rowe61/eek-save/pull/383',
         repoUrl: 'https://github.com/felicity.rowe61/eek-save',
         sourceBranchIdentifier: 'main',
-        startedAt: Utils\Utils::parseDateTime('2024-06-15T11:38:04.853Z'),
+        startedAt: Utils\Utils::parseDateTime('2024-06-16T01:04:37.804Z'),
         status: Shared\GenaiTaskStatus::Blocked,
         summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
         targetBranchIdentifier: 'agent/eek-save',
         tokensUsed: 2165,
-        updatedAt: Utils\Utils::parseDateTime('2023-03-14T16:48:52.050Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-15T01:36:54.715Z'),
         webUrl: 'https://monstrous-honesty.net',
     ),
     connectionId: '<id>',
@@ -1134,11 +1134,11 @@ $request = new Operations\PatchGenaiAgentRequest(
     genaiAgent: new Shared\GenaiAgent(
         createdAt: Utils\Utils::parseDateTime('2020-12-18T02:23:33.723Z'),
         description: 'Sperno despecto.',
-        id: '3643f24c-8f40-4ecf-9ddd-eab67ad592cc',
+        id: '215ad3ce-d811-41f7-b030-666dc9943715',
         instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
         isActive: false,
         name: 'testimonial suddenly',
-        updatedAt: Utils\Utils::parseDateTime('2025-11-19T03:46:31.783Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-19T22:24:08.635Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1196,7 +1196,7 @@ $request = new Operations\PatchGenaiMemoryRequest(
     genaiMemory: new Shared\GenaiMemory(
         content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
         createdAt: Utils\Utils::parseDateTime('2021-10-22T04:14:41.668Z'),
-        id: '1e226245-1023-4efa-94ef-dda86e149883',
+        id: 'd38d98df-5795-4141-ad53-8c6e3dbcd711',
         metadata: [
             new Shared\GenaiMetadata(
                 extraData: [
@@ -1211,7 +1211,7 @@ $request = new Operations\PatchGenaiMemoryRequest(
         ],
         name: 'tabella.md',
         type: Shared\GenaiMemoryType::Memory,
-        updatedAt: Utils\Utils::parseDateTime('2023-05-08T13:43:34.022Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-05-08T20:31:46.383Z'),
         userIdentifier: '70613433-847d-4db6-a8ea-96a2d7513dad',
     ),
     connectionId: '<id>',
@@ -1270,10 +1270,10 @@ $request = new Operations\PatchGenaiOrganizationRequest(
     genaiOrganization: new Shared\GenaiOrganization(
         createdAt: Utils\Utils::parseDateTime('2020-10-27T16:03:47.122Z'),
         description: 'Subito teneo arbor.',
-        id: '47586c43-6a55-4ad0-9896-c5ad855f096c',
+        id: 'ada19a4b-f617-4f56-a0e8-f3cdbb916afb',
         isActive: false,
         name: 'yum yuck',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-11T05:26:58.181Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-11T13:55:13.046Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1329,10 +1329,10 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchGenaiTaskRequest(
     genaiTask: new Shared\GenaiTask(
-        completedAt: Utils\Utils::parseDateTime('2025-11-04T21:22:55.877Z'),
+        completedAt: Utils\Utils::parseDateTime('2025-11-05T15:57:30.069Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-25T20:19:33.247Z'),
         filesChanged: 19,
-        id: '2c02ea3f-b400-4950-a72d-03711f27027e',
+        id: '0489caa5-6d0f-48a8-bdfe-01c79b079ca2',
         instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
         linesAdded: 244,
         linesDeleted: 118,
@@ -1347,12 +1347,12 @@ $request = new Operations\PatchGenaiTaskRequest(
         pullrequestUrl: 'https://github.com/felicity.rowe61/eek-save/pull/383',
         repoUrl: 'https://github.com/felicity.rowe61/eek-save',
         sourceBranchIdentifier: 'main',
-        startedAt: Utils\Utils::parseDateTime('2024-06-15T11:38:04.859Z'),
+        startedAt: Utils\Utils::parseDateTime('2024-06-16T01:04:37.808Z'),
         status: Shared\GenaiTaskStatus::Blocked,
         summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
         targetBranchIdentifier: 'agent/eek-save',
         tokensUsed: 2165,
-        updatedAt: Utils\Utils::parseDateTime('2023-03-14T16:48:52.054Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-15T01:36:54.717Z'),
         webUrl: 'https://monstrous-honesty.net',
     ),
     connectionId: '<id>',
@@ -1666,11 +1666,11 @@ $request = new Operations\UpdateGenaiAgentRequest(
     genaiAgent: new Shared\GenaiAgent(
         createdAt: Utils\Utils::parseDateTime('2020-12-18T02:23:33.723Z'),
         description: 'Sperno despecto.',
-        id: '3643f24c-8f40-4ecf-9ddd-eab67ad592cc',
+        id: '215ad3ce-d811-41f7-b030-666dc9943715',
         instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
         isActive: false,
         name: 'testimonial suddenly',
-        updatedAt: Utils\Utils::parseDateTime('2025-11-19T03:46:31.783Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-19T22:24:08.635Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1728,7 +1728,7 @@ $request = new Operations\UpdateGenaiMemoryRequest(
     genaiMemory: new Shared\GenaiMemory(
         content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
         createdAt: Utils\Utils::parseDateTime('2021-10-22T04:14:41.668Z'),
-        id: '1e226245-1023-4efa-94ef-dda86e149883',
+        id: 'd38d98df-5795-4141-ad53-8c6e3dbcd711',
         metadata: [
             new Shared\GenaiMetadata(
                 extraData: [
@@ -1743,7 +1743,7 @@ $request = new Operations\UpdateGenaiMemoryRequest(
         ],
         name: 'tabella.md',
         type: Shared\GenaiMemoryType::Memory,
-        updatedAt: Utils\Utils::parseDateTime('2023-05-08T13:43:34.022Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-05-08T20:31:46.383Z'),
         userIdentifier: '70613433-847d-4db6-a8ea-96a2d7513dad',
     ),
     connectionId: '<id>',
@@ -1802,10 +1802,10 @@ $request = new Operations\UpdateGenaiOrganizationRequest(
     genaiOrganization: new Shared\GenaiOrganization(
         createdAt: Utils\Utils::parseDateTime('2020-10-27T16:03:47.122Z'),
         description: 'Subito teneo arbor.',
-        id: '47586c43-6a55-4ad0-9896-c5ad855f096c',
+        id: 'ada19a4b-f617-4f56-a0e8-f3cdbb916afb',
         isActive: false,
         name: 'yum yuck',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-11T05:26:58.181Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-11T13:55:13.046Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1861,10 +1861,10 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateGenaiTaskRequest(
     genaiTask: new Shared\GenaiTask(
-        completedAt: Utils\Utils::parseDateTime('2025-11-04T21:22:55.877Z'),
+        completedAt: Utils\Utils::parseDateTime('2025-11-05T15:57:30.069Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-25T20:19:33.247Z'),
         filesChanged: 19,
-        id: '2c02ea3f-b400-4950-a72d-03711f27027e',
+        id: '0489caa5-6d0f-48a8-bdfe-01c79b079ca2',
         instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
         linesAdded: 244,
         linesDeleted: 118,
@@ -1879,12 +1879,12 @@ $request = new Operations\UpdateGenaiTaskRequest(
         pullrequestUrl: 'https://github.com/felicity.rowe61/eek-save/pull/383',
         repoUrl: 'https://github.com/felicity.rowe61/eek-save',
         sourceBranchIdentifier: 'main',
-        startedAt: Utils\Utils::parseDateTime('2024-06-15T11:38:04.859Z'),
+        startedAt: Utils\Utils::parseDateTime('2024-06-16T01:04:37.808Z'),
         status: Shared\GenaiTaskStatus::Blocked,
         summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
         targetBranchIdentifier: 'agent/eek-save',
         tokensUsed: 2165,
-        updatedAt: Utils\Utils::parseDateTime('2023-03-14T16:48:52.054Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-15T01:36:54.717Z'),
         webUrl: 'https://monstrous-honesty.net',
     ),
     connectionId: '<id>',

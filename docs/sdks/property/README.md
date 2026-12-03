@@ -27,6 +27,7 @@
 * [getPropertyListing](#getpropertylisting) - Retrieve a listing
 * [getPropertyPayment](#getpropertypayment) - Retrieve a payment
 * [getPropertyProspect](#getpropertyprospect) - Retrieve a prospect
+* [getPropertyRateplan](#getpropertyrateplan) - Retrieve a rateplan
 * [getPropertyReservation](#getpropertyreservation) - Retrieve a reservation
 * [getPropertyResident](#getpropertyresident) - Retrieve a resident
 * [getPropertyReview](#getpropertyreview) - Retrieve a review
@@ -43,6 +44,7 @@
 * [listPropertyListings](#listpropertylistings) - List all listings
 * [listPropertyPayments](#listpropertypayments) - List all payments
 * [listPropertyProspects](#listpropertyprospects) - List all prospects
+* [listPropertyRateplans](#listpropertyrateplans) - List all rateplans
 * [listPropertyReservations](#listpropertyreservations) - List all reservations
 * [listPropertyResidents](#listpropertyresidents) - List all residents
 * [listPropertyReviews](#listpropertyreviews) - List all reviews
@@ -115,10 +117,10 @@ $request = new Operations\CreateAnalyticsPropertyRequest(
     analyticsProperty: new Shared\AnalyticsProperty(
         createdAt: Utils\Utils::parseDateTime('2021-09-05T19:04:58.430Z'),
         currency: 'USD',
-        id: '08815200-357d-42d2-be43-69a75298a220',
+        id: '3a679441-4459-48f4-b9a8-516d143d03bc',
         name: 'Graham - Glover',
         timezone: 'UTC',
-        updatedAt: Utils\Utils::parseDateTime('2021-09-15T01:19:03.504Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-09-15T01:25:36.291Z'),
     ),
     connectionId: '<id>',
 );
@@ -190,7 +192,7 @@ $request = new Operations\CreatePropertyBuildingRequest(
                 type: Shared\PropertyEmailType::Work,
             ),
         ],
-        id: '985cbf74-0417-4821-9b79-51f8571e054e',
+        id: 'd60382e5-bc71-4c7e-8786-61734d9da73b',
         imageUrls: [
             'https://picsum.photos/seed/iKwTH/3933/54',
         ],
@@ -208,7 +210,7 @@ $request = new Operations\CreatePropertyBuildingRequest(
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyBuildingType::Student,
         unitCount: 132,
-        updatedAt: Utils\Utils::parseDateTime('2026-09-17T21:19:30.055Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-18T18:34:11.833Z'),
         yearBuilt: 1963,
     ),
     connectionId: '<id>',
@@ -268,14 +270,14 @@ $request = new Operations\CreatePropertyChargeRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-13T15:06:35.052Z'),
         currency: 'USD',
         dueAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
-        id: 'f006410b-9263-4ba1-a1e5-fbf64d5a23b5',
+        id: '80f9edd3-252d-447e-be0a-a0f0cb6804f2',
         isRecurring: true,
         metadata: [],
         name: 'Rent',
         postedAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
         totalAmount: 2174,
         type: Shared\PropertyChargeType::Rent,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-04T09:29:53.311Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-04T14:22:47.251Z'),
     ),
     connectionId: '<id>',
 );
@@ -332,13 +334,13 @@ $request = new Operations\CreatePropertyConversationRequest(
     propertyConversation: new Shared\PropertyConversation(
         createdAt: Utils\Utils::parseDateTime('2022-06-20T00:02:46.530Z'),
         guestName: 'Maida Funk',
-        id: '34a7e7dc-4f27-4f98-b164-05f2f3d53d62',
+        id: '1acac496-1ee9-4def-84b8-571f9395c5e0',
         isUnread: false,
         messages: [
             new Shared\PropertyMessage(
                 attachments: [],
-                createdAt: Utils\Utils::parseDateTime('2025-05-13T21:18:57.079Z'),
-                id: '23d7a5f9-1bba-4106-a7c5-41ccf03bb9ef',
+                createdAt: Utils\Utils::parseDateTime('2025-05-14T11:59:47.378Z'),
+                id: 'baebdf07-39a1-4647-a940-fe2222178508',
                 isAutomatic: false,
                 message: 'Sophismata admitto colo.',
                 senderName: 'Maida Funk',
@@ -346,8 +348,8 @@ $request = new Operations\CreatePropertyConversationRequest(
             ),
             new Shared\PropertyMessage(
                 attachments: [],
-                createdAt: Utils\Utils::parseDateTime('2026-06-03T23:44:19.999Z'),
-                id: '21aa5757-ac3f-4fb2-bc43-f429e16c0045',
+                createdAt: Utils\Utils::parseDateTime('2026-06-04T19:46:21.066Z'),
+                id: 'dc1bcf17-a67f-4b4f-914c-31869c6612bf',
                 message: 'Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.',
                 senderName: 'Alysson Sanford',
                 senderType: Shared\SenderType::Host,
@@ -355,7 +357,7 @@ $request = new Operations\CreatePropertyConversationRequest(
         ],
         metadata: [],
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-06-03T23:44:19.999Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-04T19:46:21.066Z'),
     ),
     connectionId: '<id>',
 );
@@ -427,7 +429,7 @@ $request = new Operations\CreatePropertyGuestRequest(
             ),
         ],
         firstName: 'Ed',
-        id: '986efadb-462e-4d16-aea6-15ecb3289d1e',
+        id: 'e5e5abe6-b3a4-487d-a8a4-1dcc00a97683',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
         language: 'es',
         lastName: 'Pacocha',
@@ -441,7 +443,7 @@ $request = new Operations\CreatePropertyGuestRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-07-27T20:58:35.858Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-28T13:35:33.721Z'),
     ),
     connectionId: '<id>',
 );
@@ -500,7 +502,7 @@ $request = new Operations\CreatePropertyLeaseRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-18T17:26:45.443Z'),
         currency: 'USD',
         endAt: Utils\Utils::parseDateTime('2023-10-11T17:49:50.467Z'),
-        id: '29c87d20-3f9b-46f8-bde5-85fe568be532',
+        id: '2a6b2393-80d6-425b-a1f0-ae7bc53f4639',
         isMonthToMonth: true,
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
@@ -508,7 +510,7 @@ $request = new Operations\CreatePropertyLeaseRequest(
         rentAmount: 974,
         startAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
         status: Shared\PropertyLeaseStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-01-23T16:56:27.722Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-23T20:51:06.592Z'),
     ),
     connectionId: '<id>',
 );
@@ -594,7 +596,7 @@ $request = new Operations\CreatePropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: '7b4dbc65-5387-4234-91e9-4ce865728d7b',
+        id: 'ef9077e7-879d-4e51-b66a-8831bdda49cb',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -611,7 +613,7 @@ $request = new Operations\CreatePropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-09T01:01:28.400Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-09T23:00:10.557Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',
@@ -669,14 +671,14 @@ $request = new Operations\CreatePropertyPaymentRequest(
     propertyPayment: new Shared\PropertyPayment(
         createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
         currency: 'USD',
-        id: '58a171cb-7d21-46ac-ae84-6d2a890c8d5e',
+        id: '8391b78d-5473-4567-89bd-1256d1db1479',
         metadata: [],
         method: Shared\Method::DebitCard,
         notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
         paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
         status: Shared\PropertyPaymentStatus::Other,
         totalAmount: 4484,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-21T12:27:23.471Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-21T15:13:26.081Z'),
     ),
     connectionId: '<id>',
 );
@@ -741,7 +743,7 @@ $request = new Operations\CreatePropertyProspectRequest(
             ),
         ],
         firstName: 'Kristian',
-        id: '5fa28541-eaba-4b3d-b03a-850f3ee8c178',
+        id: '64c4893e-8dbc-4bf7-a1f1-8878fe4e9d9d',
         lastName: 'Howe',
         maxRentAmount: 1113,
         metadata: [],
@@ -754,7 +756,7 @@ $request = new Operations\CreatePropertyProspectRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-10-28T02:04:28.864Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-29T00:15:49.099Z'),
     ),
     connectionId: '<id>',
 );
@@ -814,9 +816,9 @@ $request = new Operations\CreatePropertyQuoteRequest(
         createdAt: Utils\Utils::parseDateTime('2020-12-18T19:14:11.415Z'),
         currency: 'USD',
         depositAmount: 594.54,
-        endAt: Utils\Utils::parseDateTime('2026-12-16'),
+        endAt: Utils\Utils::parseDateTime('2026-12-17'),
         guests: 2,
-        id: 'b7166dde-c261-4b73-9c91-aaed24f99e1e',
+        id: '4528d140-23ef-4800-8922-4f83260d2575',
         lineItems: [
             new Shared\PropertyLineitem(
                 amount: 1665,
@@ -838,7 +840,7 @@ $request = new Operations\CreatePropertyQuoteRequest(
                 type: Shared\PropertyLineitemType::Tax,
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2026-12-07'),
+        startAt: Utils\Utils::parseDateTime('2026-12-08'),
         totalAmount: 1981.8,
     ),
     connectionId: '<id>',
@@ -905,7 +907,7 @@ $request = new Operations\CreatePropertyReservationRequest(
         guestEmail: 'mariam.metz@hotmail.com',
         guestName: 'Mariam Metz',
         guests: 6,
-        id: 'b520b710-332b-4d88-8f58-3cd865bbd0ea',
+        id: 'f296e950-98ad-432d-a1a1-063b1a44ad45',
         lineItems: [
             new Shared\PropertyLineitem(
                 amount: 1980,
@@ -942,7 +944,7 @@ $request = new Operations\CreatePropertyReservationRequest(
         startAt: Utils\Utils::parseDateTime('2022-09-25T17:17:08.838Z'),
         status: Shared\PropertyReservationStatus::Pending,
         totalAmount: 2181.6,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-19T20:35:23.463Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-19T22:55:10.471Z'),
         webUrl: 'https://winged-lox.name/',
     ),
     connectionId: '<id>',
@@ -1008,7 +1010,7 @@ $request = new Operations\CreatePropertyResidentRequest(
             ),
         ],
         firstName: 'Sallie',
-        id: '55aca81a-f6f3-4e08-9fbb-776a3e4a4611',
+        id: 'a4d1eeea-6dcb-4639-b9c7-a91eaa425f1f',
         lastName: 'Daniel',
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
@@ -1022,7 +1024,7 @@ $request = new Operations\CreatePropertyResidentRequest(
             ),
         ],
         type: Shared\PropertyResidentType::CoResident,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-27T20:31:48.347Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-28T01:42:27.094Z'),
     ),
     connectionId: '<id>',
 );
@@ -1088,7 +1090,7 @@ $request = new Operations\CreatePropertyUnitRequest(
         currency: 'USD',
         description: 'Conqueror optio vix fuga voveo.',
         floor: '2',
-        id: 'ce9d173a-b7bc-4ac6-bc21-ec523c6ea67a',
+        id: 'ccff92c4-b81a-44fe-9d79-64695e882d2d',
         imageUrls: [],
         isAvailable: false,
         marketRentAmount: 3829,
@@ -1096,7 +1098,7 @@ $request = new Operations\CreatePropertyUnitRequest(
         name: '1946',
         squareFeet: 598,
         status: Shared\PropertyUnitStatus::Unavailable,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-09T01:07:57.718Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-09T20:25:50.644Z'),
     ),
     connectionId: '<id>',
 );
@@ -1152,20 +1154,20 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreatePropertyWorkorderRequest(
     propertyWorkorder: new Shared\PropertyWorkorder(
         category: 'General',
-        completedAt: Utils\Utils::parseDateTime('2021-12-10T19:01:12.792Z'),
+        completedAt: Utils\Utils::parseDateTime('2021-12-11T00:57:39.689Z'),
         costAmount: 1363,
         createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
         currency: 'USD',
         description: 'Substantia confido accommodo verumtamen valetudo numquam.',
         dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
-        id: '3ef3890f-1bf8-4208-a555-bfb13f2abd03',
+        id: '396e7819-a052-4823-bfe6-577117300074',
         isEntryPermitted: false,
         metadata: [],
         name: 'Broken dishwasher',
         priority: Shared\Priority::High,
         scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
         status: Shared\PropertyWorkorderStatus::Completed,
-        updatedAt: Utils\Utils::parseDateTime('2020-11-27T00:34:21.149Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-11-27T03:03:10.243Z'),
     ),
     connectionId: '<id>',
 );
@@ -1647,6 +1649,57 @@ if ($response->propertyProspect !== null) {
 ### Response
 
 **[?Operations\GetPropertyProspectResponse](../../Models/Operations/GetPropertyProspectResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getPropertyRateplan
+
+Retrieves a single PropertyRateplan by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getPropertyRateplan" method="get" path="/property/{connection_id}/rateplan/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetPropertyRateplanRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->property->getPropertyRateplan(
+    request: $request
+);
+
+if ($response->propertyRateplan !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\GetPropertyRateplanRequest](../../Models/Operations/GetPropertyRateplanRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\GetPropertyRateplanResponse](../../Models/Operations/GetPropertyRateplanResponse.md)**
 
 ### Errors
 
@@ -2460,6 +2513,56 @@ if ($response->propertyProspects !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## listPropertyRateplans
+
+Returns a list of PropertyRateplans. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listPropertyRateplans" method="get" path="/property/{connection_id}/rateplan" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListPropertyRateplansRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->property->listPropertyRateplans(
+    request: $request
+);
+
+if ($response->propertyRateplans !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                         | [Operations\ListPropertyRateplansRequest](../../Models/Operations/ListPropertyRateplansRequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+
+### Response
+
+**[?Operations\ListPropertyRateplansResponse](../../Models/Operations/ListPropertyRateplansResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## listPropertyReservations
 
 Returns a list of PropertyReservations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -2787,10 +2890,10 @@ $request = new Operations\PatchAnalyticsPropertyRequest(
     analyticsProperty: new Shared\AnalyticsProperty(
         createdAt: Utils\Utils::parseDateTime('2021-09-05T19:04:58.430Z'),
         currency: 'USD',
-        id: '366610e6-d74e-4119-bd48-ada664d30fdf',
+        id: 'd27851ab-5967-4969-8e18-c83983e615b2',
         name: 'Graham - Glover',
         timezone: 'UTC',
-        updatedAt: Utils\Utils::parseDateTime('2021-09-15T01:19:03.504Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-09-15T01:25:36.291Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2863,7 +2966,7 @@ $request = new Operations\PatchPropertyBuildingRequest(
                 type: Shared\PropertyEmailType::Work,
             ),
         ],
-        id: '4ed395f3-e8a5-4c7d-af2a-552648fde107',
+        id: '4a63be2f-1b20-4b00-892c-dde9d06ab818',
         imageUrls: [
             'https://picsum.photos/seed/iKwTH/3933/54',
         ],
@@ -2881,7 +2984,7 @@ $request = new Operations\PatchPropertyBuildingRequest(
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyBuildingType::Student,
         unitCount: 132,
-        updatedAt: Utils\Utils::parseDateTime('2026-09-17T21:19:30.067Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-18T18:34:11.843Z'),
         yearBuilt: 1963,
     ),
     connectionId: '<id>',
@@ -2942,14 +3045,14 @@ $request = new Operations\PatchPropertyChargeRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-13T15:06:35.052Z'),
         currency: 'USD',
         dueAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
-        id: '993c53e9-7c97-4121-8a2c-bbbb085c9fd3',
+        id: '17fc9167-774f-414c-aafa-c45e112f01aa',
         isRecurring: true,
         metadata: [],
         name: 'Rent',
         postedAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
         totalAmount: 2174,
         type: Shared\PropertyChargeType::Rent,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-04T09:29:53.313Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-04T14:22:47.253Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3022,7 +3125,7 @@ $request = new Operations\PatchPropertyGuestRequest(
             ),
         ],
         firstName: 'Ed',
-        id: '8bd0289a-bcaa-417d-baa4-98c82469f2e9',
+        id: '839eb277-6172-44b5-8c9a-af1de0a5f672',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
         language: 'es',
         lastName: 'Pacocha',
@@ -3036,7 +3139,7 @@ $request = new Operations\PatchPropertyGuestRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-07-27T20:58:35.867Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-28T13:35:33.730Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3096,7 +3199,7 @@ $request = new Operations\PatchPropertyLeaseRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-18T17:26:45.443Z'),
         currency: 'USD',
         endAt: Utils\Utils::parseDateTime('2023-10-11T17:49:50.467Z'),
-        id: 'a482f617-56dc-46bd-b020-a7277133b49e',
+        id: 'c708adba-82e0-4030-8827-13d3bbceeabc',
         isMonthToMonth: true,
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
@@ -3104,7 +3207,7 @@ $request = new Operations\PatchPropertyLeaseRequest(
         rentAmount: 974,
         startAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
         status: Shared\PropertyLeaseStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-01-23T16:56:27.724Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-23T20:51:06.593Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3191,7 +3294,7 @@ $request = new Operations\PatchPropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: '1235eadc-12fb-464d-add2-826a8d343aa5',
+        id: '46a7ac1e-58ae-4e9b-8402-ef212548c34c',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -3208,7 +3311,7 @@ $request = new Operations\PatchPropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-09T01:01:28.418Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-09T23:00:10.569Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',
@@ -3267,14 +3370,14 @@ $request = new Operations\PatchPropertyPaymentRequest(
     propertyPayment: new Shared\PropertyPayment(
         createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
         currency: 'USD',
-        id: '63276fac-85e6-465f-9c77-f2c3d96a5c01',
+        id: 'e822899e-cc9d-47fb-aa9b-da85e4a355b4',
         metadata: [],
         method: Shared\Method::DebitCard,
         notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
         paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
         status: Shared\PropertyPaymentStatus::Other,
         totalAmount: 4484,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-21T12:27:23.472Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-21T15:13:26.082Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3340,7 +3443,7 @@ $request = new Operations\PatchPropertyProspectRequest(
             ),
         ],
         firstName: 'Kristian',
-        id: '4588b90d-c8ed-4dd8-9cca-7c24311559a2',
+        id: 'dd76e904-9938-4328-893a-2048e0fb6341',
         lastName: 'Howe',
         maxRentAmount: 1113,
         metadata: [],
@@ -3353,7 +3456,7 @@ $request = new Operations\PatchPropertyProspectRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-10-28T02:04:28.876Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-29T00:15:49.106Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3420,7 +3523,7 @@ $request = new Operations\PatchPropertyReservationRequest(
         guestEmail: 'mariam.metz@hotmail.com',
         guestName: 'Mariam Metz',
         guests: 6,
-        id: '61456952-1606-4096-8d96-57157df41cb2',
+        id: 'd8d4c214-4e2b-4e8f-b0dc-198fdb486cba',
         lineItems: [
             new Shared\PropertyLineitem(
                 amount: 1980,
@@ -3457,7 +3560,7 @@ $request = new Operations\PatchPropertyReservationRequest(
         startAt: Utils\Utils::parseDateTime('2022-09-25T17:17:08.838Z'),
         status: Shared\PropertyReservationStatus::Pending,
         totalAmount: 2181.6,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-19T20:35:23.464Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-19T22:55:10.472Z'),
         webUrl: 'https://winged-lox.name/',
     ),
     connectionId: '<id>',
@@ -3524,7 +3627,7 @@ $request = new Operations\PatchPropertyResidentRequest(
             ),
         ],
         firstName: 'Sallie',
-        id: '0e84914b-a659-4804-8d5d-4250ce77a39a',
+        id: '23c0f57a-0368-4f67-af54-90d886db8a58',
         lastName: 'Daniel',
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
@@ -3538,7 +3641,7 @@ $request = new Operations\PatchPropertyResidentRequest(
             ),
         ],
         type: Shared\PropertyResidentType::CoResident,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-27T20:31:48.350Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-28T01:42:27.097Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3626,13 +3729,13 @@ $request = new Operations\PatchPropertyReviewRequest(
         ],
         content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
         createdAt: Utils\Utils::parseDateTime('2022-10-17T11:17:07.682Z'),
-        id: 'cbed7d04-b09e-497e-a8e6-7a0ef1138149',
+        id: '09175424-5ff8-41a4-ab58-290e28cb4339',
         isPublic: true,
         metadata: [],
         privateFeedback: 'Patria stella magni.',
         rating: 3,
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-17T16:51:00.176Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-18T11:30:47.580Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3699,7 +3802,7 @@ $request = new Operations\PatchPropertyUnitRequest(
         currency: 'USD',
         description: 'Conqueror optio vix fuga voveo.',
         floor: '2',
-        id: '7052c05f-7245-447c-9976-bdf254dc430f',
+        id: '05daa756-3b7f-4a55-837e-a2c9ad71c720',
         imageUrls: [],
         isAvailable: false,
         marketRentAmount: 3829,
@@ -3707,7 +3810,7 @@ $request = new Operations\PatchPropertyUnitRequest(
         name: '1946',
         squareFeet: 598,
         status: Shared\PropertyUnitStatus::Unavailable,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-09T01:07:57.728Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-09T20:25:50.652Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3764,20 +3867,20 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchPropertyWorkorderRequest(
     propertyWorkorder: new Shared\PropertyWorkorder(
         category: 'General',
-        completedAt: Utils\Utils::parseDateTime('2021-12-10T19:01:12.796Z'),
+        completedAt: Utils\Utils::parseDateTime('2021-12-11T00:57:39.691Z'),
         costAmount: 1363,
         createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
         currency: 'USD',
         description: 'Substantia confido accommodo verumtamen valetudo numquam.',
         dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
-        id: 'a5db2008-f897-4c97-9f42-db05c5149d3e',
+        id: '88473fb4-d874-4b26-82e8-b57222723bb3',
         isEntryPermitted: false,
         metadata: [],
         name: 'Broken dishwasher',
         priority: Shared\Priority::High,
         scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
         status: Shared\PropertyWorkorderStatus::Completed,
-        updatedAt: Utils\Utils::parseDateTime('2020-11-27T00:34:21.151Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-11-27T03:03:10.244Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4447,10 +4550,10 @@ $request = new Operations\UpdateAnalyticsPropertyRequest(
     analyticsProperty: new Shared\AnalyticsProperty(
         createdAt: Utils\Utils::parseDateTime('2021-09-05T19:04:58.430Z'),
         currency: 'USD',
-        id: '366610e6-d74e-4119-bd48-ada664d30fdf',
+        id: 'd27851ab-5967-4969-8e18-c83983e615b2',
         name: 'Graham - Glover',
         timezone: 'UTC',
-        updatedAt: Utils\Utils::parseDateTime('2021-09-15T01:19:03.504Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-09-15T01:25:36.291Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4523,7 +4626,7 @@ $request = new Operations\UpdatePropertyBuildingRequest(
                 type: Shared\PropertyEmailType::Work,
             ),
         ],
-        id: '4ed395f3-e8a5-4c7d-af2a-552648fde107',
+        id: '4a63be2f-1b20-4b00-892c-dde9d06ab818',
         imageUrls: [
             'https://picsum.photos/seed/iKwTH/3933/54',
         ],
@@ -4541,7 +4644,7 @@ $request = new Operations\UpdatePropertyBuildingRequest(
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyBuildingType::Student,
         unitCount: 132,
-        updatedAt: Utils\Utils::parseDateTime('2026-09-17T21:19:30.067Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-18T18:34:11.843Z'),
         yearBuilt: 1963,
     ),
     connectionId: '<id>',
@@ -4602,14 +4705,14 @@ $request = new Operations\UpdatePropertyChargeRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-13T15:06:35.052Z'),
         currency: 'USD',
         dueAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
-        id: '993c53e9-7c97-4121-8a2c-bbbb085c9fd3',
+        id: '17fc9167-774f-414c-aafa-c45e112f01aa',
         isRecurring: true,
         metadata: [],
         name: 'Rent',
         postedAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
         totalAmount: 2174,
         type: Shared\PropertyChargeType::Rent,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-04T09:29:53.313Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-04T14:22:47.253Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4682,7 +4785,7 @@ $request = new Operations\UpdatePropertyGuestRequest(
             ),
         ],
         firstName: 'Ed',
-        id: '8bd0289a-bcaa-417d-baa4-98c82469f2e9',
+        id: '839eb277-6172-44b5-8c9a-af1de0a5f672',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
         language: 'es',
         lastName: 'Pacocha',
@@ -4696,7 +4799,7 @@ $request = new Operations\UpdatePropertyGuestRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-07-27T20:58:35.867Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-28T13:35:33.730Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4756,7 +4859,7 @@ $request = new Operations\UpdatePropertyLeaseRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-18T17:26:45.443Z'),
         currency: 'USD',
         endAt: Utils\Utils::parseDateTime('2023-10-11T17:49:50.467Z'),
-        id: 'a482f617-56dc-46bd-b020-a7277133b49e',
+        id: 'c708adba-82e0-4030-8827-13d3bbceeabc',
         isMonthToMonth: true,
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
@@ -4764,7 +4867,7 @@ $request = new Operations\UpdatePropertyLeaseRequest(
         rentAmount: 974,
         startAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
         status: Shared\PropertyLeaseStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-01-23T16:56:27.724Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-23T20:51:06.593Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4851,7 +4954,7 @@ $request = new Operations\UpdatePropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: '1235eadc-12fb-464d-add2-826a8d343aa5',
+        id: '46a7ac1e-58ae-4e9b-8402-ef212548c34c',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -4868,7 +4971,7 @@ $request = new Operations\UpdatePropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-09T01:01:28.418Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-09T23:00:10.569Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',
@@ -4927,14 +5030,14 @@ $request = new Operations\UpdatePropertyPaymentRequest(
     propertyPayment: new Shared\PropertyPayment(
         createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
         currency: 'USD',
-        id: '63276fac-85e6-465f-9c77-f2c3d96a5c01',
+        id: 'e822899e-cc9d-47fb-aa9b-da85e4a355b4',
         metadata: [],
         method: Shared\Method::DebitCard,
         notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
         paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
         status: Shared\PropertyPaymentStatus::Other,
         totalAmount: 4484,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-21T12:27:23.472Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-21T15:13:26.082Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5000,7 +5103,7 @@ $request = new Operations\UpdatePropertyProspectRequest(
             ),
         ],
         firstName: 'Kristian',
-        id: '4588b90d-c8ed-4dd8-9cca-7c24311559a2',
+        id: 'dd76e904-9938-4328-893a-2048e0fb6341',
         lastName: 'Howe',
         maxRentAmount: 1113,
         metadata: [],
@@ -5013,7 +5116,7 @@ $request = new Operations\UpdatePropertyProspectRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-10-28T02:04:28.876Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-29T00:15:49.106Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5080,7 +5183,7 @@ $request = new Operations\UpdatePropertyReservationRequest(
         guestEmail: 'mariam.metz@hotmail.com',
         guestName: 'Mariam Metz',
         guests: 6,
-        id: '61456952-1606-4096-8d96-57157df41cb2',
+        id: 'd8d4c214-4e2b-4e8f-b0dc-198fdb486cba',
         lineItems: [
             new Shared\PropertyLineitem(
                 amount: 1980,
@@ -5117,7 +5220,7 @@ $request = new Operations\UpdatePropertyReservationRequest(
         startAt: Utils\Utils::parseDateTime('2022-09-25T17:17:08.838Z'),
         status: Shared\PropertyReservationStatus::Pending,
         totalAmount: 2181.6,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-19T20:35:23.464Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-19T22:55:10.472Z'),
         webUrl: 'https://winged-lox.name/',
     ),
     connectionId: '<id>',
@@ -5184,7 +5287,7 @@ $request = new Operations\UpdatePropertyResidentRequest(
             ),
         ],
         firstName: 'Sallie',
-        id: '0e84914b-a659-4804-8d5d-4250ce77a39a',
+        id: '23c0f57a-0368-4f67-af54-90d886db8a58',
         lastName: 'Daniel',
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
@@ -5198,7 +5301,7 @@ $request = new Operations\UpdatePropertyResidentRequest(
             ),
         ],
         type: Shared\PropertyResidentType::CoResident,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-27T20:31:48.350Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-28T01:42:27.097Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5286,13 +5389,13 @@ $request = new Operations\UpdatePropertyReviewRequest(
         ],
         content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
         createdAt: Utils\Utils::parseDateTime('2022-10-17T11:17:07.682Z'),
-        id: 'cbed7d04-b09e-497e-a8e6-7a0ef1138149',
+        id: '09175424-5ff8-41a4-ab58-290e28cb4339',
         isPublic: true,
         metadata: [],
         privateFeedback: 'Patria stella magni.',
         rating: 3,
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-17T16:51:00.176Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-18T11:30:47.580Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5359,7 +5462,7 @@ $request = new Operations\UpdatePropertyUnitRequest(
         currency: 'USD',
         description: 'Conqueror optio vix fuga voveo.',
         floor: '2',
-        id: '7052c05f-7245-447c-9976-bdf254dc430f',
+        id: '05daa756-3b7f-4a55-837e-a2c9ad71c720',
         imageUrls: [],
         isAvailable: false,
         marketRentAmount: 3829,
@@ -5367,7 +5470,7 @@ $request = new Operations\UpdatePropertyUnitRequest(
         name: '1946',
         squareFeet: 598,
         status: Shared\PropertyUnitStatus::Unavailable,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-09T01:07:57.728Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-09T20:25:50.652Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5424,20 +5527,20 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdatePropertyWorkorderRequest(
     propertyWorkorder: new Shared\PropertyWorkorder(
         category: 'General',
-        completedAt: Utils\Utils::parseDateTime('2021-12-10T19:01:12.796Z'),
+        completedAt: Utils\Utils::parseDateTime('2021-12-11T00:57:39.691Z'),
         costAmount: 1363,
         createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
         currency: 'USD',
         description: 'Substantia confido accommodo verumtamen valetudo numquam.',
         dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
-        id: 'a5db2008-f897-4c97-9f42-db05c5149d3e',
+        id: '88473fb4-d874-4b26-82e8-b57222723bb3',
         isEntryPermitted: false,
         metadata: [],
         name: 'Broken dishwasher',
         priority: Shared\Priority::High,
         scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
         status: Shared\PropertyWorkorderStatus::Completed,
-        updatedAt: Utils\Utils::parseDateTime('2020-11-27T00:34:21.151Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-11-27T03:03:10.244Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

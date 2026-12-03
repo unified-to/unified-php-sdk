@@ -466,6 +466,7 @@ enum PropertyWorkspaceIntegrationPermissions: string
     case PropertyWorkorderWrite = 'property_workorder_write';
     case PropertyProspectRead = 'property_prospect_read';
     case PropertyProspectWrite = 'property_prospect_write';
+    case PropertyRateplanRead = 'property_rateplan_read';
     case PlmPartRead = 'plm_part_read';
     case PlmPartWrite = 'plm_part_write';
     case PlmBomlineRead = 'plm_bomline_read';

@@ -45,7 +45,7 @@ $request = new Operations\CreateAssessmentPackageRequest(
         description: 'Urbs tergiversatio admitto summa accusator.',
         hasRedirectUrl: true,
         hasTargetUrl: false,
-        id: 'd8857a70-9ad7-4ccf-89ab-42d9c0ba3990',
+        id: '99892c96-b760-42bc-8b3f-1d81b1789935',
         infoUrl: 'https://unkempt-habit.net',
         integrationTypes: [
             'tabesco',
@@ -60,7 +60,7 @@ $request = new Operations\CreateAssessmentPackageRequest(
             'eos',
         ],
         type: Shared\AssessmentPackageType::VideoInterview,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-04T11:50:56.902Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-04T16:44:15.394Z'),
     ),
     connectionId: '<id>',
 );
@@ -324,7 +324,7 @@ $request = new Operations\PatchAssessmentPackageRequest(
         description: 'Urbs tergiversatio admitto summa accusator.',
         hasRedirectUrl: true,
         hasTargetUrl: false,
-        id: '2b9293cd-572e-4cac-a0f7-3b860a550820',
+        id: '71c47c52-19f9-4569-92b7-0c62dd7b102f',
         infoUrl: 'https://unkempt-habit.net',
         integrationTypes: [
             'tabesco',
@@ -339,7 +339,7 @@ $request = new Operations\PatchAssessmentPackageRequest(
             'eos',
         ],
         type: Shared\AssessmentPackageType::VideoInterview,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-04T11:50:56.904Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-04T16:44:15.396Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -453,7 +453,7 @@ $request = new Operations\UpdateAssessmentPackageRequest(
         description: 'Urbs tergiversatio admitto summa accusator.',
         hasRedirectUrl: true,
         hasTargetUrl: false,
-        id: '2b9293cd-572e-4cac-a0f7-3b860a550820',
+        id: '71c47c52-19f9-4569-92b7-0c62dd7b102f',
         infoUrl: 'https://unkempt-habit.net',
         integrationTypes: [
             'tabesco',
@@ -468,7 +468,7 @@ $request = new Operations\UpdateAssessmentPackageRequest(
             'eos',
         ],
         type: Shared\AssessmentPackageType::VideoInterview,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-04T11:50:56.904Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-04T16:44:15.396Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

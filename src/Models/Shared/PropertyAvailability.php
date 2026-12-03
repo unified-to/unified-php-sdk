@@ -66,6 +66,15 @@ class PropertyAvailability
     public ?float $priceAmount = null;
 
     /**
+     * pointer to the Property Rateplan this price and stay restriction belong to
+     *
+     * @var ?string $rateplanId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('rateplan_id')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $rateplanId = null;
+
+    /**
      * raw data from the integration
      *
      * @var ?array<string, mixed> $raw
@@ -129,6 +138,7 @@ class PropertyAvailability
      * @param  ?float  $maxNights
      * @param  ?float  $minNights
      * @param  ?float  $priceAmount
+     * @param  ?string  $rateplanId
      * @param  ?array<string, mixed>  $raw
      * @param  ?array<string>  $reservationIds
      * @param  ?\DateTime  $startAt
@@ -137,7 +147,7 @@ class PropertyAvailability
      * @param  ?string  $unittypeId
      * @phpstan-pure
      */
-    public function __construct(?string $currency = null, ?\DateTime $endAt = null, ?string $listingId = null, ?float $maxNights = null, ?float $minNights = null, ?float $priceAmount = null, ?array $raw = null, ?array $reservationIds = null, ?\DateTime $startAt = null, ?PropertyAvailabilityStatus $status = null, ?float $unitsAvailable = null, ?string $unittypeId = null)
+    public function __construct(?string $currency = null, ?\DateTime $endAt = null, ?string $listingId = null, ?float $maxNights = null, ?float $minNights = null, ?float $priceAmount = null, ?string $rateplanId = null, ?array $raw = null, ?array $reservationIds = null, ?\DateTime $startAt = null, ?PropertyAvailabilityStatus $status = null, ?float $unitsAvailable = null, ?string $unittypeId = null)
     {
         $this->currency = $currency;
         $this->endAt = $endAt;
@@ -145,6 +155,7 @@ class PropertyAvailability
         $this->maxNights = $maxNights;
         $this->minNights = $minNights;
         $this->priceAmount = $priceAmount;
+        $this->rateplanId = $rateplanId;
         $this->raw = $raw;
         $this->reservationIds = $reservationIds;
         $this->startAt = $startAt;

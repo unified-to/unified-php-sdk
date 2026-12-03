@@ -428,6 +428,8 @@ class UnifiedTo
 
     public Prospect $prospect;
 
+    public Rateplan $rateplan;
+
     public Resident $resident;
 
     public Unit $unit;
@@ -744,6 +746,7 @@ class UnifiedTo
         $this->lease = new Lease($this->sdkConfiguration);
         $this->listing = new Listing($this->sdkConfiguration);
         $this->prospect = new Prospect($this->sdkConfiguration);
+        $this->rateplan = new Rateplan($this->sdkConfiguration);
         $this->resident = new Resident($this->sdkConfiguration);
         $this->unit = new Unit($this->sdkConfiguration);
         $this->unittype = new Unittype($this->sdkConfiguration);

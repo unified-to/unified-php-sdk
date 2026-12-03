@@ -37,17 +37,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAtsApplicationRequest(
     atsApplication: new Shared\AtsApplication(
         answers: [],
-        appliedAt: Utils\Utils::parseDateTime('2025-10-27T00:45:38.314Z'),
+        appliedAt: Utils\Utils::parseDateTime('2025-10-27T15:23:12.438Z'),
         createdAt: Utils\Utils::parseDateTime('2023-10-17T07:19:48.787Z'),
-        hiredAt: Utils\Utils::parseDateTime('2026-06-17T14:49:57.318Z'),
-        id: 'd0be74c4-8753-487d-8d51-2a821cbb3b49',
+        hiredAt: Utils\Utils::parseDateTime('2026-06-18T10:04:15.800Z'),
+        id: '891b3a9d-1d03-4d13-86ee-178bc3f88cbe',
         metadata: [
             new Shared\AtsMetadata(
                 extraData: [
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '85bde034-3b2b-4f66-9da6-ca2769ed19e5',
+                id: 'd98989a7-4d40-4a6e-aac4-1a38a48dc3e3',
                 namespace: 'application',
                 slug: 'arguo',
                 value: 'Defessus occaecati adflicto caecus claustrum annus addo.',
@@ -56,12 +56,12 @@ $request = new Operations\CreateAtsApplicationRequest(
         offers: [],
         originalStatus: 'caput',
         originalSubstatus: 'admiratio',
-        rejectedAt: Utils\Utils::parseDateTime('2026-11-22T04:34:42.585Z'),
+        rejectedAt: Utils\Utils::parseDateTime('2026-11-23T02:55:42.040Z'),
         rejectedReason: 'Talio credo vomica allatus stella.',
         source: 'alii',
         status: Shared\AtsApplicationStatus::Reviewing,
         summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-29T07:05:23.255Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-30T05:34:47.738Z'),
     ),
     connectionId: '<id>',
 );
@@ -218,17 +218,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAtsApplicationRequest(
     atsApplication: new Shared\AtsApplication(
         answers: [],
-        appliedAt: Utils\Utils::parseDateTime('2025-10-27T00:45:38.323Z'),
+        appliedAt: Utils\Utils::parseDateTime('2025-10-27T15:23:12.451Z'),
         createdAt: Utils\Utils::parseDateTime('2023-10-17T07:19:48.787Z'),
-        hiredAt: Utils\Utils::parseDateTime('2026-06-17T14:49:57.331Z'),
-        id: 'a94f409a-52f7-4e70-9b2a-4a7452ac37cb',
+        hiredAt: Utils\Utils::parseDateTime('2026-06-18T10:04:15.817Z'),
+        id: 'ab4a2536-0323-4380-80c5-b1d562b1c7ea',
         metadata: [
             new Shared\AtsMetadata(
                 extraData: [
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: 'e16c134f-169c-4000-8e56-3e795010005a',
+                id: '649e52b0-2251-4371-9d03-b4fdc586add8',
                 namespace: 'application',
                 slug: 'arguo',
                 value: 'Defessus occaecati adflicto caecus claustrum annus addo.',
@@ -237,12 +237,12 @@ $request = new Operations\PatchAtsApplicationRequest(
         offers: [],
         originalStatus: 'caput',
         originalSubstatus: 'admiratio',
-        rejectedAt: Utils\Utils::parseDateTime('2026-11-22T04:34:42.600Z'),
+        rejectedAt: Utils\Utils::parseDateTime('2026-11-23T02:55:42.061Z'),
         rejectedReason: 'Talio credo vomica allatus stella.',
         source: 'alii',
         status: Shared\AtsApplicationStatus::Reviewing,
         summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-29T07:05:23.270Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-30T05:34:47.759Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -350,17 +350,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAtsApplicationRequest(
     atsApplication: new Shared\AtsApplication(
         answers: [],
-        appliedAt: Utils\Utils::parseDateTime('2025-10-27T00:45:38.323Z'),
+        appliedAt: Utils\Utils::parseDateTime('2025-10-27T15:23:12.451Z'),
         createdAt: Utils\Utils::parseDateTime('2023-10-17T07:19:48.787Z'),
-        hiredAt: Utils\Utils::parseDateTime('2026-06-17T14:49:57.331Z'),
-        id: 'a94f409a-52f7-4e70-9b2a-4a7452ac37cb',
+        hiredAt: Utils\Utils::parseDateTime('2026-06-18T10:04:15.817Z'),
+        id: 'ab4a2536-0323-4380-80c5-b1d562b1c7ea',
         metadata: [
             new Shared\AtsMetadata(
                 extraData: [
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: 'e16c134f-169c-4000-8e56-3e795010005a',
+                id: '649e52b0-2251-4371-9d03-b4fdc586add8',
                 namespace: 'application',
                 slug: 'arguo',
                 value: 'Defessus occaecati adflicto caecus claustrum annus addo.',
@@ -369,12 +369,12 @@ $request = new Operations\UpdateAtsApplicationRequest(
         offers: [],
         originalStatus: 'caput',
         originalSubstatus: 'admiratio',
-        rejectedAt: Utils\Utils::parseDateTime('2026-11-22T04:34:42.600Z'),
+        rejectedAt: Utils\Utils::parseDateTime('2026-11-23T02:55:42.061Z'),
         rejectedReason: 'Talio credo vomica allatus stella.',
         source: 'alii',
         status: Shared\AtsApplicationStatus::Reviewing,
         summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-29T07:05:23.270Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-30T05:34:47.759Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

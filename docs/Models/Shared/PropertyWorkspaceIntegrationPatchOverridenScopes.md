@@ -413,6 +413,7 @@
 | `propertyProspectWrite`              | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `propertyQuoteRead`                  | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `propertyQuoteWrite`                 | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
+| `propertyRateplanRead`               | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `propertyReservationRead`            | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `propertyReservationWrite`           | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `propertyResidentRead`               | *?string*                            | :heavy_minus_sign:                   | N/A                                  |

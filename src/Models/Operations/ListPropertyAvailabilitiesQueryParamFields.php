@@ -22,5 +22,6 @@ enum ListPropertyAvailabilitiesQueryParamFields: string
     case MinNights = 'min_nights';
     case MaxNights = 'max_nights';
     case ReservationIds = 'reservation_ids';
+    case RateplanId = 'rateplan_id';
     case Raw = 'raw';
 }

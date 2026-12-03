@@ -73,6 +73,14 @@ class ListPropertyAvailabilitiesRequest
     public ?string $query = null;
 
     /**
+     * The property rate plan ID to filter by
+     *
+     * @var ?string $rateplanId
+     */
+    #[SpeakeasyMetadata('queryParam:style=form,explode=true,name=rateplan_id')]
+    public ?string $rateplanId = null;
+
+    /**
      * Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar
      *
      * @var ?string $raw
@@ -120,6 +128,7 @@ class ListPropertyAvailabilitiesRequest
      * @param  ?float  $offset
      * @param  ?string  $order
      * @param  ?string  $query
+     * @param  ?string  $rateplanId
      * @param  ?string  $raw
      * @param  ?string  $sort
      * @param  ?string  $startGte
@@ -127,7 +136,7 @@ class ListPropertyAvailabilitiesRequest
      * @param  ?string  $updatedGte
      * @phpstan-pure
      */
-    public function __construct(string $connectionId, ?string $endLt = null, ?array $fields = null, ?float $limit = null, ?string $listingId = null, ?float $offset = null, ?string $order = null, ?string $query = null, ?string $raw = null, ?string $sort = null, ?string $startGte = null, ?string $unittypeId = null, ?string $updatedGte = null)
+    public function __construct(string $connectionId, ?string $endLt = null, ?array $fields = null, ?float $limit = null, ?string $listingId = null, ?float $offset = null, ?string $order = null, ?string $query = null, ?string $rateplanId = null, ?string $raw = null, ?string $sort = null, ?string $startGte = null, ?string $unittypeId = null, ?string $updatedGte = null)
     {
         $this->connectionId = $connectionId;
         $this->endLt = $endLt;
@@ -137,6 +146,7 @@ class ListPropertyAvailabilitiesRequest
         $this->offset = $offset;
         $this->order = $order;
         $this->query = $query;
+        $this->rateplanId = $rateplanId;
         $this->raw = $raw;
         $this->sort = $sort;
         $this->startGte = $startGte;

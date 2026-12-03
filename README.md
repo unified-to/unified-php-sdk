@@ -43,7 +43,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '1191a93e-af48-4c7a-8af0-ae20ff9f51a9',
+        id: 'd260f6c8-66cb-4b12-9c4e-4adc667c0621',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -56,7 +56,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-17T13:56:41.023Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-17T19:40:30.900Z'),
     ),
     connectionId: '<id>',
 );
@@ -106,7 +106,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '1191a93e-af48-4c7a-8af0-ae20ff9f51a9',
+        id: 'd260f6c8-66cb-4b12-9c4e-4adc667c0621',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -119,7 +119,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-17T13:56:41.023Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-17T19:40:30.900Z'),
     ),
     connectionId: '<id>',
 );
@@ -2531,6 +2531,7 @@ if ($response->accountingAccount !== null) {
 * [getPropertyListing](docs/sdks/property/README.md#getpropertylisting) - Retrieve a listing
 * [getPropertyPayment](docs/sdks/property/README.md#getpropertypayment) - Retrieve a payment
 * [getPropertyProspect](docs/sdks/property/README.md#getpropertyprospect) - Retrieve a prospect
+* [getPropertyRateplan](docs/sdks/property/README.md#getpropertyrateplan) - Retrieve a rateplan
 * [getPropertyReservation](docs/sdks/property/README.md#getpropertyreservation) - Retrieve a reservation
 * [getPropertyResident](docs/sdks/property/README.md#getpropertyresident) - Retrieve a resident
 * [getPropertyReview](docs/sdks/property/README.md#getpropertyreview) - Retrieve a review
@@ -2547,6 +2548,7 @@ if ($response->accountingAccount !== null) {
 * [listPropertyListings](docs/sdks/property/README.md#listpropertylistings) - List all listings
 * [listPropertyPayments](docs/sdks/property/README.md#listpropertypayments) - List all payments
 * [listPropertyProspects](docs/sdks/property/README.md#listpropertyprospects) - List all prospects
+* [listPropertyRateplans](docs/sdks/property/README.md#listpropertyrateplans) - List all rateplans
 * [listPropertyReservations](docs/sdks/property/README.md#listpropertyreservations) - List all reservations
 * [listPropertyResidents](docs/sdks/property/README.md#listpropertyresidents) - List all residents
 * [listPropertyReviews](docs/sdks/property/README.md#listpropertyreviews) - List all reviews
@@ -2665,6 +2667,11 @@ if ($response->accountingAccount !== null) {
 ### [Rate](docs/sdks/rate/README.md)
 
 * [createShippingRate](docs/sdks/rate/README.md#createshippingrate) - Create a rate
+
+### [Rateplan](docs/sdks/rateplan/README.md)
+
+* [getPropertyRateplan](docs/sdks/rateplan/README.md#getpropertyrateplan) - Retrieve a rateplan
+* [listPropertyRateplans](docs/sdks/rateplan/README.md#listpropertyrateplans) - List all rateplans
 
 ### [Record](docs/sdks/record/README.md)
 
@@ -3478,7 +3485,7 @@ try {
             currency: 'CAD',
             customerDefinedCode: '6170',
             description: 'Comedo vilitas harum cupiditate animus quo iste.',
-            id: '1191a93e-af48-4c7a-8af0-ae20ff9f51a9',
+            id: 'd260f6c8-66cb-4b12-9c4e-4adc667c0621',
             isPayable: false,
             metadata: [],
             name: 'Savings Account',
@@ -3491,7 +3498,7 @@ try {
                 ),
             ],
             type: Shared\Type::AccountsReceivable,
-            updatedAt: Utils\Utils::parseDateTime('2023-08-17T13:56:41.023Z'),
+            updatedAt: Utils\Utils::parseDateTime('2023-08-17T19:40:30.900Z'),
         ),
         connectionId: '<id>',
     );
@@ -3549,7 +3556,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '1191a93e-af48-4c7a-8af0-ae20ff9f51a9',
+        id: 'd260f6c8-66cb-4b12-9c4e-4adc667c0621',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -3562,7 +3569,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-17T13:56:41.023Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-17T19:40:30.900Z'),
     ),
     connectionId: '<id>',
 );
@@ -3603,7 +3610,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '1191a93e-af48-4c7a-8af0-ae20ff9f51a9',
+        id: 'd260f6c8-66cb-4b12-9c4e-4adc667c0621',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -3616,7 +3623,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-17T13:56:41.023Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-17T19:40:30.900Z'),
     ),
     connectionId: '<id>',
 );

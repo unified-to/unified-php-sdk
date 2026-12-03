@@ -12,13 +12,14 @@ namespace Unified\Unified_to\Models\Shared;
 class Person
 {
     /**
-     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     * $hashes
      *
-     * @var ?\DateTime $createdAt
+     * @var ?array<string> $hashes
      */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('created_at')]
+    #[\Speakeasy\Serializer\Annotation\SerializedName('hashes')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public ?\DateTime $createdAt = null;
+    public ?array $hashes = null;
 
     /**
      *
@@ -29,6 +30,35 @@ class Person
     public ?string $id = null;
 
     /**
+     * internal: version of the key this person was last written with; each hash also carries its own `v<version>:` prefix, for an emergency key rotation
+     *
+     * @var ?float $keyVersion
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('key_version')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?float $keyVersion = null;
+
+    /**
+     * internal: last time a record with these emails was seen in the workspace's data; drives the retention TTL (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $lastSeenAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('last_seen_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $lastSeenAt = null;
+
+    /**
+     * internal: a merged-away person's hashes, parked here until the surviving person holds them (crash-safe merge)
+     *
+     * @var ?array<string> $mergingHashes
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('merging_hashes')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $mergingHashes = null;
+
+    /**
+     * set when this person was merged into another; clients should follow new_id to the surviving record
      *
      * @var ?string $newId
      */
@@ -37,7 +67,7 @@ class Person
     public ?string $newId = null;
 
     /**
-     * $previousIds
+     * ids of persons that were merged into this one; a stored id matching any of these refers to this person
      *
      * @var ?array<string> $previousIds
      */
@@ -47,28 +77,46 @@ class Person
     public ?array $previousIds = null;
 
     /**
-     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     * internal: each hash with the connection whose record carried it, so deleting the connection deletes its data
      *
-     * @var ?\DateTime $updatedAt
+     * @var ?array<\Unified\Unified_to\Models\Shared\PersonSource> $sources
      */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('updated_at')]
+    #[\Speakeasy\Serializer\Annotation\SerializedName('sources')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Unified\Unified_to\Models\Shared\PersonSource>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public ?\DateTime $updatedAt = null;
+    public ?array $sources = null;
 
     /**
-     * @param  ?\DateTime  $createdAt
+     * internal: the person's scope. The workspace whose records built it (unified_person), or the reserved GLOBAL_PERSON_SCOPE for the shared cross-workspace graph (unified_person_global). never returned by the API (reference to KmsSpace)
+     *
+     * @var ?string $workspaceId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('workspace_id')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $workspaceId = null;
+
+    /**
+     * @param  ?array<string>  $hashes
      * @param  ?string  $id
+     * @param  ?float  $keyVersion
+     * @param  ?\DateTime  $lastSeenAt
+     * @param  ?array<string>  $mergingHashes
      * @param  ?string  $newId
      * @param  ?array<string>  $previousIds
-     * @param  ?\DateTime  $updatedAt
+     * @param  ?array<\Unified\Unified_to\Models\Shared\PersonSource>  $sources
+     * @param  ?string  $workspaceId
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $id = null, ?string $newId = null, ?array $previousIds = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $hashes = null, ?string $id = null, ?float $keyVersion = null, ?\DateTime $lastSeenAt = null, ?array $mergingHashes = null, ?string $newId = null, ?array $previousIds = null, ?array $sources = null, ?string $workspaceId = null)
     {
-        $this->createdAt = $createdAt;
+        $this->hashes = $hashes;
         $this->id = $id;
+        $this->keyVersion = $keyVersion;
+        $this->lastSeenAt = $lastSeenAt;
+        $this->mergingHashes = $mergingHashes;
         $this->newId = $newId;
         $this->previousIds = $previousIds;
-        $this->updatedAt = $updatedAt;
+        $this->sources = $sources;
+        $this->workspaceId = $workspaceId;
     }
 }

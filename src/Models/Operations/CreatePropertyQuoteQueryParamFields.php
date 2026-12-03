@@ -25,5 +25,6 @@ enum CreatePropertyQuoteQueryParamFields: string
     case TotalAmount = 'total_amount';
     case DepositAmount = 'deposit_amount';
     case LineItems = 'line_items';
+    case RateplanId = 'rateplan_id';
     case Raw = 'raw';
 }

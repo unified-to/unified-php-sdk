@@ -38,7 +38,7 @@ $request = new Operations\CreateGenaiEmbeddingRequest(
         dimension: 423,
         embeddings: 'Venia tutis cernuus viscus officiis utilis porro utique.',
         encodingFormat: Shared\EncodingFormat::Float,
-        id: '55e1b048-a27d-468a-8df0-dbdb982962a5',
+        id: 'a3f58471-a300-42d6-9935-7f34f2a0b80b',
         maxTokens: 223,
         tokensUsed: 836,
         type: 'classification',
