@@ -93,7 +93,7 @@ $request = new Operations\CreatePrintingQuoteRequest(
         createdAt: Utils\Utils::parseDateTime('2019-01-02T03:42:06.944Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '7efb337a-8bad-4063-8af8-102b7d3237d0',
+        id: 'ed3ac371-a547-4cd1-968f-0eabc1466f70',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -221,9 +221,9 @@ $request = new Operations\CreatePropertyQuoteRequest(
         createdAt: Utils\Utils::parseDateTime('2020-12-18T19:14:11.415Z'),
         currency: 'USD',
         depositAmount: 594.54,
-        endAt: Utils\Utils::parseDateTime('2026-12-17'),
+        endAt: Utils\Utils::parseDateTime('2026-12-18'),
         guests: 2,
-        id: '4528d140-23ef-4800-8922-4f83260d2575',
+        id: 'f70a398f-59d6-4f46-9038-e0af60670299',
         lineItems: [
             new Shared\PropertyLineitem(
                 amount: 1665,
@@ -245,7 +245,7 @@ $request = new Operations\CreatePropertyQuoteRequest(
                 type: Shared\PropertyLineitemType::Tax,
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2026-12-08'),
+        startAt: Utils\Utils::parseDateTime('2026-12-09'),
         totalAmount: 1981.8,
     ),
     connectionId: '<id>',

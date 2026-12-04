@@ -140,6 +140,16 @@ class WorkspaceIntegrationOutput
     public ?string $refreshUrl = null;
 
     /**
+     * every permission the integration offered when `permissions` was last saved; permissions added since are new to this workspace
+     *
+     * @var ?array<\Unified\Unified_to\Models\Shared\PropertyWorkspaceIntegrationReviewedPermissions> $reviewedPermissions
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('reviewed_permissions')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Unified\Unified_to\Models\Shared\PropertyWorkspaceIntegrationReviewedPermissions>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $reviewedPermissions = null;
+
+    /**
      * the ID of the SecretsManager object
      *
      * @var ?string $secretsmanagerId
@@ -226,6 +236,7 @@ class WorkspaceIntegrationOutput
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyWorkspaceIntegrationPermissions>  $permissions
      * @param  ?bool  $promptRegion
      * @param  ?string  $refreshUrl
+     * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyWorkspaceIntegrationReviewedPermissions>  $reviewedPermissions
      * @param  ?string  $secretsmanagerId
      * @param  ?string  $secretsmanagerKey
      * @param  ?string  $successRedirect
@@ -235,7 +246,7 @@ class WorkspaceIntegrationOutput
      * @param  ?string  $workspaceId
      * @phpstan-pure
      */
-    public function __construct(string $integrationType, bool $isActive, ?string $apiUrl = null, ?PropertyWorkspaceIntegrationAuthOutput $auth = null, ?AuthType $authType = null, ?string $authorizeUrl = null, ?string $baseUrl = null, ?array $categories = null, ?\DateTime $createdAt = null, ?string $failureRedirect = null, ?string $id = null, ?PropertyWorkspaceIntegrationOverridenScopes $overridenScopes = null, ?array $permissions = null, ?bool $promptRegion = null, ?string $refreshUrl = null, ?string $secretsmanagerId = null, ?string $secretsmanagerKey = null, ?string $successRedirect = null, ?string $tokenUrl = null, ?\DateTime $updatedAt = null, ?bool $useUnifiedRedirect = null, ?string $workspaceId = null, ?string $environment = 'Production')
+    public function __construct(string $integrationType, bool $isActive, ?string $apiUrl = null, ?PropertyWorkspaceIntegrationAuthOutput $auth = null, ?AuthType $authType = null, ?string $authorizeUrl = null, ?string $baseUrl = null, ?array $categories = null, ?\DateTime $createdAt = null, ?string $failureRedirect = null, ?string $id = null, ?PropertyWorkspaceIntegrationOverridenScopes $overridenScopes = null, ?array $permissions = null, ?bool $promptRegion = null, ?string $refreshUrl = null, ?array $reviewedPermissions = null, ?string $secretsmanagerId = null, ?string $secretsmanagerKey = null, ?string $successRedirect = null, ?string $tokenUrl = null, ?\DateTime $updatedAt = null, ?bool $useUnifiedRedirect = null, ?string $workspaceId = null, ?string $environment = 'Production')
     {
         $this->integrationType = $integrationType;
         $this->isActive = $isActive;
@@ -252,6 +263,7 @@ class WorkspaceIntegrationOutput
         $this->permissions = $permissions;
         $this->promptRegion = $promptRegion;
         $this->refreshUrl = $refreshUrl;
+        $this->reviewedPermissions = $reviewedPermissions;
         $this->secretsmanagerId = $secretsmanagerId;
         $this->secretsmanagerKey = $secretsmanagerKey;
         $this->successRedirect = $successRedirect;
