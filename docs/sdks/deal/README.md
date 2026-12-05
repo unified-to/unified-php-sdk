@@ -37,19 +37,19 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateCrmDealRequest(
     crmDeal: new Shared\CrmDeal(
         amount: 98162,
-        closedAt: Utils\Utils::parseDateTime('2024-03-19T12:52:24.292Z'),
-        closingAt: Utils\Utils::parseDateTime('2025-09-29T07:21:13.413Z'),
+        closedAt: Utils\Utils::parseDateTime('2024-03-19T17:59:47.506Z'),
+        closingAt: Utils\Utils::parseDateTime('2025-09-29T23:31:45.877Z'),
         createdAt: Utils\Utils::parseDateTime('2023-07-04T12:48:48.470Z'),
         currency: 'USD',
         description: 'Trans tubineus adfectus cubo causa suus.',
-        id: 'c6c58618-d8d0-4d46-ad58-986099bc236e',
+        id: '0d1b0f4f-c7ef-4d1c-a471-383e70771caf',
         metadata: [
             new Shared\CrmMetadata(
                 extraData: [
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '9e6533d6-ae47-44c5-aa88-801db4f2977c',
+                id: '3c0bca54-6195-4b3a-acbc-ca0020ce3c96',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tandem',
@@ -62,7 +62,7 @@ $request = new Operations\CreateCrmDealRequest(
             'sol',
             'odit',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-10-28T20:36:22.470Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-29T06:08:48.153Z'),
         wonReason: 'Libero soleo cetera unus caterva.',
     ),
     connectionId: '<id>',
@@ -220,19 +220,19 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchCrmDealRequest(
     crmDeal: new Shared\CrmDeal(
         amount: 98162,
-        closedAt: Utils\Utils::parseDateTime('2024-03-19T12:52:24.294Z'),
-        closingAt: Utils\Utils::parseDateTime('2025-09-29T07:21:13.420Z'),
+        closedAt: Utils\Utils::parseDateTime('2024-03-19T17:59:47.507Z'),
+        closingAt: Utils\Utils::parseDateTime('2025-09-29T23:31:45.880Z'),
         createdAt: Utils\Utils::parseDateTime('2023-07-04T12:48:48.470Z'),
         currency: 'USD',
         description: 'Trans tubineus adfectus cubo causa suus.',
-        id: '5c3a48ed-9c1b-4868-ac9d-228968e4f1e0',
+        id: '42dded86-32cb-4407-9bf4-d7f3a9da2a89',
         metadata: [
             new Shared\CrmMetadata(
                 extraData: [
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'd6334f6b-6d19-4136-8a5d-2322fe40a79b',
+                id: 'a3abc3a7-2cd7-41da-8ef1-20735d1f3b8e',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tandem',
@@ -245,7 +245,7 @@ $request = new Operations\PatchCrmDealRequest(
             'sol',
             'odit',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-10-28T20:36:22.474Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-29T06:08:48.155Z'),
         wonReason: 'Libero soleo cetera unus caterva.',
     ),
     connectionId: '<id>',
@@ -354,19 +354,19 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateCrmDealRequest(
     crmDeal: new Shared\CrmDeal(
         amount: 98162,
-        closedAt: Utils\Utils::parseDateTime('2024-03-19T12:52:24.294Z'),
-        closingAt: Utils\Utils::parseDateTime('2025-09-29T07:21:13.420Z'),
+        closedAt: Utils\Utils::parseDateTime('2024-03-19T17:59:47.507Z'),
+        closingAt: Utils\Utils::parseDateTime('2025-09-29T23:31:45.880Z'),
         createdAt: Utils\Utils::parseDateTime('2023-07-04T12:48:48.470Z'),
         currency: 'USD',
         description: 'Trans tubineus adfectus cubo causa suus.',
-        id: '5c3a48ed-9c1b-4868-ac9d-228968e4f1e0',
+        id: '42dded86-32cb-4407-9bf4-d7f3a9da2a89',
         metadata: [
             new Shared\CrmMetadata(
                 extraData: [
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'd6334f6b-6d19-4136-8a5d-2322fe40a79b',
+                id: 'a3abc3a7-2cd7-41da-8ef1-20735d1f3b8e',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tandem',
@@ -379,7 +379,7 @@ $request = new Operations\UpdateCrmDealRequest(
             'sol',
             'odit',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-10-28T20:36:22.474Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-29T06:08:48.155Z'),
         wonReason: 'Libero soleo cetera unus caterva.',
     ),
     connectionId: '<id>',

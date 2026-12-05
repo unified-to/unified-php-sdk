@@ -54,7 +54,7 @@ $request = new Operations\CreateCommerceReviewRequest(
         content: 'Vix taedium thymum adipiscor amicitia.',
         createdAt: Utils\Utils::parseDateTime('2019-12-12T18:10:22.988Z'),
         helpfulVotes: 66,
-        id: 'e16655df-2b3d-47de-8e29-880aae183424',
+        id: '6e54b1e3-9fd0-4f19-9817-0291575c6a46',
         isFeatured: false,
         isPublic: true,
         isVerified: false,
@@ -62,10 +62,10 @@ $request = new Operations\CreateCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Teneo.',
                 height: 749,
-                id: '447e067b-ed49-4e1c-93ec-76b307e7bebe',
+                id: 'e08e530d-1280-4b7e-9e4e-5f497722c8fd',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'b6307e2a-d46a-4809-b9c0-48b3c36b913a',
+                        id: 'eef2089b-496b-4d88-8c06-4e247a5559ea',
                         slug: 'numquam',
                         value: 'bos',
                     ),
@@ -78,10 +78,10 @@ $request = new Operations\CreateCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Ratione vulticulus arbitro ultio pauci.',
                 height: 957,
-                id: '9894f2c0-074d-441c-8b0b-dcad052a5060',
+                id: '15fb9eb6-6f0e-4a74-8c17-ef0f3e34c7f6',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'e6fceaca-7acf-4d6d-9ba6-b93521cb534b',
+                        id: '012a494e-1936-4b98-a4db-8afec03431d9',
                         slug: 'timidus',
                         value: 'sol',
                     ),
@@ -97,7 +97,7 @@ $request = new Operations\CreateCommerceReviewRequest(
         status: Shared\CommerceReviewStatus::Approved,
         title: 'Auxilium.',
         unhelpfulVotes: 88,
-        updatedAt: Utils\Utils::parseDateTime('2025-09-26T19:55:52.365Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-27T16:25:39.002Z'),
         url: 'https://whispered-hawk.name',
         verifiedPurchase: true,
     ),
@@ -566,7 +566,7 @@ $request = new Operations\PatchCommerceReviewRequest(
         content: 'Vix taedium thymum adipiscor amicitia.',
         createdAt: Utils\Utils::parseDateTime('2019-12-12T18:10:22.988Z'),
         helpfulVotes: 66,
-        id: 'f1949f66-cc5e-486f-9f7d-ddaeff76e624',
+        id: '7e2a50f8-5540-4b1b-9bb8-7e0a0241a5a2',
         isFeatured: false,
         isPublic: true,
         isVerified: false,
@@ -574,10 +574,10 @@ $request = new Operations\PatchCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Teneo.',
                 height: 749,
-                id: 'ea90685f-533f-4ea4-95b1-d5d2cc3dcc7f',
+                id: '0c37e4d1-70d8-495d-8912-be6729ee9ef2',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '9ed31665-a0af-41c2-b3cd-d1cd4b7d0b09',
+                        id: 'c3098e25-6aef-40b4-8fba-c5b3654b7002',
                         slug: 'numquam',
                         value: 'bos',
                     ),
@@ -590,10 +590,10 @@ $request = new Operations\PatchCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Ratione vulticulus arbitro ultio pauci.',
                 height: 957,
-                id: '0b1993b7-9d61-412e-9bb5-f37a13908b67',
+                id: '0cc4a632-7672-458c-8e12-b13377bac9a1',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '192fbb8f-e04b-4fd0-bd73-98bc697c2a60',
+                        id: 'e794812f-aba6-4025-8fc8-b37a1bc51f09',
                         slug: 'timidus',
                         value: 'sol',
                     ),
@@ -609,7 +609,7 @@ $request = new Operations\PatchCommerceReviewRequest(
         status: Shared\CommerceReviewStatus::Approved,
         title: 'Auxilium.',
         unhelpfulVotes: 88,
-        updatedAt: Utils\Utils::parseDateTime('2025-09-26T19:55:52.379Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-27T16:25:39.012Z'),
         url: 'https://whispered-hawk.name',
         verifiedPurchase: true,
     ),
@@ -699,13 +699,13 @@ $request = new Operations\PatchPropertyReviewRequest(
         ],
         content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
         createdAt: Utils\Utils::parseDateTime('2022-10-17T11:17:07.682Z'),
-        id: 'db86dd60-7106-421e-be94-319059cdfa21',
+        id: '24eca154-a292-411d-b333-06c994abe7e3',
         isPublic: true,
         metadata: [],
         privateFeedback: 'Patria stella magni.',
         rating: 3,
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-19T07:11:55.455Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-20T03:38:30.583Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -873,7 +873,7 @@ $request = new Operations\UpdateCommerceReviewRequest(
         content: 'Vix taedium thymum adipiscor amicitia.',
         createdAt: Utils\Utils::parseDateTime('2019-12-12T18:10:22.988Z'),
         helpfulVotes: 66,
-        id: 'f1949f66-cc5e-486f-9f7d-ddaeff76e624',
+        id: '7e2a50f8-5540-4b1b-9bb8-7e0a0241a5a2',
         isFeatured: false,
         isPublic: true,
         isVerified: false,
@@ -881,10 +881,10 @@ $request = new Operations\UpdateCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Teneo.',
                 height: 749,
-                id: 'ea90685f-533f-4ea4-95b1-d5d2cc3dcc7f',
+                id: '0c37e4d1-70d8-495d-8912-be6729ee9ef2',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '9ed31665-a0af-41c2-b3cd-d1cd4b7d0b09',
+                        id: 'c3098e25-6aef-40b4-8fba-c5b3654b7002',
                         slug: 'numquam',
                         value: 'bos',
                     ),
@@ -897,10 +897,10 @@ $request = new Operations\UpdateCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Ratione vulticulus arbitro ultio pauci.',
                 height: 957,
-                id: '0b1993b7-9d61-412e-9bb5-f37a13908b67',
+                id: '0cc4a632-7672-458c-8e12-b13377bac9a1',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '192fbb8f-e04b-4fd0-bd73-98bc697c2a60',
+                        id: 'e794812f-aba6-4025-8fc8-b37a1bc51f09',
                         slug: 'timidus',
                         value: 'sol',
                     ),
@@ -916,7 +916,7 @@ $request = new Operations\UpdateCommerceReviewRequest(
         status: Shared\CommerceReviewStatus::Approved,
         title: 'Auxilium.',
         unhelpfulVotes: 88,
-        updatedAt: Utils\Utils::parseDateTime('2025-09-26T19:55:52.379Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-27T16:25:39.012Z'),
         url: 'https://whispered-hawk.name',
         verifiedPurchase: true,
     ),
@@ -1006,13 +1006,13 @@ $request = new Operations\UpdatePropertyReviewRequest(
         ],
         content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
         createdAt: Utils\Utils::parseDateTime('2022-10-17T11:17:07.682Z'),
-        id: 'db86dd60-7106-421e-be94-319059cdfa21',
+        id: '24eca154-a292-411d-b333-06c994abe7e3',
         isPublic: true,
         metadata: [],
         privateFeedback: 'Patria stella magni.',
         rating: 3,
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-19T07:11:55.455Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-20T03:38:30.583Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

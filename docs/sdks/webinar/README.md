@@ -38,10 +38,10 @@ $request = new Operations\CreateCalendarWebinarRequest(
     calendarWebinar: new Shared\CalendarWebinar(
         conference: [],
         createdAt: Utils\Utils::parseDateTime('2022-07-06T11:45:14.631Z'),
-        endAt: Utils\Utils::parseDateTime('2025-12-01T15:28:16.595Z'),
+        endAt: Utils\Utils::parseDateTime('2025-12-02T10:32:10.995Z'),
         hasPolls: false,
         hasRecording: false,
-        id: '21a3fdcd-7093-4cd1-a731-76be38019cfc',
+        id: '02250b72-5340-482a-8ffd-3539d63159a9',
         isAutoApprove: false,
         isEnabled: true,
         isWebcast: false,
@@ -51,13 +51,13 @@ $request = new Operations\CreateCalendarWebinarRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 10,
-                endAt: Utils\Utils::parseDateTime('2023-09-12T10:05:41.486Z'),
+                endAt: Utils\Utils::parseDateTime('2023-09-12T16:43:44.325Z'),
                 excludedDates: [
-                    '2025-03-11T17:21:31.315Z',
+                    '2025-03-12T08:21:51.202Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Monthly,
                 includedDates: [
-                    '2024-05-16T19:58:10.766Z',
+                    '2024-05-17T06:23:42.176Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -448,16 +448,16 @@ $request = new Operations\CreateCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 3,
-                endAt: Utils\Utils::parseDateTime('2022-10-03T02:12:14.886Z'),
+                endAt: Utils\Utils::parseDateTime('2022-10-03T03:33:42.662Z'),
                 excludedDates: [
-                    '2024-09-23T20:21:40.083Z',
-                    '2024-09-07T20:56:24.289Z',
+                    '2024-09-24T08:46:43.906Z',
+                    '2024-09-08T09:06:46.794Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Daily,
                 includedDates: [
-                    '2024-04-11T18:26:26.514Z',
-                    '2026-02-18T11:22:24.662Z',
-                    '2023-08-25T13:59:13.247Z',
+                    '2024-04-12T04:19:43.618Z',
+                    '2026-02-19T07:38:47.716Z',
+                    '2023-08-25T20:20:52.053Z',
                 ],
                 interval: 1,
                 onDays: [
@@ -601,16 +601,16 @@ $request = new Operations\CreateCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 8,
-                endAt: Utils\Utils::parseDateTime('2026-09-06T01:06:13.276Z'),
+                endAt: Utils\Utils::parseDateTime('2026-09-07T00:26:05.820Z'),
                 excludedDates: [
-                    '2023-06-28T07:59:27.097Z',
-                    '2023-06-17T01:27:22.583Z',
+                    '2023-06-28T13:27:32.524Z',
+                    '2023-06-17T06:45:06.168Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Weekly,
                 includedDates: [
-                    '2024-04-20T00:43:06.793Z',
-                    '2023-08-31T13:19:19.571Z',
-                    '2024-10-19T18:05:40.538Z',
+                    '2024-04-20T10:43:59.650Z',
+                    '2023-08-31T19:46:27.842Z',
+                    '2024-10-20T06:54:33.452Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -763,11 +763,11 @@ $request = new Operations\CreateCalendarWebinarRequest(
         registrantPassword: '0W7J6Dhk',
         requireAddress: false,
         requireJobTitle: false,
-        startAt: Utils\Utils::parseDateTime('2025-05-29T10:04:03.250Z'),
+        startAt: Utils\Utils::parseDateTime('2025-05-30T02:16:44.450Z'),
         status: Shared\CalendarWebinarStatus::Tentative,
         subject: 'Ex cubo ancilla cresco textor.',
         timezone: 'Pacific/Pohnpei',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-12T20:45:00.936Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-13T21:07:14.727Z'),
         webUrl: 'https://nervous-perp.name/',
     ),
     connectionId: '<id>',
@@ -926,10 +926,10 @@ $request = new Operations\PatchCalendarWebinarRequest(
     calendarWebinar: new Shared\CalendarWebinar(
         conference: [],
         createdAt: Utils\Utils::parseDateTime('2022-07-06T11:45:14.631Z'),
-        endAt: Utils\Utils::parseDateTime('2025-12-01T15:28:16.608Z'),
+        endAt: Utils\Utils::parseDateTime('2025-12-02T10:32:11.006Z'),
         hasPolls: false,
         hasRecording: false,
-        id: '75016b0a-05b7-42b7-837e-748e6a47a947',
+        id: 'ed8ae657-56eb-46ca-b096-cdd16b4439de',
         isAutoApprove: false,
         isEnabled: true,
         isWebcast: false,
@@ -939,13 +939,13 @@ $request = new Operations\PatchCalendarWebinarRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 10,
-                endAt: Utils\Utils::parseDateTime('2023-09-12T10:05:41.490Z'),
+                endAt: Utils\Utils::parseDateTime('2023-09-12T16:43:44.329Z'),
                 excludedDates: [
-                    '2025-03-11T17:21:31.326Z',
+                    '2025-03-12T08:21:51.211Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Monthly,
                 includedDates: [
-                    '2024-05-16T19:58:10.773Z',
+                    '2024-05-17T06:23:42.182Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -1336,16 +1336,16 @@ $request = new Operations\PatchCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 3,
-                endAt: Utils\Utils::parseDateTime('2022-10-03T02:12:14.887Z'),
+                endAt: Utils\Utils::parseDateTime('2022-10-03T03:33:42.663Z'),
                 excludedDates: [
-                    '2024-09-23T20:21:40.092Z',
-                    '2024-09-07T20:56:24.297Z',
+                    '2024-09-24T08:46:43.913Z',
+                    '2024-09-08T09:06:46.801Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Daily,
                 includedDates: [
-                    '2024-04-11T18:26:26.521Z',
-                    '2026-02-18T11:22:24.676Z',
-                    '2023-08-25T13:59:13.251Z',
+                    '2024-04-12T04:19:43.624Z',
+                    '2026-02-19T07:38:47.729Z',
+                    '2023-08-25T20:20:52.057Z',
                 ],
                 interval: 1,
                 onDays: [
@@ -1489,16 +1489,16 @@ $request = new Operations\PatchCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 8,
-                endAt: Utils\Utils::parseDateTime('2026-09-06T01:06:13.292Z'),
+                endAt: Utils\Utils::parseDateTime('2026-09-07T00:26:05.835Z'),
                 excludedDates: [
-                    '2023-06-28T07:59:27.101Z',
-                    '2023-06-17T01:27:22.586Z',
+                    '2023-06-28T13:27:32.527Z',
+                    '2023-06-17T06:45:06.172Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Weekly,
                 includedDates: [
-                    '2024-04-20T00:43:06.800Z',
-                    '2023-08-31T13:19:19.575Z',
-                    '2024-10-19T18:05:40.546Z',
+                    '2024-04-20T10:43:59.656Z',
+                    '2023-08-31T19:46:27.846Z',
+                    '2024-10-20T06:54:33.460Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -1651,11 +1651,11 @@ $request = new Operations\PatchCalendarWebinarRequest(
         registrantPassword: '0W7J6Dhk',
         requireAddress: false,
         requireJobTitle: false,
-        startAt: Utils\Utils::parseDateTime('2025-05-29T10:04:03.261Z'),
+        startAt: Utils\Utils::parseDateTime('2025-05-30T02:16:44.460Z'),
         status: Shared\CalendarWebinarStatus::Tentative,
         subject: 'Ex cubo ancilla cresco textor.',
         timezone: 'Pacific/Pohnpei',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-12T20:45:00.953Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-13T21:07:14.742Z'),
         webUrl: 'https://nervous-perp.name/',
     ),
     connectionId: '<id>',
@@ -1765,10 +1765,10 @@ $request = new Operations\UpdateCalendarWebinarRequest(
     calendarWebinar: new Shared\CalendarWebinar(
         conference: [],
         createdAt: Utils\Utils::parseDateTime('2022-07-06T11:45:14.631Z'),
-        endAt: Utils\Utils::parseDateTime('2025-12-01T15:28:16.608Z'),
+        endAt: Utils\Utils::parseDateTime('2025-12-02T10:32:11.006Z'),
         hasPolls: false,
         hasRecording: false,
-        id: '75016b0a-05b7-42b7-837e-748e6a47a947',
+        id: 'ed8ae657-56eb-46ca-b096-cdd16b4439de',
         isAutoApprove: false,
         isEnabled: true,
         isWebcast: false,
@@ -1778,13 +1778,13 @@ $request = new Operations\UpdateCalendarWebinarRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 10,
-                endAt: Utils\Utils::parseDateTime('2023-09-12T10:05:41.490Z'),
+                endAt: Utils\Utils::parseDateTime('2023-09-12T16:43:44.329Z'),
                 excludedDates: [
-                    '2025-03-11T17:21:31.326Z',
+                    '2025-03-12T08:21:51.211Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Monthly,
                 includedDates: [
-                    '2024-05-16T19:58:10.773Z',
+                    '2024-05-17T06:23:42.182Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -2175,16 +2175,16 @@ $request = new Operations\UpdateCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 3,
-                endAt: Utils\Utils::parseDateTime('2022-10-03T02:12:14.887Z'),
+                endAt: Utils\Utils::parseDateTime('2022-10-03T03:33:42.663Z'),
                 excludedDates: [
-                    '2024-09-23T20:21:40.092Z',
-                    '2024-09-07T20:56:24.297Z',
+                    '2024-09-24T08:46:43.913Z',
+                    '2024-09-08T09:06:46.801Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Daily,
                 includedDates: [
-                    '2024-04-11T18:26:26.521Z',
-                    '2026-02-18T11:22:24.676Z',
-                    '2023-08-25T13:59:13.251Z',
+                    '2024-04-12T04:19:43.624Z',
+                    '2026-02-19T07:38:47.729Z',
+                    '2023-08-25T20:20:52.057Z',
                 ],
                 interval: 1,
                 onDays: [
@@ -2328,16 +2328,16 @@ $request = new Operations\UpdateCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 8,
-                endAt: Utils\Utils::parseDateTime('2026-09-06T01:06:13.292Z'),
+                endAt: Utils\Utils::parseDateTime('2026-09-07T00:26:05.835Z'),
                 excludedDates: [
-                    '2023-06-28T07:59:27.101Z',
-                    '2023-06-17T01:27:22.586Z',
+                    '2023-06-28T13:27:32.527Z',
+                    '2023-06-17T06:45:06.172Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Weekly,
                 includedDates: [
-                    '2024-04-20T00:43:06.800Z',
-                    '2023-08-31T13:19:19.575Z',
-                    '2024-10-19T18:05:40.546Z',
+                    '2024-04-20T10:43:59.656Z',
+                    '2023-08-31T19:46:27.846Z',
+                    '2024-10-20T06:54:33.460Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -2490,11 +2490,11 @@ $request = new Operations\UpdateCalendarWebinarRequest(
         registrantPassword: '0W7J6Dhk',
         requireAddress: false,
         requireJobTitle: false,
-        startAt: Utils\Utils::parseDateTime('2025-05-29T10:04:03.261Z'),
+        startAt: Utils\Utils::parseDateTime('2025-05-30T02:16:44.460Z'),
         status: Shared\CalendarWebinarStatus::Tentative,
         subject: 'Ex cubo ancilla cresco textor.',
         timezone: 'Pacific/Pohnpei',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-12T20:45:00.953Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-13T21:07:14.742Z'),
         webUrl: 'https://nervous-perp.name/',
     ),
     connectionId: '<id>',
