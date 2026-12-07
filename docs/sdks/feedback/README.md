@@ -34,7 +34,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreatePerformanceFeedbackRequest(
     performanceFeedback: new Shared\PerformanceFeedback(
         createdAt: Utils\Utils::parseDateTime('2023-04-11T16:21:53.862Z'),
-        id: '5273abde-7557-4423-8ba1-c2299f62152d',
+        id: '2eeda1ec-6df6-46a3-88b2-42b5ae3549a1',
         isVisible: true,
         message: 'Aestus viscus curo iure cernuus contigo damno decor carpo succedo est tergiversatio.',
         metadata: [],
@@ -43,7 +43,7 @@ $request = new Operations\CreatePerformanceFeedbackRequest(
             'mathematics',
         ],
         type: Shared\PerformanceFeedbackType::Praise,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-04T16:35:14.216Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-04T16:59:29.596Z'),
         userId: '<id>',
     ),
     connectionId: '<id>',
