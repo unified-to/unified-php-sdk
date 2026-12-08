@@ -15,5 +15,6 @@ enum SocialMediaType: string
     case Photo = 'PHOTO';
     case Video = 'VIDEO';
     case Gif = 'GIF';
+    case Document = 'DOCUMENT';
     case Other = 'OTHER';
 }

@@ -7,6 +7,7 @@
 * [createHealthcarePatient](#createhealthcarepatient) - Create a patient
 * [getFhirPatient](#getfhirpatient) - Read a Patient
 * [getHealthcarePatient](#gethealthcarepatient) - Retrieve a patient
+* [getHealthcarePatientRecord](#gethealthcarepatientrecord) - Retrieve a patient's record
 * [listFhirPatients](#listfhirpatients) - Search Patient resources
 * [listHealthcarePatients](#listhealthcarepatients) - List all patients
 * [patchHealthcarePatient](#patchhealthcarepatient) - Update a patient
@@ -44,7 +45,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-03',
+        birthdate: '1942-01-06',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -67,7 +68,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: '31dc40ca-13dd-4e48-be10-5d7978771e6f',
+        id: '4d6900f1-ae00-47b0-b992-6c4136ae8036',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -87,7 +88,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-04T01:57:10.332Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-06T21:30:55.319Z'),
     ),
     connectionId: '<id>',
 );
@@ -212,6 +213,57 @@ if ($response->healthcarePatient !== null) {
 ### Response
 
 **[?Operations\GetHealthcarePatientResponse](../../Models/Operations/GetHealthcarePatientResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getHealthcarePatientRecord
+
+Returns the patient and their encounters, conditions, allergies, medications, observations, immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one response. Each object type is read with its own list endpoint (`patient_id` filter), which is billed and logged as a separate API call; this endpoint adds no call of its own. Each object type is read up to 500 items, in at most 10 pages. An object type that the integration doesn't support, that the connection may not read, that was cut off or that failed is listed in `issues` instead of failing the request. `updated_gte`, `start_gte` and `end_lt` only filter the object types whose integration supports that filter on its list endpoint; the other object types are returned unfiltered.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getHealthcarePatientRecord" method="get" path="/healthcare/{connection_id}/patient/{id}/record" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetHealthcarePatientRecordRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->patient->getHealthcarePatientRecord(
+    request: $request
+);
+
+if ($response->healthcarePatientRecord !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                                    | Type                                                                                                         | Required                                                                                                     | Description                                                                                                  |
+| ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                                   | [Operations\GetHealthcarePatientRecordRequest](../../Models/Operations/GetHealthcarePatientRecordRequest.md) | :heavy_check_mark:                                                                                           | The request object to use for the request.                                                                   |
+
+### Response
+
+**[?Operations\GetHealthcarePatientRecordResponse](../../Models/Operations/GetHealthcarePatientRecordResponse.md)**
 
 ### Errors
 
@@ -351,7 +403,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-03',
+        birthdate: '1942-01-06',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -374,7 +426,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: '2ea8298e-f504-4612-b9e1-5f0b0c75718b',
+        id: 'fd9fd6f6-d380-4ba3-be85-7fec766ed007',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -394,7 +446,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-04T01:57:10.345Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-06T21:30:55.335Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -457,7 +509,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-03',
+        birthdate: '1942-01-06',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -480,7 +532,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: '2ea8298e-f504-4612-b9e1-5f0b0c75718b',
+        id: 'fd9fd6f6-d380-4ba3-be85-7fec766ed007',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -500,7 +552,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-04T01:57:10.345Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-06T21:30:55.335Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

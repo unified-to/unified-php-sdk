@@ -26,6 +26,12 @@ enum UpdateSocialPostQueryParamFields: string
     case ScheduledAt = 'scheduled_at';
     case CallToAction = 'call_to_action';
     case Metrics = 'metrics';
+    case Platform = 'platform';
+    case PublishedAt = 'published_at';
+    case ErrorMessage = 'error_message';
+    case FirstComment = 'first_comment';
+    case Visibility = 'visibility';
+    case IsAiGenerated = 'is_ai_generated';
     case Metadata = 'metadata';
     case Raw = 'raw';
 }

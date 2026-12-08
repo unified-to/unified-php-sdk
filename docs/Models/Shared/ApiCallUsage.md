@@ -1,0 +1,14 @@
+# ApiCallUsage
+
+API call counts for a workspace, grouped by environment and/or day
+
+
+## Fields
+
+| Field                                                                                           | Type                                                                                            | Required                                                                                        | Description                                                                                     |
+| ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| `groupBy`                                                                                       | array<[Shared\PropertyApiCallUsageGroupBy](../../Models/Shared/PropertyApiCallUsageGroupBy.md)> | :heavy_check_mark:                                                                              | The groupings of each row                                                                       |
+| `gte`                                                                                           | *string*                                                                                        | :heavy_check_mark:                                                                              | First day counted (UTC, YYYY-MM-DD)                                                             |
+| `lte`                                                                                           | *string*                                                                                        | :heavy_check_mark:                                                                              | Last day counted (UTC, YYYY-MM-DD)                                                              |
+| `rows`                                                                                          | array<[Shared\ApiCallUsageRow](../../Models/Shared/ApiCallUsageRow.md)>                         | :heavy_check_mark:                                                                              | One row per group                                                                               |
+| `totals`                                                                                        | [Shared\PropertyApiCallUsageTotals](../../Models/Shared/PropertyApiCallUsageTotals.md)          | :heavy_check_mark:                                                                              | Sum of all the rows                                                                             |

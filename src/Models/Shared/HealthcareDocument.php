@@ -85,6 +85,24 @@ class HealthcareDocument
     public ?string $id = null;
 
     /**
+     * Whether the document was written by an AI or automated system rather than a person
+     *
+     * @var ?bool $isAiGenerated
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('is_ai_generated')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $isAiGenerated = null;
+
+    /**
+     * Whether the document is an unsigned draft awaiting clinician review and sign-off (e.g. FHIR docStatus preliminary)
+     *
+     * @var ?bool $isDraft
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('is_draft')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $isDraft = null;
+
+    /**
      * Custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata> $metadata
@@ -151,6 +169,15 @@ class HealthcareDocument
     public ?HealthcareDocumentStatus $status = null;
 
     /**
+     * Plain-text content of the document; on create, may be sent instead of document_data where text notes are accepted
+     *
+     * @var ?string $text
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('text')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $text = null;
+
+    /**
      * Unified, normalized kind of clinical document (OTHER when unmappable)
      *
      * @var ?\Unified\Unified_to\Models\Shared\HealthcareDocumentType $type
@@ -178,6 +205,8 @@ class HealthcareDocument
      * @param  ?string  $encounterId
      * @param  ?string  $filename
      * @param  ?string  $id
+     * @param  ?bool  $isAiGenerated
+     * @param  ?bool  $isDraft
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $mimeType
      * @param  ?string  $name
@@ -185,11 +214,12 @@ class HealthcareDocument
      * @param  ?string  $practitionerId
      * @param  ?array<string, mixed>  $raw
      * @param  ?\Unified\Unified_to\Models\Shared\HealthcareDocumentStatus  $status
+     * @param  ?string  $text
      * @param  ?\Unified\Unified_to\Models\Shared\HealthcareDocumentType  $type
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $authoredAt = null, ?array $codes = null, ?\DateTime $createdAt = null, ?string $documentData = null, ?string $documentUrl = null, ?string $encounterId = null, ?string $filename = null, ?string $id = null, ?array $metadata = null, ?string $mimeType = null, ?string $name = null, ?string $patientId = null, ?string $practitionerId = null, ?array $raw = null, ?HealthcareDocumentStatus $status = null, ?HealthcareDocumentType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $authoredAt = null, ?array $codes = null, ?\DateTime $createdAt = null, ?string $documentData = null, ?string $documentUrl = null, ?string $encounterId = null, ?string $filename = null, ?string $id = null, ?bool $isAiGenerated = null, ?bool $isDraft = null, ?array $metadata = null, ?string $mimeType = null, ?string $name = null, ?string $patientId = null, ?string $practitionerId = null, ?array $raw = null, ?HealthcareDocumentStatus $status = null, ?string $text = null, ?HealthcareDocumentType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->authoredAt = $authoredAt;
         $this->codes = $codes;
@@ -199,6 +229,8 @@ class HealthcareDocument
         $this->encounterId = $encounterId;
         $this->filename = $filename;
         $this->id = $id;
+        $this->isAiGenerated = $isAiGenerated;
+        $this->isDraft = $isDraft;
         $this->metadata = $metadata;
         $this->mimeType = $mimeType;
         $this->name = $name;
@@ -206,6 +238,7 @@ class HealthcareDocument
         $this->practitionerId = $practitionerId;
         $this->raw = $raw;
         $this->status = $status;
+        $this->text = $text;
         $this->type = $type;
         $this->updatedAt = $updatedAt;
     }

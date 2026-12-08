@@ -56,6 +56,15 @@ class SocialMedia
     public ?float $position = null;
 
     /**
+     * Thumbnail or cover image URL for video media
+     *
+     * @var ?string $thumbnailUrl
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('thumbnail_url')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $thumbnailUrl = null;
+
+    /**
      * Type of media
      *
      * @var ?\Unified\Unified_to\Models\Shared\SocialMediaType $type
@@ -80,17 +89,19 @@ class SocialMedia
      * @param  ?float  $height
      * @param  ?string  $id
      * @param  ?float  $position
+     * @param  ?string  $thumbnailUrl
      * @param  ?\Unified\Unified_to\Models\Shared\SocialMediaType  $type
      * @param  ?float  $width
      * @phpstan-pure
      */
-    public function __construct(string $url, ?string $alt = null, ?float $height = null, ?string $id = null, ?float $position = null, ?SocialMediaType $type = null, ?float $width = null)
+    public function __construct(string $url, ?string $alt = null, ?float $height = null, ?string $id = null, ?float $position = null, ?string $thumbnailUrl = null, ?SocialMediaType $type = null, ?float $width = null)
     {
         $this->url = $url;
         $this->alt = $alt;
         $this->height = $height;
         $this->id = $id;
         $this->position = $position;
+        $this->thumbnailUrl = $thumbnailUrl;
         $this->type = $type;
         $this->width = $width;
     }

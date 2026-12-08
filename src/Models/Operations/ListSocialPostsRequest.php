@@ -20,6 +20,14 @@ class ListSocialPostsRequest
     public string $connectionId;
 
     /**
+     * Posts published (or scheduled to publish) before this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?string $endLt
+     */
+    #[SpeakeasyMetadata('queryParam:style=form,explode=true,name=end_lt')]
+    public ?string $endLt = null;
+
+    /**
      * Fields to return
      *
      * @var ?array<\Unified\Unified_to\Models\Operations\ListSocialPostsQueryParamFields> $fields
@@ -80,6 +88,28 @@ class ListSocialPostsRequest
     public ?string $sort = null;
 
     /**
+     * Posts published (or scheduled to publish) at or after this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?string $startGte
+     */
+    #[SpeakeasyMetadata('queryParam:style=form,explode=true,name=start_gte')]
+    public ?string $startGte = null;
+
+    /**
+     *
+     * @var ?string $status
+     */
+    #[SpeakeasyMetadata('queryParam:style=form,explode=true,name=status')]
+    public ?string $status = null;
+
+    /**
+     *
+     * @var ?string $type
+     */
+    #[SpeakeasyMetadata('queryParam:style=form,explode=true,name=type')]
+    public ?string $type = null;
+
+    /**
      * Return only results whose updated date is equal or greater to this value (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      *
      * @var ?string $updatedGte
@@ -89,6 +119,7 @@ class ListSocialPostsRequest
 
     /**
      * @param  string  $connectionId
+     * @param  ?string  $endLt
      * @param  ?array<\Unified\Unified_to\Models\Operations\ListSocialPostsQueryParamFields>  $fields
      * @param  ?float  $limit
      * @param  ?float  $offset
@@ -97,12 +128,16 @@ class ListSocialPostsRequest
      * @param  ?string  $query
      * @param  ?string  $raw
      * @param  ?string  $sort
+     * @param  ?string  $startGte
+     * @param  ?string  $status
+     * @param  ?string  $type
      * @param  ?string  $updatedGte
      * @phpstan-pure
      */
-    public function __construct(string $connectionId, ?array $fields = null, ?float $limit = null, ?float $offset = null, ?string $order = null, ?string $profileId = null, ?string $query = null, ?string $raw = null, ?string $sort = null, ?string $updatedGte = null)
+    public function __construct(string $connectionId, ?string $endLt = null, ?array $fields = null, ?float $limit = null, ?float $offset = null, ?string $order = null, ?string $profileId = null, ?string $query = null, ?string $raw = null, ?string $sort = null, ?string $startGte = null, ?string $status = null, ?string $type = null, ?string $updatedGte = null)
     {
         $this->connectionId = $connectionId;
+        $this->endLt = $endLt;
         $this->fields = $fields;
         $this->limit = $limit;
         $this->offset = $offset;
@@ -111,6 +146,9 @@ class ListSocialPostsRequest
         $this->query = $query;
         $this->raw = $raw;
         $this->sort = $sort;
+        $this->startGte = $startGte;
+        $this->status = $status;
+        $this->type = $type;
         $this->updatedGte = $updatedGte;
     }
 }

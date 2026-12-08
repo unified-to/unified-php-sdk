@@ -34,4 +34,8 @@ enum UpdateUcCallQueryParamFields: string
     case Currency = 'currency';
     case ParentId = 'parent_id';
     case Instructions = 'instructions';
+    case QueueIdentifier = 'queue_identifier';
+    case Disposition = 'disposition';
+    case Notes = 'notes';
+    case Tags = 'tags';
 }

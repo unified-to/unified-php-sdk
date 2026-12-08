@@ -22,3 +22,6 @@
 | `AuthoredAt`     | authored_at      |
 | `Metadata`       | metadata         |
 | `Raw`            | raw              |
+| `IsDraft`        | is_draft         |
+| `IsAiGenerated`  | is_ai_generated  |
+| `Text`           | text             |

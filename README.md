@@ -43,7 +43,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8d2aebd3-05f5-435a-8668-ca87fc4e9ac7',
+        id: '6988f45f-8046-4d12-98e5-5f1228d0237b',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -56,7 +56,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-18T08:08:51.690Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-19T02:26:30.073Z'),
     ),
     connectionId: '<id>',
 );
@@ -106,7 +106,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8d2aebd3-05f5-435a-8668-ca87fc4e9ac7',
+        id: '6988f45f-8046-4d12-98e5-5f1228d0237b',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -119,7 +119,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-18T08:08:51.690Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-19T02:26:30.073Z'),
     ),
     connectionId: '<id>',
 );
@@ -436,6 +436,7 @@ if ($response->accountingAccount !== null) {
 
 * [getUnifiedApicall](docs/sdks/apicall/README.md#getunifiedapicall) - Retrieve specific API Call by its ID
 * [listUnifiedApicalls](docs/sdks/apicall/README.md#listunifiedapicalls) - Returns API Calls
+* [listUnifiedApicallusages](docs/sdks/apicall/README.md#listunifiedapicallusages) - Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
 
 ### [Application](docs/sdks/application/README.md)
 
@@ -1606,6 +1607,7 @@ if ($response->accountingAccount !== null) {
 * [getHealthcareMedication](docs/sdks/healthcare/README.md#gethealthcaremedication) - Retrieve a medication
 * [getHealthcareObservation](docs/sdks/healthcare/README.md#gethealthcareobservation) - Retrieve an observation
 * [getHealthcarePatient](docs/sdks/healthcare/README.md#gethealthcarepatient) - Retrieve a patient
+* [getHealthcarePatientRecord](docs/sdks/healthcare/README.md#gethealthcarepatientrecord) - Retrieve a patient's record
 * [getHealthcarePractitioner](docs/sdks/healthcare/README.md#gethealthcarepractitioner) - Retrieve a practitioner
 * [getHealthcareProcedure](docs/sdks/healthcare/README.md#gethealthcareprocedure) - Retrieve a procedure
 * [getHealthcareReport](docs/sdks/healthcare/README.md#gethealthcarereport) - Retrieve a report
@@ -2290,6 +2292,7 @@ if ($response->accountingAccount !== null) {
 * [createHealthcarePatient](docs/sdks/patient/README.md#createhealthcarepatient) - Create a patient
 * [getFhirPatient](docs/sdks/patient/README.md#getfhirpatient) - Read a Patient
 * [getHealthcarePatient](docs/sdks/patient/README.md#gethealthcarepatient) - Retrieve a patient
+* [getHealthcarePatientRecord](docs/sdks/patient/README.md#gethealthcarepatientrecord) - Retrieve a patient's record
 * [listFhirPatients](docs/sdks/patient/README.md#listfhirpatients) - Search Patient resources
 * [listHealthcarePatients](docs/sdks/patient/README.md#listhealthcarepatients) - List all patients
 * [patchHealthcarePatient](docs/sdks/patient/README.md#patchhealthcarepatient) - Update a patient
@@ -3282,6 +3285,7 @@ if ($response->accountingAccount !== null) {
 * [getUnifiedWebhook](docs/sdks/unified/README.md#getunifiedwebhook) - Retrieve webhook by its ID
 * [getUnifiedWorkspaceintegration](docs/sdks/unified/README.md#getunifiedworkspaceintegration) - Retrieve workspace integration
 * [listUnifiedApicalls](docs/sdks/unified/README.md#listunifiedapicalls) - Returns API Calls
+* [listUnifiedApicallusages](docs/sdks/unified/README.md#listunifiedapicallusages) - Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
 * [listUnifiedConnections](docs/sdks/unified/README.md#listunifiedconnections) - List all connections
 * [listUnifiedEnvironments](docs/sdks/unified/README.md#listunifiedenvironments) - Returns all environments
 * [listUnifiedIntegrationWorkspaces](docs/sdks/unified/README.md#listunifiedintegrationworkspaces) - Returns all activated integrations in a workspace
@@ -3485,7 +3489,7 @@ try {
             currency: 'CAD',
             customerDefinedCode: '6170',
             description: 'Comedo vilitas harum cupiditate animus quo iste.',
-            id: '8d2aebd3-05f5-435a-8668-ca87fc4e9ac7',
+            id: '6988f45f-8046-4d12-98e5-5f1228d0237b',
             isPayable: false,
             metadata: [],
             name: 'Savings Account',
@@ -3498,7 +3502,7 @@ try {
                 ),
             ],
             type: Shared\Type::AccountsReceivable,
-            updatedAt: Utils\Utils::parseDateTime('2023-08-18T08:08:51.690Z'),
+            updatedAt: Utils\Utils::parseDateTime('2023-08-19T02:26:30.073Z'),
         ),
         connectionId: '<id>',
     );
@@ -3556,7 +3560,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8d2aebd3-05f5-435a-8668-ca87fc4e9ac7',
+        id: '6988f45f-8046-4d12-98e5-5f1228d0237b',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -3569,7 +3573,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-18T08:08:51.690Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-19T02:26:30.073Z'),
     ),
     connectionId: '<id>',
 );
@@ -3610,7 +3614,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8d2aebd3-05f5-435a-8668-ca87fc4e9ac7',
+        id: '6988f45f-8046-4d12-98e5-5f1228d0237b',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -3623,7 +3627,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-18T08:08:51.690Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-19T02:26:30.073Z'),
     ),
     connectionId: '<id>',
 );

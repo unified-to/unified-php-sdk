@@ -75,6 +75,24 @@ class SocialComment
     public ?string $id = null;
 
     /**
+     * True if the comment was deleted but is still reported by the network
+     *
+     * @var ?bool $isDeleted
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('is_deleted')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $isDeleted = null;
+
+    /**
+     * True if the connected social profile wrote the comment
+     *
+     * @var ?bool $isFromProfile
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('is_from_profile')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $isFromProfile = null;
+
+    /**
      * True if the comment is hidden or held for moderation
      *
      * @var ?bool $isHidden
@@ -146,6 +164,8 @@ class SocialComment
      * @param  ?string  $content
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $id
+     * @param  ?bool  $isDeleted
+     * @param  ?bool  $isFromProfile
      * @param  ?bool  $isHidden
      * @param  ?\Unified\Unified_to\Models\Shared\PropertySocialCommentMetrics  $metrics
      * @param  ?string  $parentId
@@ -155,7 +175,7 @@ class SocialComment
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?string $authorAvatarUrl = null, ?string $authorIdentifier = null, ?string $authorName = null, ?string $authorUsername = null, ?string $content = null, ?\DateTime $createdAt = null, ?string $id = null, ?bool $isHidden = null, ?PropertySocialCommentMetrics $metrics = null, ?string $parentId = null, ?string $postId = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?string $authorAvatarUrl = null, ?string $authorIdentifier = null, ?string $authorName = null, ?string $authorUsername = null, ?string $content = null, ?\DateTime $createdAt = null, ?string $id = null, ?bool $isDeleted = null, ?bool $isFromProfile = null, ?bool $isHidden = null, ?PropertySocialCommentMetrics $metrics = null, ?string $parentId = null, ?string $postId = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->authorAvatarUrl = $authorAvatarUrl;
         $this->authorIdentifier = $authorIdentifier;
@@ -164,6 +184,8 @@ class SocialComment
         $this->content = $content;
         $this->createdAt = $createdAt;
         $this->id = $id;
+        $this->isDeleted = $isDeleted;
+        $this->isFromProfile = $isFromProfile;
         $this->isHidden = $isHidden;
         $this->metrics = $metrics;
         $this->parentId = $parentId;

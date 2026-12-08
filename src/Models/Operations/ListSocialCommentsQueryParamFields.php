@@ -23,6 +23,8 @@ enum ListSocialCommentsQueryParamFields: string
     case Content = 'content';
     case Url = 'url';
     case IsHidden = 'is_hidden';
+    case IsDeleted = 'is_deleted';
+    case IsFromProfile = 'is_from_profile';
     case Metrics = 'metrics';
     case Raw = 'raw';
 }

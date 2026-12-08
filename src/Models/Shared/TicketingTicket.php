@@ -93,6 +93,15 @@ class TicketingTicket
     public ?array $metadata = null;
 
     /**
+     * The integration's original status, e.g. a custom workflow status
+     *
+     * @var ?string $originalStatus
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('original_status')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $originalStatus = null;
+
+    /**
      *
      * @var ?string $priority
      */
@@ -192,6 +201,7 @@ class TicketingTicket
      * @param  ?\DateTime  $dueAt
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\TicketingMetadata>  $metadata
+     * @param  ?string  $originalStatus
      * @param  ?string  $priority
      * @param  ?array<string, mixed>  $raw
      * @param  ?string  $source
@@ -204,7 +214,7 @@ class TicketingTicket
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?array $attachmentIds = null, ?string $categoryId = null, ?\DateTime $closedAt = null, ?\DateTime $createdAt = null, ?string $customerId = null, ?string $description = null, ?\DateTime $dueAt = null, ?string $id = null, ?array $metadata = null, ?string $priority = null, ?array $raw = null, ?string $source = null, ?string $sourceRef = null, ?TicketingTicketStatus $status = null, ?string $subject = null, ?array $tags = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null)
+    public function __construct(?array $attachmentIds = null, ?string $categoryId = null, ?\DateTime $closedAt = null, ?\DateTime $createdAt = null, ?string $customerId = null, ?string $description = null, ?\DateTime $dueAt = null, ?string $id = null, ?array $metadata = null, ?string $originalStatus = null, ?string $priority = null, ?array $raw = null, ?string $source = null, ?string $sourceRef = null, ?TicketingTicketStatus $status = null, ?string $subject = null, ?array $tags = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null)
     {
         $this->attachmentIds = $attachmentIds;
         $this->categoryId = $categoryId;
@@ -215,6 +225,7 @@ class TicketingTicket
         $this->dueAt = $dueAt;
         $this->id = $id;
         $this->metadata = $metadata;
+        $this->originalStatus = $originalStatus;
         $this->priority = $priority;
         $this->raw = $raw;
         $this->source = $source;

@@ -39,7 +39,7 @@ $request = new Operations\CreateMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: '1dbbe5c3-cbf7-4085-a064-9ea0e1301817',
+        id: '75b5510e-e34d-4e8e-95b0-aff1e40768bc',
         isRequired: false,
         name: 'tollo',
         objectType: 'property_guest',
@@ -49,7 +49,7 @@ $request = new Operations\CreateMetadataMetadataRequest(
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-23T04:21:42.066Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-25T07:53:44.551Z'),
     ),
     connectionId: '<id>',
 );
@@ -257,7 +257,7 @@ $request = new Operations\PatchMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: '595e96b2-5f11-4311-a94d-7a456faf905a',
+        id: 'b1003bc7-137a-4d8c-822e-3b030153856b',
         isRequired: false,
         name: 'tollo',
         objectType: 'property_guest',
@@ -267,7 +267,7 @@ $request = new Operations\PatchMetadataMetadataRequest(
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-23T04:21:42.068Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-25T07:53:44.553Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -376,7 +376,7 @@ $request = new Operations\UpdateMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: '595e96b2-5f11-4311-a94d-7a456faf905a',
+        id: 'b1003bc7-137a-4d8c-822e-3b030153856b',
         isRequired: false,
         name: 'tollo',
         objectType: 'property_guest',
@@ -386,7 +386,7 @@ $request = new Operations\UpdateMetadataMetadataRequest(
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-23T04:21:42.068Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-25T07:53:44.553Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

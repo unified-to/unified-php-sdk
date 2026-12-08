@@ -38,5 +38,6 @@ enum ListTaskTasksQueryParamFields: string
     case TimeSpentUnit = 'time_spent_unit';
     case Progress = 'progress';
     case StoryPoints = 'story_points';
+    case OriginalStatus = 'original_status';
     case Raw = 'raw';
 }

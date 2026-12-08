@@ -37,11 +37,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateRepoBranchRequest(
     repoBranch: new Shared\RepoBranch(
         createdAt: Utils\Utils::parseDateTime('2019-02-24T09:33:48.540Z'),
-        id: '21f49984-c7fd-4551-a3f3-ec8cec50b52e',
+        id: 'e55afa26-8455-447e-8d5d-ccd5933450e2',
         metadata: [],
         name: 'feed-generate',
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2020-01-12T10:27:26.499Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-01-12T18:36:58.548Z'),
     ),
     connectionId: '<id>',
 );
@@ -198,11 +198,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchRepoBranchRequest(
     repoBranch: new Shared\RepoBranch(
         createdAt: Utils\Utils::parseDateTime('2019-02-24T09:33:48.540Z'),
-        id: '98212800-26cd-4ba1-8b27-3e8b27fdbe77',
+        id: 'd70b911a-9068-436c-9717-5103c9c95ea4',
         metadata: [],
         name: 'feed-generate',
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2020-01-12T10:27:26.500Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-01-12T18:36:58.548Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -310,11 +310,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateRepoBranchRequest(
     repoBranch: new Shared\RepoBranch(
         createdAt: Utils\Utils::parseDateTime('2019-02-24T09:33:48.540Z'),
-        id: '98212800-26cd-4ba1-8b27-3e8b27fdbe77',
+        id: 'd70b911a-9068-436c-9717-5103c9c95ea4',
         metadata: [],
         name: 'feed-generate',
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2020-01-12T10:27:26.500Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-01-12T18:36:58.548Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

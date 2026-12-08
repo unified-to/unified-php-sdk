@@ -76,6 +76,15 @@ class UcCall
     public ?string $currency = null;
 
     /**
+     * The vendor disposition / wrap-up code set on the call
+     *
+     * @var ?string $disposition
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('disposition')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $disposition = null;
+
+    /**
      * Call length in seconds
      *
      * @var ?float $durationSeconds
@@ -131,6 +140,15 @@ class UcCall
     public ?array $metadata = null;
 
     /**
+     * Agent notes on the call (wrap-up or disposition notes)
+     *
+     * @var ?string $notes
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('notes')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $notes = null;
+
+    /**
      * The parent call (leg) that this call belongs to
      *
      * @var ?string $parentId
@@ -138,6 +156,15 @@ class UcCall
     #[\Speakeasy\Serializer\Annotation\SerializedName('parent_id')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $parentId = null;
+
+    /**
+     * The vendor queue, skill, campaign or dialing list the call was routed through or placed into
+     *
+     * @var ?string $queueIdentifier
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('queue_identifier')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $queueIdentifier = null;
 
     /**
      * The raw data returned by the integration for this call
@@ -167,6 +194,16 @@ class UcCall
     #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\UcCallStatus|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?UcCallStatus $status = null;
+
+    /**
+     * Tags set on the call
+     *
+     * @var ?array<string> $tags
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('tags')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $tags = null;
 
     /**
      * The telephone number called
@@ -229,16 +266,20 @@ class UcCall
      * @param  ?float  $costAmount
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $currency
+     * @param  ?string  $disposition
      * @param  ?float  $durationSeconds
      * @param  ?\DateTime  $endAt
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\UcCallInstruction>  $instructions
      * @param  ?bool  $isPrivate
      * @param  ?array<\Unified\Unified_to\Models\Shared\UcMetadata>  $metadata
+     * @param  ?string  $notes
      * @param  ?string  $parentId
+     * @param  ?string  $queueIdentifier
      * @param  ?array<string, mixed>  $raw
      * @param  ?\DateTime  $startAt
      * @param  ?\Unified\Unified_to\Models\Shared\UcCallStatus  $status
+     * @param  ?array<string>  $tags
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyUcCallTelephone  $telephone
      * @param  ?\Unified\Unified_to\Models\Shared\UcCallType  $type
      * @param  ?\DateTime  $updatedAt
@@ -247,7 +288,7 @@ class UcCall
      * @param  ?string  $userPhone
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $answerAt = null, ?string $contactId = null, ?array $contacts = null, ?string $conversationIdentifier = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $durationSeconds = null, ?\DateTime $endAt = null, ?string $id = null, ?array $instructions = null, ?bool $isPrivate = null, ?array $metadata = null, ?string $parentId = null, ?array $raw = null, ?\DateTime $startAt = null, ?UcCallStatus $status = null, ?PropertyUcCallTelephone $telephone = null, ?UcCallType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?string $userName = null, ?string $userPhone = null)
+    public function __construct(?\DateTime $answerAt = null, ?string $contactId = null, ?array $contacts = null, ?string $conversationIdentifier = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $disposition = null, ?float $durationSeconds = null, ?\DateTime $endAt = null, ?string $id = null, ?array $instructions = null, ?bool $isPrivate = null, ?array $metadata = null, ?string $notes = null, ?string $parentId = null, ?string $queueIdentifier = null, ?array $raw = null, ?\DateTime $startAt = null, ?UcCallStatus $status = null, ?array $tags = null, ?PropertyUcCallTelephone $telephone = null, ?UcCallType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?string $userName = null, ?string $userPhone = null)
     {
         $this->answerAt = $answerAt;
         $this->contactId = $contactId;
@@ -256,16 +297,20 @@ class UcCall
         $this->costAmount = $costAmount;
         $this->createdAt = $createdAt;
         $this->currency = $currency;
+        $this->disposition = $disposition;
         $this->durationSeconds = $durationSeconds;
         $this->endAt = $endAt;
         $this->id = $id;
         $this->instructions = $instructions;
         $this->isPrivate = $isPrivate;
         $this->metadata = $metadata;
+        $this->notes = $notes;
         $this->parentId = $parentId;
+        $this->queueIdentifier = $queueIdentifier;
         $this->raw = $raw;
         $this->startAt = $startAt;
         $this->status = $status;
+        $this->tags = $tags;
         $this->telephone = $telephone;
         $this->type = $type;
         $this->updatedAt = $updatedAt;

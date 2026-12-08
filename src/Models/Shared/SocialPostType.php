@@ -20,5 +20,8 @@ enum SocialPostType: string
     case Offer = 'OFFER';
     case Alert = 'ALERT';
     case Story = 'STORY';
+    case Reel = 'REEL';
+    case Short = 'SHORT';
+    case Carousel = 'CAROUSEL';
     case Other = 'OTHER';
 }

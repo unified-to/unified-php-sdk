@@ -141,6 +141,16 @@ class SocialProfile
     public ?string $phone = null;
 
     /**
+     * The social network the profile belongs to
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\SocialProfilePlatform $platform
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('platform')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\SocialProfilePlatform|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?SocialProfilePlatform $platform = null;
+
+    /**
      * Raw data from integration
      *
      * @var ?array<string, mixed> $raw
@@ -201,6 +211,7 @@ class SocialProfile
      * @param  ?string  $name
      * @param  ?string  $parentId
      * @param  ?string  $phone
+     * @param  ?\Unified\Unified_to\Models\Shared\SocialProfilePlatform  $platform
      * @param  ?array<string, mixed>  $raw
      * @param  ?\DateTime  $updatedAt
      * @param  ?string  $url
@@ -208,7 +219,7 @@ class SocialProfile
      * @param  ?string  $websiteUrl
      * @phpstan-pure
      */
-    public function __construct(?PropertySocialProfileAddress $address = null, ?string $avatarUrl = null, ?string $category = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?bool $isPrivate = null, ?bool $isVerified = null, ?string $location = null, ?array $metadata = null, ?PropertySocialProfileMetrics $metrics = null, ?string $name = null, ?string $parentId = null, ?string $phone = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $username = null, ?string $websiteUrl = null)
+    public function __construct(?PropertySocialProfileAddress $address = null, ?string $avatarUrl = null, ?string $category = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?bool $isPrivate = null, ?bool $isVerified = null, ?string $location = null, ?array $metadata = null, ?PropertySocialProfileMetrics $metrics = null, ?string $name = null, ?string $parentId = null, ?string $phone = null, ?SocialProfilePlatform $platform = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $username = null, ?string $websiteUrl = null)
     {
         $this->address = $address;
         $this->avatarUrl = $avatarUrl;
@@ -224,6 +235,7 @@ class SocialProfile
         $this->name = $name;
         $this->parentId = $parentId;
         $this->phone = $phone;
+        $this->platform = $platform;
         $this->raw = $raw;
         $this->updatedAt = $updatedAt;
         $this->url = $url;

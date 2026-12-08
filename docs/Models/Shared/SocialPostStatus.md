@@ -13,4 +13,5 @@ Publication status of the post
 | `Rejected`   | REJECTED     |
 | `Processing` | PROCESSING   |
 | `Deleted`    | DELETED      |
+| `Failed`     | FAILED       |
 | `Other`      | OTHER        |

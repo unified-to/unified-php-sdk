@@ -93,6 +93,15 @@ class UcCallInstruction
     public ?string $userPhone = null;
 
     /**
+     * SAY: integration voice name (e.g. Polly.Joanna, Mariana), passed to the integration as-is
+     *
+     * @var ?string $voice
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('voice')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $voice = null;
+
+    /**
      * @param  \Unified\Unified_to\Models\Shared\UcCallInstructionType  $type
      * @param  ?string  $audioUrl
      * @param  ?string  $language
@@ -102,9 +111,10 @@ class UcCallInstruction
      * @param  ?string  $text
      * @param  ?float  $timeoutSeconds
      * @param  ?string  $userPhone
+     * @param  ?string  $voice
      * @phpstan-pure
      */
-    public function __construct(UcCallInstructionType $type, ?string $audioUrl = null, ?string $language = null, ?float $seconds = null, ?string $sipUri = null, ?PropertyUcCallInstructionTelephone $telephone = null, ?string $text = null, ?float $timeoutSeconds = null, ?string $userPhone = null)
+    public function __construct(UcCallInstructionType $type, ?string $audioUrl = null, ?string $language = null, ?float $seconds = null, ?string $sipUri = null, ?PropertyUcCallInstructionTelephone $telephone = null, ?string $text = null, ?float $timeoutSeconds = null, ?string $userPhone = null, ?string $voice = null)
     {
         $this->type = $type;
         $this->audioUrl = $audioUrl;
@@ -115,5 +125,6 @@ class UcCallInstruction
         $this->text = $text;
         $this->timeoutSeconds = $timeoutSeconds;
         $this->userPhone = $userPhone;
+        $this->voice = $voice;
     }
 }

@@ -140,6 +140,15 @@ class TaskTask
     public ?string $notes = null;
 
     /**
+     * The integration's original status, e.g. a custom workflow status
+     *
+     * @var ?string $originalStatus
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('original_status')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $originalStatus = null;
+
+    /**
      *
      * @var ?string $parentId
      */
@@ -276,6 +285,7 @@ class TaskTask
      * @param  ?array<\Unified\Unified_to\Models\Shared\TaskMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $notes
+     * @param  ?string  $originalStatus
      * @param  ?string  $parentId
      * @param  ?string  $priority
      * @param  ?float  $progress
@@ -292,7 +302,7 @@ class TaskTask
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?array $assignedUserIds = null, ?array $attachmentIds = null, ?\DateTime $completedAt = null, ?\DateTime $createdAt = null, ?string $creatorUserId = null, ?\DateTime $dueAt = null, ?\DateTime $endAt = null, ?array $followerUserIds = null, ?array $groupIds = null, ?bool $hasChildren = null, ?string $id = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $parentId = null, ?string $priority = null, ?float $progress = null, ?string $projectId = null, ?array $raw = null, ?\DateTime $startAt = null, ?TaskTaskStatus $status = null, ?float $storyPoints = null, ?array $tags = null, ?float $timeSpent = null, ?string $timeSpentUnit = null, ?string $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?array $assignedUserIds = null, ?array $attachmentIds = null, ?\DateTime $completedAt = null, ?\DateTime $createdAt = null, ?string $creatorUserId = null, ?\DateTime $dueAt = null, ?\DateTime $endAt = null, ?array $followerUserIds = null, ?array $groupIds = null, ?bool $hasChildren = null, ?string $id = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $originalStatus = null, ?string $parentId = null, ?string $priority = null, ?float $progress = null, ?string $projectId = null, ?array $raw = null, ?\DateTime $startAt = null, ?TaskTaskStatus $status = null, ?float $storyPoints = null, ?array $tags = null, ?float $timeSpent = null, ?string $timeSpentUnit = null, ?string $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->assignedUserIds = $assignedUserIds;
         $this->attachmentIds = $attachmentIds;
@@ -308,6 +318,7 @@ class TaskTask
         $this->metadata = $metadata;
         $this->name = $name;
         $this->notes = $notes;
+        $this->originalStatus = $originalStatus;
         $this->parentId = $parentId;
         $this->priority = $priority;
         $this->progress = $progress;

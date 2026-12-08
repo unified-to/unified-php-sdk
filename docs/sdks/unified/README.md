@@ -19,6 +19,7 @@
 * [getUnifiedWebhook](#getunifiedwebhook) - Retrieve webhook by its ID
 * [getUnifiedWorkspaceintegration](#getunifiedworkspaceintegration) - Retrieve workspace integration
 * [listUnifiedApicalls](#listunifiedapicalls) - Returns API Calls
+* [listUnifiedApicallusages](#listunifiedapicallusages) - Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
 * [listUnifiedConnections](#listunifiedconnections) - List all connections
 * [listUnifiedEnvironments](#listunifiedenvironments) - Returns all environments
 * [listUnifiedIntegrationWorkspaces](#listunifiedintegrationworkspaces) - Returns all activated integrations in a workspace
@@ -803,6 +804,57 @@ if ($response->apiCalls !== null) {
 ### Response
 
 **[?Operations\ListUnifiedApicallsResponse](../../Models/Operations/ListUnifiedApicallsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listUnifiedApicallusages
+
+Counts the API calls of your workspace between two dates, for one environment or for every environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates are counted as whole UTC days, and the response shows the days used (gte and lte). The range is limited to 92 days.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listUnifiedApicallusages" method="get" path="/unified/apicallusage" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListUnifiedApicallusagesRequest(
+    gte: '<value>',
+    lte: '<value>',
+);
+
+$response = $sdk->unified->listUnifiedApicallusages(
+    request: $request
+);
+
+if ($response->apiCallUsage !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                                | Type                                                                                                     | Required                                                                                                 | Description                                                                                              |
+| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                               | [Operations\ListUnifiedApicallusagesRequest](../../Models/Operations/ListUnifiedApicallusagesRequest.md) | :heavy_check_mark:                                                                                       | The request object to use for the request.                                                               |
+
+### Response
+
+**[?Operations\ListUnifiedApicallusagesResponse](../../Models/Operations/ListUnifiedApicallusagesResponse.md)**
 
 ### Errors
 

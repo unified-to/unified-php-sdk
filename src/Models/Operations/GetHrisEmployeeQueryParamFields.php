@@ -61,6 +61,8 @@ enum GetHrisEmployeeQueryParamFields: string
     case LeaveStartAt = 'leave_start_at';
     case LeaveEndAt = 'leave_end_at';
     case EmploymentStatusReason = 'employment_status_reason';
+    case IsI9Verified = 'is_i9_verified';
+    case I9VerifiedAt = 'i9_verified_at';
     case Raw = 'raw';
     case UnifiedPersonIds = '__unified_person_ids';
 }

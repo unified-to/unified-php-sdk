@@ -40,6 +40,24 @@ class SocialPost
     public ?\DateTime $createdAt = null;
 
     /**
+     * Why publishing failed, when status is FAILED
+     *
+     * @var ?string $errorMessage
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('error_message')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $errorMessage = null;
+
+    /**
+     * Comment the network posts on the post right after publishing
+     *
+     * @var ?string $firstComment
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('first_comment')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $firstComment = null;
+
+    /**
      * Unique identifier for the post
      *
      * @var ?string $id
@@ -47,6 +65,15 @@ class SocialPost
     #[\Speakeasy\Serializer\Annotation\SerializedName('id')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $id = null;
+
+    /**
+     * Whether the post is labelled as AI-generated content
+     *
+     * @var ?bool $isAiGenerated
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('is_ai_generated')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $isAiGenerated = null;
 
     /**
      * Language code of the post content
@@ -97,6 +124,16 @@ class SocialPost
     public ?string $parentId = null;
 
     /**
+     * The social network the post is published on
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\Platform $platform
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('platform')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\Platform|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?Platform $platform = null;
+
+    /**
      * The social profile (page/handle/listing) that owns this post
      *
      * @var ?string $profileId
@@ -104,6 +141,15 @@ class SocialPost
     #[\Speakeasy\Serializer\Annotation\SerializedName('profile_id')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $profileId = null;
+
+    /**
+     * When the post was published on the network (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $publishedAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('published_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $publishedAt = null;
 
     /**
      * Raw data from integration
@@ -172,16 +218,31 @@ class SocialPost
     public ?string $url = null;
 
     /**
+     * Who can see the post
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\SocialPostVisibility $visibility
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('visibility')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\SocialPostVisibility|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?SocialPostVisibility $visibility = null;
+
+    /**
      * @param  ?string  $body
      * @param  ?\Unified\Unified_to\Models\Shared\PropertySocialPostCallToAction  $callToAction
      * @param  ?\DateTime  $createdAt
+     * @param  ?string  $errorMessage
+     * @param  ?string  $firstComment
      * @param  ?string  $id
+     * @param  ?bool  $isAiGenerated
      * @param  ?string  $language
      * @param  ?array<\Unified\Unified_to\Models\Shared\SocialMedia>  $media
      * @param  ?array<\Unified\Unified_to\Models\Shared\SocialMetadata>  $metadata
      * @param  ?\Unified\Unified_to\Models\Shared\PropertySocialPostMetrics  $metrics
      * @param  ?string  $parentId
+     * @param  ?\Unified\Unified_to\Models\Shared\Platform  $platform
      * @param  ?string  $profileId
+     * @param  ?\DateTime  $publishedAt
      * @param  ?array<string, mixed>  $raw
      * @param  ?\DateTime  $scheduledAt
      * @param  ?\Unified\Unified_to\Models\Shared\SocialPostStatus  $status
@@ -189,20 +250,26 @@ class SocialPost
      * @param  ?\Unified\Unified_to\Models\Shared\SocialPostType  $type
      * @param  ?\DateTime  $updatedAt
      * @param  ?string  $url
+     * @param  ?\Unified\Unified_to\Models\Shared\SocialPostVisibility  $visibility
      * @phpstan-pure
      */
-    public function __construct(?string $body = null, ?PropertySocialPostCallToAction $callToAction = null, ?\DateTime $createdAt = null, ?string $id = null, ?string $language = null, ?array $media = null, ?array $metadata = null, ?PropertySocialPostMetrics $metrics = null, ?string $parentId = null, ?string $profileId = null, ?array $raw = null, ?\DateTime $scheduledAt = null, ?SocialPostStatus $status = null, ?string $title = null, ?SocialPostType $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?string $body = null, ?PropertySocialPostCallToAction $callToAction = null, ?\DateTime $createdAt = null, ?string $errorMessage = null, ?string $firstComment = null, ?string $id = null, ?bool $isAiGenerated = null, ?string $language = null, ?array $media = null, ?array $metadata = null, ?PropertySocialPostMetrics $metrics = null, ?string $parentId = null, ?Platform $platform = null, ?string $profileId = null, ?\DateTime $publishedAt = null, ?array $raw = null, ?\DateTime $scheduledAt = null, ?SocialPostStatus $status = null, ?string $title = null, ?SocialPostType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?SocialPostVisibility $visibility = null)
     {
         $this->body = $body;
         $this->callToAction = $callToAction;
         $this->createdAt = $createdAt;
+        $this->errorMessage = $errorMessage;
+        $this->firstComment = $firstComment;
         $this->id = $id;
+        $this->isAiGenerated = $isAiGenerated;
         $this->language = $language;
         $this->media = $media;
         $this->metadata = $metadata;
         $this->metrics = $metrics;
         $this->parentId = $parentId;
+        $this->platform = $platform;
         $this->profileId = $profileId;
+        $this->publishedAt = $publishedAt;
         $this->raw = $raw;
         $this->scheduledAt = $scheduledAt;
         $this->status = $status;
@@ -210,5 +277,6 @@ class SocialPost
         $this->type = $type;
         $this->updatedAt = $updatedAt;
         $this->url = $url;
+        $this->visibility = $visibility;
     }
 }

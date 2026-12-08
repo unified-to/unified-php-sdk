@@ -18,5 +18,6 @@ enum SocialPostStatus: string
     case Rejected = 'REJECTED';
     case Processing = 'PROCESSING';
     case Deleted = 'DELETED';
+    case Failed = 'FAILED';
     case Other = 'OTHER';
 }

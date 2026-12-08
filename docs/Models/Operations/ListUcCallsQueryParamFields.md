@@ -28,3 +28,7 @@
 | `Currency`               | currency                 |
 | `ParentId`               | parent_id                |
 | `Instructions`           | instructions             |
+| `QueueIdentifier`        | queue_identifier         |
+| `Disposition`            | disposition              |
+| `Notes`                  | notes                    |
+| `Tags`                   | tags                     |

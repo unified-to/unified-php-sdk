@@ -44,7 +44,7 @@ $request = new Operations\CreateCommerceCollectionRequest(
     commerceCollection: new Shared\CommerceCollection(
         createdAt: Utils\Utils::parseDateTime('2023-07-14T00:42:54.742Z'),
         description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-        id: '3db3dd9b-a201-4275-8dd9-d0073d738bb1',
+        id: '5767aa63-8f3d-4911-b830-0024e7f822bd',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -53,10 +53,10 @@ $request = new Operations\CreateCommerceCollectionRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Armarium amiculum amet defendo.',
                 height: 759,
-                id: '4ad40280-5d25-47c6-97a4-3d4322864ce5',
+                id: 'a6fa00d3-806f-4f6e-9553-4def671f0e92',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '7d1cc60d-c58a-4300-a936-d4af5cfa0c21',
+                        id: '4bf63d1b-cb0d-47ff-8bbd-cd875e03d132',
                         slug: 'cernuus',
                         value: 'torrens',
                     ),
@@ -69,7 +69,7 @@ $request = new Operations\CreateCommerceCollectionRequest(
         ],
         metadata: [
             new Shared\CommerceMetadata(
-                id: '11a5a641-6738-4538-b090-57338b0f42e5',
+                id: '323a85e0-ce47-4249-ae49-6ea3a7a00365',
                 slug: 'velit',
                 value: 'aureus',
             ),
@@ -83,7 +83,7 @@ $request = new Operations\CreateCommerceCollectionRequest(
             'comparo',
         ],
         type: Shared\CommerceCollectionType::Collection,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-07T00:30:12.546Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-08T13:14:32.954Z'),
     ),
     connectionId: '<id>',
 );
@@ -140,7 +140,7 @@ $request = new Operations\CreateLmsCollectionRequest(
     lmsCollection: new Shared\LmsCollection(
         createdAt: Utils\Utils::parseDateTime('2019-08-19T14:40:29.227Z'),
         description: 'Defluo.',
-        id: '0b8b27d3-116e-4155-8f79-aaeeed9a603a',
+        id: 'c42d9c91-6a39-4b9c-ade0-1265bffa1716',
         isActive: true,
         media: [
             new Shared\LmsMedia(
@@ -157,7 +157,7 @@ $request = new Operations\CreateLmsCollectionRequest(
         ],
         metadata: [],
         name: 'spargo',
-        updatedAt: Utils\Utils::parseDateTime('2026-09-11T20:43:07.405Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-14T18:24:48.899Z'),
     ),
     connectionId: '<id>',
 );
@@ -416,7 +416,7 @@ $request = new Operations\PatchCommerceCollectionRequest(
     commerceCollection: new Shared\CommerceCollection(
         createdAt: Utils\Utils::parseDateTime('2023-07-14T00:42:54.742Z'),
         description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-        id: '1fb36faa-85b0-4f57-9ff7-ddb926545c27',
+        id: '10bac1a7-cd9f-4826-90af-836ebf67afa3',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -425,10 +425,10 @@ $request = new Operations\PatchCommerceCollectionRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Armarium amiculum amet defendo.',
                 height: 759,
-                id: '0fbc9f16-0ce1-43e4-8039-901478ade1e7',
+                id: '9d1218b5-cb75-4f77-a2bb-c1c163440688',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '49a0bdae-168b-4746-bdb5-a392669d1898',
+                        id: '4525a4d5-a468-4c0e-8ff4-c3f66bcf2b36',
                         slug: 'cernuus',
                         value: 'torrens',
                     ),
@@ -441,7 +441,7 @@ $request = new Operations\PatchCommerceCollectionRequest(
         ],
         metadata: [
             new Shared\CommerceMetadata(
-                id: '4fa4593a-6e84-4262-a405-cb791af12965',
+                id: '92c8f5be-722d-4878-9767-42e718392451',
                 slug: 'velit',
                 value: 'aureus',
             ),
@@ -455,7 +455,7 @@ $request = new Operations\PatchCommerceCollectionRequest(
             'comparo',
         ],
         type: Shared\CommerceCollectionType::Collection,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-07T00:30:12.553Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-08T13:14:32.959Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -513,7 +513,7 @@ $request = new Operations\PatchLmsCollectionRequest(
     lmsCollection: new Shared\LmsCollection(
         createdAt: Utils\Utils::parseDateTime('2019-08-19T14:40:29.227Z'),
         description: 'Defluo.',
-        id: '66c1a861-fe26-42a5-aad3-b388ab56184d',
+        id: '8548a5f6-5f5e-4e81-8246-6ded398bfd23',
         isActive: true,
         media: [
             new Shared\LmsMedia(
@@ -530,7 +530,7 @@ $request = new Operations\PatchLmsCollectionRequest(
         ],
         metadata: [],
         name: 'spargo',
-        updatedAt: Utils\Utils::parseDateTime('2026-09-11T20:43:07.411Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-14T18:24:48.904Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -690,7 +690,7 @@ $request = new Operations\UpdateCommerceCollectionRequest(
     commerceCollection: new Shared\CommerceCollection(
         createdAt: Utils\Utils::parseDateTime('2023-07-14T00:42:54.742Z'),
         description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-        id: '1fb36faa-85b0-4f57-9ff7-ddb926545c27',
+        id: '10bac1a7-cd9f-4826-90af-836ebf67afa3',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -699,10 +699,10 @@ $request = new Operations\UpdateCommerceCollectionRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Armarium amiculum amet defendo.',
                 height: 759,
-                id: '0fbc9f16-0ce1-43e4-8039-901478ade1e7',
+                id: '9d1218b5-cb75-4f77-a2bb-c1c163440688',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '49a0bdae-168b-4746-bdb5-a392669d1898',
+                        id: '4525a4d5-a468-4c0e-8ff4-c3f66bcf2b36',
                         slug: 'cernuus',
                         value: 'torrens',
                     ),
@@ -715,7 +715,7 @@ $request = new Operations\UpdateCommerceCollectionRequest(
         ],
         metadata: [
             new Shared\CommerceMetadata(
-                id: '4fa4593a-6e84-4262-a405-cb791af12965',
+                id: '92c8f5be-722d-4878-9767-42e718392451',
                 slug: 'velit',
                 value: 'aureus',
             ),
@@ -729,7 +729,7 @@ $request = new Operations\UpdateCommerceCollectionRequest(
             'comparo',
         ],
         type: Shared\CommerceCollectionType::Collection,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-07T00:30:12.553Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-08T13:14:32.959Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -787,7 +787,7 @@ $request = new Operations\UpdateLmsCollectionRequest(
     lmsCollection: new Shared\LmsCollection(
         createdAt: Utils\Utils::parseDateTime('2019-08-19T14:40:29.227Z'),
         description: 'Defluo.',
-        id: '66c1a861-fe26-42a5-aad3-b388ab56184d',
+        id: '8548a5f6-5f5e-4e81-8246-6ded398bfd23',
         isActive: true,
         media: [
             new Shared\LmsMedia(
@@ -804,7 +804,7 @@ $request = new Operations\UpdateLmsCollectionRequest(
         ],
         metadata: [],
         name: 'spargo',
-        updatedAt: Utils\Utils::parseDateTime('2026-09-11T20:43:07.411Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-14T18:24:48.904Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

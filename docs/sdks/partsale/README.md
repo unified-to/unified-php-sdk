@@ -40,10 +40,10 @@ $request = new Operations\CreateDmsPartsaleRequest(
         currency: 'USD',
         discountAmount: 0,
         freightAmount: 0,
-        id: '7518f77b-7fc8-4381-bf4e-2b0e526694e4',
+        id: '275cb96b-1633-47a0-bf1a-dbaaf68f4456',
         lines: [
             new Shared\DmsPartline(
-                id: 'f3bfac89-b189-4f94-aeed-c1cf6f26b069',
+                id: '257f4599-5c16-4ab8-ae6c-6086e669138f',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 5,
                 quantityOrdered: 5,
@@ -51,7 +51,7 @@ $request = new Operations\CreateDmsPartsaleRequest(
                 unitPriceAmount: 98.29,
             ),
             new Shared\DmsPartline(
-                id: '7d33b0f8-3c23-4711-965a-75faad590517',
+                id: 'c5b6f262-9613-43d1-87a8-9834d07d78b0',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 2,
                 quantityOrdered: 2,
@@ -59,7 +59,7 @@ $request = new Operations\CreateDmsPartsaleRequest(
                 unitPriceAmount: 120.45,
             ),
             new Shared\DmsPartline(
-                id: '2c03b479-4fe9-4d87-aac1-9a3204338208',
+                id: 'f18314c4-5838-4527-8eae-62765c7b5c22',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 3,
                 quantityOrdered: 3,
@@ -75,7 +75,7 @@ $request = new Operations\CreateDmsPartsaleRequest(
         taxAmount: 68.73,
         totalAmount: 1050.62,
         type: Shared\DmsPartsaleType::Sale,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-25T03:28:16.828Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-27T14:58:41.999Z'),
     ),
     connectionId: '<id>',
 );
@@ -236,10 +236,10 @@ $request = new Operations\PatchDmsPartsaleRequest(
         currency: 'USD',
         discountAmount: 0,
         freightAmount: 0,
-        id: '25172ed2-c981-474a-bfc0-b366337b8f13',
+        id: 'cb527f69-52d7-45e2-9118-71e0013dcbbf',
         lines: [
             new Shared\DmsPartline(
-                id: 'be237bd2-bc59-44c7-851a-6af04679a760',
+                id: '7e9a3281-abbf-4ea7-a9f6-c2ee1c799d1b',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 5,
                 quantityOrdered: 5,
@@ -247,7 +247,7 @@ $request = new Operations\PatchDmsPartsaleRequest(
                 unitPriceAmount: 98.29,
             ),
             new Shared\DmsPartline(
-                id: '5e79ae19-159c-4d59-8d39-eb823c4ab774',
+                id: 'fc6e103f-5f4c-4ff6-81d6-3b28222f3345',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 2,
                 quantityOrdered: 2,
@@ -255,7 +255,7 @@ $request = new Operations\PatchDmsPartsaleRequest(
                 unitPriceAmount: 120.45,
             ),
             new Shared\DmsPartline(
-                id: 'cfc550df-12c7-4dea-a426-b84feff5a992',
+                id: '228d4b01-bbef-460e-aece-3d3ef0c68a1c',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 3,
                 quantityOrdered: 3,
@@ -271,7 +271,7 @@ $request = new Operations\PatchDmsPartsaleRequest(
         taxAmount: 68.73,
         totalAmount: 1050.62,
         type: Shared\DmsPartsaleType::Sale,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-25T03:28:16.837Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-27T14:58:42.012Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -332,10 +332,10 @@ $request = new Operations\UpdateDmsPartsaleRequest(
         currency: 'USD',
         discountAmount: 0,
         freightAmount: 0,
-        id: '25172ed2-c981-474a-bfc0-b366337b8f13',
+        id: 'cb527f69-52d7-45e2-9118-71e0013dcbbf',
         lines: [
             new Shared\DmsPartline(
-                id: 'be237bd2-bc59-44c7-851a-6af04679a760',
+                id: '7e9a3281-abbf-4ea7-a9f6-c2ee1c799d1b',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 5,
                 quantityOrdered: 5,
@@ -343,7 +343,7 @@ $request = new Operations\UpdateDmsPartsaleRequest(
                 unitPriceAmount: 98.29,
             ),
             new Shared\DmsPartline(
-                id: '5e79ae19-159c-4d59-8d39-eb823c4ab774',
+                id: 'fc6e103f-5f4c-4ff6-81d6-3b28222f3345',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 2,
                 quantityOrdered: 2,
@@ -351,7 +351,7 @@ $request = new Operations\UpdateDmsPartsaleRequest(
                 unitPriceAmount: 120.45,
             ),
             new Shared\DmsPartline(
-                id: 'cfc550df-12c7-4dea-a426-b84feff5a992',
+                id: '228d4b01-bbef-460e-aece-3d3ef0c68a1c',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 3,
                 quantityOrdered: 3,
@@ -367,7 +367,7 @@ $request = new Operations\UpdateDmsPartsaleRequest(
         taxAmount: 68.73,
         totalAmount: 1050.62,
         type: Shared\DmsPartsaleType::Sale,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-25T03:28:16.837Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-27T14:58:42.012Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
