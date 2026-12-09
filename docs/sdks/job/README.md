@@ -79,7 +79,7 @@ $request = new Operations\CreateAtsJobRequest(
             ),
         ],
         hiringManagers: [],
-        id: 'cf6c9b56-5487-4583-af0e-565abc3f0e7a',
+        id: 'df4e10b5-26f3-4fd7-ba78-da1e0054cff9',
         industry: 'Refined Ceramic Keyboard',
         languageLocale: 'en',
         metadata: [
@@ -88,7 +88,7 @@ $request = new Operations\CreateAtsJobRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '178fc564-ba78-416e-926b-e4c0da239663',
+                id: '8093902e-087e-4e45-b224-a20f4f3ad818',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'cursus',
@@ -101,7 +101,7 @@ $request = new Operations\CreateAtsJobRequest(
         openings: [
             new Shared\AtsJobOpening(
                 closeReason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-                openedAt: Utils\Utils::parseDateTime('2026-07-20T13:53:10.594Z'),
+                openedAt: Utils\Utils::parseDateTime('2026-07-21T09:30:29.408Z'),
                 status: Shared\AtsJobOpeningStatus::Open,
             ),
         ],
@@ -115,14 +115,14 @@ $request = new Operations\CreateAtsJobRequest(
                     region: 'Utah',
                     regionCode: 'NE',
                 ),
-                createdAt: Utils\Utils::parseDateTime('2026-09-15T20:50:34.812Z'),
+                createdAt: Utils\Utils::parseDateTime('2026-09-16T17:27:34.806Z'),
                 description: 'Sublime.',
-                id: 'e26aa89d-6069-4d36-ab80-686d03b662d8',
+                id: '22b62f3c-39b8-481f-8889-f2a31dde8a90',
                 isActive: false,
                 location: '5699 Purdy Motorway',
                 name: 'Legacy Implementation Orchestrator',
                 postingUrl: 'https://elementary-privilege.com/',
-                updatedAt: Utils\Utils::parseDateTime('2026-10-13T05:00:39.717Z'),
+                updatedAt: Utils\Utils::parseDateTime('2026-10-14T02:06:08.752Z'),
             ),
         ],
         publicJobUrls: [
@@ -132,7 +132,7 @@ $request = new Operations\CreateAtsJobRequest(
         questions: [
             new Shared\AtsJobQuestion(
                 description: 'Capitulus.',
-                id: 'e0214de8-28d5-4bf1-9560-99c779a24b78',
+                id: '21f7424e-bfa8-4e7c-acbb-82277cafed28',
                 maxLength: 214,
                 minLength: 1,
                 options: [
@@ -145,7 +145,7 @@ $request = new Operations\CreateAtsJobRequest(
                 type: Shared\AtsJobQuestionType::Text,
             ),
             new Shared\AtsJobQuestion(
-                id: '7080cc2e-fb6c-47b6-bb63-8437d0dd9953',
+                id: 'd0265dc6-5089-46a5-b30e-bf511c0dd204',
                 maxLength: 309,
                 minLength: 1,
                 options: [
@@ -158,7 +158,7 @@ $request = new Operations\CreateAtsJobRequest(
             ),
             new Shared\AtsJobQuestion(
                 description: 'Confero trepide.',
-                id: 'c9727294-521b-4ca6-9dc5-c47eb707d775',
+                id: '66bde9cf-4fd8-4af5-9318-168f0618e6c4',
                 maxLength: 428,
                 minLength: 1,
                 options: [
@@ -176,7 +176,7 @@ $request = new Operations\CreateAtsJobRequest(
         ],
         status: Shared\AtsJobStatus::Archived,
         summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-        updatedAt: Utils\Utils::parseDateTime('2026-04-07T03:32:08.586Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-07T21:20:39.414Z'),
     ),
     connectionId: '<id>',
 );
@@ -235,11 +235,11 @@ $request = new Operations\CreateHrisJobRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-28T01:13:19.491Z'),
         description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
         employmentType: Shared\HrisJobEmploymentType::Freelance,
-        id: 'c1791240-c031-4ab7-a529-b6ecc9e6d9c7',
+        id: '0f0a3fa3-eb0c-4237-9080-aeac0e6dd5aa',
         isActive: false,
         metadata: [],
         name: 'Customer Security Assistant',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-17T07:56:02.945Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-17T16:15:32.448Z'),
     ),
     connectionId: '<id>',
 );
@@ -533,7 +533,7 @@ $request = new Operations\PatchAtsJobRequest(
             ),
         ],
         hiringManagers: [],
-        id: 'bc690a4e-69b3-4e7c-828f-bda619aec1ec',
+        id: 'e70af347-6110-43e9-a7ce-206dbb607bd2',
         industry: 'Refined Ceramic Keyboard',
         languageLocale: 'en',
         metadata: [
@@ -542,7 +542,7 @@ $request = new Operations\PatchAtsJobRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: 'ee917188-7b51-4c8e-9733-d6b91faac208',
+                id: 'fc0ab8a7-d098-4eb6-8a93-a5e558f85dff',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'cursus',
@@ -555,7 +555,7 @@ $request = new Operations\PatchAtsJobRequest(
         openings: [
             new Shared\AtsJobOpening(
                 closeReason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-                openedAt: Utils\Utils::parseDateTime('2026-07-20T13:53:10.615Z'),
+                openedAt: Utils\Utils::parseDateTime('2026-07-21T09:30:29.433Z'),
                 status: Shared\AtsJobOpeningStatus::Open,
             ),
         ],
@@ -569,14 +569,14 @@ $request = new Operations\PatchAtsJobRequest(
                     region: 'Utah',
                     regionCode: 'NE',
                 ),
-                createdAt: Utils\Utils::parseDateTime('2026-09-15T20:50:34.833Z'),
+                createdAt: Utils\Utils::parseDateTime('2026-09-16T17:27:34.832Z'),
                 description: 'Sublime.',
-                id: '6233bd8a-bee2-43c4-af90-9f8269e4803b',
+                id: '4f22e0bd-7fac-4849-9dc1-13e8074a4fb9',
                 isActive: false,
                 location: '5699 Purdy Motorway',
                 name: 'Legacy Implementation Orchestrator',
                 postingUrl: 'https://elementary-privilege.com/',
-                updatedAt: Utils\Utils::parseDateTime('2026-10-13T05:00:39.739Z'),
+                updatedAt: Utils\Utils::parseDateTime('2026-10-14T02:06:08.779Z'),
             ),
         ],
         publicJobUrls: [
@@ -586,7 +586,7 @@ $request = new Operations\PatchAtsJobRequest(
         questions: [
             new Shared\AtsJobQuestion(
                 description: 'Capitulus.',
-                id: '35860cda-211b-4862-b410-4665c7766cc7',
+                id: '410cf42f-32dd-429a-a5e6-cacb432f774d',
                 maxLength: 214,
                 minLength: 1,
                 options: [
@@ -599,7 +599,7 @@ $request = new Operations\PatchAtsJobRequest(
                 type: Shared\AtsJobQuestionType::Text,
             ),
             new Shared\AtsJobQuestion(
-                id: '943b5226-19b5-40ba-90a8-7e3caabc6501',
+                id: '3c57c9e0-5e65-41f5-ac40-a3338832c9db',
                 maxLength: 309,
                 minLength: 1,
                 options: [
@@ -612,7 +612,7 @@ $request = new Operations\PatchAtsJobRequest(
             ),
             new Shared\AtsJobQuestion(
                 description: 'Confero trepide.',
-                id: '5d4295ed-2d8b-4673-8584-4c8e52477660',
+                id: 'a46fbdb4-81ca-4ad2-91d5-100744016964',
                 maxLength: 428,
                 minLength: 1,
                 options: [
@@ -630,7 +630,7 @@ $request = new Operations\PatchAtsJobRequest(
         ],
         status: Shared\AtsJobStatus::Archived,
         summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-        updatedAt: Utils\Utils::parseDateTime('2026-04-07T03:32:08.605Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-07T21:20:39.437Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -690,11 +690,11 @@ $request = new Operations\PatchHrisJobRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-28T01:13:19.491Z'),
         description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
         employmentType: Shared\HrisJobEmploymentType::Freelance,
-        id: 'd75a0dcc-f0ff-485d-ab44-2b60dbca8497',
+        id: '8096c752-9bb8-4dff-b326-084380686897',
         isActive: false,
         metadata: [],
         name: 'Customer Security Assistant',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-17T07:56:02.966Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-17T16:15:32.472Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -889,7 +889,7 @@ $request = new Operations\UpdateAtsJobRequest(
             ),
         ],
         hiringManagers: [],
-        id: 'bc690a4e-69b3-4e7c-828f-bda619aec1ec',
+        id: 'e70af347-6110-43e9-a7ce-206dbb607bd2',
         industry: 'Refined Ceramic Keyboard',
         languageLocale: 'en',
         metadata: [
@@ -898,7 +898,7 @@ $request = new Operations\UpdateAtsJobRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: 'ee917188-7b51-4c8e-9733-d6b91faac208',
+                id: 'fc0ab8a7-d098-4eb6-8a93-a5e558f85dff',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'cursus',
@@ -911,7 +911,7 @@ $request = new Operations\UpdateAtsJobRequest(
         openings: [
             new Shared\AtsJobOpening(
                 closeReason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-                openedAt: Utils\Utils::parseDateTime('2026-07-20T13:53:10.615Z'),
+                openedAt: Utils\Utils::parseDateTime('2026-07-21T09:30:29.433Z'),
                 status: Shared\AtsJobOpeningStatus::Open,
             ),
         ],
@@ -925,14 +925,14 @@ $request = new Operations\UpdateAtsJobRequest(
                     region: 'Utah',
                     regionCode: 'NE',
                 ),
-                createdAt: Utils\Utils::parseDateTime('2026-09-15T20:50:34.833Z'),
+                createdAt: Utils\Utils::parseDateTime('2026-09-16T17:27:34.832Z'),
                 description: 'Sublime.',
-                id: '6233bd8a-bee2-43c4-af90-9f8269e4803b',
+                id: '4f22e0bd-7fac-4849-9dc1-13e8074a4fb9',
                 isActive: false,
                 location: '5699 Purdy Motorway',
                 name: 'Legacy Implementation Orchestrator',
                 postingUrl: 'https://elementary-privilege.com/',
-                updatedAt: Utils\Utils::parseDateTime('2026-10-13T05:00:39.739Z'),
+                updatedAt: Utils\Utils::parseDateTime('2026-10-14T02:06:08.779Z'),
             ),
         ],
         publicJobUrls: [
@@ -942,7 +942,7 @@ $request = new Operations\UpdateAtsJobRequest(
         questions: [
             new Shared\AtsJobQuestion(
                 description: 'Capitulus.',
-                id: '35860cda-211b-4862-b410-4665c7766cc7',
+                id: '410cf42f-32dd-429a-a5e6-cacb432f774d',
                 maxLength: 214,
                 minLength: 1,
                 options: [
@@ -955,7 +955,7 @@ $request = new Operations\UpdateAtsJobRequest(
                 type: Shared\AtsJobQuestionType::Text,
             ),
             new Shared\AtsJobQuestion(
-                id: '943b5226-19b5-40ba-90a8-7e3caabc6501',
+                id: '3c57c9e0-5e65-41f5-ac40-a3338832c9db',
                 maxLength: 309,
                 minLength: 1,
                 options: [
@@ -968,7 +968,7 @@ $request = new Operations\UpdateAtsJobRequest(
             ),
             new Shared\AtsJobQuestion(
                 description: 'Confero trepide.',
-                id: '5d4295ed-2d8b-4673-8584-4c8e52477660',
+                id: 'a46fbdb4-81ca-4ad2-91d5-100744016964',
                 maxLength: 428,
                 minLength: 1,
                 options: [
@@ -986,7 +986,7 @@ $request = new Operations\UpdateAtsJobRequest(
         ],
         status: Shared\AtsJobStatus::Archived,
         summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-        updatedAt: Utils\Utils::parseDateTime('2026-04-07T03:32:08.605Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-07T21:20:39.437Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1046,11 +1046,11 @@ $request = new Operations\UpdateHrisJobRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-28T01:13:19.491Z'),
         description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
         employmentType: Shared\HrisJobEmploymentType::Freelance,
-        id: 'd75a0dcc-f0ff-485d-ab44-2b60dbca8497',
+        id: '8096c752-9bb8-4dff-b326-084380686897',
         isActive: false,
         metadata: [],
         name: 'Customer Security Assistant',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-17T07:56:02.966Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-17T16:15:32.472Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

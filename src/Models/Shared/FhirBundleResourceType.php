@@ -24,4 +24,11 @@ enum FhirBundleResourceType: string
     case OperationOutcome = 'OperationOutcome';
     case CapabilityStatement = 'CapabilityStatement';
     case DiagnosticReport = 'DiagnosticReport';
+    case DocumentReference = 'DocumentReference';
+    case Procedure = 'Procedure';
+    case CarePlan = 'CarePlan';
+    case Goal = 'Goal';
+    case Coverage = 'Coverage';
+    case Appointment = 'Appointment';
+    case Location = 'Location';
 }

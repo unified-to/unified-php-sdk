@@ -37,12 +37,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateComputeDomainRequest(
     computeDomain: new Shared\ComputeDomain(
         createdAt: Utils\Utils::parseDateTime('2019-11-22T16:38:26.009Z'),
-        id: '88b7f73a-14a8-4956-9dbe-df7ca55060eb',
+        id: '66f39fab-5157-4707-aa09-f3f881b5415f',
         isPrimary: false,
         metadata: [],
         name: 'steel-hovercraft.humiliating-lender.com',
         status: Shared\ComputeDomainStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-01T01:04:14.531Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-01T13:40:18.739Z'),
     ),
     connectionId: '<id>',
 );
@@ -199,12 +199,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchComputeDomainRequest(
     computeDomain: new Shared\ComputeDomain(
         createdAt: Utils\Utils::parseDateTime('2019-11-22T16:38:26.009Z'),
-        id: 'aef2b16b-ba8c-480e-9ba5-8fb5492c0924',
+        id: '456adc16-111e-4ae4-b2be-7006d1e9087b',
         isPrimary: false,
         metadata: [],
         name: 'steel-hovercraft.humiliating-lender.com',
         status: Shared\ComputeDomainStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-01T01:04:14.534Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-01T13:40:18.742Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -312,12 +312,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateComputeDomainRequest(
     computeDomain: new Shared\ComputeDomain(
         createdAt: Utils\Utils::parseDateTime('2019-11-22T16:38:26.009Z'),
-        id: 'aef2b16b-ba8c-480e-9ba5-8fb5492c0924',
+        id: '456adc16-111e-4ae4-b2be-7006d1e9087b',
         isPrimary: false,
         metadata: [],
         name: 'steel-hovercraft.humiliating-lender.com',
         status: Shared\ComputeDomainStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-01T01:04:14.534Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-01T13:40:18.742Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

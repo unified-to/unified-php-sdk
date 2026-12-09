@@ -4,8 +4,61 @@
 
 ### Available Operations
 
+* [getFhirProcedure](#getfhirprocedure) - Read a Procedure
 * [getHealthcareProcedure](#gethealthcareprocedure) - Retrieve a procedure
+* [listFhirProcedures](#listfhirprocedures) - Search Procedure resources
 * [listHealthcareProcedures](#listhealthcareprocedures) - List all procedures
+
+## getFhirProcedure
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getFhirProcedure" method="get" path="/fhir/{connection_id}/Procedure/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetFhirProcedureRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->procedure->getFhirProcedure(
+    request: $request
+);
+
+if ($response->fhirProcedure !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `$request`                                                                               | [Operations\GetFhirProcedureRequest](../../Models/Operations/GetFhirProcedureRequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+
+### Response
+
+**[?Operations\GetFhirProcedureResponse](../../Models/Operations/GetFhirProcedureResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
 ## getHealthcareProcedure
 
@@ -51,6 +104,56 @@ if ($response->healthcareProcedure !== null) {
 ### Response
 
 **[?Operations\GetHealthcareProcedureResponse](../../Models/Operations/GetHealthcareProcedureResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listFhirProcedures
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listFhirProcedures" method="get" path="/fhir/{connection_id}/Procedure" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListFhirProceduresRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->procedure->listFhirProcedures(
+    request: $request
+);
+
+if ($response->fhirBundle !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `$request`                                                                                   | [Operations\ListFhirProceduresRequest](../../Models/Operations/ListFhirProceduresRequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+
+### Response
+
+**[?Operations\ListFhirProceduresResponse](../../Models/Operations/ListFhirProceduresResponse.md)**
 
 ### Errors
 

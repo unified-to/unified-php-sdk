@@ -9,8 +9,10 @@ declare(strict_types=1);
 namespace Unified\Unified_to\Models\Shared;
 
 
-/** match */
+/** match | include | outcome */
 enum PropertyFhirBundleEntrySearchMode: string
 {
     case Match = 'match';
+    case Include = 'include';
+    case Outcome = 'outcome';
 }

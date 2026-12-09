@@ -13,7 +13,7 @@ namespace Unified\Unified_to\Models\Shared;
 class PropertyFhirBundleEntrySearch
 {
     /**
-     * match
+     * match | include | outcome
      *
      * @var ?\Unified\Unified_to\Models\Shared\PropertyFhirBundleEntrySearchMode $mode
      */

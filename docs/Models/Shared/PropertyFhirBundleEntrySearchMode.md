@@ -1,10 +1,12 @@
 # PropertyFhirBundleEntrySearchMode
 
-match
+match | include | outcome
 
 
 ## Values
 
-| Name    | Value   |
-| ------- | ------- |
-| `Match` | match   |
+| Name      | Value     |
+| --------- | --------- |
+| `Match`   | match     |
+| `Include` | include   |
+| `Outcome` | outcome   |

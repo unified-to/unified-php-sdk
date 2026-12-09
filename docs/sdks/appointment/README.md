@@ -7,8 +7,10 @@
 * [createDmsAppointment](#createdmsappointment) - Create an appointment
 * [createHealthcareAppointment](#createhealthcareappointment) - Create an appointment
 * [getDmsAppointment](#getdmsappointment) - Retrieve an appointment
+* [getFhirAppointment](#getfhirappointment) - Read a Appointment
 * [getHealthcareAppointment](#gethealthcareappointment) - Retrieve an appointment
 * [listDmsAppointments](#listdmsappointments) - List all appointments
+* [listFhirAppointments](#listfhirappointments) - Search Appointment resources
 * [listHealthcareAppointments](#listhealthcareappointments) - List all appointments
 * [patchDmsAppointment](#patchdmsappointment) - Update an appointment
 * [patchHealthcareAppointment](#patchhealthcareappointment) - Update an appointment
@@ -43,37 +45,37 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateDmsAppointmentRequest(
     dmsAppointment: new Shared\DmsAppointment(
         createdAt: Utils\Utils::parseDateTime('2023-10-16T02:56:45.127Z'),
-        endAt: Utils\Utils::parseDateTime('2026-05-17T02:56:05.448Z'),
-        id: '0dfb0d51-c692-4274-aafe-5e7a70008568',
+        endAt: Utils\Utils::parseDateTime('2026-05-17T21:03:20.531Z'),
+        id: 'eded243d-b811-4223-9b8b-7726969cf91d',
         metadata: [],
         notes: 'Soluta conitor timidus confero.',
         number: 'A541909',
         services: [
             new Shared\DmsAppointmentService(
-                id: '3d648f0b-7334-4934-b879-baedfe86b9aa',
+                id: 'a9be24b1-1bb9-492b-8d3c-d0e2989563c8',
                 name: 'Customer concern',
                 payType: Shared\PayType::Warranty,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Check engine light on',
-                id: '2e5ded44-7856-43eb-ae54-e6e103e5b613',
+                id: 'c57d86f4-2a54-486f-b057-0c3634950595',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Due for service',
-                id: 'bfea050d-20c2-43a6-9ee4-6b5dff397632',
+                id: 'b33a6c7e-4904-4806-b9f2-7d9ca0f334f7',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2026-05-16T19:56:05.448Z'),
+        startAt: Utils\Utils::parseDateTime('2026-05-17T14:03:20.531Z'),
         status: Shared\DmsAppointmentStatus::Cancelled,
         transportType: Shared\TransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-11T21:07:08.815Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-12T07:33:36.768Z'),
     ),
     connectionId: '<id>',
 );
@@ -131,7 +133,7 @@ $request = new Operations\CreateHealthcareAppointmentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-04-11T08:16:20.874Z'),
         description: 'cubicularis caput viriliter',
         endAt: Utils\Utils::parseDateTime('2023-12-12T13:04:41.451Z'),
-        id: 'ba3e8175-ab0d-4b1a-b934-d7b4f2475f0f',
+        id: 'ac292b00-00db-4347-99a5-d1524cf1505c',
         isVirtual: true,
         meetingUrl: 'https://cautious-cannon.com/',
         metadata: [],
@@ -147,7 +149,7 @@ $request = new Operations\CreateHealthcareAppointmentRequest(
         slotIds: [],
         startAt: Utils\Utils::parseDateTime('2023-12-12T12:34:41.451Z'),
         status: Shared\HealthcareAppointmentStatus::Booked,
-        updatedAt: Utils\Utils::parseDateTime('2026-11-08T03:30:47.139Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-09T01:04:50.620Z'),
     ),
     connectionId: '<id>',
 );
@@ -221,6 +223,57 @@ if ($response->dmsAppointment !== null) {
 ### Response
 
 **[?Operations\GetDmsAppointmentResponse](../../Models/Operations/GetDmsAppointmentResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getFhirAppointment
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getFhirAppointment" method="get" path="/fhir/{connection_id}/Appointment/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetFhirAppointmentRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->appointment->getFhirAppointment(
+    request: $request
+);
+
+if ($response->fhirAppointment !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `$request`                                                                                   | [Operations\GetFhirAppointmentRequest](../../Models/Operations/GetFhirAppointmentRequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+
+### Response
+
+**[?Operations\GetFhirAppointmentResponse](../../Models/Operations/GetFhirAppointmentResponse.md)**
 
 ### Errors
 
@@ -329,6 +382,56 @@ if ($response->dmsAppointments !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## listFhirAppointments
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listFhirAppointments" method="get" path="/fhir/{connection_id}/Appointment" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListFhirAppointmentsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->appointment->listFhirAppointments(
+    request: $request
+);
+
+if ($response->fhirBundle !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                       | [Operations\ListFhirAppointmentsRequest](../../Models/Operations/ListFhirAppointmentsRequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+
+### Response
+
+**[?Operations\ListFhirAppointmentsResponse](../../Models/Operations/ListFhirAppointmentsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## listHealthcareAppointments
 
 Returns a list of HealthcareAppointments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -405,37 +508,37 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchDmsAppointmentRequest(
     dmsAppointment: new Shared\DmsAppointment(
         createdAt: Utils\Utils::parseDateTime('2023-10-16T02:56:45.127Z'),
-        endAt: Utils\Utils::parseDateTime('2026-05-17T02:56:05.458Z'),
-        id: 'c72cbe4b-e130-489d-adbe-ba9b25f62881',
+        endAt: Utils\Utils::parseDateTime('2026-05-17T21:03:20.547Z'),
+        id: '5a0d4c6e-e5a0-4b5b-8d32-5660a4d9a612',
         metadata: [],
         notes: 'Soluta conitor timidus confero.',
         number: 'A541909',
         services: [
             new Shared\DmsAppointmentService(
-                id: 'afee3b95-1ac2-4b5d-b411-1f9089bbf6de',
+                id: 'b2a6746f-ecba-44bb-8ba7-eef6acb79e4f',
                 name: 'Customer concern',
                 payType: Shared\PayType::Warranty,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Check engine light on',
-                id: 'abe7006f-54cf-4e3f-9354-6f959d257f96',
+                id: '99c305a0-2dfb-482c-90a3-c2cca62776c6',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Due for service',
-                id: '48d1b8e3-fc27-40c3-a5c9-812175ca3f53',
+                id: 'b93b192e-0688-4c13-83fe-61e1d3e33f76',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2026-05-16T19:56:05.458Z'),
+        startAt: Utils\Utils::parseDateTime('2026-05-17T14:03:20.547Z'),
         status: Shared\DmsAppointmentStatus::Cancelled,
         transportType: Shared\TransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-11T21:07:08.821Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-12T07:33:36.777Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -494,7 +597,7 @@ $request = new Operations\PatchHealthcareAppointmentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-04-11T08:16:20.874Z'),
         description: 'cubicularis caput viriliter',
         endAt: Utils\Utils::parseDateTime('2023-12-12T13:04:41.451Z'),
-        id: '628ffacf-666c-4da1-90fe-903ad86e9bce',
+        id: '7b8bb0ea-9833-4195-ae9f-292b34d4d940',
         isVirtual: true,
         meetingUrl: 'https://cautious-cannon.com/',
         metadata: [],
@@ -510,7 +613,7 @@ $request = new Operations\PatchHealthcareAppointmentRequest(
         slotIds: [],
         startAt: Utils\Utils::parseDateTime('2023-12-12T12:34:41.451Z'),
         status: Shared\HealthcareAppointmentStatus::Booked,
-        updatedAt: Utils\Utils::parseDateTime('2026-11-08T03:30:47.148Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-09T01:04:50.634Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -669,37 +772,37 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateDmsAppointmentRequest(
     dmsAppointment: new Shared\DmsAppointment(
         createdAt: Utils\Utils::parseDateTime('2023-10-16T02:56:45.127Z'),
-        endAt: Utils\Utils::parseDateTime('2026-05-17T02:56:05.458Z'),
-        id: 'c72cbe4b-e130-489d-adbe-ba9b25f62881',
+        endAt: Utils\Utils::parseDateTime('2026-05-17T21:03:20.547Z'),
+        id: '5a0d4c6e-e5a0-4b5b-8d32-5660a4d9a612',
         metadata: [],
         notes: 'Soluta conitor timidus confero.',
         number: 'A541909',
         services: [
             new Shared\DmsAppointmentService(
-                id: 'afee3b95-1ac2-4b5d-b411-1f9089bbf6de',
+                id: 'b2a6746f-ecba-44bb-8ba7-eef6acb79e4f',
                 name: 'Customer concern',
                 payType: Shared\PayType::Warranty,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Check engine light on',
-                id: 'abe7006f-54cf-4e3f-9354-6f959d257f96',
+                id: '99c305a0-2dfb-482c-90a3-c2cca62776c6',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Due for service',
-                id: '48d1b8e3-fc27-40c3-a5c9-812175ca3f53',
+                id: 'b93b192e-0688-4c13-83fe-61e1d3e33f76',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2026-05-16T19:56:05.458Z'),
+        startAt: Utils\Utils::parseDateTime('2026-05-17T14:03:20.547Z'),
         status: Shared\DmsAppointmentStatus::Cancelled,
         transportType: Shared\TransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-11T21:07:08.821Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-12T07:33:36.777Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -758,7 +861,7 @@ $request = new Operations\UpdateHealthcareAppointmentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-04-11T08:16:20.874Z'),
         description: 'cubicularis caput viriliter',
         endAt: Utils\Utils::parseDateTime('2023-12-12T13:04:41.451Z'),
-        id: '628ffacf-666c-4da1-90fe-903ad86e9bce',
+        id: '7b8bb0ea-9833-4195-ae9f-292b34d4d940',
         isVirtual: true,
         meetingUrl: 'https://cautious-cannon.com/',
         metadata: [],
@@ -774,7 +877,7 @@ $request = new Operations\UpdateHealthcareAppointmentRequest(
         slotIds: [],
         startAt: Utils\Utils::parseDateTime('2023-12-12T12:34:41.451Z'),
         status: Shared\HealthcareAppointmentStatus::Booked,
-        updatedAt: Utils\Utils::parseDateTime('2026-11-08T03:30:47.148Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-09T01:04:50.634Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

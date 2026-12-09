@@ -264,11 +264,19 @@ class UnifiedTo
 
     public Allergyintolerance $allergyintolerance;
 
+    public Careplan $careplan;
+
     public Condition $condition;
+
+    public Coverage $coverage;
 
     public Diagnosticreport $diagnosticreport;
 
+    public Documentreference $documentreference;
+
     public Encounter $encounter;
+
+    public Goal $goal;
 
     public Immunization $immunization;
 
@@ -279,6 +287,8 @@ class UnifiedTo
     public Patient $patient;
 
     public Practitioner $practitioner;
+
+    public Procedure $procedure;
 
     public Metadata $metadata;
 
@@ -308,15 +318,7 @@ class UnifiedTo
 
     public Allergy $allergy;
 
-    public Careplan $careplan;
-
-    public Coverage $coverage;
-
-    public Goal $goal;
-
     public Medication $medication;
-
-    public Procedure $procedure;
 
     public Slot $slot;
 
@@ -664,14 +666,19 @@ class UnifiedTo
         $this->person = new Person($this->sdkConfiguration);
         $this->fhir = new Fhir($this->sdkConfiguration);
         $this->allergyintolerance = new Allergyintolerance($this->sdkConfiguration);
+        $this->careplan = new Careplan($this->sdkConfiguration);
         $this->condition = new Condition($this->sdkConfiguration);
+        $this->coverage = new Coverage($this->sdkConfiguration);
         $this->diagnosticreport = new Diagnosticreport($this->sdkConfiguration);
+        $this->documentreference = new Documentreference($this->sdkConfiguration);
         $this->encounter = new Encounter($this->sdkConfiguration);
+        $this->goal = new Goal($this->sdkConfiguration);
         $this->immunization = new Immunization($this->sdkConfiguration);
         $this->medicationrequest = new Medicationrequest($this->sdkConfiguration);
         $this->observation = new Observation($this->sdkConfiguration);
         $this->patient = new Patient($this->sdkConfiguration);
         $this->practitioner = new Practitioner($this->sdkConfiguration);
+        $this->procedure = new Procedure($this->sdkConfiguration);
         $this->metadata = new Metadata($this->sdkConfiguration);
         $this->forms = new Forms($this->sdkConfiguration);
         $this->form = new Form($this->sdkConfiguration);
@@ -686,11 +693,7 @@ class UnifiedTo
         $this->task = new Task($this->sdkConfiguration);
         $this->healthcare = new Healthcare($this->sdkConfiguration);
         $this->allergy = new Allergy($this->sdkConfiguration);
-        $this->careplan = new Careplan($this->sdkConfiguration);
-        $this->coverage = new Coverage($this->sdkConfiguration);
-        $this->goal = new Goal($this->sdkConfiguration);
         $this->medication = new Medication($this->sdkConfiguration);
-        $this->procedure = new Procedure($this->sdkConfiguration);
         $this->slot = new Slot($this->sdkConfiguration);
         $this->hris = new Hris($this->sdkConfiguration);
         $this->attendance = new Attendance($this->sdkConfiguration);

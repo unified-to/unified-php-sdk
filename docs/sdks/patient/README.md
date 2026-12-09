@@ -6,8 +6,9 @@
 
 * [createHealthcarePatient](#createhealthcarepatient) - Create a patient
 * [getFhirPatient](#getfhirpatient) - Read a Patient
+* [getFhirPatientDollarEverything](#getfhirpatientdollareverything) - Get patient everything
 * [getHealthcarePatient](#gethealthcarepatient) - Retrieve a patient
-* [getHealthcarePatientRecord](#gethealthcarepatientrecord) - Retrieve a patient's record
+* [getHealthcarePatientRecord](#gethealthcarepatientrecord) - Retrieve a patient record
 * [listFhirPatients](#listfhirpatients) - Search Patient resources
 * [listHealthcarePatients](#listhealthcarepatients) - List all patients
 * [patchHealthcarePatient](#patchhealthcarepatient) - Update a patient
@@ -45,7 +46,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-06',
+        birthdate: '1942-01-07',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -68,7 +69,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: '4d6900f1-ae00-47b0-b992-6c4136ae8036',
+        id: '2cbf7503-339e-4388-86ef-4540269a8eb2',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -88,7 +89,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-06T21:30:55.319Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-07T18:13:30.794Z'),
     ),
     connectionId: '<id>',
 );
@@ -162,6 +163,57 @@ if ($response->fhirPatient !== null) {
 ### Response
 
 **[?Operations\GetFhirPatientResponse](../../Models/Operations/GetFhirPatientResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getFhirPatientDollarEverything
+
+The Patient and every resource in its compartment this connection's integration can search by patient, plus the Practitioners they reference, in one searchset Bundle (Patient: search.mode match, the rest: include). Each resource type is searched like the search route (and billed and logged as such), at most 500 resources per type. A resource type that was capped, failed or could not be filtered as asked is reported in an OperationOutcome entry (search.mode outcome) instead of failing the call. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getFhirPatient$everything" method="get" path="/fhir/{connection_id}/Patient/{id}/$everything" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetFhirPatientDollarEverythingRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->patient->getFhirPatientDollarEverything(
+    request: $request
+);
+
+if ($response->fhirBundle !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                                            | Type                                                                                                                 | Required                                                                                                             | Description                                                                                                          |
+| -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                                           | [Operations\GetFhirPatientDollarEverythingRequest](../../Models/Operations/GetFhirPatientDollarEverythingRequest.md) | :heavy_check_mark:                                                                                                   | The request object to use for the request.                                                                           |
+
+### Response
+
+**[?Operations\GetFhirPatientDollarEverythingResponse](../../Models/Operations/GetFhirPatientDollarEverythingResponse.md)**
 
 ### Errors
 
@@ -403,7 +455,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-06',
+        birthdate: '1942-01-07',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -426,7 +478,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: 'fd9fd6f6-d380-4ba3-be85-7fec766ed007',
+        id: 'f7a75a1d-6023-4fcb-b059-080206f4d81f',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -446,7 +498,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-06T21:30:55.335Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-07T18:13:30.815Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -509,7 +561,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-06',
+        birthdate: '1942-01-07',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -532,7 +584,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: 'fd9fd6f6-d380-4ba3-be85-7fec766ed007',
+        id: 'f7a75a1d-6023-4fcb-b059-080206f4d81f',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -552,7 +604,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-06T21:30:55.335Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-07T18:13:30.815Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

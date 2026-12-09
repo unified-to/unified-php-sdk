@@ -36,7 +36,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateHrisTimeoffRequest(
     hrisTimeoff: new Shared\HrisTimeoff(
-        approvedAt: Utils\Utils::parseDateTime('2022-02-27T00:31:49.091Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-02-27T02:12:14.825Z'),
         attachments: [
             new Shared\HrisAttachment(
                 contentType: 'application/pdf',
@@ -50,16 +50,16 @@ $request = new Operations\CreateHrisTimeoffRequest(
         createdAt: Utils\Utils::parseDateTime('2021-10-06T18:00:20.615Z'),
         duration: 4,
         durationType: Shared\DurationType::Day,
-        endAt: Utils\Utils::parseDateTime('2025-01-28T11:08:57.591Z'),
-        id: 'ae902bc0-9134-4f19-a06a-bdb201219f53',
+        endAt: Utils\Utils::parseDateTime('2025-01-29T01:16:55.812Z'),
+        id: '3490f3d5-45f5-481e-8446-1dafa7c410c4',
         isPaid: true,
         metadata: [],
         originalType: 'blandior ventus',
         reason: 'tam',
-        startAt: Utils\Utils::parseDateTime('2023-09-23T00:16:38.682Z'),
+        startAt: Utils\Utils::parseDateTime('2023-09-23T08:38:43.234Z'),
         status: Shared\HrisTimeoffStatus::Denied,
         type: Shared\HrisTimeoffType::InLieu,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-20T02:21:11.020Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-20T05:41:54.250Z'),
         userId: '<id>',
     ),
     connectionId: '<id>',
@@ -216,7 +216,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchHrisTimeoffRequest(
     hrisTimeoff: new Shared\HrisTimeoff(
-        approvedAt: Utils\Utils::parseDateTime('2022-02-27T00:31:49.092Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-02-27T02:12:14.826Z'),
         attachments: [
             new Shared\HrisAttachment(
                 contentType: 'application/pdf',
@@ -230,16 +230,16 @@ $request = new Operations\PatchHrisTimeoffRequest(
         createdAt: Utils\Utils::parseDateTime('2021-10-06T18:00:20.615Z'),
         duration: 4,
         durationType: Shared\DurationType::Day,
-        endAt: Utils\Utils::parseDateTime('2025-01-28T11:08:57.596Z'),
-        id: '3b78acf6-b769-4e8c-9843-e37ed2452231',
+        endAt: Utils\Utils::parseDateTime('2025-01-29T01:16:55.818Z'),
+        id: '961cc2c9-6a4a-4b19-818f-e941efd756ea',
         isPaid: true,
         metadata: [],
         originalType: 'blandior ventus',
         reason: 'tam',
-        startAt: Utils\Utils::parseDateTime('2023-09-23T00:16:38.685Z'),
+        startAt: Utils\Utils::parseDateTime('2023-09-23T08:38:43.237Z'),
         status: Shared\HrisTimeoffStatus::Denied,
         type: Shared\HrisTimeoffType::InLieu,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-20T02:21:11.021Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-20T05:41:54.251Z'),
         userId: '<id>',
     ),
     connectionId: '<id>',
@@ -347,7 +347,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateHrisTimeoffRequest(
     hrisTimeoff: new Shared\HrisTimeoff(
-        approvedAt: Utils\Utils::parseDateTime('2022-02-27T00:31:49.092Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-02-27T02:12:14.826Z'),
         attachments: [
             new Shared\HrisAttachment(
                 contentType: 'application/pdf',
@@ -361,16 +361,16 @@ $request = new Operations\UpdateHrisTimeoffRequest(
         createdAt: Utils\Utils::parseDateTime('2021-10-06T18:00:20.615Z'),
         duration: 4,
         durationType: Shared\DurationType::Day,
-        endAt: Utils\Utils::parseDateTime('2025-01-28T11:08:57.596Z'),
-        id: '3b78acf6-b769-4e8c-9843-e37ed2452231',
+        endAt: Utils\Utils::parseDateTime('2025-01-29T01:16:55.818Z'),
+        id: '961cc2c9-6a4a-4b19-818f-e941efd756ea',
         isPaid: true,
         metadata: [],
         originalType: 'blandior ventus',
         reason: 'tam',
-        startAt: Utils\Utils::parseDateTime('2023-09-23T00:16:38.685Z'),
+        startAt: Utils\Utils::parseDateTime('2023-09-23T08:38:43.237Z'),
         status: Shared\HrisTimeoffStatus::Denied,
         type: Shared\HrisTimeoffType::InLieu,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-20T02:21:11.021Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-20T05:41:54.251Z'),
         userId: '<id>',
     ),
     connectionId: '<id>',

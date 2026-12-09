@@ -30,6 +30,16 @@ class FhirCapabilityStatementResource
     public ?array $interaction = null;
 
     /**
+     * Definition of a resource operation
+     *
+     * @var ?array<\Unified\Unified_to\Models\Shared\FhirCapabilityStatementOperation> $operation
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('operation')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Unified\Unified_to\Models\Shared\FhirCapabilityStatementOperation>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $operation = null;
+
+    /**
      * Search parameters supported by implementation
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\FhirCapabilityStatementSearchParam> $searchParam
@@ -42,13 +52,15 @@ class FhirCapabilityStatementResource
     /**
      * @param  string  $type
      * @param  ?array<\Unified\Unified_to\Models\Shared\FhirCapabilityStatementInteraction>  $interaction
+     * @param  ?array<\Unified\Unified_to\Models\Shared\FhirCapabilityStatementOperation>  $operation
      * @param  ?array<\Unified\Unified_to\Models\Shared\FhirCapabilityStatementSearchParam>  $searchParam
      * @phpstan-pure
      */
-    public function __construct(string $type, ?array $interaction = null, ?array $searchParam = null)
+    public function __construct(string $type, ?array $interaction = null, ?array $operation = null, ?array $searchParam = null)
     {
         $this->type = $type;
         $this->interaction = $interaction;
+        $this->operation = $operation;
         $this->searchParam = $searchParam;
     }
 }

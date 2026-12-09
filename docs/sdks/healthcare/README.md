@@ -21,7 +21,7 @@
 * [getHealthcareMedication](#gethealthcaremedication) - Retrieve a medication
 * [getHealthcareObservation](#gethealthcareobservation) - Retrieve an observation
 * [getHealthcarePatient](#gethealthcarepatient) - Retrieve a patient
-* [getHealthcarePatientRecord](#gethealthcarepatientrecord) - Retrieve a patient's record
+* [getHealthcarePatientRecord](#gethealthcarepatientrecord) - Retrieve a patient record
 * [getHealthcarePractitioner](#gethealthcarepractitioner) - Retrieve a practitioner
 * [getHealthcareProcedure](#gethealthcareprocedure) - Retrieve a procedure
 * [getHealthcareReport](#gethealthcarereport) - Retrieve a report
@@ -77,7 +77,7 @@ $request = new Operations\CreateHealthcareAppointmentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-04-11T08:16:20.874Z'),
         description: 'cubicularis caput viriliter',
         endAt: Utils\Utils::parseDateTime('2023-12-12T13:04:41.451Z'),
-        id: 'ba3e8175-ab0d-4b1a-b934-d7b4f2475f0f',
+        id: 'ac292b00-00db-4347-99a5-d1524cf1505c',
         isVirtual: true,
         meetingUrl: 'https://cautious-cannon.com/',
         metadata: [],
@@ -93,7 +93,7 @@ $request = new Operations\CreateHealthcareAppointmentRequest(
         slotIds: [],
         startAt: Utils\Utils::parseDateTime('2023-12-12T12:34:41.451Z'),
         status: Shared\HealthcareAppointmentStatus::Booked,
-        updatedAt: Utils\Utils::parseDateTime('2026-11-08T03:30:47.139Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-09T01:04:50.620Z'),
     ),
     connectionId: '<id>',
 );
@@ -159,7 +159,7 @@ $request = new Operations\CreateHealthcareDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-07-16T04:00:25.853Z'),
         documentUrl: 'https://noxious-abacus.biz/',
         filename: 'quip.eot',
-        id: '04bd3400-1152-40eb-8d1e-f0134db03be8',
+        id: '68b35b71-5bd2-4824-8d7f-ce64816e94c6',
         isAiGenerated: false,
         isDraft: false,
         metadata: [],
@@ -167,7 +167,7 @@ $request = new Operations\CreateHealthcareDocumentRequest(
         name: 'History and physical',
         status: Shared\HealthcareDocumentStatus::Superseded,
         type: Shared\HealthcareDocumentType::ConsultationNote,
-        updatedAt: Utils\Utils::parseDateTime('2025-01-17T01:51:29.259Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-01-17T11:39:09.334Z'),
     ),
     connectionId: '<id>',
 );
@@ -254,15 +254,15 @@ $request = new Operations\CreateHealthcareObservationRequest(
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2022-12-06T21:34:04.293Z'),
-        id: 'bdc05e63-7efa-4af4-afbd-d38dd56712dc',
+        id: '370e6d15-7b02-4a6d-814b-8788b8fb1cd5',
         interpretation: Shared\Interpretation::CriticalHigh,
-        issuedAt: Utils\Utils::parseDateTime('2025-06-10T12:31:25.703Z'),
+        issuedAt: Utils\Utils::parseDateTime('2025-06-11T02:21:14.022Z'),
         metadata: [],
         name: 'Blood pressure panel',
-        observedAt: Utils\Utils::parseDateTime('2025-02-15T11:24:51.092Z'),
+        observedAt: Utils\Utils::parseDateTime('2025-02-15T23:30:30.432Z'),
         status: Shared\HealthcareObservationStatus::Corrected,
         type: Shared\HealthcareObservationType::VitalSigns,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-04T02:28:55.759Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-04T21:15:17.364Z'),
     ),
     connectionId: '<id>',
 );
@@ -324,7 +324,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-06',
+        birthdate: '1942-01-07',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -347,7 +347,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: '4d6900f1-ae00-47b0-b992-6c4136ae8036',
+        id: '2cbf7503-339e-4388-86ef-4540269a8eb2',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -367,7 +367,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-06T21:30:55.319Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-07T18:13:30.794Z'),
     ),
     connectionId: '<id>',
 );
@@ -2193,7 +2193,7 @@ $request = new Operations\PatchHealthcareAppointmentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-04-11T08:16:20.874Z'),
         description: 'cubicularis caput viriliter',
         endAt: Utils\Utils::parseDateTime('2023-12-12T13:04:41.451Z'),
-        id: '628ffacf-666c-4da1-90fe-903ad86e9bce',
+        id: '7b8bb0ea-9833-4195-ae9f-292b34d4d940',
         isVirtual: true,
         meetingUrl: 'https://cautious-cannon.com/',
         metadata: [],
@@ -2209,7 +2209,7 @@ $request = new Operations\PatchHealthcareAppointmentRequest(
         slotIds: [],
         startAt: Utils\Utils::parseDateTime('2023-12-12T12:34:41.451Z'),
         status: Shared\HealthcareAppointmentStatus::Booked,
-        updatedAt: Utils\Utils::parseDateTime('2026-11-08T03:30:47.148Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-09T01:04:50.634Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2272,7 +2272,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-06',
+        birthdate: '1942-01-07',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -2295,7 +2295,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: 'fd9fd6f6-d380-4ba3-be85-7fec766ed007',
+        id: 'f7a75a1d-6023-4fcb-b059-080206f4d81f',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -2315,7 +2315,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-06T21:30:55.335Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-07T18:13:30.815Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2425,7 +2425,7 @@ $request = new Operations\UpdateHealthcareAppointmentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-04-11T08:16:20.874Z'),
         description: 'cubicularis caput viriliter',
         endAt: Utils\Utils::parseDateTime('2023-12-12T13:04:41.451Z'),
-        id: '628ffacf-666c-4da1-90fe-903ad86e9bce',
+        id: '7b8bb0ea-9833-4195-ae9f-292b34d4d940',
         isVirtual: true,
         meetingUrl: 'https://cautious-cannon.com/',
         metadata: [],
@@ -2441,7 +2441,7 @@ $request = new Operations\UpdateHealthcareAppointmentRequest(
         slotIds: [],
         startAt: Utils\Utils::parseDateTime('2023-12-12T12:34:41.451Z'),
         status: Shared\HealthcareAppointmentStatus::Booked,
-        updatedAt: Utils\Utils::parseDateTime('2026-11-08T03:30:47.148Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-09T01:04:50.634Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2504,7 +2504,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-06',
+        birthdate: '1942-01-07',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -2527,7 +2527,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: 'fd9fd6f6-d380-4ba3-be85-7fec766ed007',
+        id: 'f7a75a1d-6023-4fcb-b059-080206f4d81f',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -2547,7 +2547,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-06T21:30:55.335Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-07T18:13:30.815Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

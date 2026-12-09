@@ -5,24 +5,39 @@
 ### Available Operations
 
 * [getFhirAllergyintolerance](#getfhirallergyintolerance) - Read a AllergyIntolerance
+* [getFhirAppointment](#getfhirappointment) - Read a Appointment
+* [getFhirCareplan](#getfhircareplan) - Read a CarePlan
 * [getFhirCondition](#getfhircondition) - Read a Condition
+* [getFhirCoverage](#getfhircoverage) - Read a Coverage
 * [getFhirDiagnosticreport](#getfhirdiagnosticreport) - Read a DiagnosticReport
+* [getFhirDocumentreference](#getfhirdocumentreference) - Read a DocumentReference
 * [getFhirEncounter](#getfhirencounter) - Read a Encounter
+* [getFhirGoal](#getfhirgoal) - Read a Goal
 * [getFhirImmunization](#getfhirimmunization) - Read a Immunization
+* [getFhirLocation](#getfhirlocation) - Read a Location
 * [getFhirMedicationrequest](#getfhirmedicationrequest) - Read a MedicationRequest
 * [getFhirObservation](#getfhirobservation) - Read a Observation
 * [getFhirPatient](#getfhirpatient) - Read a Patient
+* [getFhirPatientDollarEverything](#getfhirpatientdollareverything) - Get patient everything
 * [getFhirPractitioner](#getfhirpractitioner) - Read a Practitioner
+* [getFhirProcedure](#getfhirprocedure) - Read a Procedure
 * [listFhirAllergyintolerances](#listfhirallergyintolerances) - Search AllergyIntolerance resources
+* [listFhirAppointments](#listfhirappointments) - Search Appointment resources
+* [listFhirCareplans](#listfhircareplans) - Search CarePlan resources
 * [listFhirConditions](#listfhirconditions) - Search Condition resources
+* [listFhirCoverages](#listfhircoverages) - Search Coverage resources
 * [listFhirDiagnosticreports](#listfhirdiagnosticreports) - Search DiagnosticReport resources
+* [listFhirDocumentreferences](#listfhirdocumentreferences) - Search DocumentReference resources
 * [listFhirEncounters](#listfhirencounters) - Search Encounter resources
+* [listFhirGoals](#listfhirgoals) - Search Goal resources
 * [listFhirImmunizations](#listfhirimmunizations) - Search Immunization resources
+* [listFhirLocations](#listfhirlocations) - Search Location resources
 * [listFhirMedicationrequests](#listfhirmedicationrequests) - Search MedicationRequest resources
 * [listFhirMetadatas](#listfhirmetadatas) - Get the CapabilityStatement
 * [listFhirObservations](#listfhirobservations) - Search Observation resources
 * [listFhirPatients](#listfhirpatients) - Search Patient resources
 * [listFhirPractitioners](#listfhirpractitioners) - Search Practitioner resources
+* [listFhirProcedures](#listfhirprocedures) - Search Procedure resources
 
 ## getFhirAllergyintolerance
 
@@ -68,6 +83,108 @@ if ($response->fhirAllergyIntolerance !== null) {
 ### Response
 
 **[?Operations\GetFhirAllergyintoleranceResponse](../../Models/Operations/GetFhirAllergyintoleranceResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getFhirAppointment
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getFhirAppointment" method="get" path="/fhir/{connection_id}/Appointment/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetFhirAppointmentRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->fhir->getFhirAppointment(
+    request: $request
+);
+
+if ($response->fhirAppointment !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `$request`                                                                                   | [Operations\GetFhirAppointmentRequest](../../Models/Operations/GetFhirAppointmentRequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+
+### Response
+
+**[?Operations\GetFhirAppointmentResponse](../../Models/Operations/GetFhirAppointmentResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getFhirCareplan
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getFhirCareplan" method="get" path="/fhir/{connection_id}/CarePlan/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetFhirCareplanRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->fhir->getFhirCareplan(
+    request: $request
+);
+
+if ($response->fhirCarePlan !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                              | Type                                                                                   | Required                                                                               | Description                                                                            |
+| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `$request`                                                                             | [Operations\GetFhirCareplanRequest](../../Models/Operations/GetFhirCareplanRequest.md) | :heavy_check_mark:                                                                     | The request object to use for the request.                                             |
+
+### Response
+
+**[?Operations\GetFhirCareplanResponse](../../Models/Operations/GetFhirCareplanResponse.md)**
 
 ### Errors
 
@@ -126,6 +243,57 @@ if ($response->fhirCondition !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## getFhirCoverage
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getFhirCoverage" method="get" path="/fhir/{connection_id}/Coverage/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetFhirCoverageRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->fhir->getFhirCoverage(
+    request: $request
+);
+
+if ($response->fhirCoverage !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                              | Type                                                                                   | Required                                                                               | Description                                                                            |
+| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `$request`                                                                             | [Operations\GetFhirCoverageRequest](../../Models/Operations/GetFhirCoverageRequest.md) | :heavy_check_mark:                                                                     | The request object to use for the request.                                             |
+
+### Response
+
+**[?Operations\GetFhirCoverageResponse](../../Models/Operations/GetFhirCoverageResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## getFhirDiagnosticreport
 
 Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
@@ -170,6 +338,57 @@ if ($response->fhirDiagnosticReport !== null) {
 ### Response
 
 **[?Operations\GetFhirDiagnosticreportResponse](../../Models/Operations/GetFhirDiagnosticreportResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getFhirDocumentreference
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getFhirDocumentreference" method="get" path="/fhir/{connection_id}/DocumentReference/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetFhirDocumentreferenceRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->fhir->getFhirDocumentreference(
+    request: $request
+);
+
+if ($response->fhirDocumentReference !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                                | Type                                                                                                     | Required                                                                                                 | Description                                                                                              |
+| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                               | [Operations\GetFhirDocumentreferenceRequest](../../Models/Operations/GetFhirDocumentreferenceRequest.md) | :heavy_check_mark:                                                                                       | The request object to use for the request.                                                               |
+
+### Response
+
+**[?Operations\GetFhirDocumentreferenceResponse](../../Models/Operations/GetFhirDocumentreferenceResponse.md)**
 
 ### Errors
 
@@ -228,6 +447,57 @@ if ($response->fhirEncounter !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## getFhirGoal
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getFhirGoal" method="get" path="/fhir/{connection_id}/Goal/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetFhirGoalRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->fhir->getFhirGoal(
+    request: $request
+);
+
+if ($response->fhirGoal !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                      | Type                                                                           | Required                                                                       | Description                                                                    |
+| ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
+| `$request`                                                                     | [Operations\GetFhirGoalRequest](../../Models/Operations/GetFhirGoalRequest.md) | :heavy_check_mark:                                                             | The request object to use for the request.                                     |
+
+### Response
+
+**[?Operations\GetFhirGoalResponse](../../Models/Operations/GetFhirGoalResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## getFhirImmunization
 
 Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
@@ -272,6 +542,57 @@ if ($response->fhirImmunization !== null) {
 ### Response
 
 **[?Operations\GetFhirImmunizationResponse](../../Models/Operations/GetFhirImmunizationResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getFhirLocation
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getFhirLocation" method="get" path="/fhir/{connection_id}/Location/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetFhirLocationRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->fhir->getFhirLocation(
+    request: $request
+);
+
+if ($response->fhirLocation !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                              | Type                                                                                   | Required                                                                               | Description                                                                            |
+| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `$request`                                                                             | [Operations\GetFhirLocationRequest](../../Models/Operations/GetFhirLocationRequest.md) | :heavy_check_mark:                                                                     | The request object to use for the request.                                             |
+
+### Response
+
+**[?Operations\GetFhirLocationResponse](../../Models/Operations/GetFhirLocationResponse.md)**
 
 ### Errors
 
@@ -432,6 +753,57 @@ if ($response->fhirPatient !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## getFhirPatientDollarEverything
+
+The Patient and every resource in its compartment this connection's integration can search by patient, plus the Practitioners they reference, in one searchset Bundle (Patient: search.mode match, the rest: include). Each resource type is searched like the search route (and billed and logged as such), at most 500 resources per type. A resource type that was capped, failed or could not be filtered as asked is reported in an OperationOutcome entry (search.mode outcome) instead of failing the call. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getFhirPatient$everything" method="get" path="/fhir/{connection_id}/Patient/{id}/$everything" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetFhirPatientDollarEverythingRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->fhir->getFhirPatientDollarEverything(
+    request: $request
+);
+
+if ($response->fhirBundle !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                                            | Type                                                                                                                 | Required                                                                                                             | Description                                                                                                          |
+| -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                                           | [Operations\GetFhirPatientDollarEverythingRequest](../../Models/Operations/GetFhirPatientDollarEverythingRequest.md) | :heavy_check_mark:                                                                                                   | The request object to use for the request.                                                                           |
+
+### Response
+
+**[?Operations\GetFhirPatientDollarEverythingResponse](../../Models/Operations/GetFhirPatientDollarEverythingResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## getFhirPractitioner
 
 Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
@@ -476,6 +848,57 @@ if ($response->fhirPractitioner !== null) {
 ### Response
 
 **[?Operations\GetFhirPractitionerResponse](../../Models/Operations/GetFhirPractitionerResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getFhirProcedure
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getFhirProcedure" method="get" path="/fhir/{connection_id}/Procedure/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetFhirProcedureRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->fhir->getFhirProcedure(
+    request: $request
+);
+
+if ($response->fhirProcedure !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `$request`                                                                               | [Operations\GetFhirProcedureRequest](../../Models/Operations/GetFhirProcedureRequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+
+### Response
+
+**[?Operations\GetFhirProcedureResponse](../../Models/Operations/GetFhirProcedureResponse.md)**
 
 ### Errors
 
@@ -533,6 +956,106 @@ if ($response->fhirBundle !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## listFhirAppointments
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listFhirAppointments" method="get" path="/fhir/{connection_id}/Appointment" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListFhirAppointmentsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->fhir->listFhirAppointments(
+    request: $request
+);
+
+if ($response->fhirBundle !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                       | [Operations\ListFhirAppointmentsRequest](../../Models/Operations/ListFhirAppointmentsRequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+
+### Response
+
+**[?Operations\ListFhirAppointmentsResponse](../../Models/Operations/ListFhirAppointmentsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listFhirCareplans
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listFhirCareplans" method="get" path="/fhir/{connection_id}/CarePlan" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListFhirCareplansRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->fhir->listFhirCareplans(
+    request: $request
+);
+
+if ($response->fhirBundle !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `$request`                                                                                 | [Operations\ListFhirCareplansRequest](../../Models/Operations/ListFhirCareplansRequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+
+### Response
+
+**[?Operations\ListFhirCareplansResponse](../../Models/Operations/ListFhirCareplansResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## listFhirConditions
 
 Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
@@ -576,6 +1099,56 @@ if ($response->fhirBundle !== null) {
 ### Response
 
 **[?Operations\ListFhirConditionsResponse](../../Models/Operations/ListFhirConditionsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listFhirCoverages
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listFhirCoverages" method="get" path="/fhir/{connection_id}/Coverage" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListFhirCoveragesRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->fhir->listFhirCoverages(
+    request: $request
+);
+
+if ($response->fhirBundle !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `$request`                                                                                 | [Operations\ListFhirCoveragesRequest](../../Models/Operations/ListFhirCoveragesRequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+
+### Response
+
+**[?Operations\ListFhirCoveragesResponse](../../Models/Operations/ListFhirCoveragesResponse.md)**
 
 ### Errors
 
@@ -633,6 +1206,56 @@ if ($response->fhirBundle !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## listFhirDocumentreferences
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listFhirDocumentreferences" method="get" path="/fhir/{connection_id}/DocumentReference" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListFhirDocumentreferencesRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->fhir->listFhirDocumentreferences(
+    request: $request
+);
+
+if ($response->fhirBundle !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                                    | Type                                                                                                         | Required                                                                                                     | Description                                                                                                  |
+| ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                                   | [Operations\ListFhirDocumentreferencesRequest](../../Models/Operations/ListFhirDocumentreferencesRequest.md) | :heavy_check_mark:                                                                                           | The request object to use for the request.                                                                   |
+
+### Response
+
+**[?Operations\ListFhirDocumentreferencesResponse](../../Models/Operations/ListFhirDocumentreferencesResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## listFhirEncounters
 
 Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
@@ -683,6 +1306,56 @@ if ($response->fhirBundle !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## listFhirGoals
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listFhirGoals" method="get" path="/fhir/{connection_id}/Goal" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListFhirGoalsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->fhir->listFhirGoals(
+    request: $request
+);
+
+if ($response->fhirBundle !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                          | Type                                                                               | Required                                                                           | Description                                                                        |
+| ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| `$request`                                                                         | [Operations\ListFhirGoalsRequest](../../Models/Operations/ListFhirGoalsRequest.md) | :heavy_check_mark:                                                                 | The request object to use for the request.                                         |
+
+### Response
+
+**[?Operations\ListFhirGoalsResponse](../../Models/Operations/ListFhirGoalsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## listFhirImmunizations
 
 Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
@@ -726,6 +1399,56 @@ if ($response->fhirBundle !== null) {
 ### Response
 
 **[?Operations\ListFhirImmunizationsResponse](../../Models/Operations/ListFhirImmunizationsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listFhirLocations
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listFhirLocations" method="get" path="/fhir/{connection_id}/Location" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListFhirLocationsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->fhir->listFhirLocations(
+    request: $request
+);
+
+if ($response->fhirBundle !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `$request`                                                                                 | [Operations\ListFhirLocationsRequest](../../Models/Operations/ListFhirLocationsRequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+
+### Response
+
+**[?Operations\ListFhirLocationsResponse](../../Models/Operations/ListFhirLocationsResponse.md)**
 
 ### Errors
 
@@ -976,6 +1699,56 @@ if ($response->fhirBundle !== null) {
 ### Response
 
 **[?Operations\ListFhirPractitionersResponse](../../Models/Operations/ListFhirPractitionersResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listFhirProcedures
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listFhirProcedures" method="get" path="/fhir/{connection_id}/Procedure" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListFhirProceduresRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->fhir->listFhirProcedures(
+    request: $request
+);
+
+if ($response->fhirBundle !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `$request`                                                                                   | [Operations\ListFhirProceduresRequest](../../Models/Operations/ListFhirProceduresRequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+
+### Response
+
+**[?Operations\ListFhirProceduresResponse](../../Models/Operations/ListFhirProceduresResponse.md)**
 
 ### Errors
 
