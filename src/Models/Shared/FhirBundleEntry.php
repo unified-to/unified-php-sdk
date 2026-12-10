@@ -23,12 +23,12 @@ class FhirBundleEntry
     /**
      * A resource of the searched type
      *
-     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\FhirBundleEntry1|string|float|bool>|null $resource
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\FhirBundleEntry1|string|float|bool>|\stdClass|null $resource
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('resource')]
     #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\FhirBundleEntry1|string|float|bool>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public array|string|float|bool|null $resource = null;
+    public array|string|float|bool|\stdClass|null $resource = null;
 
     /**
      * Search related information
@@ -42,11 +42,11 @@ class FhirBundleEntry
 
     /**
      * @param  ?string  $fullUrl
-     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\FhirBundleEntry1|string|float|bool>|null  $resource
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\FhirBundleEntry1|string|float|bool>|\stdClass|null  $resource
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyFhirBundleEntrySearch  $search
      * @phpstan-pure
      */
-    public function __construct(?string $fullUrl = null, array|string|float|bool|null $resource = null, ?PropertyFhirBundleEntrySearch $search = null)
+    public function __construct(?string $fullUrl = null, array|string|float|bool|\stdClass|null $resource = null, ?PropertyFhirBundleEntrySearch $search = null)
     {
         $this->fullUrl = $fullUrl;
         $this->resource = $resource;

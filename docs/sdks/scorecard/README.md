@@ -40,7 +40,7 @@ $request = new Operations\CreateAtsScorecardRequest(
     atsScorecard: new Shared\AtsScorecard(
         comment: 'Aliquam.',
         createdAt: Utils\Utils::parseDateTime('2022-02-20T17:09:45.498Z'),
-        id: 'c67763d6-0241-4664-8ff8-b3848df41d45',
+        id: 'b5c4c385-58a6-449a-86cb-8f2d7ab4869a',
         metadata: [],
         questions: [
             new Shared\AtsScorecardQuestion(
@@ -54,7 +54,7 @@ $request = new Operations\CreateAtsScorecardRequest(
             ),
         ],
         recommendation: Shared\Recommendation::StrongYes,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-19T01:27:05.096Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-19T07:39:21.692Z'),
     ),
     connectionId: '<id>',
 );
@@ -313,7 +313,7 @@ $request = new Operations\PatchAtsScorecardRequest(
     atsScorecard: new Shared\AtsScorecard(
         comment: 'Aliquam.',
         createdAt: Utils\Utils::parseDateTime('2022-02-20T17:09:45.498Z'),
-        id: '75d469bd-36d0-4a85-b28f-d35ce4a126d1',
+        id: '08681cf7-cf12-4483-8c69-0b2547684bd4',
         metadata: [],
         questions: [
             new Shared\AtsScorecardQuestion(
@@ -327,7 +327,7 @@ $request = new Operations\PatchAtsScorecardRequest(
             ),
         ],
         recommendation: Shared\Recommendation::StrongYes,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-19T01:27:05.098Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-19T07:39:21.694Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -436,7 +436,7 @@ $request = new Operations\UpdateAtsScorecardRequest(
     atsScorecard: new Shared\AtsScorecard(
         comment: 'Aliquam.',
         createdAt: Utils\Utils::parseDateTime('2022-02-20T17:09:45.498Z'),
-        id: '75d469bd-36d0-4a85-b28f-d35ce4a126d1',
+        id: '08681cf7-cf12-4483-8c69-0b2547684bd4',
         metadata: [],
         questions: [
             new Shared\AtsScorecardQuestion(
@@ -450,7 +450,7 @@ $request = new Operations\UpdateAtsScorecardRequest(
             ),
         ],
         recommendation: Shared\Recommendation::StrongYes,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-19T01:27:05.098Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-19T07:39:21.694Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

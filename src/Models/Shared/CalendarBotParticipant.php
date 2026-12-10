@@ -99,12 +99,12 @@ class CalendarBotParticipant
     /**
      * Platform-specific metadata
      *
-     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarBotParticipant1|string|float|bool>|null $platformMetadata
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarBotParticipant1|string|float|bool>|\stdClass|null $platformMetadata
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('platform_metadata')]
     #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarBotParticipant1|string|float|bool>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public array|string|float|bool|null $platformMetadata = null;
+    public array|string|float|bool|\stdClass|null $platformMetadata = null;
 
     /**
      * Whether participant is sharing screen
@@ -144,13 +144,13 @@ class CalendarBotParticipant
      * @param  ?\DateTime  $leftAt
      * @param  ?string  $name
      * @param  ?string  $platform
-     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarBotParticipant1|string|float|bool>|null  $platformMetadata
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarBotParticipant1|string|float|bool>|\stdClass|null  $platformMetadata
      * @param  ?bool  $screenshareOn
      * @param  ?bool  $speaking
      * @param  ?bool  $webcamOn
      * @phpstan-pure
      */
-    public function __construct(?string $email = null, ?string $id = null, ?bool $isBot = null, ?bool $isCohost = null, ?bool $isHost = null, ?bool $isSelf = null, ?\DateTime $joinedAt = null, ?\DateTime $leftAt = null, ?string $name = null, ?string $platform = null, array|string|float|bool|null $platformMetadata = null, ?bool $screenshareOn = null, ?bool $speaking = null, ?bool $webcamOn = null)
+    public function __construct(?string $email = null, ?string $id = null, ?bool $isBot = null, ?bool $isCohost = null, ?bool $isHost = null, ?bool $isSelf = null, ?\DateTime $joinedAt = null, ?\DateTime $leftAt = null, ?string $name = null, ?string $platform = null, array|string|float|bool|\stdClass|null $platformMetadata = null, ?bool $screenshareOn = null, ?bool $speaking = null, ?bool $webcamOn = null)
     {
         $this->email = $email;
         $this->id = $id;

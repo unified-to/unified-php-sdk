@@ -47,12 +47,12 @@ class Integration
 
     /**
      *
-     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\Integration1|string|float|bool>|null $api
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\Integration1|string|float|bool>|\stdClass|null $api
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('api')]
     #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\Integration1|string|float|bool>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public array|string|float|bool|null $api = null;
+    public array|string|float|bool|\stdClass|null $api = null;
 
     /**
      * The URL of the integration's API documentation
@@ -152,12 +152,12 @@ class Integration
 
     /**
      *
-     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemas1|string|float|bool>|null $partnership
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemas1|string|float|bool>|\stdClass|null $partnership
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('partnership')]
     #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemas1|string|float|bool>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public array|string|float|bool|null $partnership = null;
+    public array|string|float|bool|\stdClass|null $partnership = null;
 
     /**
      *
@@ -186,21 +186,21 @@ class Integration
 
     /**
      *
-     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemasSaml1|string|float|bool>|null $saml
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemasSaml1|string|float|bool>|\stdClass|null $saml
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('saml')]
     #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemasSaml1|string|float|bool>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public array|string|float|bool|null $saml = null;
+    public array|string|float|bool|\stdClass|null $saml = null;
 
     /**
      *
-     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemasSandbox1|string|float|bool>|null $sandbox
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemasSandbox1|string|float|bool>|\stdClass|null $sandbox
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('sandbox')]
     #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemasSandbox1|string|float|bool>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public array|string|float|bool|null $sandbox = null;
+    public array|string|float|bool|\stdClass|null $sandbox = null;
 
     /**
      * $support
@@ -273,7 +273,7 @@ class Integration
      * @param  string  $name
      * @param  string  $type
      * @param  ?float  $activeHealthyConnections
-     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\Integration1|string|float|bool>|null  $api
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\Integration1|string|float|bool>|\stdClass|null  $api
      * @param  ?string  $apiDocsUrl
      * @param  ?bool  $beta
      * @param  ?string  $color
@@ -285,12 +285,12 @@ class Integration
      * @param  ?bool  $isActive
      * @param  ?bool  $isHidden
      * @param  ?string  $logoUrl
-     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemas1|string|float|bool>|null  $partnership
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemas1|string|float|bool>|\stdClass|null  $partnership
      * @param  ?float  $popularity
      * @param  ?string  $rateLimitDescription
      * @param  ?bool  $requiresCname
-     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemasSaml1|string|float|bool>|null  $saml
-     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemasSandbox1|string|float|bool>|null  $sandbox
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemasSaml1|string|float|bool>|\stdClass|null  $saml
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\IntegrationSchemasSandbox1|string|float|bool>|\stdClass|null  $sandbox
      * @param  ?array<string, \Unified\Unified_to\Models\Shared\IntegrationSupport>  $support
      * @param  ?\DateTime  $testedAt
      * @param  ?string  $textColor
@@ -300,7 +300,7 @@ class Integration
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(array $categories, string $name, string $type, ?float $activeHealthyConnections = null, array|string|float|bool|null $api = null, ?string $apiDocsUrl = null, ?bool $beta = null, ?string $color = null, ?string $createdAt = null, ?string $description = null, ?string $faIcon = null, ?bool $featured = null, ?bool $inProgress = null, ?bool $isActive = null, ?bool $isHidden = null, ?string $logoUrl = null, array|string|float|bool|null $partnership = null, ?float $popularity = null, ?string $rateLimitDescription = null, ?bool $requiresCname = null, array|string|float|bool|null $saml = null, array|string|float|bool|null $sandbox = null, ?array $support = null, ?\DateTime $testedAt = null, ?string $textColor = null, ?array $tokenInstructions = null, ?array $tokenNames = null, ?string $updatedAt = null, ?string $webUrl = null)
+    public function __construct(array $categories, string $name, string $type, ?float $activeHealthyConnections = null, array|string|float|bool|\stdClass|null $api = null, ?string $apiDocsUrl = null, ?bool $beta = null, ?string $color = null, ?string $createdAt = null, ?string $description = null, ?string $faIcon = null, ?bool $featured = null, ?bool $inProgress = null, ?bool $isActive = null, ?bool $isHidden = null, ?string $logoUrl = null, array|string|float|bool|\stdClass|null $partnership = null, ?float $popularity = null, ?string $rateLimitDescription = null, ?bool $requiresCname = null, array|string|float|bool|\stdClass|null $saml = null, array|string|float|bool|\stdClass|null $sandbox = null, ?array $support = null, ?\DateTime $testedAt = null, ?string $textColor = null, ?array $tokenInstructions = null, ?array $tokenNames = null, ?string $updatedAt = null, ?string $webUrl = null)
     {
         $this->categories = $categories;
         $this->name = $name;

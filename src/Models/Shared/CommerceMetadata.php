@@ -21,12 +21,12 @@ class CommerceMetadata
 
     /**
      *
-     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceMetadata1|string|float|bool>|null $extraData
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceMetadata1|string|float|bool>|\stdClass|null $extraData
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('extra_data')]
     #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceMetadata1|string|float|bool>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public array|string|float|bool|null $extraData = null;
+    public array|string|float|bool|\stdClass|null $extraData = null;
 
     /**
      * The data type of the custom field, which determines how `value` is formatted.
@@ -75,25 +75,25 @@ class CommerceMetadata
     /**
      * The field's value, typed by `format`: DATE as ISO-8601 (`YYYY-MM-DD`, or `YYYY-MM-DDTHH:MM:SSZ` for date-times); NUMBER, PRICE and CURRENCY as a number; BOOLEAN and YES_NO as true/false; MULTIPLE_SELECT as an array of option values; otherwise a string.
      *
-     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceMetadataSchemas1|string|float|bool>|null $value
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceMetadataSchemas1|string|float|bool>|\stdClass|null $value
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('value')]
     #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceMetadataSchemas1|string|float|bool>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public array|string|float|bool|null $value = null;
+    public array|string|float|bool|\stdClass|null $value = null;
 
     /**
      * @param  ?string  $description
-     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceMetadata1|string|float|bool>|null  $extraData
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceMetadata1|string|float|bool>|\stdClass|null  $extraData
      * @param  ?\Unified\Unified_to\Models\Shared\CommerceMetadataFormat  $format
      * @param  ?string  $id
      * @param  ?bool  $isRequired
      * @param  ?string  $namespace
      * @param  ?string  $slug
-     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceMetadataSchemas1|string|float|bool>|null  $value
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceMetadataSchemas1|string|float|bool>|\stdClass|null  $value
      * @phpstan-pure
      */
-    public function __construct(?string $description = null, array|string|float|bool|null $extraData = null, ?CommerceMetadataFormat $format = null, ?string $id = null, ?bool $isRequired = null, ?string $namespace = null, ?string $slug = null, array|string|float|bool|null $value = null)
+    public function __construct(?string $description = null, array|string|float|bool|\stdClass|null $extraData = null, ?CommerceMetadataFormat $format = null, ?string $id = null, ?bool $isRequired = null, ?string $namespace = null, ?string $slug = null, array|string|float|bool|\stdClass|null $value = null)
     {
         $this->description = $description;
         $this->extraData = $extraData;

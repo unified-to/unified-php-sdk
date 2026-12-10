@@ -63,6 +63,7 @@ enum CreateHrisEmployeeQueryParamFields: string
     case EmploymentStatusReason = 'employment_status_reason';
     case IsI9Verified = 'is_i9_verified';
     case I9VerifiedAt = 'i9_verified_at';
+    case Visas = 'visas';
     case Raw = 'raw';
     case UnifiedPersonIds = '__unified_person_ids';
 }

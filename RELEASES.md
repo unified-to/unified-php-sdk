@@ -4687,3 +4687,13 @@ Based on:
 - [php v1.7.39] .
 ### Releases
 - [Composer v1.7.39] https://packagist.org/packages/unified/unified-to#v1.7.39 - .
+
+## 2026-12-10 00:28:18
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.2 (2.970.2) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [php v1.7.40] .
+### Releases
+- [Composer v1.7.40] https://packagist.org/packages/unified/unified-to#v1.7.40 - .

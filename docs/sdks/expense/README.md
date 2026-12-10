@@ -45,13 +45,13 @@ $request = new Operations\CreateAccountingExpenseRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://avaricious-larva.biz',
-                id: '1bebdb9c-6531-4ae1-9940-c64e87bb4c7c',
+                id: '18df7bc4-d5ca-4292-8f5e-a3482db26bfa',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://precious-comparison.net/',
-                id: 'c702f82e-754e-4a0f-a277-8d320096f2d0',
+                id: 'aaa4380f-03e9-497c-8b67-52c11a159ce2',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696-1.pdf',
             ),
@@ -60,10 +60,10 @@ $request = new Operations\CreateAccountingExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-06-11T03:39:37.305Z'),
         currency: 'GBP',
         externalNumber: 'EXP-38303',
-        id: '0fc49244-dc52-4a5b-bed8-cde6e58ef3fb',
+        id: 'c7799913-f2c1-4551-865c-ebb101ada661',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: '002d9a1a-3f91-42d5-b79c-a9f56d748f5b',
+                id: '6ea82387-1a7b-4bf8-955d-84d8bea87675',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 364.74,
@@ -71,7 +71,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '1093fe45-d7ef-4da1-9e50-0e0b385de6b0',
+                id: '29928207-06c6-4068-be53-1c975eb11222',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 258.35,
@@ -79,7 +79,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '7b78277c-6a3c-4342-a768-a01a73d75e56',
+                id: '9f681c97-4902-4a90-a772-5d74e769adb2',
                 itemName: 'Conference ticket',
                 notes: 'Sint spiculum carcer ago charisma.',
                 taxAmount: 0,
@@ -88,7 +88,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '2564c3ed-7138-4215-8ef7-a42bd5e3807d',
+                id: 'b3364d95-9886-42dd-88e6-f34204139729',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 157.04,
@@ -96,7 +96,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'c03d58e8-d791-4943-8981-6d4908b1baa0',
+                id: 'bf9bef7c-19ca-4054-a731-c80c7d9a7a06',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 164.02,
@@ -112,7 +112,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
         taxAmount: 0,
         totalAmount: 972.29,
         type: Shared\AccountingExpenseType::Company,
-        updatedAt: Utils\Utils::parseDateTime('2020-09-04T01:18:13.312Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-09-04T02:06:31.897Z'),
     ),
     connectionId: '<id>',
 );
@@ -171,7 +171,7 @@ $request = new Operations\CreateLegalExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         currency: 'GBP',
         description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-        id: '597d4d9b-f809-44f4-8f48-a68f01ac2860',
+        id: '6105f769-e2ef-4d4b-8a94-e0861c8ef76e',
         incurredAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         isBilled: false,
         metadata: [],
@@ -179,7 +179,7 @@ $request = new Operations\CreateLegalExpenseRequest(
         quantity: 3,
         totalAmount: 300,
         type: Shared\LegalExpenseType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-27T20:35:01.109Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-28T09:24:28.406Z'),
     ),
     connectionId: '<id>',
 );
@@ -439,13 +439,13 @@ $request = new Operations\PatchAccountingExpenseRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://avaricious-larva.biz',
-                id: '27985d4f-8088-4470-9cec-fc5afbe806b5',
+                id: 'f70eb2fe-993e-4e9d-89ed-2960e5680324',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://precious-comparison.net/',
-                id: '8bed09b0-2785-416c-8d09-d657087e81eb',
+                id: '3a6ca831-6d4f-418f-ad98-0998cc286b6b',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696-1.pdf',
             ),
@@ -454,10 +454,10 @@ $request = new Operations\PatchAccountingExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-06-11T03:39:37.305Z'),
         currency: 'GBP',
         externalNumber: 'EXP-38303',
-        id: '2f38ef6b-608b-4ab6-919e-95de6ecadf50',
+        id: 'fad83577-6642-4063-bbf2-03b65986ce23',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: '6732e57a-7c8d-479c-b93b-ea0e9db9ccba',
+                id: 'c2f40e7e-2c9b-4d8e-9567-0842c68f94e5',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 364.74,
@@ -465,7 +465,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '1b9e10c5-8f39-4ea4-ba7c-027ceb76108a',
+                id: 'c8345d21-f8be-45bb-b880-761df1727f89',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 258.35,
@@ -473,7 +473,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '59c5e6cf-5e44-4d2b-9921-da0682df2329',
+                id: '1157ebb3-ec5d-4929-980b-16cada012e91',
                 itemName: 'Conference ticket',
                 notes: 'Sint spiculum carcer ago charisma.',
                 taxAmount: 0,
@@ -482,7 +482,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '27f8cb9e-14d8-4bd6-9455-0c1ce3bf2f2c',
+                id: 'cba91adb-fb3f-4676-8d9a-b266101f452f',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 157.04,
@@ -490,7 +490,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '39138fad-3b2c-402b-9a7e-0e8ab961f97a',
+                id: '2d1cba61-bd9b-4d49-bc2f-551efa5a4180',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 164.02,
@@ -506,7 +506,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
         taxAmount: 0,
         totalAmount: 972.29,
         type: Shared\AccountingExpenseType::Company,
-        updatedAt: Utils\Utils::parseDateTime('2020-09-04T01:18:13.312Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-09-04T02:06:31.897Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -566,7 +566,7 @@ $request = new Operations\PatchLegalExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         currency: 'GBP',
         description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-        id: '3464b817-4b90-403f-8f5d-c97ce224dded',
+        id: 'bd342620-f8dd-4c88-8963-c4e7cb648296',
         incurredAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         isBilled: false,
         metadata: [],
@@ -574,7 +574,7 @@ $request = new Operations\PatchLegalExpenseRequest(
         quantity: 3,
         totalAmount: 300,
         type: Shared\LegalExpenseType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-27T20:35:01.115Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-28T09:24:28.409Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -735,13 +735,13 @@ $request = new Operations\UpdateAccountingExpenseRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://avaricious-larva.biz',
-                id: '27985d4f-8088-4470-9cec-fc5afbe806b5',
+                id: 'f70eb2fe-993e-4e9d-89ed-2960e5680324',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://precious-comparison.net/',
-                id: '8bed09b0-2785-416c-8d09-d657087e81eb',
+                id: '3a6ca831-6d4f-418f-ad98-0998cc286b6b',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696-1.pdf',
             ),
@@ -750,10 +750,10 @@ $request = new Operations\UpdateAccountingExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-06-11T03:39:37.305Z'),
         currency: 'GBP',
         externalNumber: 'EXP-38303',
-        id: '2f38ef6b-608b-4ab6-919e-95de6ecadf50',
+        id: 'fad83577-6642-4063-bbf2-03b65986ce23',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: '6732e57a-7c8d-479c-b93b-ea0e9db9ccba',
+                id: 'c2f40e7e-2c9b-4d8e-9567-0842c68f94e5',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 364.74,
@@ -761,7 +761,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '1b9e10c5-8f39-4ea4-ba7c-027ceb76108a',
+                id: 'c8345d21-f8be-45bb-b880-761df1727f89',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 258.35,
@@ -769,7 +769,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '59c5e6cf-5e44-4d2b-9921-da0682df2329',
+                id: '1157ebb3-ec5d-4929-980b-16cada012e91',
                 itemName: 'Conference ticket',
                 notes: 'Sint spiculum carcer ago charisma.',
                 taxAmount: 0,
@@ -778,7 +778,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '27f8cb9e-14d8-4bd6-9455-0c1ce3bf2f2c',
+                id: 'cba91adb-fb3f-4676-8d9a-b266101f452f',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 157.04,
@@ -786,7 +786,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '39138fad-3b2c-402b-9a7e-0e8ab961f97a',
+                id: '2d1cba61-bd9b-4d49-bc2f-551efa5a4180',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 164.02,
@@ -802,7 +802,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
         taxAmount: 0,
         totalAmount: 972.29,
         type: Shared\AccountingExpenseType::Company,
-        updatedAt: Utils\Utils::parseDateTime('2020-09-04T01:18:13.312Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-09-04T02:06:31.897Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -862,7 +862,7 @@ $request = new Operations\UpdateLegalExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         currency: 'GBP',
         description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-        id: '3464b817-4b90-403f-8f5d-c97ce224dded',
+        id: 'bd342620-f8dd-4c88-8963-c4e7cb648296',
         incurredAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         isBilled: false,
         metadata: [],
@@ -870,7 +870,7 @@ $request = new Operations\UpdateLegalExpenseRequest(
         quantity: 3,
         totalAmount: 300,
         type: Shared\LegalExpenseType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-27T20:35:01.115Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-28T09:24:28.409Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

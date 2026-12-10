@@ -14,12 +14,12 @@ class HealthcareMetadata
     /**
      * Additional data about the custom field
      *
-     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareMetadata1|string|float|bool>|null $extraData
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareMetadata1|string|float|bool>|\stdClass|null $extraData
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('extra_data')]
     #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareMetadata1|string|float|bool>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public array|string|float|bool|null $extraData = null;
+    public array|string|float|bool|\stdClass|null $extraData = null;
 
     /**
      * The data type of the value
@@ -61,23 +61,23 @@ class HealthcareMetadata
     /**
      * The custom field value
      *
-     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareMetadataSchemas1|string|float|bool>|null $value
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareMetadataSchemas1|string|float|bool>|\stdClass|null $value
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('value')]
     #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareMetadataSchemas1|string|float|bool>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public array|string|float|bool|null $value = null;
+    public array|string|float|bool|\stdClass|null $value = null;
 
     /**
-     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareMetadata1|string|float|bool>|null  $extraData
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareMetadata1|string|float|bool>|\stdClass|null  $extraData
      * @param  ?\Unified\Unified_to\Models\Shared\HealthcareMetadataFormat  $format
      * @param  ?string  $id
      * @param  ?string  $namespace
      * @param  ?string  $slug
-     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareMetadataSchemas1|string|float|bool>|null  $value
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareMetadataSchemas1|string|float|bool>|\stdClass|null  $value
      * @phpstan-pure
      */
-    public function __construct(array|string|float|bool|null $extraData = null, ?HealthcareMetadataFormat $format = null, ?string $id = null, ?string $namespace = null, ?string $slug = null, array|string|float|bool|null $value = null)
+    public function __construct(array|string|float|bool|\stdClass|null $extraData = null, ?HealthcareMetadataFormat $format = null, ?string $id = null, ?string $namespace = null, ?string $slug = null, array|string|float|bool|\stdClass|null $value = null)
     {
         $this->extraData = $extraData;
         $this->format = $format;
