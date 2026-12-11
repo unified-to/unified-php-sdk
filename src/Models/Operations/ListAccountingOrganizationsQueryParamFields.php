@@ -28,5 +28,6 @@ enum ListAccountingOrganizationsQueryParamFields: string
     case IsElimination = 'is_elimination';
     case BooksCloseAt = 'books_close_at';
     case Metadata = 'metadata';
+    case RegistrationNumber = 'registration_number';
     case Raw = 'raw';
 }

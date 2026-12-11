@@ -55,4 +55,5 @@ enum PropertyWorkspaceIntegrationPatchCategories: string
     case Dms = 'dms';
     case Fhir = 'fhir';
     case Printing = 'printing';
+    case Affiliate = 'affiliate';
 }

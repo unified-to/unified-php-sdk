@@ -110,6 +110,14 @@ class UnifiedTo
 
     public Target $target;
 
+    public Affiliate $affiliate;
+
+    public Conversion $conversion;
+
+    public Partner $partner;
+
+    public Program $program;
+
     public Analytics $analytics;
 
     public Event $event;
@@ -589,6 +597,10 @@ class UnifiedTo
         $this->promoted = new Promoted($this->sdkConfiguration);
         $this->report = new Report($this->sdkConfiguration);
         $this->target = new Target($this->sdkConfiguration);
+        $this->affiliate = new Affiliate($this->sdkConfiguration);
+        $this->conversion = new Conversion($this->sdkConfiguration);
+        $this->partner = new Partner($this->sdkConfiguration);
+        $this->program = new Program($this->sdkConfiguration);
         $this->analytics = new Analytics($this->sdkConfiguration);
         $this->event = new Event($this->sdkConfiguration);
         $this->property = new Property($this->sdkConfiguration);

@@ -1,11 +1,13 @@
 # ContentType
 
+The content that drove the sale
+
 
 ## Values
 
 | Name       | Value      |
 | ---------- | ---------- |
-| `Html`     | HTML       |
-| `Markdown` | MARKDOWN   |
-| `Text`     | TEXT       |
+| `Video`    | VIDEO      |
+| `Live`     | LIVE       |
+| `Showcase` | SHOWCASE   |
 | `Other`    | OTHER      |

@@ -6,6 +6,7 @@
 
 * [getHealthcareReport](#gethealthcarereport) - Retrieve a report
 * [listAdsReports](#listadsreports) - List all reports
+* [listAffiliateReports](#listaffiliatereports) - List all reports
 * [listAnalyticsReports](#listanalyticsreports) - List all reports
 * [listHealthcareReports](#listhealthcarereports) - List all reports
 * [listMartechReports](#listmartechreports) - List all reports
@@ -104,6 +105,56 @@ if ($response->adsReports !== null) {
 ### Response
 
 **[?Operations\ListAdsReportsResponse](../../Models/Operations/ListAdsReportsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listAffiliateReports
+
+Returns a list of AffiliateReports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listAffiliateReports" method="get" path="/affiliate/{connection_id}/report" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListAffiliateReportsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->report->listAffiliateReports(
+    request: $request
+);
+
+if ($response->affiliateReports !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                       | [Operations\ListAffiliateReportsRequest](../../Models/Operations/ListAffiliateReportsRequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+
+### Response
+
+**[?Operations\ListAffiliateReportsResponse](../../Models/Operations/ListAffiliateReportsResponse.md)**
 
 ### Errors
 

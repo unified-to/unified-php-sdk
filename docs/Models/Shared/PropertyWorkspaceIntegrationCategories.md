@@ -49,3 +49,4 @@
 | `Dms`          | dms            |
 | `Fhir`         | fhir           |
 | `Printing`     | printing       |
+| `Affiliate`    | affiliate      |

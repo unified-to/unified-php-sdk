@@ -75,6 +75,15 @@ class AccountingInvoice
     public ?string $currency = null;
 
     /**
+     * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $deliveredAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('delivered_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $deliveredAt = null;
+
+    /**
      *
      * @var ?float $discountAmount
      */
@@ -135,6 +144,15 @@ class AccountingInvoice
     #[\Speakeasy\Serializer\Annotation\SerializedName('is_inclusive_of_tax')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?bool $isInclusiveOfTax = null;
+
+    /**
+     * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $issuedAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('issued_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $issuedAt = null;
 
     /**
      * The invoice's line items: what is billed, with the quantity, price and amount of each
@@ -306,6 +324,24 @@ class AccountingInvoice
     public ?bool $send = null;
 
     /**
+     * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $serviceEndAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('service_end_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $serviceEndAt = null;
+
+    /**
+     * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $serviceStartAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('service_start_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $serviceStartAt = null;
+
+    /**
      *
      * @var ?\Unified\Unified_to\Models\Shared\AccountingInvoiceStatus $status
      */
@@ -385,6 +421,7 @@ class AccountingInvoice
      * @param  ?string  $contactId
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $currency
+     * @param  ?\DateTime  $deliveredAt
      * @param  ?float  $discountAmount
      * @param  ?\DateTime  $dueAt
      * @param  ?float  $exchangeRate
@@ -392,6 +429,7 @@ class AccountingInvoice
      * @param  ?string  $id
      * @param  ?string  $invoiceNumber
      * @param  ?bool  $isInclusiveOfTax
+     * @param  ?\DateTime  $issuedAt
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingLineitem>  $lineitems
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $notes
@@ -411,6 +449,8 @@ class AccountingInvoice
      * @param  ?\DateTime  $refundedAt
      * @param  ?array<string>  $salesorderIds
      * @param  ?bool  $send
+     * @param  ?\DateTime  $serviceEndAt
+     * @param  ?\DateTime  $serviceStartAt
      * @param  ?\Unified\Unified_to\Models\Shared\AccountingInvoiceStatus  $status
      * @param  ?float  $subTotalAmount
      * @param  ?float  $taxAmount
@@ -421,7 +461,7 @@ class AccountingInvoice
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?array $attachments = null, ?float $balanceAmount = null, ?\DateTime $cancelledAt = null, ?array $categoryIds = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $discountAmount = null, ?\DateTime $dueAt = null, ?float $exchangeRate = null, ?array $extendedNotes = null, ?string $id = null, ?string $invoiceNumber = null, ?bool $isInclusiveOfTax = null, ?array $lineitems = null, ?array $metadata = null, ?string $notes = null, ?string $organizationId = null, ?float $paidAmount = null, ?\DateTime $paidAt = null, ?AccountingInvoicePaymentCollectionMethod $paymentCollectionMethod = null, ?AccountingInvoicePaymentTerms $paymentTerms = null, ?array $payments = null, ?string $paymenttermId = null, ?\DateTime $postedAt = null, ?string $projectId = null, ?array $raw = null, ?string $reference = null, ?float $refundAmount = null, ?string $refundReason = null, ?\DateTime $refundedAt = null, ?array $salesorderIds = null, ?bool $send = null, ?AccountingInvoiceStatus $status = null, ?float $subTotalAmount = null, ?float $taxAmount = null, ?AccountingInvoiceTerm $term = null, ?float $totalAmount = null, ?AccountingInvoiceType $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?array $attachments = null, ?float $balanceAmount = null, ?\DateTime $cancelledAt = null, ?array $categoryIds = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?float $discountAmount = null, ?\DateTime $dueAt = null, ?float $exchangeRate = null, ?array $extendedNotes = null, ?string $id = null, ?string $invoiceNumber = null, ?bool $isInclusiveOfTax = null, ?\DateTime $issuedAt = null, ?array $lineitems = null, ?array $metadata = null, ?string $notes = null, ?string $organizationId = null, ?float $paidAmount = null, ?\DateTime $paidAt = null, ?AccountingInvoicePaymentCollectionMethod $paymentCollectionMethod = null, ?AccountingInvoicePaymentTerms $paymentTerms = null, ?array $payments = null, ?string $paymenttermId = null, ?\DateTime $postedAt = null, ?string $projectId = null, ?array $raw = null, ?string $reference = null, ?float $refundAmount = null, ?string $refundReason = null, ?\DateTime $refundedAt = null, ?array $salesorderIds = null, ?bool $send = null, ?\DateTime $serviceEndAt = null, ?\DateTime $serviceStartAt = null, ?AccountingInvoiceStatus $status = null, ?float $subTotalAmount = null, ?float $taxAmount = null, ?AccountingInvoiceTerm $term = null, ?float $totalAmount = null, ?AccountingInvoiceType $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->attachments = $attachments;
         $this->balanceAmount = $balanceAmount;
@@ -430,6 +470,7 @@ class AccountingInvoice
         $this->contactId = $contactId;
         $this->createdAt = $createdAt;
         $this->currency = $currency;
+        $this->deliveredAt = $deliveredAt;
         $this->discountAmount = $discountAmount;
         $this->dueAt = $dueAt;
         $this->exchangeRate = $exchangeRate;
@@ -437,6 +478,7 @@ class AccountingInvoice
         $this->id = $id;
         $this->invoiceNumber = $invoiceNumber;
         $this->isInclusiveOfTax = $isInclusiveOfTax;
+        $this->issuedAt = $issuedAt;
         $this->lineitems = $lineitems;
         $this->metadata = $metadata;
         $this->notes = $notes;
@@ -456,6 +498,8 @@ class AccountingInvoice
         $this->refundedAt = $refundedAt;
         $this->salesorderIds = $salesorderIds;
         $this->send = $send;
+        $this->serviceEndAt = $serviceEndAt;
+        $this->serviceStartAt = $serviceStartAt;
         $this->status = $status;
         $this->subTotalAmount = $subTotalAmount;
         $this->taxAmount = $taxAmount;

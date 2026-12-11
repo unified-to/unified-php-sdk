@@ -21,12 +21,12 @@ class KmsComment
 
     /**
      *
-     * @var ?\Unified\Unified_to\Models\Shared\ContentType $contentType
+     * @var ?\Unified\Unified_to\Models\Shared\KmsCommentContentType $contentType
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('content_type')]
-    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ContentType|null')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\KmsCommentContentType|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public ?ContentType $contentType = null;
+    public ?KmsCommentContentType $contentType = null;
 
     /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -111,7 +111,7 @@ class KmsComment
 
     /**
      * @param  ?string  $content
-     * @param  ?\Unified\Unified_to\Models\Shared\ContentType  $contentType
+     * @param  ?\Unified\Unified_to\Models\Shared\KmsCommentContentType  $contentType
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\KmsPageMetadata>  $metadata
@@ -123,7 +123,7 @@ class KmsComment
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?string $content = null, ?ContentType $contentType = null, ?\DateTime $createdAt = null, ?string $id = null, ?array $metadata = null, ?string $pageId = null, ?string $parentId = null, ?array $raw = null, ?KmsCommentType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?string $content = null, ?KmsCommentContentType $contentType = null, ?\DateTime $createdAt = null, ?string $id = null, ?array $metadata = null, ?string $pageId = null, ?string $parentId = null, ?array $raw = null, ?KmsCommentType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->content = $content;
         $this->contentType = $contentType;

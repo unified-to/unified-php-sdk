@@ -22,4 +22,5 @@
 | `IsElimination`       | is_elimination        |
 | `BooksCloseAt`        | books_close_at        |
 | `Metadata`            | metadata              |
+| `RegistrationNumber`  | registration_number   |
 | `Raw`                 | raw                   |

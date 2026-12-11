@@ -96,6 +96,14 @@ enum PropertyWorkspaceIntegrationPermissions: string
     case CommerceReturnWrite = 'commerce_return_write';
     case CommerceAvailabilityRead = 'commerce_availability_read';
     case CommerceAvailabilityWrite = 'commerce_availability_write';
+    case AffiliatePartnerRead = 'affiliate_partner_read';
+    case AffiliatePartnerWrite = 'affiliate_partner_write';
+    case AffiliateProgramRead = 'affiliate_program_read';
+    case AffiliateProgramWrite = 'affiliate_program_write';
+    case AffiliateConversionRead = 'affiliate_conversion_read';
+    case AffiliateConversionWrite = 'affiliate_conversion_write';
+    case AffiliateReportRead = 'affiliate_report_read';
+    case AffiliateReportWrite = 'affiliate_report_write';
     case VerificationPackageRead = 'verification_package_read';
     case VerificationRequestRead = 'verification_request_read';
     case VerificationRequestWrite = 'verification_request_write';

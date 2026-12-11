@@ -39,6 +39,7 @@ enum UpdateAccountingContactQueryParamFields: string
     case Website = 'website';
     case Notes = 'notes';
     case Metadata = 'metadata';
+    case RegistrationNumber = 'registration_number';
     case Raw = 'raw';
     case UnifiedPersonIds = '__unified_person_ids';
 }

@@ -48,5 +48,9 @@ enum CreateAccountingBillQueryParamFields: string
     case SubTotalAmount = 'sub_total_amount';
     case ExchangeRate = 'exchange_rate';
     case PurchaseorderIds = 'purchaseorder_ids';
+    case IssuedAt = 'issued_at';
+    case DeliveredAt = 'delivered_at';
+    case ServiceStartAt = 'service_start_at';
+    case ServiceEndAt = 'service_end_at';
     case Raw = 'raw';
 }

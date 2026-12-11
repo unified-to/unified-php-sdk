@@ -127,6 +127,15 @@ class AccountingOrganization
     public ?array $raw = null;
 
     /**
+     * Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House number (UK). The VAT / tax ID stays in tax_number
+     *
+     * @var ?string $registrationNumber
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('registration_number')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $registrationNumber = null;
+
+    /**
      * Organization's tax number.  For example, in the U.S., this is an Employer Identification Number (EIN).
      *
      * @var ?string $taxNumber
@@ -184,6 +193,7 @@ class AccountingOrganization
      * @param  ?string  $organizationCode
      * @param  ?string  $parentId
      * @param  ?array<string, mixed>  $raw
+     * @param  ?string  $registrationNumber
      * @param  ?string  $taxNumber
      * @param  ?string  $timezone
      * @param  ?\Unified\Unified_to\Models\Shared\AccountingOrganizationType  $type
@@ -191,7 +201,7 @@ class AccountingOrganization
      * @param  ?string  $website
      * @phpstan-pure
      */
-    public function __construct(?PropertyAccountingOrganizationAddress $address = null, ?\DateTime $booksCloseAt = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $fiscalYearEndMonth = null, ?string $id = null, ?bool $isElimination = null, ?string $legalName = null, ?array $metadata = null, ?string $name = null, ?string $organizationCode = null, ?string $parentId = null, ?array $raw = null, ?string $taxNumber = null, ?string $timezone = null, ?AccountingOrganizationType $type = null, ?\DateTime $updatedAt = null, ?string $website = null)
+    public function __construct(?PropertyAccountingOrganizationAddress $address = null, ?\DateTime $booksCloseAt = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $fiscalYearEndMonth = null, ?string $id = null, ?bool $isElimination = null, ?string $legalName = null, ?array $metadata = null, ?string $name = null, ?string $organizationCode = null, ?string $parentId = null, ?array $raw = null, ?string $registrationNumber = null, ?string $taxNumber = null, ?string $timezone = null, ?AccountingOrganizationType $type = null, ?\DateTime $updatedAt = null, ?string $website = null)
     {
         $this->address = $address;
         $this->booksCloseAt = $booksCloseAt;
@@ -206,6 +216,7 @@ class AccountingOrganization
         $this->organizationCode = $organizationCode;
         $this->parentId = $parentId;
         $this->raw = $raw;
+        $this->registrationNumber = $registrationNumber;
         $this->taxNumber = $taxNumber;
         $this->timezone = $timezone;
         $this->type = $type;

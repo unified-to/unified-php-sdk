@@ -81,6 +81,15 @@ class AccountingVendorcredit
     public ?string $currency = null;
 
     /**
+     * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $deliveredAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('delivered_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $deliveredAt = null;
+
+    /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      *
      * @var ?\DateTime $dueAt
@@ -96,6 +105,15 @@ class AccountingVendorcredit
     #[\Speakeasy\Serializer\Annotation\SerializedName('id')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $id = null;
+
+    /**
+     * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $issuedAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('issued_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $issuedAt = null;
 
     /**
      * $lineitems
@@ -153,6 +171,24 @@ class AccountingVendorcredit
     public ?array $raw = null;
 
     /**
+     * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $serviceEndAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('service_end_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $serviceEndAt = null;
+
+    /**
+     * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $serviceStartAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('service_start_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $serviceStartAt = null;
+
+    /**
      *
      * @var ?\Unified\Unified_to\Models\Shared\AccountingVendorcreditStatus $status
      */
@@ -187,20 +223,24 @@ class AccountingVendorcredit
      * @param  ?string  $contactId
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $currency
+     * @param  ?\DateTime  $deliveredAt
      * @param  ?\DateTime  $dueAt
      * @param  ?string  $id
+     * @param  ?\DateTime  $issuedAt
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingLineitem>  $lineitems
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?string  $organizationId
      * @param  ?\DateTime  $postedAt
      * @param  ?array<string, mixed>  $raw
+     * @param  ?\DateTime  $serviceEndAt
+     * @param  ?\DateTime  $serviceStartAt
      * @param  ?\Unified\Unified_to\Models\Shared\AccountingVendorcreditStatus  $status
      * @param  ?float  $totalAmount
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $accountId = null, ?array $applications = null, ?float $applyAmount = null, ?float $balanceAmount = null, ?string $billId = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $dueAt = null, ?string $id = null, ?array $lineitems = null, ?array $metadata = null, ?string $notes = null, ?string $organizationId = null, ?\DateTime $postedAt = null, ?array $raw = null, ?AccountingVendorcreditStatus $status = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $accountId = null, ?array $applications = null, ?float $applyAmount = null, ?float $balanceAmount = null, ?string $billId = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?\DateTime $dueAt = null, ?string $id = null, ?\DateTime $issuedAt = null, ?array $lineitems = null, ?array $metadata = null, ?string $notes = null, ?string $organizationId = null, ?\DateTime $postedAt = null, ?array $raw = null, ?\DateTime $serviceEndAt = null, ?\DateTime $serviceStartAt = null, ?AccountingVendorcreditStatus $status = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
     {
         $this->accountId = $accountId;
         $this->applications = $applications;
@@ -210,14 +250,18 @@ class AccountingVendorcredit
         $this->contactId = $contactId;
         $this->createdAt = $createdAt;
         $this->currency = $currency;
+        $this->deliveredAt = $deliveredAt;
         $this->dueAt = $dueAt;
         $this->id = $id;
+        $this->issuedAt = $issuedAt;
         $this->lineitems = $lineitems;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->organizationId = $organizationId;
         $this->postedAt = $postedAt;
         $this->raw = $raw;
+        $this->serviceEndAt = $serviceEndAt;
+        $this->serviceStartAt = $serviceStartAt;
         $this->status = $status;
         $this->totalAmount = $totalAmount;
         $this->updatedAt = $updatedAt;

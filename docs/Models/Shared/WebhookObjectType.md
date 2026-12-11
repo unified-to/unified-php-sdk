@@ -52,6 +52,10 @@ The object to return (eg. CRM "contact")
 | `CommerceTable`                 | commerce_table                  |
 | `CommerceReturn`                | commerce_return                 |
 | `CommerceAvailability`          | commerce_availability           |
+| `AffiliatePartner`              | affiliate_partner               |
+| `AffiliateProgram`              | affiliate_program               |
+| `AffiliateConversion`           | affiliate_conversion            |
+| `AffiliateReport`               | affiliate_report                |
 | `VerificationPackage`           | verification_package            |
 | `VerificationRequest`           | verification_request            |
 | `AssessmentPackage`             | assessment_package              |

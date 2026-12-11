@@ -9,10 +9,11 @@ declare(strict_types=1);
 namespace Unified\Unified_to\Models\Shared;
 
 
+/** The content that drove the sale */
 enum ContentType: string
 {
-    case Html = 'HTML';
-    case Markdown = 'MARKDOWN';
-    case Text = 'TEXT';
+    case Video = 'VIDEO';
+    case Live = 'LIVE';
+    case Showcase = 'SHOWCASE';
     case Other = 'OTHER';
 }

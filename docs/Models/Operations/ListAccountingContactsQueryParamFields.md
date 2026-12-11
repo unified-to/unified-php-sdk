@@ -33,5 +33,6 @@
 | `Website`            | website              |
 | `Notes`              | notes                |
 | `Metadata`           | metadata             |
+| `RegistrationNumber` | registration_number  |
 | `Raw`                | raw                  |
 | `UnifiedPersonIds`   | __unified_person_ids |

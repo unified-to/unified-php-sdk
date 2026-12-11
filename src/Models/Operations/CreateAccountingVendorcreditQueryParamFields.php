@@ -29,5 +29,9 @@ enum CreateAccountingVendorcreditQueryParamFields: string
     case ApplyAmount = 'apply_amount';
     case Applications = 'applications';
     case Metadata = 'metadata';
+    case IssuedAt = 'issued_at';
+    case DeliveredAt = 'delivered_at';
+    case ServiceStartAt = 'service_start_at';
+    case ServiceEndAt = 'service_end_at';
     case Raw = 'raw';
 }

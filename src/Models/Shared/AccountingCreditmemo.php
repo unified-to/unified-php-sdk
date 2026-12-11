@@ -92,6 +92,15 @@ class AccountingCreditmemo
     public ?string $currency = null;
 
     /**
+     * Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $deliveredAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('delivered_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $deliveredAt = null;
+
+    /**
      *
      * @var ?float $discountAmount
      */
@@ -124,6 +133,15 @@ class AccountingCreditmemo
     #[\Speakeasy\Serializer\Annotation\SerializedName('invoice_id')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $invoiceId = null;
+
+    /**
+     * Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $issuedAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('issued_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $issuedAt = null;
 
     /**
      * $lineitems
@@ -241,6 +259,24 @@ class AccountingCreditmemo
     public ?bool $send = null;
 
     /**
+     * End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $serviceEndAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('service_end_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $serviceEndAt = null;
+
+    /**
+     * Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $serviceStartAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('service_start_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $serviceStartAt = null;
+
+    /**
      *
      * @var ?\Unified\Unified_to\Models\Shared\AccountingCreditmemoStatus $status
      */
@@ -293,10 +329,12 @@ class AccountingCreditmemo
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $creditmemoNumber
      * @param  ?string  $currency
+     * @param  ?\DateTime  $deliveredAt
      * @param  ?float  $discountAmount
      * @param  ?\DateTime  $dueAt
      * @param  ?string  $id
      * @param  ?string  $invoiceId
+     * @param  ?\DateTime  $issuedAt
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingLineitem>  $lineitems
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $notes
@@ -310,6 +348,8 @@ class AccountingCreditmemo
      * @param  ?string  $refundReason
      * @param  ?\DateTime  $refundedAt
      * @param  ?bool  $send
+     * @param  ?\DateTime  $serviceEndAt
+     * @param  ?\DateTime  $serviceStartAt
      * @param  ?\Unified\Unified_to\Models\Shared\AccountingCreditmemoStatus  $status
      * @param  ?float  $taxAmount
      * @param  ?float  $totalAmount
@@ -317,7 +357,7 @@ class AccountingCreditmemo
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?array $applications = null, ?float $applyAmount = null, ?array $attachments = null, ?float $balanceAmount = null, ?\DateTime $cancelledAt = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $creditmemoNumber = null, ?string $currency = null, ?float $discountAmount = null, ?\DateTime $dueAt = null, ?string $id = null, ?string $invoiceId = null, ?array $lineitems = null, ?array $metadata = null, ?string $notes = null, ?string $organizationId = null, ?float $paidAmount = null, ?\DateTime $paidAt = null, ?AccountingCreditmemoPaymentCollectionMethod $paymentCollectionMethod = null, ?\DateTime $postedAt = null, ?array $raw = null, ?float $refundAmount = null, ?string $refundReason = null, ?\DateTime $refundedAt = null, ?bool $send = null, ?AccountingCreditmemoStatus $status = null, ?float $taxAmount = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?array $applications = null, ?float $applyAmount = null, ?array $attachments = null, ?float $balanceAmount = null, ?\DateTime $cancelledAt = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $creditmemoNumber = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?float $discountAmount = null, ?\DateTime $dueAt = null, ?string $id = null, ?string $invoiceId = null, ?\DateTime $issuedAt = null, ?array $lineitems = null, ?array $metadata = null, ?string $notes = null, ?string $organizationId = null, ?float $paidAmount = null, ?\DateTime $paidAt = null, ?AccountingCreditmemoPaymentCollectionMethod $paymentCollectionMethod = null, ?\DateTime $postedAt = null, ?array $raw = null, ?float $refundAmount = null, ?string $refundReason = null, ?\DateTime $refundedAt = null, ?bool $send = null, ?\DateTime $serviceEndAt = null, ?\DateTime $serviceStartAt = null, ?AccountingCreditmemoStatus $status = null, ?float $taxAmount = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->applications = $applications;
         $this->applyAmount = $applyAmount;
@@ -328,10 +368,12 @@ class AccountingCreditmemo
         $this->createdAt = $createdAt;
         $this->creditmemoNumber = $creditmemoNumber;
         $this->currency = $currency;
+        $this->deliveredAt = $deliveredAt;
         $this->discountAmount = $discountAmount;
         $this->dueAt = $dueAt;
         $this->id = $id;
         $this->invoiceId = $invoiceId;
+        $this->issuedAt = $issuedAt;
         $this->lineitems = $lineitems;
         $this->metadata = $metadata;
         $this->notes = $notes;
@@ -345,6 +387,8 @@ class AccountingCreditmemo
         $this->refundReason = $refundReason;
         $this->refundedAt = $refundedAt;
         $this->send = $send;
+        $this->serviceEndAt = $serviceEndAt;
+        $this->serviceStartAt = $serviceStartAt;
         $this->status = $status;
         $this->taxAmount = $taxAmount;
         $this->totalAmount = $totalAmount;

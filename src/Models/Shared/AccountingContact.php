@@ -215,6 +215,15 @@ class AccountingContact
     public ?array $raw = null;
 
     /**
+     * Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House number (UK). The VAT / tax ID stays in tax_number
+     *
+     * @var ?string $registrationNumber
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('registration_number')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $registrationNumber = null;
+
+    /**
      *
      * @var ?\Unified\Unified_to\Models\Shared\PropertyAccountingContactShippingAddress $shippingAddress
      */
@@ -301,6 +310,7 @@ class AccountingContact
      * @param  ?string  $paymenttermId
      * @param  ?string  $portalUrl
      * @param  ?array<string, mixed>  $raw
+     * @param  ?string  $registrationNumber
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAccountingContactShippingAddress  $shippingAddress
      * @param  ?\Unified\Unified_to\Models\Shared\TaxExemption  $taxExemption
      * @param  ?string  $taxNumber
@@ -309,7 +319,7 @@ class AccountingContact
      * @param  ?string  $website
      * @phpstan-pure
      */
-    public function __construct(?array $unifiedPersonIds = null, ?array $associatedContacts = null, ?float $balanceAmount = null, ?PropertyAccountingContactBillingAddress $billingAddress = null, ?string $companyName = null, ?\DateTime $createdAt = null, ?array $emails = null, ?string $firstName = null, ?string $id = null, ?string $identification = null, ?bool $isActive = null, ?bool $isCustomer = null, ?bool $isSupplier = null, ?string $lastName = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $organizationId = null, ?array $paymentMethods = null, ?AccountingContactPaymentTerms $paymentTerms = null, ?string $paymenttermId = null, ?string $portalUrl = null, ?array $raw = null, ?PropertyAccountingContactShippingAddress $shippingAddress = null, ?TaxExemption $taxExemption = null, ?string $taxNumber = null, ?array $telephones = null, ?\DateTime $updatedAt = null, ?string $website = null, ?string $currency = 'USD')
+    public function __construct(?array $unifiedPersonIds = null, ?array $associatedContacts = null, ?float $balanceAmount = null, ?PropertyAccountingContactBillingAddress $billingAddress = null, ?string $companyName = null, ?\DateTime $createdAt = null, ?array $emails = null, ?string $firstName = null, ?string $id = null, ?string $identification = null, ?bool $isActive = null, ?bool $isCustomer = null, ?bool $isSupplier = null, ?string $lastName = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $organizationId = null, ?array $paymentMethods = null, ?AccountingContactPaymentTerms $paymentTerms = null, ?string $paymenttermId = null, ?string $portalUrl = null, ?array $raw = null, ?string $registrationNumber = null, ?PropertyAccountingContactShippingAddress $shippingAddress = null, ?TaxExemption $taxExemption = null, ?string $taxNumber = null, ?array $telephones = null, ?\DateTime $updatedAt = null, ?string $website = null, ?string $currency = 'USD')
     {
         $this->unifiedPersonIds = $unifiedPersonIds;
         $this->associatedContacts = $associatedContacts;
@@ -334,6 +344,7 @@ class AccountingContact
         $this->paymenttermId = $paymenttermId;
         $this->portalUrl = $portalUrl;
         $this->raw = $raw;
+        $this->registrationNumber = $registrationNumber;
         $this->shippingAddress = $shippingAddress;
         $this->taxExemption = $taxExemption;
         $this->taxNumber = $taxNumber;

@@ -180,6 +180,33 @@ class AccountingLineitem
     public ?\DateTime $refundedAt = null;
 
     /**
+     * End of the period this line covers (EN 16931 BT-135) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $serviceEndAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('service_end_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $serviceEndAt = null;
+
+    /**
+     * Start of the period this line covers (EN 16931 BT-134) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $serviceStartAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('service_start_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $serviceStartAt = null;
+
+    /**
+     * Line amount before tax, after the line discount
+     *
+     * @var ?float $subTotalAmount
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('sub_total_amount')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?float $subTotalAmount = null;
+
+    /**
      *
      * @var ?float $taxAmount
      */
@@ -249,6 +276,9 @@ class AccountingLineitem
      * @param  ?string  $projectId
      * @param  ?float  $refundAmount
      * @param  ?\DateTime  $refundedAt
+     * @param  ?\DateTime  $serviceEndAt
+     * @param  ?\DateTime  $serviceStartAt
+     * @param  ?float  $subTotalAmount
      * @param  ?float  $taxAmount
      * @param  ?string  $taxrateId
      * @param  ?float  $totalAmount
@@ -257,7 +287,7 @@ class AccountingLineitem
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $accountId = null, ?array $categoryIds = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?float $discountAmount = null, ?float $exchangeRate = null, ?array $fees = null, ?string $id = null, ?bool $isBillable = null, ?string $itemDescription = null, ?string $itemId = null, ?string $itemName = null, ?string $itemSku = null, ?array $itemVariants = null, ?array $locations = null, ?string $notes = null, ?string $projectId = null, ?float $refundAmount = null, ?\DateTime $refundedAt = null, ?float $taxAmount = null, ?string $taxrateId = null, ?float $totalAmount = null, ?float $unitAmount = null, ?float $unitQuantity = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $accountId = null, ?array $categoryIds = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?float $discountAmount = null, ?float $exchangeRate = null, ?array $fees = null, ?string $id = null, ?bool $isBillable = null, ?string $itemDescription = null, ?string $itemId = null, ?string $itemName = null, ?string $itemSku = null, ?array $itemVariants = null, ?array $locations = null, ?string $notes = null, ?string $projectId = null, ?float $refundAmount = null, ?\DateTime $refundedAt = null, ?\DateTime $serviceEndAt = null, ?\DateTime $serviceStartAt = null, ?float $subTotalAmount = null, ?float $taxAmount = null, ?string $taxrateId = null, ?float $totalAmount = null, ?float $unitAmount = null, ?float $unitQuantity = null, ?\DateTime $updatedAt = null)
     {
         $this->accountId = $accountId;
         $this->categoryIds = $categoryIds;
@@ -278,6 +308,9 @@ class AccountingLineitem
         $this->projectId = $projectId;
         $this->refundAmount = $refundAmount;
         $this->refundedAt = $refundedAt;
+        $this->serviceEndAt = $serviceEndAt;
+        $this->serviceStartAt = $serviceStartAt;
+        $this->subTotalAmount = $subTotalAmount;
         $this->taxAmount = $taxAmount;
         $this->taxrateId = $taxrateId;
         $this->totalAmount = $totalAmount;

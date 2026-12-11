@@ -51,5 +51,9 @@ enum CreateAccountingInvoiceQueryParamFields: string
     case ExchangeRate = 'exchange_rate';
     case IsInclusiveOfTax = 'is_inclusive_of_tax';
     case SalesorderIds = 'salesorder_ids';
+    case IssuedAt = 'issued_at';
+    case DeliveredAt = 'delivered_at';
+    case ServiceStartAt = 'service_start_at';
+    case ServiceEndAt = 'service_end_at';
     case Raw = 'raw';
 }

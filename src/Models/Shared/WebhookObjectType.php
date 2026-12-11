@@ -57,6 +57,10 @@ enum WebhookObjectType: string
     case CommerceTable = 'commerce_table';
     case CommerceReturn = 'commerce_return';
     case CommerceAvailability = 'commerce_availability';
+    case AffiliatePartner = 'affiliate_partner';
+    case AffiliateProgram = 'affiliate_program';
+    case AffiliateConversion = 'affiliate_conversion';
+    case AffiliateReport = 'affiliate_report';
     case VerificationPackage = 'verification_package';
     case VerificationRequest = 'verification_request';
     case AssessmentPackage = 'assessment_package';

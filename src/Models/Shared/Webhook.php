@@ -38,6 +38,15 @@ class Webhook
     public WebhookObjectType $objectType;
 
     /**
+     * Read-only. For native webhooks the integration has no API to register: the URL to paste into the integration's webhook settings. It carries a per-connection security token; deliveries to the plain URL are rejected.
+     *
+     * @var ?string $callbackUrl
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('callback_url')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $callbackUrl = null;
+
+    /**
      * Read-only. The time Unified.to last recorded a check on this webhook. Behaviour varies by webhook implementation, so don't use this field to tell whether a webhook is still running. Use is_healthy, and subscribe to WEBHOOK_UNHEALTHY on the notifications webhook, to monitor health. (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      *
      * @var ?\DateTime $checkedAt
@@ -223,6 +232,7 @@ class Webhook
      * @param  string  $connectionId
      * @param  \Unified\Unified_to\Models\Shared\WebhookEvent  $event
      * @param  \Unified\Unified_to\Models\Shared\WebhookObjectType  $objectType
+     * @param  ?string  $callbackUrl
      * @param  ?\DateTime  $checkedAt
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $dbNamePrefix
@@ -246,11 +256,12 @@ class Webhook
      * @param  ?string  $workspaceId
      * @phpstan-pure
      */
-    public function __construct(string $connectionId, WebhookEvent $event, WebhookObjectType $objectType, ?\DateTime $checkedAt = null, ?\DateTime $createdAt = null, ?string $dbNamePrefix = null, ?string $dbSchema = null, ?DbType $dbType = null, ?string $dbUrl = null, ?string $fields = null, ?array $filters = null, ?string $hookUrl = null, ?string $id = null, ?string $integrationType = null, ?float $interval = null, ?bool $isBeta = null, ?bool $isHealthy = null, ?bool $isPaused = null, ?float $pageMaxLimit = null, ?array $runs = null, ?\DateTime $updatedAt = null, ?WebhookType $webhookType = null, ?string $workspaceId = null, ?string $environment = 'Production')
+    public function __construct(string $connectionId, WebhookEvent $event, WebhookObjectType $objectType, ?string $callbackUrl = null, ?\DateTime $checkedAt = null, ?\DateTime $createdAt = null, ?string $dbNamePrefix = null, ?string $dbSchema = null, ?DbType $dbType = null, ?string $dbUrl = null, ?string $fields = null, ?array $filters = null, ?string $hookUrl = null, ?string $id = null, ?string $integrationType = null, ?float $interval = null, ?bool $isBeta = null, ?bool $isHealthy = null, ?bool $isPaused = null, ?float $pageMaxLimit = null, ?array $runs = null, ?\DateTime $updatedAt = null, ?WebhookType $webhookType = null, ?string $workspaceId = null, ?string $environment = 'Production')
     {
         $this->connectionId = $connectionId;
         $this->event = $event;
         $this->objectType = $objectType;
+        $this->callbackUrl = $callbackUrl;
         $this->checkedAt = $checkedAt;
         $this->createdAt = $createdAt;
         $this->dbNamePrefix = $dbNamePrefix;
