@@ -27,4 +27,6 @@ enum AdsPromotedType: string
     case ProductId = 'PRODUCT_ID';
     case TweetId = 'TWEET_ID';
     case AdGroupType = 'AD_GROUP_TYPE';
+    case InstagramAccountId = 'INSTAGRAM_ACCOUNT_ID';
+    case PostId = 'POST_ID';
 }

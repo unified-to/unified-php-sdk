@@ -1,16 +1,13 @@
 # Unit
 
-Unit of quantity
-
 
 ## Values
 
-| Name         | Value        |
-| ------------ | ------------ |
-| `GpuHour`    | GPU_HOUR     |
-| `VcpuSecond` | VCPU_SECOND  |
-| `GbSecond`   | GB_SECOND    |
-| `GbMonth`    | GB_MONTH     |
-| `Byte`       | BYTE         |
-| `Second`     | SECOND       |
-| `Other`      | OTHER        |
+| Name       | Value      |
+| ---------- | ---------- |
+| `PerHour`  | PER_HOUR   |
+| `PerDay`   | PER_DAY    |
+| `PerWeek`  | PER_WEEK   |
+| `PerMonth` | PER_MONTH  |
+| `PerYear`  | PER_YEAR   |
+| `PerNight` | PER_NIGHT  |

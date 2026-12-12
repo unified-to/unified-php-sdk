@@ -50,4 +50,8 @@ enum CreateAdsGroupQueryParamFields: string
     case DeliveryGoal = 'delivery_goal';
     case CreativeSizes = 'creative_sizes';
     case ConversionTracking = 'conversion_tracking';
+    case BeneficiaryName = 'beneficiary_name';
+    case PayerName = 'payer_name';
+    case DestinationType = 'destination_type';
+    case FinalUrl = 'final_url';
 }

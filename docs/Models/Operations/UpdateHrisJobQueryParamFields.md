@@ -20,4 +20,5 @@
 | `Users`          | users            |
 | `Compensation`   | compensation     |
 | `Metadata`       | metadata         |
+| `JobLevel`       | job_level        |
 | `Raw`            | raw              |

@@ -57,7 +57,7 @@ class AccountingLineitem
     public ?float $discountAmount = null;
 
     /**
-     * The exchange rate applied to this line, for multi-currency documents
+     * The exchange rate applied to this line, for multi-currency documents; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)
      *
      * @var ?float $exchangeRate
      */

@@ -19,4 +19,5 @@ enum HrisGroupType: string
     case Branch = 'BRANCH';
     case SubDepartment = 'SUB_DEPARTMENT';
     case PayGroup = 'PAY_GROUP';
+    case CostCenter = 'COST_CENTER';
 }

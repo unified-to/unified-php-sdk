@@ -37,3 +37,5 @@
 | `Labels`                     | labels                       |
 | `Metadata`                   | metadata                     |
 | `Raw`                        | raw                          |
+| `Headlines`                  | headlines                    |
+| `Descriptions`               | descriptions                 |

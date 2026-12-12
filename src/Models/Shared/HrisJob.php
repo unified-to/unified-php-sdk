@@ -92,6 +92,15 @@ class HrisJob
     public ?bool $isActive = null;
 
     /**
+     * the job level or seniority, as the integration names it (eg. Junior, Senior, L3)
+     *
+     * @var ?string $jobLevel
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('job_level')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $jobLevel = null;
+
+    /**
      * where this job is worked. May not have all of the Location fields present, but should have id and name
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisLocation> $locations
@@ -168,6 +177,7 @@ class HrisJob
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisGroup>  $groups
      * @param  ?string  $id
      * @param  ?bool  $isActive
+     * @param  ?string  $jobLevel
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisLocation>  $locations
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?string  $name
@@ -177,7 +187,7 @@ class HrisJob
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisEmployee>  $users
      * @phpstan-pure
      */
-    public function __construct(?string $code = null, ?string $companyId = null, ?array $compensation = null, ?\DateTime $createdAt = null, ?string $description = null, ?HrisJobEmploymentType $employmentType = null, ?array $groups = null, ?string $id = null, ?bool $isActive = null, ?array $locations = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?array $users = null)
+    public function __construct(?string $code = null, ?string $companyId = null, ?array $compensation = null, ?\DateTime $createdAt = null, ?string $description = null, ?HrisJobEmploymentType $employmentType = null, ?array $groups = null, ?string $id = null, ?bool $isActive = null, ?string $jobLevel = null, ?array $locations = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?array $users = null)
     {
         $this->code = $code;
         $this->companyId = $companyId;
@@ -188,6 +198,7 @@ class HrisJob
         $this->groups = $groups;
         $this->id = $id;
         $this->isActive = $isActive;
+        $this->jobLevel = $jobLevel;
         $this->locations = $locations;
         $this->metadata = $metadata;
         $this->name = $name;

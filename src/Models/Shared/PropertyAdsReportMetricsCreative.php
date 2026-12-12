@@ -82,6 +82,16 @@ class PropertyAdsReportMetricsCreative
     public ?string $data = null;
 
     /**
+     * Body text options the platform rotates (Meta asset_feed_spec bodies)
+     *
+     * @var ?array<\Unified\Unified_to\Models\Shared\AdsAdText> $descriptions
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('descriptions')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Unified\Unified_to\Models\Shared\AdsAdText>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $descriptions = null;
+
+    /**
      *
      * @var ?string $externalAdReference
      */
@@ -113,6 +123,16 @@ class PropertyAdsReportMetricsCreative
     #[\Speakeasy\Serializer\Annotation\SerializedName('group_id')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $groupId = null;
+
+    /**
+     * Text options the platform rotates (Meta asset_feed_spec titles); same shape as AdsAd headlines
+     *
+     * @var ?array<\Unified\Unified_to\Models\Shared\AdsAdText> $headlines
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('headlines')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Unified\Unified_to\Models\Shared\AdsAdText>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $headlines = null;
 
     /**
      *
@@ -300,10 +320,12 @@ class PropertyAdsReportMetricsCreative
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsCreativeCreativeType  $creativeType
      * @param  ?string  $cta
      * @param  ?string  $data
+     * @param  ?array<\Unified\Unified_to\Models\Shared\AdsAdText>  $descriptions
      * @param  ?string  $externalAdReference
      * @param  ?string  $externalCreativeReference
      * @param  ?string  $externalPlacementReference
      * @param  ?string  $groupId
+     * @param  ?array<\Unified\Unified_to\Models\Shared\AdsAdText>  $headlines
      * @param  ?float  $height
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsCreativeHostingSource  $hostingSource
      * @param  ?string  $id
@@ -326,7 +348,7 @@ class PropertyAdsReportMetricsCreative
      * @param  ?float  $width
      * @phpstan-pure
      */
-    public function __construct(?array $assetUrls = null, ?string $body = null, ?string $campaignId = null, ?array $cards = null, ?\DateTime $createdAt = null, ?PropertyAdsReportMetricsCreativeCreativeType $creativeType = null, ?string $cta = null, ?string $data = null, ?string $externalAdReference = null, ?string $externalCreativeReference = null, ?string $externalPlacementReference = null, ?string $groupId = null, ?float $height = null, ?PropertyAdsReportMetricsCreativeHostingSource $hostingSource = null, ?string $id = null, ?string $itemId = null, ?array $labels = null, ?string $linkUrl = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?string $path1 = null, ?string $path2 = null, ?array $promoted = null, ?array $raw = null, ?PropertyAdsReportMetricsCreativeStatus $status = null, ?string $thirdPartyTag = null, ?string $title = null, ?\DateTime $updatedAt = null, ?string $urlTags = null, ?string $vastTagUrl = null, ?float $width = null)
+    public function __construct(?array $assetUrls = null, ?string $body = null, ?string $campaignId = null, ?array $cards = null, ?\DateTime $createdAt = null, ?PropertyAdsReportMetricsCreativeCreativeType $creativeType = null, ?string $cta = null, ?string $data = null, ?array $descriptions = null, ?string $externalAdReference = null, ?string $externalCreativeReference = null, ?string $externalPlacementReference = null, ?string $groupId = null, ?array $headlines = null, ?float $height = null, ?PropertyAdsReportMetricsCreativeHostingSource $hostingSource = null, ?string $id = null, ?string $itemId = null, ?array $labels = null, ?string $linkUrl = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?string $path1 = null, ?string $path2 = null, ?array $promoted = null, ?array $raw = null, ?PropertyAdsReportMetricsCreativeStatus $status = null, ?string $thirdPartyTag = null, ?string $title = null, ?\DateTime $updatedAt = null, ?string $urlTags = null, ?string $vastTagUrl = null, ?float $width = null)
     {
         $this->assetUrls = $assetUrls;
         $this->body = $body;
@@ -336,10 +358,12 @@ class PropertyAdsReportMetricsCreative
         $this->creativeType = $creativeType;
         $this->cta = $cta;
         $this->data = $data;
+        $this->descriptions = $descriptions;
         $this->externalAdReference = $externalAdReference;
         $this->externalCreativeReference = $externalCreativeReference;
         $this->externalPlacementReference = $externalPlacementReference;
         $this->groupId = $groupId;
+        $this->headlines = $headlines;
         $this->height = $height;
         $this->hostingSource = $hostingSource;
         $this->id = $id;

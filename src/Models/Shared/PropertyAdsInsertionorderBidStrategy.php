@@ -37,12 +37,30 @@ class PropertyAdsInsertionorderBidStrategy
     public ?float $fixedBidAmount = null;
 
     /**
+     * Portfolio (shared) bid strategy the campaign uses (Google Ads bidding_strategy id); unset for a campaign's own strategy
+     *
+     * @var ?string $id
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('id')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $id = null;
+
+    /**
      *
      * @var ?float $maxAverageCpmBidAmount
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('max_average_cpm_bid_amount')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?float $maxAverageCpmBidAmount = null;
+
+    /**
+     * Bid ceiling for automated strategies
+     *
+     * @var ?float $maxCpcBidAmount
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('max_cpc_bid_amount')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?float $maxCpcBidAmount = null;
 
     /**
      *
@@ -68,6 +86,32 @@ class PropertyAdsInsertionorderBidStrategy
     #[\Speakeasy\Serializer\Annotation\SerializedName('raise_bid_for_deals')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?bool $raiseBidForDeals = null;
+
+    /**
+     *
+     * @var ?float $targetCpaAmount
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('target_cpa_amount')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?float $targetCpaAmount = null;
+
+    /**
+     * 0-1
+     *
+     * @var ?float $targetImpressionShare
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('target_impression_share')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?float $targetImpressionShare = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\PropertyAdsInsertionorderBidStrategyTargetImpressionShareLocation $targetImpressionShareLocation
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('target_impression_share_location')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\PropertyAdsInsertionorderBidStrategyTargetImpressionShareLocation|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?PropertyAdsInsertionorderBidStrategyTargetImpressionShareLocation $targetImpressionShareLocation = null;
 
     /**
      * Target ROAS e.g. 2.5 = 250% (Google)
@@ -99,24 +143,34 @@ class PropertyAdsInsertionorderBidStrategy
      * @param  \Unified\Unified_to\Models\Shared\PropertyAdsInsertionorderBidStrategyType  $type
      * @param  ?string  $customBiddingAlgorithmId
      * @param  ?float  $fixedBidAmount
+     * @param  ?string  $id
      * @param  ?float  $maxAverageCpmBidAmount
+     * @param  ?float  $maxCpcBidAmount
      * @param  ?float  $performanceGoalAmount
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsInsertionorderBidStrategyPerformanceGoalType  $performanceGoalType
      * @param  ?bool  $raiseBidForDeals
+     * @param  ?float  $targetCpaAmount
+     * @param  ?float  $targetImpressionShare
+     * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsInsertionorderBidStrategyTargetImpressionShareLocation  $targetImpressionShareLocation
      * @param  ?float  $targetRoas
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsInsertionorderBidStrategyYoutubeAndPartnersType  $youtubeAndPartnersType
      * @param  ?string  $youtubeAndPartnersValue
      * @phpstan-pure
      */
-    public function __construct(PropertyAdsInsertionorderBidStrategyType $type, ?string $customBiddingAlgorithmId = null, ?float $fixedBidAmount = null, ?float $maxAverageCpmBidAmount = null, ?float $performanceGoalAmount = null, ?PropertyAdsInsertionorderBidStrategyPerformanceGoalType $performanceGoalType = null, ?bool $raiseBidForDeals = null, ?float $targetRoas = null, ?PropertyAdsInsertionorderBidStrategyYoutubeAndPartnersType $youtubeAndPartnersType = null, ?string $youtubeAndPartnersValue = null)
+    public function __construct(PropertyAdsInsertionorderBidStrategyType $type, ?string $customBiddingAlgorithmId = null, ?float $fixedBidAmount = null, ?string $id = null, ?float $maxAverageCpmBidAmount = null, ?float $maxCpcBidAmount = null, ?float $performanceGoalAmount = null, ?PropertyAdsInsertionorderBidStrategyPerformanceGoalType $performanceGoalType = null, ?bool $raiseBidForDeals = null, ?float $targetCpaAmount = null, ?float $targetImpressionShare = null, ?PropertyAdsInsertionorderBidStrategyTargetImpressionShareLocation $targetImpressionShareLocation = null, ?float $targetRoas = null, ?PropertyAdsInsertionorderBidStrategyYoutubeAndPartnersType $youtubeAndPartnersType = null, ?string $youtubeAndPartnersValue = null)
     {
         $this->type = $type;
         $this->customBiddingAlgorithmId = $customBiddingAlgorithmId;
         $this->fixedBidAmount = $fixedBidAmount;
+        $this->id = $id;
         $this->maxAverageCpmBidAmount = $maxAverageCpmBidAmount;
+        $this->maxCpcBidAmount = $maxCpcBidAmount;
         $this->performanceGoalAmount = $performanceGoalAmount;
         $this->performanceGoalType = $performanceGoalType;
         $this->raiseBidForDeals = $raiseBidForDeals;
+        $this->targetCpaAmount = $targetCpaAmount;
+        $this->targetImpressionShare = $targetImpressionShare;
+        $this->targetImpressionShareLocation = $targetImpressionShareLocation;
         $this->targetRoas = $targetRoas;
         $this->youtubeAndPartnersType = $youtubeAndPartnersType;
         $this->youtubeAndPartnersValue = $youtubeAndPartnersValue;

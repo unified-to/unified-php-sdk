@@ -48,12 +48,12 @@ $request = new Operations\CreateHrisEmployeeRequest(
         bio: 'awareness supporter, grad',
         compensation: [
             new Shared\HrisCompensation(
-                amount: 160000,
+                amount: 152000,
                 currency: 'USD',
                 frequency: Shared\HrisCompensationFrequency::Year,
                 notes: 'Tergeo laborum laboriosam tutis.',
                 startAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-                type: Shared\HrisCompensationType::Bonus,
+                type: Shared\HrisCompensationType::Hourly,
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
@@ -73,9 +73,10 @@ $request = new Operations\CreateHrisEmployeeRequest(
         gender: Shared\HrisEmployeeGender::Intersex,
         hasMfa: false,
         hiredAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        id: '516a6079-295a-4ddc-8738-11bb5df4a4ea',
+        id: 'be6e6098-f9c0-4de6-821c-376b03342789',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
         isI9Verified: false,
+        jobLevel: 'Intermediate',
         languageLocale: 'in',
         lastName: 'Padberg',
         locations: [],
@@ -86,7 +87,7 @@ $request = new Operations\CreateHrisEmployeeRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\HrisMetadataFormat::Text,
-                id: '7f12aafa-69c3-4e82-b572-ac5db39cd5e5',
+                id: '0f95db4a-9778-4e1e-9651-443ebcf34386',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'celo',
@@ -99,29 +100,29 @@ $request = new Operations\CreateHrisEmployeeRequest(
             new Shared\HrisEmployeerelationship(
                 emails: [
                     new Shared\HrisEmail(
-                        email: 'oscar.padberg@icloud.com',
+                        email: 'oscar.padberg@gmail.com',
                     ),
                 ],
                 name: 'Oscar Padberg',
-                type: Shared\HrisEmployeerelationshipType::Friend,
+                type: Shared\HrisEmployeerelationshipType::Sibling,
             ),
             new Shared\HrisEmployeerelationship(
                 emails: [
                     new Shared\HrisEmail(
-                        email: 'norene.padberg@hotmail.com',
+                        email: 'norene.padberg@outlook.com',
                     ),
                 ],
                 name: 'Norene Padberg',
-                type: Shared\HrisEmployeerelationshipType::Emergency,
+                type: Shared\HrisEmployeerelationshipType::Other,
             ),
         ],
         salutation: 'Mr.',
         seniorityStartedAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
         serviceStartedAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
         ssnSin: '578-43-0805',
-        storageQuotaAllocated: 7303427,
-        storageQuotaAvailable: 9523555,
-        storageQuotaUsed: 159071,
+        storageQuotaAllocated: 1590710,
+        storageQuotaAvailable: 7688906,
+        storageQuotaUsed: 952356,
         telephones: [
             new Shared\HrisTelephone(
                 telephone: '(980) 337-0594',
@@ -132,7 +133,7 @@ $request = new Operations\CreateHrisEmployeeRequest(
         timeoffDaysUsed: 9,
         timezone: 'Europe/Ljubljana',
         title: 'Corporate Functionality Executive',
-        updatedAt: Utils\Utils::parseDateTime('2023-03-23T14:02:46.444Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-24T01:12:04.353Z'),
         visas: [
             new Shared\HrisVisa(
                 countryCode: 'GB',
@@ -311,12 +312,12 @@ $request = new Operations\PatchHrisEmployeeRequest(
         bio: 'awareness supporter, grad',
         compensation: [
             new Shared\HrisCompensation(
-                amount: 160000,
+                amount: 152000,
                 currency: 'USD',
                 frequency: Shared\HrisCompensationFrequency::Year,
                 notes: 'Tergeo laborum laboriosam tutis.',
                 startAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-                type: Shared\HrisCompensationType::Bonus,
+                type: Shared\HrisCompensationType::Hourly,
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
@@ -336,9 +337,10 @@ $request = new Operations\PatchHrisEmployeeRequest(
         gender: Shared\HrisEmployeeGender::Intersex,
         hasMfa: false,
         hiredAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        id: '70889673-af4f-4926-8d3b-9b65bdcda73c',
+        id: 'cfe50442-0af7-4f93-a580-3ccb91301fdd',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
         isI9Verified: false,
+        jobLevel: 'Intermediate',
         languageLocale: 'in',
         lastName: 'Padberg',
         locations: [],
@@ -349,7 +351,7 @@ $request = new Operations\PatchHrisEmployeeRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\HrisMetadataFormat::Text,
-                id: 'be096998-078b-4d51-8fbe-e595eb48d1ac',
+                id: '663b9ae0-c1f9-4b5b-8fb2-c77b2724b577',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'celo',
@@ -362,29 +364,29 @@ $request = new Operations\PatchHrisEmployeeRequest(
             new Shared\HrisEmployeerelationship(
                 emails: [
                     new Shared\HrisEmail(
-                        email: 'oscar.padberg@icloud.com',
+                        email: 'oscar.padberg@gmail.com',
                     ),
                 ],
                 name: 'Oscar Padberg',
-                type: Shared\HrisEmployeerelationshipType::Friend,
+                type: Shared\HrisEmployeerelationshipType::Sibling,
             ),
             new Shared\HrisEmployeerelationship(
                 emails: [
                     new Shared\HrisEmail(
-                        email: 'norene.padberg@hotmail.com',
+                        email: 'norene.padberg@outlook.com',
                     ),
                 ],
                 name: 'Norene Padberg',
-                type: Shared\HrisEmployeerelationshipType::Emergency,
+                type: Shared\HrisEmployeerelationshipType::Other,
             ),
         ],
         salutation: 'Mr.',
         seniorityStartedAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
         serviceStartedAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
         ssnSin: '578-43-0805',
-        storageQuotaAllocated: 7303427,
-        storageQuotaAvailable: 9523555,
-        storageQuotaUsed: 159071,
+        storageQuotaAllocated: 1590710,
+        storageQuotaAvailable: 7688906,
+        storageQuotaUsed: 952356,
         telephones: [
             new Shared\HrisTelephone(
                 telephone: '(980) 337-0594',
@@ -395,7 +397,7 @@ $request = new Operations\PatchHrisEmployeeRequest(
         timeoffDaysUsed: 9,
         timezone: 'Europe/Ljubljana',
         title: 'Corporate Functionality Executive',
-        updatedAt: Utils\Utils::parseDateTime('2023-03-23T14:02:46.468Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-24T01:12:04.367Z'),
         visas: [
             new Shared\HrisVisa(
                 countryCode: 'GB',
@@ -525,12 +527,12 @@ $request = new Operations\UpdateHrisEmployeeRequest(
         bio: 'awareness supporter, grad',
         compensation: [
             new Shared\HrisCompensation(
-                amount: 160000,
+                amount: 152000,
                 currency: 'USD',
                 frequency: Shared\HrisCompensationFrequency::Year,
                 notes: 'Tergeo laborum laboriosam tutis.',
                 startAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-                type: Shared\HrisCompensationType::Bonus,
+                type: Shared\HrisCompensationType::Hourly,
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
@@ -550,9 +552,10 @@ $request = new Operations\UpdateHrisEmployeeRequest(
         gender: Shared\HrisEmployeeGender::Intersex,
         hasMfa: false,
         hiredAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        id: '70889673-af4f-4926-8d3b-9b65bdcda73c',
+        id: 'cfe50442-0af7-4f93-a580-3ccb91301fdd',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
         isI9Verified: false,
+        jobLevel: 'Intermediate',
         languageLocale: 'in',
         lastName: 'Padberg',
         locations: [],
@@ -563,7 +566,7 @@ $request = new Operations\UpdateHrisEmployeeRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\HrisMetadataFormat::Text,
-                id: 'be096998-078b-4d51-8fbe-e595eb48d1ac',
+                id: '663b9ae0-c1f9-4b5b-8fb2-c77b2724b577',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'celo',
@@ -576,29 +579,29 @@ $request = new Operations\UpdateHrisEmployeeRequest(
             new Shared\HrisEmployeerelationship(
                 emails: [
                     new Shared\HrisEmail(
-                        email: 'oscar.padberg@icloud.com',
+                        email: 'oscar.padberg@gmail.com',
                     ),
                 ],
                 name: 'Oscar Padberg',
-                type: Shared\HrisEmployeerelationshipType::Friend,
+                type: Shared\HrisEmployeerelationshipType::Sibling,
             ),
             new Shared\HrisEmployeerelationship(
                 emails: [
                     new Shared\HrisEmail(
-                        email: 'norene.padberg@hotmail.com',
+                        email: 'norene.padberg@outlook.com',
                     ),
                 ],
                 name: 'Norene Padberg',
-                type: Shared\HrisEmployeerelationshipType::Emergency,
+                type: Shared\HrisEmployeerelationshipType::Other,
             ),
         ],
         salutation: 'Mr.',
         seniorityStartedAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
         serviceStartedAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
         ssnSin: '578-43-0805',
-        storageQuotaAllocated: 7303427,
-        storageQuotaAvailable: 9523555,
-        storageQuotaUsed: 159071,
+        storageQuotaAllocated: 1590710,
+        storageQuotaAvailable: 7688906,
+        storageQuotaUsed: 952356,
         telephones: [
             new Shared\HrisTelephone(
                 telephone: '(980) 337-0594',
@@ -609,7 +612,7 @@ $request = new Operations\UpdateHrisEmployeeRequest(
         timeoffDaysUsed: 9,
         timezone: 'Europe/Ljubljana',
         title: 'Corporate Functionality Executive',
-        updatedAt: Utils\Utils::parseDateTime('2023-03-23T14:02:46.468Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-24T01:12:04.367Z'),
         visas: [
             new Shared\HrisVisa(
                 countryCode: 'GB',

@@ -1,12 +1,18 @@
 # Source
 
-Whether a part is made in-house or bought
+Where the conversion happened (Meta action_source)
 
 
 ## Values
 
-| Name    | Value   |
-| ------- | ------- |
-| `Make`  | MAKE    |
-| `Buy`   | BUY     |
-| `Other` | OTHER   |
+| Name                | Value               |
+| ------------------- | ------------------- |
+| `Website`           | WEBSITE             |
+| `App`               | APP                 |
+| `Email`             | EMAIL               |
+| `PhoneCall`         | PHONE_CALL          |
+| `Chat`              | CHAT                |
+| `PhysicalStore`     | PHYSICAL_STORE      |
+| `BusinessMessaging` | BUSINESS_MESSAGING  |
+| `SystemGenerated`   | SYSTEM_GENERATED    |
+| `Other`             | OTHER               |

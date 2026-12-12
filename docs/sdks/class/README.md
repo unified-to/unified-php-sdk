@@ -38,7 +38,7 @@ $request = new Operations\CreateLmsClassRequest(
     lmsClass: new Shared\LmsClass(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T14:48:51.845Z'),
         description: 'Animus callide corpus.',
-        id: 'cffbafe5-53df-4faa-9c87-eef2c8db4767',
+        id: '55242a3f-79eb-4684-80d1-ec77757c2032',
         instructors: [],
         languages: [
             'in',
@@ -60,7 +60,7 @@ $request = new Operations\CreateLmsClassRequest(
         metadata: [],
         name: 'sperno',
         students: [],
-        updatedAt: Utils\Utils::parseDateTime('2025-09-14T14:51:32.545Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-15T09:38:13.773Z'),
     ),
     connectionId: '<id>',
 );
@@ -218,7 +218,7 @@ $request = new Operations\PatchLmsClassRequest(
     lmsClass: new Shared\LmsClass(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T14:48:51.845Z'),
         description: 'Animus callide corpus.',
-        id: '41369a27-dabc-4a71-829c-872b5e232e8e',
+        id: '3774611c-1d8d-4f8e-89c0-bc27c4587c84',
         instructors: [],
         languages: [
             'in',
@@ -240,7 +240,7 @@ $request = new Operations\PatchLmsClassRequest(
         metadata: [],
         name: 'sperno',
         students: [],
-        updatedAt: Utils\Utils::parseDateTime('2025-09-14T14:51:32.551Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-15T09:38:13.777Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -349,7 +349,7 @@ $request = new Operations\UpdateLmsClassRequest(
     lmsClass: new Shared\LmsClass(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T14:48:51.845Z'),
         description: 'Animus callide corpus.',
-        id: '41369a27-dabc-4a71-829c-872b5e232e8e',
+        id: '3774611c-1d8d-4f8e-89c0-bc27c4587c84',
         instructors: [],
         languages: [
             'in',
@@ -371,7 +371,7 @@ $request = new Operations\UpdateLmsClassRequest(
         metadata: [],
         name: 'sperno',
         students: [],
-        updatedAt: Utils\Utils::parseDateTime('2025-09-14T14:51:32.551Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-15T09:38:13.777Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

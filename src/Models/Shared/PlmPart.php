@@ -152,12 +152,12 @@ class PlmPart
     /**
      * Whether a part is made in-house or bought
      *
-     * @var ?\Unified\Unified_to\Models\Shared\Source $source
+     * @var ?\Unified\Unified_to\Models\Shared\PlmPartSource $source
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('source')]
-    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\Source|null')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\PlmPartSource|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public ?Source $source = null;
+    public ?PlmPartSource $source = null;
 
     /**
      * Normalized lifecycle status
@@ -230,7 +230,7 @@ class PlmPart
      * @param  ?string  $originalType
      * @param  ?array<string, mixed>  $raw
      * @param  ?string  $revision
-     * @param  ?\Unified\Unified_to\Models\Shared\Source  $source
+     * @param  ?\Unified\Unified_to\Models\Shared\PlmPartSource  $source
      * @param  ?\Unified\Unified_to\Models\Shared\PlmPartStatus  $status
      * @param  ?\Unified\Unified_to\Models\Shared\PlmPartType  $type
      * @param  ?string  $unitOfMeasure
@@ -239,7 +239,7 @@ class PlmPart
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?string $categoryId = null, ?\DateTime $createdAt = null, ?string $description = null, ?array $documentIds = null, ?array $fileIds = null, ?string $id = null, ?bool $isAssembly = null, ?string $lifecycleState = null, ?string $masterIdentifier = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?string $originalType = null, ?array $raw = null, ?string $revision = null, ?Source $source = null, ?PlmPartStatus $status = null, ?PlmPartType $type = null, ?string $unitOfMeasure = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null)
+    public function __construct(?string $categoryId = null, ?\DateTime $createdAt = null, ?string $description = null, ?array $documentIds = null, ?array $fileIds = null, ?string $id = null, ?bool $isAssembly = null, ?string $lifecycleState = null, ?string $masterIdentifier = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?string $originalType = null, ?array $raw = null, ?string $revision = null, ?PlmPartSource $source = null, ?PlmPartStatus $status = null, ?PlmPartType $type = null, ?string $unitOfMeasure = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null)
     {
         $this->categoryId = $categoryId;
         $this->createdAt = $createdAt;

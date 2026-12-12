@@ -103,12 +103,12 @@ class PropertyAdsCampaignTargetingGeographic
 
     /**
      *
-     * @var ?\Unified\Unified_to\Models\Shared\PresenceType $presenceType
+     * @var ?\Unified\Unified_to\Models\Shared\PropertyAdsCampaignTargetingGeographicPresenceType $presenceType
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('presence_type')]
-    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\PresenceType|null')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\PropertyAdsCampaignTargetingGeographicPresenceType|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public ?PresenceType $presenceType = null;
+    public ?PropertyAdsCampaignTargetingGeographicPresenceType $presenceType = null;
 
     /**
      * $regions
@@ -140,12 +140,12 @@ class PropertyAdsCampaignTargetingGeographic
      * @param  ?array<\Unified\Unified_to\Models\Shared\TargetRef>  $excludedUsDmas
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyAdsCampaignTargetingGeographicLocationTypes>  $locationTypes
      * @param  ?array<\Unified\Unified_to\Models\Shared\TargetRef>  $postalCodes
-     * @param  ?\Unified\Unified_to\Models\Shared\PresenceType  $presenceType
+     * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsCampaignTargetingGeographicPresenceType  $presenceType
      * @param  ?array<\Unified\Unified_to\Models\Shared\TargetRef>  $regions
      * @param  ?array<\Unified\Unified_to\Models\Shared\TargetRef>  $usDmas
      * @phpstan-pure
      */
-    public function __construct(?array $cities = null, ?array $countries = null, ?array $excludedCities = null, ?array $excludedCountries = null, ?array $excludedPostalCodes = null, ?array $excludedRegions = null, ?array $excludedUsDmas = null, ?array $locationTypes = null, ?array $postalCodes = null, ?PresenceType $presenceType = null, ?array $regions = null, ?array $usDmas = null)
+    public function __construct(?array $cities = null, ?array $countries = null, ?array $excludedCities = null, ?array $excludedCountries = null, ?array $excludedPostalCodes = null, ?array $excludedRegions = null, ?array $excludedUsDmas = null, ?array $locationTypes = null, ?array $postalCodes = null, ?PropertyAdsCampaignTargetingGeographicPresenceType $presenceType = null, ?array $regions = null, ?array $usDmas = null)
     {
         $this->cities = $cities;
         $this->countries = $countries;

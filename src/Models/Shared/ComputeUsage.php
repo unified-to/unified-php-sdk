@@ -116,12 +116,12 @@ class ComputeUsage
     /**
      * Unit of quantity
      *
-     * @var ?\Unified\Unified_to\Models\Shared\Unit $unit
+     * @var ?\Unified\Unified_to\Models\Shared\ComputeUsageUnit $unit
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('unit')]
-    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\Unit|null')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ComputeUsageUnit|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public ?Unit $unit = null;
+    public ?ComputeUsageUnit $unit = null;
 
     /**
      * When the usage record was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -144,11 +144,11 @@ class ComputeUsage
      * @param  ?float  $quantity
      * @param  ?array<string, mixed>  $raw
      * @param  ?\DateTime  $startAt
-     * @param  ?\Unified\Unified_to\Models\Shared\Unit  $unit
+     * @param  ?\Unified\Unified_to\Models\Shared\ComputeUsageUnit  $unit
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?ComputeUsageCategory $category = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?string $id = null, ?string $instanceId = null, ?array $metadata = null, ?float $quantity = null, ?array $raw = null, ?\DateTime $startAt = null, ?Unit $unit = null, ?\DateTime $updatedAt = null)
+    public function __construct(?ComputeUsageCategory $category = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?string $id = null, ?string $instanceId = null, ?array $metadata = null, ?float $quantity = null, ?array $raw = null, ?\DateTime $startAt = null, ?ComputeUsageUnit $unit = null, ?\DateTime $updatedAt = null)
     {
         $this->category = $category;
         $this->costAmount = $costAmount;

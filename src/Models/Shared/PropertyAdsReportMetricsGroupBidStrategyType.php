@@ -15,4 +15,13 @@ enum PropertyAdsReportMetricsGroupBidStrategyType: string
     case MaximizeSpend = 'MAXIMIZE_SPEND';
     case PerformanceGoal = 'PERFORMANCE_GOAL';
     case YoutubeAndPartners = 'YOUTUBE_AND_PARTNERS';
+    case ManualCpc = 'MANUAL_CPC';
+    case ManualCpm = 'MANUAL_CPM';
+    case ManualCpv = 'MANUAL_CPV';
+    case MaximizeClicks = 'MAXIMIZE_CLICKS';
+    case MaximizeConversions = 'MAXIMIZE_CONVERSIONS';
+    case MaximizeConversionValue = 'MAXIMIZE_CONVERSION_VALUE';
+    case TargetCpa = 'TARGET_CPA';
+    case TargetRoas = 'TARGET_ROAS';
+    case TargetImpressionShare = 'TARGET_IMPRESSION_SHARE';
 }

@@ -11,7 +11,7 @@ namespace Unified\Unified_to\Models\Shared;
 
 enum MatchType: string
 {
-    case Broad = 'BROAD';
-    case Phrase = 'PHRASE';
-    case Exact = 'EXACT';
+    case Contains = 'CONTAINS';
+    case Equals = 'EQUALS';
+    case StartsWith = 'STARTS_WITH';
 }

@@ -16,4 +16,12 @@ enum AdsAssetType: string
     case YoutubeVideo = 'YOUTUBE_VIDEO';
     case MediaBundle = 'MEDIA_BUNDLE';
     case Text = 'TEXT';
+    case Sitelink = 'SITELINK';
+    case Callout = 'CALLOUT';
+    case StructuredSnippet = 'STRUCTURED_SNIPPET';
+    case Call = 'CALL';
+    case Price = 'PRICE';
+    case Promotion = 'PROMOTION';
+    case LeadForm = 'LEAD_FORM';
+    case Location = 'LOCATION';
 }

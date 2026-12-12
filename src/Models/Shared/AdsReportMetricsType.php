@@ -138,4 +138,24 @@ enum AdsReportMetricsType: string
     case ThirtyDCLICK = '30D_CLICK';
     case Visits = 'VISITS';
     case AudioMutes = 'AUDIO_MUTES';
+    case SearchImpressionShare = 'SEARCH_IMPRESSION_SHARE';
+    case SearchBudgetLostImpressionShare = 'SEARCH_BUDGET_LOST_IMPRESSION_SHARE';
+    case SearchRankLostImpressionShare = 'SEARCH_RANK_LOST_IMPRESSION_SHARE';
+    case PhoneCalls = 'PHONE_CALLS';
+    case InvalidClicks = 'INVALID_CLICKS';
+    case Frequency = 'FREQUENCY';
+    case OutboundClicks = 'OUTBOUND_CLICKS';
+    case LandingPageViews = 'LANDING_PAGE_VIEWS';
+    case Purchases = 'PURCHASES';
+    case PurchaseValue = 'PURCHASE_VALUE';
+    case AddToCarts = 'ADD_TO_CARTS';
+    case Checkouts = 'CHECKOUTS';
+    case Registrations = 'REGISTRATIONS';
+    case AppInstalls = 'APP_INSTALLS';
+    case QualifiedLeads = 'QUALIFIED_LEADS';
+    case Sends = 'SENDS';
+    case JobApplications = 'JOB_APPLICATIONS';
+    case DocumentCompletions = 'DOCUMENT_COMPLETIONS';
+    case AudiencePenetration = 'AUDIENCE_PENETRATION';
+    case AvgDwellTime = 'AVG_DWELL_TIME';
 }

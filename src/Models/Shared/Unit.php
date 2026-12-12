@@ -9,14 +9,12 @@ declare(strict_types=1);
 namespace Unified\Unified_to\Models\Shared;
 
 
-/** Unit of quantity */
 enum Unit: string
 {
-    case GpuHour = 'GPU_HOUR';
-    case VcpuSecond = 'VCPU_SECOND';
-    case GbSecond = 'GB_SECOND';
-    case GbMonth = 'GB_MONTH';
-    case Byte = 'BYTE';
-    case Second = 'SECOND';
-    case Other = 'OTHER';
+    case PerHour = 'PER_HOUR';
+    case PerDay = 'PER_DAY';
+    case PerWeek = 'PER_WEEK';
+    case PerMonth = 'PER_MONTH';
+    case PerYear = 'PER_YEAR';
+    case PerNight = 'PER_NIGHT';
 }

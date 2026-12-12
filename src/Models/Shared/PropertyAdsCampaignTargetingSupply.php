@@ -15,12 +15,12 @@ class PropertyAdsCampaignTargetingSupply
     /**
      * ads.txt seller authorization to buy from
      *
-     * @var ?\Unified\Unified_to\Models\Shared\AuthorizedSellerStatus $authorizedSellerStatus
+     * @var ?\Unified\Unified_to\Models\Shared\PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus $authorizedSellerStatus
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('authorized_seller_status')]
-    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\AuthorizedSellerStatus|null')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public ?AuthorizedSellerStatus $authorizedSellerStatus = null;
+    public ?PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus $authorizedSellerStatus = null;
 
     /**
      * Groups of deals (ads_target type DEAL_GROUP)
@@ -53,13 +53,13 @@ class PropertyAdsCampaignTargetingSupply
     public ?array $exchanges = null;
 
     /**
-     * @param  ?\Unified\Unified_to\Models\Shared\AuthorizedSellerStatus  $authorizedSellerStatus
+     * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus  $authorizedSellerStatus
      * @param  ?array<\Unified\Unified_to\Models\Shared\TargetRef>  $dealGroups
      * @param  ?array<\Unified\Unified_to\Models\Shared\TargetRef>  $deals
      * @param  ?array<\Unified\Unified_to\Models\Shared\TargetRef>  $exchanges
      * @phpstan-pure
      */
-    public function __construct(?AuthorizedSellerStatus $authorizedSellerStatus = null, ?array $dealGroups = null, ?array $deals = null, ?array $exchanges = null)
+    public function __construct(?PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus $authorizedSellerStatus = null, ?array $dealGroups = null, ?array $deals = null, ?array $exchanges = null)
     {
         $this->authorizedSellerStatus = $authorizedSellerStatus;
         $this->dealGroups = $dealGroups;

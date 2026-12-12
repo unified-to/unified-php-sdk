@@ -9,7 +9,7 @@ declare(strict_types=1);
 namespace Unified\Unified_to\Models\Shared;
 
 
-/** read-only; controlled by the provider (whether/why the campaign can serve), unlike the user-managed status */
+/** read-only; whether / why the ad can serve, like the campaign and group effective_status */
 enum EffectiveStatus: string
 {
     case Unspecified = 'UNSPECIFIED';

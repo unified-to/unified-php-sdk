@@ -26,5 +26,6 @@ enum PatchHrisJobQueryParamFields: string
     case Users = 'users';
     case Compensation = 'compensation';
     case Metadata = 'metadata';
+    case JobLevel = 'job_level';
     case Raw = 'raw';
 }

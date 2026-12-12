@@ -14,5 +14,6 @@ enum AdsConversionTrackingType: string
     case FloodlightActivity = 'FLOODLIGHT_ACTIVITY';
     case ConversionTag = 'CONVERSION_TAG';
     case Pixel = 'PIXEL';
+    case ConversionAction = 'CONVERSION_ACTION';
     case Other = 'OTHER';
 }

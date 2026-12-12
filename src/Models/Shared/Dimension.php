@@ -15,4 +15,22 @@ enum Dimension: string
     case Platform = 'PLATFORM';
     case PlatformPosition = 'PLATFORM_POSITION';
     case Device = 'DEVICE';
+    case Hour = 'HOUR';
+    case DayOfWeek = 'DAY_OF_WEEK';
+    case Week = 'WEEK';
+    case Month = 'MONTH';
+    case Age = 'AGE';
+    case Gender = 'GENDER';
+    case Country = 'COUNTRY';
+    case Region = 'REGION';
+    case ConversionAction = 'CONVERSION_ACTION';
+    case SearchTerm = 'SEARCH_TERM';
+    case LandingPage = 'LANDING_PAGE';
+    case Keyword = 'KEYWORD';
+    case Company = 'COMPANY';
+    case CompanySize = 'COMPANY_SIZE';
+    case Industry = 'INDUSTRY';
+    case Seniority = 'SENIORITY';
+    case JobTitle = 'JOB_TITLE';
+    case JobFunction = 'JOB_FUNCTION';
 }

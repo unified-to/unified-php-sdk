@@ -303,6 +303,16 @@ enum PropertyConnectionPermissions: string
     case AdsCreativeWrite = 'ads_creative_write';
     case AdsAssetRead = 'ads_asset_read';
     case AdsAssetWrite = 'ads_asset_write';
+    case AdsConversionRead = 'ads_conversion_read';
+    case AdsConversionWrite = 'ads_conversion_write';
+    case AdsConversioneventRead = 'ads_conversionevent_read';
+    case AdsConversioneventWrite = 'ads_conversionevent_write';
+    case AdsAudienceRead = 'ads_audience_read';
+    case AdsAudienceWrite = 'ads_audience_write';
+    case AdsAudiencememberRead = 'ads_audiencemember_read';
+    case AdsAudiencememberWrite = 'ads_audiencemember_write';
+    case AdsKeywordRead = 'ads_keyword_read';
+    case AdsKeywordWrite = 'ads_keyword_write';
     case AdsInsertionorderRead = 'ads_insertionorder_read';
     case AdsInsertionorderWrite = 'ads_insertionorder_write';
     case AdsTargetRead = 'ads_target_read';

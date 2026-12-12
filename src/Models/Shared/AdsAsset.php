@@ -12,6 +12,16 @@ namespace Unified\Unified_to\Models\Shared;
 class AdsAsset
 {
     /**
+     * Campaigns the asset is attached to
+     *
+     * @var ?array<string> $campaignIds
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('campaign_ids')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $campaignIds = null;
+
+    /**
      * inbound create-only: base64-encoded image/media bytes to upload
      *
      * @var ?string $content
@@ -19,6 +29,15 @@ class AdsAsset
     #[\Speakeasy\Serializer\Annotation\SerializedName('content')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $content = null;
+
+    /**
+     * CALL: ISO 3166-1 alpha-2 country of the phone number
+     *
+     * @var ?string $country
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('country')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $country = null;
 
     /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -30,12 +49,59 @@ class AdsAsset
     public ?\DateTime $createdAt = null;
 
     /**
+     * PRICE, PROMOTION: ISO 4217 currency of the amounts
+     *
+     * @var ?string $currency
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('currency')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $currency = null;
+
+    /**
+     * SITELINK description lines
+     *
+     * @var ?array<string> $descriptions
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('descriptions')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $descriptions = null;
+
+    /**
+     * Last day the asset may serve (SITELINK, CALLOUT, PROMOTION) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $endAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('end_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $endAt = null;
+
+    /**
      *
      * @var ?float $fileSize
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('file_size')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?float $fileSize = null;
+
+    /**
+     * Landing page (SITELINK, PROMOTION)
+     *
+     * @var ?string $finalUrl
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('final_url')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $finalUrl = null;
+
+    /**
+     * Ad groups the asset is attached to
+     *
+     * @var ?array<string> $groupIds
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('group_ids')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $groupIds = null;
 
     /**
      *
@@ -53,6 +119,33 @@ class AdsAsset
     #[\Speakeasy\Serializer\Annotation\SerializedName('id')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $id = null;
+
+    /**
+     * Attached to the whole account
+     *
+     * @var ?bool $isOrganizationLevel
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('is_organization_level')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $isOrganizationLevel = null;
+
+    /**
+     * The discount is "up to" the percent or amount
+     *
+     * @var ?bool $isPromotionUpTo
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('is_promotion_up_to')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $isPromotionUpTo = null;
+
+    /**
+     * PRICE, PROMOTION: BCP 47 language tag
+     *
+     * @var ?string $language
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('language')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $language = null;
 
     /**
      * $metadata
@@ -89,6 +182,87 @@ class AdsAsset
     public ?string $organizationId = null;
 
     /**
+     * $priceOfferings
+     *
+     * @var ?array<\Unified\Unified_to\Models\Shared\AdsAssetPriceOffering> $priceOfferings
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('price_offerings')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Unified\Unified_to\Models\Shared\AdsAssetPriceOffering>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $priceOfferings = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\PriceQualifier $priceQualifier
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('price_qualifier')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\PriceQualifier|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?PriceQualifier $priceQualifier = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\PriceType $priceType
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('price_type')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\PriceType|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?PriceType $priceType = null;
+
+    /**
+     *
+     * @var ?string $promotionCode
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('promotion_code')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $promotionCode = null;
+
+    /**
+     * Money off; set this or promotion_percent_off
+     *
+     * @var ?float $promotionDiscountAmount
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('promotion_discount_amount')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?float $promotionDiscountAmount = null;
+
+    /**
+     * Minimum order total to qualify
+     *
+     * @var ?float $promotionMinOrderAmount
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('promotion_min_order_amount')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?float $promotionMinOrderAmount = null;
+
+    /**
+     * Platform occasion value (e.g. BLACK_FRIDAY)
+     *
+     * @var ?string $promotionOccasion
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('promotion_occasion')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $promotionOccasion = null;
+
+    /**
+     * 0-100; set this or promotion_discount_amount
+     *
+     * @var ?float $promotionPercentOff
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('promotion_percent_off')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?float $promotionPercentOff = null;
+
+    /**
+     * What the promotion is for (e.g. "Summer shoes")
+     *
+     * @var ?string $promotionTarget
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('promotion_target')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $promotionTarget = null;
+
+    /**
      * $raw
      *
      * @var ?array<string, mixed> $raw
@@ -97,6 +271,52 @@ class AdsAsset
     #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?array $raw = null;
+
+    /**
+     * STRUCTURED_SNIPPET: header from the platform's predefined list (e.g. Brands, Services)
+     *
+     * @var ?string $snippetHeader
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('snippet_header')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $snippetHeader = null;
+
+    /**
+     * STRUCTURED_SNIPPET values
+     *
+     * @var ?array<string> $snippetValues
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('snippet_values')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $snippetValues = null;
+
+    /**
+     * First day the asset may serve (SITELINK, CALLOUT, PROMOTION) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $startAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('start_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $startAt = null;
+
+    /**
+     * CALL: phone number
+     *
+     * @var ?string $telephone
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('telephone')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $telephone = null;
+
+    /**
+     * TEXT asset text, SITELINK link text, CALLOUT text
+     *
+     * @var ?string $text
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('text')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $text = null;
 
     /**
      *
@@ -134,34 +354,82 @@ class AdsAsset
     public ?float $width = null;
 
     /**
+     * @param  ?array<string>  $campaignIds
      * @param  ?string  $content
+     * @param  ?string  $country
      * @param  ?\DateTime  $createdAt
+     * @param  ?string  $currency
+     * @param  ?array<string>  $descriptions
+     * @param  ?\DateTime  $endAt
      * @param  ?float  $fileSize
+     * @param  ?string  $finalUrl
+     * @param  ?array<string>  $groupIds
      * @param  ?float  $height
      * @param  ?string  $id
+     * @param  ?bool  $isOrganizationLevel
+     * @param  ?bool  $isPromotionUpTo
+     * @param  ?string  $language
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?string  $mimeType
      * @param  ?string  $name
      * @param  ?string  $organizationId
+     * @param  ?array<\Unified\Unified_to\Models\Shared\AdsAssetPriceOffering>  $priceOfferings
+     * @param  ?\Unified\Unified_to\Models\Shared\PriceQualifier  $priceQualifier
+     * @param  ?\Unified\Unified_to\Models\Shared\PriceType  $priceType
+     * @param  ?string  $promotionCode
+     * @param  ?float  $promotionDiscountAmount
+     * @param  ?float  $promotionMinOrderAmount
+     * @param  ?string  $promotionOccasion
+     * @param  ?float  $promotionPercentOff
+     * @param  ?string  $promotionTarget
      * @param  ?array<string, mixed>  $raw
+     * @param  ?string  $snippetHeader
+     * @param  ?array<string>  $snippetValues
+     * @param  ?\DateTime  $startAt
+     * @param  ?string  $telephone
+     * @param  ?string  $text
      * @param  ?\Unified\Unified_to\Models\Shared\AdsAssetType  $type
      * @param  ?\DateTime  $updatedAt
      * @param  ?string  $url
      * @param  ?float  $width
      * @phpstan-pure
      */
-    public function __construct(?string $content = null, ?\DateTime $createdAt = null, ?float $fileSize = null, ?float $height = null, ?string $id = null, ?array $metadata = null, ?string $mimeType = null, ?string $name = null, ?string $organizationId = null, ?array $raw = null, ?AdsAssetType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?float $width = null)
+    public function __construct(?array $campaignIds = null, ?string $content = null, ?string $country = null, ?\DateTime $createdAt = null, ?string $currency = null, ?array $descriptions = null, ?\DateTime $endAt = null, ?float $fileSize = null, ?string $finalUrl = null, ?array $groupIds = null, ?float $height = null, ?string $id = null, ?bool $isOrganizationLevel = null, ?bool $isPromotionUpTo = null, ?string $language = null, ?array $metadata = null, ?string $mimeType = null, ?string $name = null, ?string $organizationId = null, ?array $priceOfferings = null, ?PriceQualifier $priceQualifier = null, ?PriceType $priceType = null, ?string $promotionCode = null, ?float $promotionDiscountAmount = null, ?float $promotionMinOrderAmount = null, ?string $promotionOccasion = null, ?float $promotionPercentOff = null, ?string $promotionTarget = null, ?array $raw = null, ?string $snippetHeader = null, ?array $snippetValues = null, ?\DateTime $startAt = null, ?string $telephone = null, ?string $text = null, ?AdsAssetType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?float $width = null)
     {
+        $this->campaignIds = $campaignIds;
         $this->content = $content;
+        $this->country = $country;
         $this->createdAt = $createdAt;
+        $this->currency = $currency;
+        $this->descriptions = $descriptions;
+        $this->endAt = $endAt;
         $this->fileSize = $fileSize;
+        $this->finalUrl = $finalUrl;
+        $this->groupIds = $groupIds;
         $this->height = $height;
         $this->id = $id;
+        $this->isOrganizationLevel = $isOrganizationLevel;
+        $this->isPromotionUpTo = $isPromotionUpTo;
+        $this->language = $language;
         $this->metadata = $metadata;
         $this->mimeType = $mimeType;
         $this->name = $name;
         $this->organizationId = $organizationId;
+        $this->priceOfferings = $priceOfferings;
+        $this->priceQualifier = $priceQualifier;
+        $this->priceType = $priceType;
+        $this->promotionCode = $promotionCode;
+        $this->promotionDiscountAmount = $promotionDiscountAmount;
+        $this->promotionMinOrderAmount = $promotionMinOrderAmount;
+        $this->promotionOccasion = $promotionOccasion;
+        $this->promotionPercentOff = $promotionPercentOff;
+        $this->promotionTarget = $promotionTarget;
         $this->raw = $raw;
+        $this->snippetHeader = $snippetHeader;
+        $this->snippetValues = $snippetValues;
+        $this->startAt = $startAt;
+        $this->telephone = $telephone;
+        $this->text = $text;
         $this->type = $type;
         $this->updatedAt = $updatedAt;
         $this->url = $url;

@@ -39,17 +39,17 @@ $request = new Operations\CreateMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: '9e9546f4-5631-4b3c-bbd6-3b2fe8c9272f',
+        id: '8f2e0ce4-7883-4923-899e-1a8861c41622',
         isRequired: false,
         name: 'tollo',
-        objectType: 'property_unittype',
+        objectType: 'property_listing',
         objects: [
 
         ],
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-27T11:47:32.104Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-28T04:13:51.496Z'),
     ),
     connectionId: '<id>',
 );
@@ -257,17 +257,17 @@ $request = new Operations\PatchMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: '3fe47412-e84a-42d4-a3b2-9f0c965d6eae',
+        id: 'dbd4d27b-814b-4baf-90d1-2b5689d719c4',
         isRequired: false,
         name: 'tollo',
-        objectType: 'property_unittype',
+        objectType: 'property_listing',
         objects: [
 
         ],
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-27T11:47:32.107Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-28T04:13:51.498Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -376,17 +376,17 @@ $request = new Operations\UpdateMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: '3fe47412-e84a-42d4-a3b2-9f0c965d6eae',
+        id: 'dbd4d27b-814b-4baf-90d1-2b5689d719c4',
         isRequired: false,
         name: 'tollo',
-        objectType: 'property_unittype',
+        objectType: 'property_listing',
         objects: [
 
         ],
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-27T11:47:32.107Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-28T04:13:51.498Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

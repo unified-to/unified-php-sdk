@@ -20,6 +20,16 @@ class AdsAd
     public ?string $adCopy = null;
 
     /**
+     * read-only
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\AdStrength $adStrength
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('ad_strength')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\AdStrength|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?AdStrength $adStrength = null;
+
+    /**
      *
      * @var ?\Unified\Unified_to\Models\Shared\AdType $adType
      */
@@ -35,6 +45,34 @@ class AdsAd
     #[\Speakeasy\Serializer\Annotation\SerializedName('advertiser_name')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $advertiserName = null;
+
+    /**
+     * read-only; provider policy review outcome
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ApprovalStatus $approvalStatus
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('approval_status')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ApprovalStatus|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ApprovalStatus $approvalStatus = null;
+
+    /**
+     * AdsAsset IDs used by the ad (images, logos, videos)
+     *
+     * @var ?array<string> $assetIds
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('asset_ids')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $assetIds = null;
+
+    /**
+     *
+     * @var ?string $businessName
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('business_name')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $businessName = null;
 
     /**
      *
@@ -88,12 +126,32 @@ class AdsAd
     public ?string $description = null;
 
     /**
+     * All descriptions of a multi-description ad
+     *
+     * @var ?array<\Unified\Unified_to\Models\Shared\AdsAdText> $descriptions
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('descriptions')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Unified\Unified_to\Models\Shared\AdsAdText>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $descriptions = null;
+
+    /**
      *
      * @var ?string $displayUrl
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('display_url')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $displayUrl = null;
+
+    /**
+     * read-only; whether / why the ad can serve, like the campaign and group effective_status
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\EffectiveStatus $effectiveStatus
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('effective_status')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\EffectiveStatus|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?EffectiveStatus $effectiveStatus = null;
 
     /**
      *
@@ -121,6 +179,16 @@ class AdsAd
     public ?string $headline = null;
 
     /**
+     * All headlines of a multi-headline ad (e.g. Google responsive search / display ads)
+     *
+     * @var ?array<\Unified\Unified_to\Models\Shared\AdsAdText> $headlines
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('headlines')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Unified\Unified_to\Models\Shared\AdsAdText>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $headlines = null;
+
+    /**
      *
      * @var ?string $id
      */
@@ -135,6 +203,14 @@ class AdsAd
     #[\Speakeasy\Serializer\Annotation\SerializedName('logo_creative_id')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $logoCreativeId = null;
+
+    /**
+     *
+     * @var ?string $longHeadline
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('long_headline')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $longHeadline = null;
 
     /**
      * $metadata
@@ -180,6 +256,16 @@ class AdsAd
     public ?string $path2 = null;
 
     /**
+     * read-only; policy topics flagged during review
+     *
+     * @var ?array<string> $policyIssues
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('policy_issues')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $policyIssues = null;
+
+    /**
      * $promoted
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AdsPromoted> $promoted
@@ -219,53 +305,71 @@ class AdsAd
 
     /**
      * @param  ?string  $adCopy
+     * @param  ?\Unified\Unified_to\Models\Shared\AdStrength  $adStrength
      * @param  ?\Unified\Unified_to\Models\Shared\AdType  $adType
      * @param  ?string  $advertiserName
+     * @param  ?\Unified\Unified_to\Models\Shared\ApprovalStatus  $approvalStatus
+     * @param  ?array<string>  $assetIds
+     * @param  ?string  $businessName
      * @param  ?string  $campaignId
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $creativeAssetUrl
      * @param  ?array<string>  $creativeIds
      * @param  ?string  $cta
      * @param  ?string  $description
+     * @param  ?array<\Unified\Unified_to\Models\Shared\AdsAdText>  $descriptions
      * @param  ?string  $displayUrl
+     * @param  ?\Unified\Unified_to\Models\Shared\EffectiveStatus  $effectiveStatus
      * @param  ?string  $finalUrl
      * @param  ?string  $groupId
      * @param  ?string  $headline
+     * @param  ?array<\Unified\Unified_to\Models\Shared\AdsAdText>  $headlines
      * @param  ?string  $id
      * @param  ?string  $logoCreativeId
+     * @param  ?string  $longHeadline
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $organizationId
      * @param  ?string  $path1
      * @param  ?string  $path2
+     * @param  ?array<string>  $policyIssues
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsPromoted>  $promoted
      * @param  ?array<string, mixed>  $raw
      * @param  ?\Unified\Unified_to\Models\Shared\AdsAdStatus  $status
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $adCopy = null, ?AdType $adType = null, ?string $advertiserName = null, ?string $campaignId = null, ?\DateTime $createdAt = null, ?string $creativeAssetUrl = null, ?array $creativeIds = null, ?string $cta = null, ?string $description = null, ?string $displayUrl = null, ?string $finalUrl = null, ?string $groupId = null, ?string $headline = null, ?string $id = null, ?string $logoCreativeId = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?string $path1 = null, ?string $path2 = null, ?array $promoted = null, ?array $raw = null, ?AdsAdStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $adCopy = null, ?AdStrength $adStrength = null, ?AdType $adType = null, ?string $advertiserName = null, ?ApprovalStatus $approvalStatus = null, ?array $assetIds = null, ?string $businessName = null, ?string $campaignId = null, ?\DateTime $createdAt = null, ?string $creativeAssetUrl = null, ?array $creativeIds = null, ?string $cta = null, ?string $description = null, ?array $descriptions = null, ?string $displayUrl = null, ?EffectiveStatus $effectiveStatus = null, ?string $finalUrl = null, ?string $groupId = null, ?string $headline = null, ?array $headlines = null, ?string $id = null, ?string $logoCreativeId = null, ?string $longHeadline = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?string $path1 = null, ?string $path2 = null, ?array $policyIssues = null, ?array $promoted = null, ?array $raw = null, ?AdsAdStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->adCopy = $adCopy;
+        $this->adStrength = $adStrength;
         $this->adType = $adType;
         $this->advertiserName = $advertiserName;
+        $this->approvalStatus = $approvalStatus;
+        $this->assetIds = $assetIds;
+        $this->businessName = $businessName;
         $this->campaignId = $campaignId;
         $this->createdAt = $createdAt;
         $this->creativeAssetUrl = $creativeAssetUrl;
         $this->creativeIds = $creativeIds;
         $this->cta = $cta;
         $this->description = $description;
+        $this->descriptions = $descriptions;
         $this->displayUrl = $displayUrl;
+        $this->effectiveStatus = $effectiveStatus;
         $this->finalUrl = $finalUrl;
         $this->groupId = $groupId;
         $this->headline = $headline;
+        $this->headlines = $headlines;
         $this->id = $id;
         $this->logoCreativeId = $logoCreativeId;
+        $this->longHeadline = $longHeadline;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->organizationId = $organizationId;
         $this->path1 = $path1;
         $this->path2 = $path2;
+        $this->policyIssues = $policyIssues;
         $this->promoted = $promoted;
         $this->raw = $raw;
         $this->status = $status;

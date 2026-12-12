@@ -13,3 +13,4 @@
 | `Branch`        | BRANCH          |
 | `SubDepartment` | SUB_DEPARTMENT  |
 | `PayGroup`      | PAY_GROUP       |
+| `CostCenter`    | COST_CENTER     |

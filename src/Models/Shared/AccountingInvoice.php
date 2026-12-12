@@ -101,7 +101,7 @@ class AccountingInvoice
     public ?\DateTime $dueAt = null;
 
     /**
-     * Exchange rate to the base/home currency at the document date
+     * Exchange rate to the base/home currency at the document date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)
      *
      * @var ?float $exchangeRate
      */

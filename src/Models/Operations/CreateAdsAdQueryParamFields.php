@@ -33,6 +33,15 @@ enum CreateAdsAdQueryParamFields: string
     case Path2 = 'path2';
     case Promoted = 'promoted';
     case LogoCreativeId = 'logo_creative_id';
+    case Headlines = 'headlines';
+    case Descriptions = 'descriptions';
+    case LongHeadline = 'long_headline';
+    case BusinessName = 'business_name';
+    case AssetIds = 'asset_ids';
+    case ApprovalStatus = 'approval_status';
+    case PolicyIssues = 'policy_issues';
+    case AdStrength = 'ad_strength';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case EffectiveStatus = 'effective_status';
 }

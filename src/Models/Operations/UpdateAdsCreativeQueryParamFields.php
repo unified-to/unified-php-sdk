@@ -43,4 +43,6 @@ enum UpdateAdsCreativeQueryParamFields: string
     case Labels = 'labels';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Headlines = 'headlines';
+    case Descriptions = 'descriptions';
 }

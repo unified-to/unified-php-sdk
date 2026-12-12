@@ -36,7 +36,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-08T08:06:41.588Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-08T17:40:49.708Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -48,13 +48,13 @@ $request = new Operations\CreateHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-16T14:37:50.505Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-17T13:22:53.709Z'),
         hours: 6,
-        id: '48187011-c76e-46a0-ae8d-f89ffba7b7a4',
+        id: '56bee3db-9a9c-4fde-8bf8-96295eb0e192',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-10T03:55:26.537Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-15T21:15:07.898Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-10T16:35:24.373Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-16T03:32:28.947Z'),
     ),
     connectionId: '<id>',
 );
@@ -210,7 +210,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-08T08:06:41.592Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-08T17:40:49.710Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -222,13 +222,13 @@ $request = new Operations\PatchHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-16T14:37:50.513Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-17T13:22:53.713Z'),
         hours: 6,
-        id: 'a2697ece-f3e5-48ef-8aca-6256de9bfd89',
+        id: '73896bd0-b65b-4668-98c2-ec0b8aa589ba',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-10T03:55:26.542Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-15T21:15:07.900Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-10T16:35:24.375Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-16T03:32:28.948Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -335,7 +335,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-08T08:06:41.592Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-08T17:40:49.710Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -347,13 +347,13 @@ $request = new Operations\UpdateHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-16T14:37:50.513Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-17T13:22:53.713Z'),
         hours: 6,
-        id: 'a2697ece-f3e5-48ef-8aca-6256de9bfd89',
+        id: '73896bd0-b65b-4668-98c2-ec0b8aa589ba',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-10T03:55:26.542Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-15T21:15:07.900Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-10T16:35:24.375Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-16T03:32:28.948Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

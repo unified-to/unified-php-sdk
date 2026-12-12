@@ -6,49 +6,71 @@
 
 * [createAdsAd](#createadsad) - Create an ad
 * [createAdsAsset](#createadsasset) - Create an asset
+* [createAdsAudience](#createadsaudience) - Create an audience
+* [createAdsAudiencemember](#createadsaudiencemember) - Create an audiencemember
 * [createAdsCampaign](#createadscampaign) - Create a campaign
+* [createAdsConversion](#createadsconversion) - Create a conversion
+* [createAdsConversionevent](#createadsconversionevent) - Create a conversionevent
 * [createAdsCreative](#createadscreative) - Create a creative
 * [createAdsGroup](#createadsgroup) - Create a group
 * [createAdsInsertionorder](#createadsinsertionorder) - Create an insertionorder
+* [createAdsKeyword](#createadskeyword) - Create a keyword
 * [createAdsOrganization](#createadsorganization) - Create an organization
 * [getAdsAd](#getadsad) - Retrieve an ad
 * [getAdsAsset](#getadsasset) - Retrieve an asset
+* [getAdsAudience](#getadsaudience) - Retrieve an audience
 * [getAdsCampaign](#getadscampaign) - Retrieve a campaign
+* [getAdsConversion](#getadsconversion) - Retrieve a conversion
 * [getAdsCreative](#getadscreative) - Retrieve a creative
 * [getAdsGroup](#getadsgroup) - Retrieve a group
 * [getAdsInsertionorder](#getadsinsertionorder) - Retrieve an insertionorder
 * [getAdsInventory](#getadsinventory) - Retrieve an inventory
+* [getAdsKeyword](#getadskeyword) - Retrieve a keyword
 * [getAdsOrganization](#getadsorganization) - Retrieve an organization
 * [getAdsPromoted](#getadspromoted) - Retrieve a promoted
 * [getAdsTarget](#getadstarget) - Retrieve a target
 * [listAdsAds](#listadsads) - List all ads
 * [listAdsAssets](#listadsassets) - List all assets
+* [listAdsAudiences](#listadsaudiences) - List all audiences
 * [listAdsCampaigns](#listadscampaigns) - List all campaigns
+* [listAdsConversions](#listadsconversions) - List all conversions
 * [listAdsCreatives](#listadscreatives) - List all creatives
 * [listAdsGroups](#listadsgroups) - List all groups
 * [listAdsInsertionorders](#listadsinsertionorders) - List all insertionorders
 * [listAdsInventories](#listadsinventories) - List all inventories
+* [listAdsKeywords](#listadskeywords) - List all keywords
 * [listAdsOrganizations](#listadsorganizations) - List all organizations
 * [listAdsPromoteds](#listadspromoteds) - List all promoteds
 * [listAdsReports](#listadsreports) - List all reports
 * [listAdsTargets](#listadstargets) - List all targets
 * [patchAdsAd](#patchadsad) - Update an ad
+* [patchAdsAsset](#patchadsasset) - Update an asset
+* [patchAdsAudience](#patchadsaudience) - Update an audience
 * [patchAdsCampaign](#patchadscampaign) - Update a campaign
+* [patchAdsConversion](#patchadsconversion) - Update a conversion
 * [patchAdsCreative](#patchadscreative) - Update a creative
 * [patchAdsGroup](#patchadsgroup) - Update a group
 * [patchAdsInsertionorder](#patchadsinsertionorder) - Update an insertionorder
+* [patchAdsKeyword](#patchadskeyword) - Update a keyword
 * [patchAdsOrganization](#patchadsorganization) - Update an organization
 * [removeAdsAd](#removeadsad) - Remove an ad
+* [removeAdsAudience](#removeadsaudience) - Remove an audience
 * [removeAdsCampaign](#removeadscampaign) - Remove a campaign
+* [removeAdsConversion](#removeadsconversion) - Remove a conversion
 * [removeAdsCreative](#removeadscreative) - Remove a creative
 * [removeAdsGroup](#removeadsgroup) - Remove a group
 * [removeAdsInsertionorder](#removeadsinsertionorder) - Remove an insertionorder
+* [removeAdsKeyword](#removeadskeyword) - Remove a keyword
 * [removeAdsOrganization](#removeadsorganization) - Remove an organization
 * [updateAdsAd](#updateadsad) - Update an ad
+* [updateAdsAsset](#updateadsasset) - Update an asset
+* [updateAdsAudience](#updateadsaudience) - Update an audience
 * [updateAdsCampaign](#updateadscampaign) - Update a campaign
+* [updateAdsConversion](#updateadsconversion) - Update a conversion
 * [updateAdsCreative](#updateadscreative) - Update a creative
 * [updateAdsGroup](#updateadsgroup) - Update a group
 * [updateAdsInsertionorder](#updateadsinsertionorder) - Update an insertionorder
+* [updateAdsKeyword](#updateadskeyword) - Update a keyword
 * [updateAdsOrganization](#updateadsorganization) - Update an organization
 
 ## createAdsAd
@@ -82,12 +104,13 @@ $request = new Operations\CreateAdsAdRequest(
         createdAt: Utils\Utils::parseDateTime('2022-11-08T03:38:20.978Z'),
         creativeAssetUrl: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
         description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
+        effectiveStatus: Shared\EffectiveStatus::Removed,
         finalUrl: 'https://tight-horde.biz',
-        id: 'df473df4-a4bf-48ad-9a74-eba4347b96a1',
+        id: '34d1599c-bdef-4537-b224-813ad3378e72',
         metadata: [],
         name: 'Rau, Runolfsson and Leannon',
         status: Shared\AdsAdStatus::Archived,
-        updatedAt: Utils\Utils::parseDateTime('2024-07-09T08:53:54.987Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-07-09T18:15:38.744Z'),
     ),
     connectionId: '<id>',
 );
@@ -143,15 +166,18 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAdsAssetRequest(
     adsAsset: new Shared\AdsAsset(
         createdAt: Utils\Utils::parseDateTime('2020-03-27T20:14:38.603Z'),
-        height: 400,
-        id: '84a0e527-8873-4a91-9a4d-32e331a957af',
+        descriptions: [
+            'incidunt terga nobis',
+            'talus coma alienus',
+        ],
+        finalUrl: 'https://distant-rosemary.org/',
+        id: '30115d77-04de-4250-9951-9676317c1a19',
+        isOrganizationLevel: false,
         metadata: [],
-        mimeType: 'IMAGE_PNG',
         name: 'Gibson and Sons',
-        type: Shared\AdsAssetType::Image,
-        updatedAt: Utils\Utils::parseDateTime('2022-04-09T15:56:09.831Z'),
-        url: 'https://soulful-mom.net',
-        width: 600,
+        text: 'Shop now',
+        type: Shared\AdsAssetType::Sitelink,
+        updatedAt: Utils\Utils::parseDateTime('2020-07-11T05:48:59.315Z'),
     ),
     connectionId: '<id>',
 );
@@ -174,6 +200,141 @@ if ($response->adsAsset !== null) {
 ### Response
 
 **[?Operations\CreateAdsAssetResponse](../../Models/Operations/CreateAdsAssetResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createAdsAudience
+
+Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Returns the created AdsAudience.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createAdsAudience" method="post" path="/ads/{connection_id}/audience" example="ads_audience" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreateAdsAudienceRequest(
+    adsAudience: new Shared\AdsAudience(
+        createdAt: Utils\Utils::parseDateTime('2023-11-10T10:18:59.315Z'),
+        id: 'bf50701f-7844-44bd-9cd8-5e6ed8725517',
+        isReadOnly: false,
+        matchRatePercent: 32,
+        membershipDurationDays: 30,
+        metadata: [],
+        name: 'Customers',
+        size: 352652,
+        status: Shared\AdsAudienceStatus::Active,
+        type: Shared\AdsAudienceType::Lookalike,
+        updatedAt: Utils\Utils::parseDateTime('2024-09-18T22:45:56.516Z'),
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->ads->createAdsAudience(
+    request: $request
+);
+
+if ($response->adsAudience !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `$request`                                                                                 | [Operations\CreateAdsAudienceRequest](../../Models/Operations/CreateAdsAudienceRequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+
+### Response
+
+**[?Operations\CreateAdsAudienceResponse](../../Models/Operations/CreateAdsAudienceResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createAdsAudiencemember
+
+Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Returns the created AdsAudiencemember.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createAdsAudiencemember" method="post" path="/ads/{connection_id}/audiencemember" example="ads_audiencemember" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreateAdsAudiencememberRequest(
+    adsAudiencemember: new Shared\AdsAudiencemember(
+        action: Shared\Action::Add,
+        adPersonalizationConsent: Shared\AdPersonalizationConsent::Granted,
+        adUserDataConsent: Shared\AdUserDataConsent::Granted,
+        companyName: 'Crist, Moen and Shanahan',
+        country: 'US',
+        createdAt: Utils\Utils::parseDateTime('2021-05-06T13:32:24.653Z'),
+        emails: [
+            'Dolly.Johnson30@gmail.com',
+        ],
+        firstName: 'Amber',
+        id: 'c3707ad2-093d-42c4-8128-74269d38841e',
+        jobTitle: 'Chief Assurance Administrator',
+        lastName: 'O\'Reilly',
+        metadata: [],
+        postalCode: '92677',
+        updatedAt: Utils\Utils::parseDateTime('2025-09-06T05:24:24.416Z'),
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->ads->createAdsAudiencemember(
+    request: $request
+);
+
+if ($response->adsAudiencemember !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                              | Type                                                                                                   | Required                                                                                               | Description                                                                                            |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                             | [Operations\CreateAdsAudiencememberRequest](../../Models/Operations/CreateAdsAudiencememberRequest.md) | :heavy_check_mark:                                                                                     | The request object to use for the request.                                                             |
+
+### Response
+
+**[?Operations\CreateAdsAudiencememberResponse](../../Models/Operations/CreateAdsAudiencememberResponse.md)**
 
 ### Errors
 
@@ -211,19 +372,19 @@ $request = new Operations\CreateAdsCampaignRequest(
         category: 'CREDIT',
         createdAt: Utils\Utils::parseDateTime('2022-05-21T08:51:41.868Z'),
         currency: 'USD',
-        effectiveStatus: Shared\EffectiveStatus::NotEligible,
-        endAt: Utils\Utils::parseDateTime('2025-07-05T23:01:49.184Z'),
-        id: 'f491a604-b941-4dbc-9586-c1b442386ea2',
+        effectiveStatus: Shared\AdsCampaignEffectiveStatus::NotEligible,
+        endAt: Utils\Utils::parseDateTime('2025-07-06T14:46:25.723Z'),
+        id: '8c09213e-1575-4343-88bd-86d2442d4767',
         labels: [
             'adsuesco',
         ],
         metadata: [],
         name: 'Davis-Ziemann - Gerhold',
-        startAt: Utils\Utils::parseDateTime('2022-07-23T09:10:44.720Z'),
+        startAt: Utils\Utils::parseDateTime('2022-07-23T10:02:53.138Z'),
         status: Shared\AdsCampaignStatus::ProcessingFailed,
         targeting: new Shared\PropertyAdsCampaignTargeting(),
         totalSpendAmount: 2349.8642875347286,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-12T08:27:59.328Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-13T03:15:47.375Z'),
     ),
     connectionId: '<id>',
 );
@@ -246,6 +407,160 @@ if ($response->adsCampaign !== null) {
 ### Response
 
 **[?Operations\CreateAdsCampaignResponse](../../Models/Operations/CreateAdsCampaignResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createAdsConversion
+
+Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Returns the created AdsConversion.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createAdsConversion" method="post" path="/ads/{connection_id}/conversion" example="ads_conversion" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreateAdsConversionRequest(
+    adsConversion: new Shared\AdsConversion(
+        category: Shared\AdsConversionCategory::Download,
+        countType: Shared\CountType::One,
+        createdAt: Utils\Utils::parseDateTime('2023-01-11T01:33:27.791Z'),
+        currency: 'USD',
+        defaultValueAmount: 61.52031909348443,
+        id: '28366d30-bb36-4633-992d-a3cd2f813c43',
+        metadata: [],
+        name: 'Phone call',
+        postClickWindowDays: 30,
+        postViewWindowDays: 1,
+        status: Shared\AdsConversionStatus::Active,
+        type: Shared\AdsConversionType::Other,
+        updatedAt: Utils\Utils::parseDateTime('2026-10-18T01:09:56.093Z'),
+        urlRules: [
+            new Shared\AdsConversionUrlRule(
+                matchType: Shared\MatchType::Contains,
+                value: 'thank-you',
+            ),
+        ],
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->ads->createAdsConversion(
+    request: $request
+);
+
+if ($response->adsConversion !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\CreateAdsConversionRequest](../../Models/Operations/CreateAdsConversionRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\CreateAdsConversionResponse](../../Models/Operations/CreateAdsConversionResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createAdsConversionevent
+
+Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Returns the created AdsConversionevent.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createAdsConversionevent" method="post" path="/ads/{connection_id}/conversionevent" example="ads_conversionevent" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreateAdsConversioneventRequest(
+    adsConversionevent: new Shared\AdsConversionevent(
+        adUserDataConsent: Shared\AdsConversioneventAdUserDataConsent::Granted,
+        category: Shared\AdsConversioneventCategory::Purchase,
+        clickIdentifier: 'zP0SnlEAm31SxzqDwKN64seOZNbVauqmHxJ92aed',
+        clickIdentifierType: Shared\ClickIdentifierType::Gclid,
+        createdAt: Utils\Utils::parseDateTime('2022-10-25T23:05:38.574Z'),
+        currency: 'USD',
+        emails: [
+            'Giuseppe71@gmail.com',
+        ],
+        eventIdentifier: '43af85e4-db0e-4351-968f-8df92f480f7e',
+        id: '6521cea2-eb41-4bef-8379-da9c8cad406a',
+        items: [
+            new Shared\AdsConversioneventItem(
+                identifier: 'uVc1e9Ay',
+                priceAmount: 59.20555452397093,
+                quantity: 1,
+            ),
+        ],
+        metadata: [],
+        occurredAt: Utils\Utils::parseDateTime('2022-10-25T23:05:38.574Z'),
+        orderIdentifier: 'mkjGTPiZL0HX',
+        source: Shared\Source::Website,
+        sourceUrl: 'https://circular-mixture.name/',
+        type: Shared\AdsConversioneventType::Conversion,
+        updatedAt: Utils\Utils::parseDateTime('2024-10-13T06:17:39.087Z'),
+        userAgent: 'Mozilla/5.0 (compatible; MSIE 8.0; Windows NT 5.1; Trident/4.0)',
+        valueAmount: 23.588218060322106,
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->ads->createAdsConversionevent(
+    request: $request
+);
+
+if ($response->adsConversionevent !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                                | Type                                                                                                     | Required                                                                                                 | Description                                                                                              |
+| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                               | [Operations\CreateAdsConversioneventRequest](../../Models/Operations/CreateAdsConversioneventRequest.md) | :heavy_check_mark:                                                                                       | The request object to use for the request.                                                               |
+
+### Response
+
+**[?Operations\CreateAdsConversioneventResponse](../../Models/Operations/CreateAdsConversioneventResponse.md)**
 
 ### Errors
 
@@ -279,7 +594,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAdsCreativeRequest(
     adsCreative: new Shared\AdsCreative(
         createdAt: Utils\Utils::parseDateTime('2020-02-17T11:24:51.093Z'),
-        id: 'bf528396-3bad-45d9-a3bc-ac15fa09e77f',
+        id: '956f89f5-3e10-4ae6-a31d-4559b44330e2',
         labels: [
             'ventosus',
             'in',
@@ -288,7 +603,7 @@ $request = new Operations\CreateAdsCreativeRequest(
         metadata: [],
         name: 'Sauer, Stiedemann and Bauch',
         status: Shared\AdsCreativeStatus::Paused,
-        updatedAt: Utils\Utils::parseDateTime('2021-07-08T03:32:11.019Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-08T08:12:37.563Z'),
     ),
     connectionId: '<id>',
 );
@@ -343,21 +658,23 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateAdsGroupRequest(
     adsGroup: new Shared\AdsGroup(
+        beneficiaryName: 'Wiza, Pollich-Wiegand and Frami',
         bidAmount: 26.16030164062977,
         budgetAmount: 5099.175239447504,
         budgetPeriod: Shared\AdsGroupBudgetPeriod::Monthly,
         createdAt: Utils\Utils::parseDateTime('2019-08-29T17:59:41.045Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsGroupEffectiveStatus::Paused,
-        endAt: Utils\Utils::parseDateTime('2026-08-12T18:25:07.217Z'),
-        id: '1c05d38d-f49e-4ce4-998e-dadc9d0da065',
+        endAt: Utils\Utils::parseDateTime('2026-08-13T16:20:15.904Z'),
+        finalUrl: 'https://extra-large-fort.info',
+        id: '6f477cd6-2500-4658-a446-fa0c1981f0d6',
         languageLocale: 'fr-FR',
         metadata: [],
         name: 'Shanahan, Schumm and Emard',
-        startAt: Utils\Utils::parseDateTime('2026-02-23T17:24:33.434Z'),
+        startAt: Utils\Utils::parseDateTime('2026-02-24T13:51:39.561Z'),
         status: Shared\AdsGroupStatus::Processing,
         targeting: new Shared\PropertyAdsGroupTargeting(),
-        updatedAt: Utils\Utils::parseDateTime('2022-01-30T15:26:03.017Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-30T23:04:13.286Z'),
     ),
     connectionId: '<id>',
 );
@@ -413,11 +730,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAdsInsertionorderRequest(
     adsInsertionorder: new Shared\AdsInsertionorder(
         createdAt: Utils\Utils::parseDateTime('2021-04-10T06:57:36.611Z'),
-        id: '14a287a6-cc8a-4341-a374-d8ea281dac64',
+        id: '333e2a07-4164-4f49-a8c9-261ebd7caf70',
         metadata: [],
         name: 'Barton, Gorczany and Marks',
         status: Shared\AdsInsertionorderStatus::Unspecified,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-29T07:01:32.261Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-29T07:14:10.677Z'),
     ),
     connectionId: '<id>',
 );
@@ -440,6 +757,72 @@ if ($response->adsInsertionorder !== null) {
 ### Response
 
 **[?Operations\CreateAdsInsertionorderResponse](../../Models/Operations/CreateAdsInsertionorderResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createAdsKeyword
+
+Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Returns the created AdsKeyword.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createAdsKeyword" method="post" path="/ads/{connection_id}/keyword" example="ads_keyword" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreateAdsKeywordRequest(
+    adsKeyword: new Shared\AdsKeyword(
+        approvalStatus: Shared\AdsKeywordApprovalStatus::ApprovedLimited,
+        bidAmount: 1.4326869390904902,
+        createdAt: Utils\Utils::parseDateTime('2019-02-09T06:31:13.682Z'),
+        finalUrl: 'https://focused-utilization.info/',
+        id: '39d6713c-fc0a-4e0a-9b5a-521e6977326c',
+        isNegative: false,
+        matchType: Shared\AdsKeywordMatchType::Phrase,
+        metadata: [],
+        qualityScore: 10,
+        status: Shared\AdsKeywordStatus::Paused,
+        text: 'trail running shoes',
+        updatedAt: Utils\Utils::parseDateTime('2020-12-15T11:16:08.144Z'),
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->ads->createAdsKeyword(
+    request: $request
+);
+
+if ($response->adsKeyword !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `$request`                                                                               | [Operations\CreateAdsKeywordRequest](../../Models/Operations/CreateAdsKeywordRequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+
+### Response
+
+**[?Operations\CreateAdsKeywordResponse](../../Models/Operations/CreateAdsKeywordResponse.md)**
 
 ### Errors
 
@@ -475,13 +858,13 @@ $request = new Operations\CreateAdsOrganizationRequest(
         accountNumber: 'TgWQyrQXzW',
         createdAt: Utils\Utils::parseDateTime('2020-07-23T21:47:11.440Z'),
         currency: 'USD',
-        id: '0bd82294-a863-4df0-b325-8df29f9e0cc2',
+        id: '87ee0b82-dd09-4d67-8047-396305d56a80',
         managers: [],
         metadata: [],
         name: 'Ullrich, Collier and Metz',
         status: Shared\AdsOrganizationStatus::Processing,
         timezone: 'Pacific/Kanton',
-        updatedAt: Utils\Utils::parseDateTime('2026-05-14T12:43:02.794Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-15T09:36:04.868Z'),
     ),
     connectionId: '<id>',
 );
@@ -613,6 +996,57 @@ if ($response->adsAsset !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## getAdsAudience
+
+Retrieves a single AdsAudience by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getAdsAudience" method="get" path="/ads/{connection_id}/audience/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetAdsAudienceRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->ads->getAdsAudience(
+    request: $request
+);
+
+if ($response->adsAudience !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                            | Type                                                                                 | Required                                                                             | Description                                                                          |
+| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| `$request`                                                                           | [Operations\GetAdsAudienceRequest](../../Models/Operations/GetAdsAudienceRequest.md) | :heavy_check_mark:                                                                   | The request object to use for the request.                                           |
+
+### Response
+
+**[?Operations\GetAdsAudienceResponse](../../Models/Operations/GetAdsAudienceResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## getAdsCampaign
 
 Retrieves a single AdsCampaign by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
@@ -657,6 +1091,57 @@ if ($response->adsCampaign !== null) {
 ### Response
 
 **[?Operations\GetAdsCampaignResponse](../../Models/Operations/GetAdsCampaignResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getAdsConversion
+
+Retrieves a single AdsConversion by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getAdsConversion" method="get" path="/ads/{connection_id}/conversion/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetAdsConversionRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->ads->getAdsConversion(
+    request: $request
+);
+
+if ($response->adsConversion !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `$request`                                                                               | [Operations\GetAdsConversionRequest](../../Models/Operations/GetAdsConversionRequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+
+### Response
+
+**[?Operations\GetAdsConversionResponse](../../Models/Operations/GetAdsConversionResponse.md)**
 
 ### Errors
 
@@ -861,6 +1346,57 @@ if ($response->adsInventory !== null) {
 ### Response
 
 **[?Operations\GetAdsInventoryResponse](../../Models/Operations/GetAdsInventoryResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getAdsKeyword
+
+Retrieves a single AdsKeyword by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getAdsKeyword" method="get" path="/ads/{connection_id}/keyword/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetAdsKeywordRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->ads->getAdsKeyword(
+    request: $request
+);
+
+if ($response->adsKeyword !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                          | Type                                                                               | Required                                                                           | Description                                                                        |
+| ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| `$request`                                                                         | [Operations\GetAdsKeywordRequest](../../Models/Operations/GetAdsKeywordRequest.md) | :heavy_check_mark:                                                                 | The request object to use for the request.                                         |
+
+### Response
+
+**[?Operations\GetAdsKeywordResponse](../../Models/Operations/GetAdsKeywordResponse.md)**
 
 ### Errors
 
@@ -1121,6 +1657,56 @@ if ($response->adsAssets !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## listAdsAudiences
+
+Returns a list of AdsAudiences. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listAdsAudiences" method="get" path="/ads/{connection_id}/audience" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListAdsAudiencesRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->ads->listAdsAudiences(
+    request: $request
+);
+
+if ($response->adsAudiences !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `$request`                                                                               | [Operations\ListAdsAudiencesRequest](../../Models/Operations/ListAdsAudiencesRequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+
+### Response
+
+**[?Operations\ListAdsAudiencesResponse](../../Models/Operations/ListAdsAudiencesResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## listAdsCampaigns
 
 Returns a list of AdsCampaigns. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -1164,6 +1750,56 @@ if ($response->adsCampaigns !== null) {
 ### Response
 
 **[?Operations\ListAdsCampaignsResponse](../../Models/Operations/ListAdsCampaignsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listAdsConversions
+
+Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listAdsConversions" method="get" path="/ads/{connection_id}/conversion" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListAdsConversionsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->ads->listAdsConversions(
+    request: $request
+);
+
+if ($response->adsConversions !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `$request`                                                                                   | [Operations\ListAdsConversionsRequest](../../Models/Operations/ListAdsConversionsRequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+
+### Response
+
+**[?Operations\ListAdsConversionsResponse](../../Models/Operations/ListAdsConversionsResponse.md)**
 
 ### Errors
 
@@ -1364,6 +2000,56 @@ if ($response->adsInventories !== null) {
 ### Response
 
 **[?Operations\ListAdsInventoriesResponse](../../Models/Operations/ListAdsInventoriesResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listAdsKeywords
+
+Returns a list of AdsKeywords. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listAdsKeywords" method="get" path="/ads/{connection_id}/keyword" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListAdsKeywordsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->ads->listAdsKeywords(
+    request: $request
+);
+
+if ($response->adsKeywords !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                              | Type                                                                                   | Required                                                                               | Description                                                                            |
+| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `$request`                                                                             | [Operations\ListAdsKeywordsRequest](../../Models/Operations/ListAdsKeywordsRequest.md) | :heavy_check_mark:                                                                     | The request object to use for the request.                                             |
+
+### Response
+
+**[?Operations\ListAdsKeywordsResponse](../../Models/Operations/ListAdsKeywordsResponse.md)**
 
 ### Errors
 
@@ -1602,12 +2288,13 @@ $request = new Operations\PatchAdsAdRequest(
         createdAt: Utils\Utils::parseDateTime('2022-11-08T03:38:20.978Z'),
         creativeAssetUrl: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
         description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
+        effectiveStatus: Shared\EffectiveStatus::Removed,
         finalUrl: 'https://tight-horde.biz',
-        id: '2dde4232-4c3f-4c5c-ac36-133a540dd0dc',
+        id: 'ff224003-6ec8-40ce-82d5-a9f21fb3f77f',
         metadata: [],
         name: 'Rau, Runolfsson and Leannon',
         status: Shared\AdsAdStatus::Archived,
-        updatedAt: Utils\Utils::parseDateTime('2024-07-09T08:53:54.993Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-07-09T18:15:38.749Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1631,6 +2318,140 @@ if ($response->adsAd !== null) {
 ### Response
 
 **[?Operations\PatchAdsAdResponse](../../Models/Operations/PatchAdsAdResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## patchAdsAsset
+
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchAdsAsset" method="patch" path="/ads/{connection_id}/asset/{id}" example="ads_asset" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchAdsAssetRequest(
+    adsAsset: new Shared\AdsAsset(
+        createdAt: Utils\Utils::parseDateTime('2020-03-27T20:14:38.603Z'),
+        descriptions: [
+            'incidunt terga nobis',
+            'talus coma alienus',
+        ],
+        finalUrl: 'https://distant-rosemary.org/',
+        id: 'ae1c636f-cb30-4a37-9446-dd3f641b9048',
+        isOrganizationLevel: false,
+        metadata: [],
+        name: 'Gibson and Sons',
+        text: 'Shop now',
+        type: Shared\AdsAssetType::Sitelink,
+        updatedAt: Utils\Utils::parseDateTime('2020-07-11T05:48:59.315Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->ads->patchAdsAsset(
+    request: $request
+);
+
+if ($response->adsAsset !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                          | Type                                                                               | Required                                                                           | Description                                                                        |
+| ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| `$request`                                                                         | [Operations\PatchAdsAssetRequest](../../Models/Operations/PatchAdsAssetRequest.md) | :heavy_check_mark:                                                                 | The request object to use for the request.                                         |
+
+### Response
+
+**[?Operations\PatchAdsAssetResponse](../../Models/Operations/PatchAdsAssetResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## patchAdsAudience
+
+Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchAdsAudience" method="patch" path="/ads/{connection_id}/audience/{id}" example="ads_audience" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchAdsAudienceRequest(
+    adsAudience: new Shared\AdsAudience(
+        createdAt: Utils\Utils::parseDateTime('2023-11-10T10:18:59.315Z'),
+        id: '25f085c7-182b-478c-93a1-1a8c2fa28bf7',
+        isReadOnly: false,
+        matchRatePercent: 32,
+        membershipDurationDays: 30,
+        metadata: [],
+        name: 'Customers',
+        size: 352652,
+        status: Shared\AdsAudienceStatus::Active,
+        type: Shared\AdsAudienceType::Lookalike,
+        updatedAt: Utils\Utils::parseDateTime('2024-09-18T22:45:56.528Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->ads->patchAdsAudience(
+    request: $request
+);
+
+if ($response->adsAudience !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `$request`                                                                               | [Operations\PatchAdsAudienceRequest](../../Models/Operations/PatchAdsAudienceRequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+
+### Response
+
+**[?Operations\PatchAdsAudienceResponse](../../Models/Operations/PatchAdsAudienceResponse.md)**
 
 ### Errors
 
@@ -1668,19 +2489,19 @@ $request = new Operations\PatchAdsCampaignRequest(
         category: 'CREDIT',
         createdAt: Utils\Utils::parseDateTime('2022-05-21T08:51:41.868Z'),
         currency: 'USD',
-        effectiveStatus: Shared\EffectiveStatus::NotEligible,
-        endAt: Utils\Utils::parseDateTime('2025-07-05T23:01:49.229Z'),
-        id: 'f410e076-6927-4412-8c54-955c2a8da7c3',
+        effectiveStatus: Shared\AdsCampaignEffectiveStatus::NotEligible,
+        endAt: Utils\Utils::parseDateTime('2025-07-06T14:46:25.758Z'),
+        id: 'c4eb01c1-af3d-44fe-8458-2c5b1a0896d7',
         labels: [
             'adsuesco',
         ],
         metadata: [],
         name: 'Davis-Ziemann - Gerhold',
-        startAt: Utils\Utils::parseDateTime('2022-07-23T09:10:44.722Z'),
+        startAt: Utils\Utils::parseDateTime('2022-07-23T10:02:53.140Z'),
         status: Shared\AdsCampaignStatus::ProcessingFailed,
         targeting: new Shared\PropertyAdsCampaignTargeting(),
         totalSpendAmount: 2349.8642875347286,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-12T08:27:59.383Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-13T03:15:47.417Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1704,6 +2525,80 @@ if ($response->adsCampaign !== null) {
 ### Response
 
 **[?Operations\PatchAdsCampaignResponse](../../Models/Operations/PatchAdsCampaignResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## patchAdsConversion
+
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchAdsConversion" method="patch" path="/ads/{connection_id}/conversion/{id}" example="ads_conversion" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchAdsConversionRequest(
+    adsConversion: new Shared\AdsConversion(
+        category: Shared\AdsConversionCategory::Download,
+        countType: Shared\CountType::One,
+        createdAt: Utils\Utils::parseDateTime('2023-01-11T01:33:27.791Z'),
+        currency: 'USD',
+        defaultValueAmount: 61.52031909348443,
+        id: '70f12c11-208d-4b43-92d0-9ce8ccb0996e',
+        metadata: [],
+        name: 'Phone call',
+        postClickWindowDays: 30,
+        postViewWindowDays: 1,
+        status: Shared\AdsConversionStatus::Active,
+        type: Shared\AdsConversionType::Other,
+        updatedAt: Utils\Utils::parseDateTime('2026-10-18T01:09:56.098Z'),
+        urlRules: [
+            new Shared\AdsConversionUrlRule(
+                matchType: Shared\MatchType::Contains,
+                value: 'thank-you',
+            ),
+        ],
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->ads->patchAdsConversion(
+    request: $request
+);
+
+if ($response->adsConversion !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `$request`                                                                                   | [Operations\PatchAdsConversionRequest](../../Models/Operations/PatchAdsConversionRequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+
+### Response
+
+**[?Operations\PatchAdsConversionResponse](../../Models/Operations/PatchAdsConversionResponse.md)**
 
 ### Errors
 
@@ -1737,7 +2632,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAdsCreativeRequest(
     adsCreative: new Shared\AdsCreative(
         createdAt: Utils\Utils::parseDateTime('2020-02-17T11:24:51.093Z'),
-        id: 'dcb81de2-0626-4663-a476-1f5f14b8caab',
+        id: '6f687f12-34c1-4a75-94cb-c873efcd3f93',
         labels: [
             'ventosus',
             'in',
@@ -1746,7 +2641,7 @@ $request = new Operations\PatchAdsCreativeRequest(
         metadata: [],
         name: 'Sauer, Stiedemann and Bauch',
         status: Shared\AdsCreativeStatus::Paused,
-        updatedAt: Utils\Utils::parseDateTime('2021-07-08T03:32:11.022Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-08T08:12:37.566Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1802,21 +2697,23 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchAdsGroupRequest(
     adsGroup: new Shared\AdsGroup(
+        beneficiaryName: 'Wiza, Pollich-Wiegand and Frami',
         bidAmount: 26.16030164062977,
         budgetAmount: 5099.175239447504,
         budgetPeriod: Shared\AdsGroupBudgetPeriod::Monthly,
         createdAt: Utils\Utils::parseDateTime('2019-08-29T17:59:41.045Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsGroupEffectiveStatus::Paused,
-        endAt: Utils\Utils::parseDateTime('2026-08-12T18:25:07.295Z'),
-        id: '4fade107-5971-4553-9684-7b05e410d852',
+        endAt: Utils\Utils::parseDateTime('2026-08-13T16:20:15.958Z'),
+        finalUrl: 'https://extra-large-fort.info',
+        id: '999559e1-9b83-487d-9b6a-82acfddf50a5',
         languageLocale: 'fr-FR',
         metadata: [],
         name: 'Shanahan, Schumm and Emard',
-        startAt: Utils\Utils::parseDateTime('2026-02-23T17:24:33.506Z'),
+        startAt: Utils\Utils::parseDateTime('2026-02-24T13:51:39.612Z'),
         status: Shared\AdsGroupStatus::Processing,
         targeting: new Shared\PropertyAdsGroupTargeting(),
-        updatedAt: Utils\Utils::parseDateTime('2022-01-30T15:26:03.044Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-30T23:04:13.305Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1873,11 +2770,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAdsInsertionorderRequest(
     adsInsertionorder: new Shared\AdsInsertionorder(
         createdAt: Utils\Utils::parseDateTime('2021-04-10T06:57:36.611Z'),
-        id: 'd5829b86-52d4-409f-a0a5-7460aa6a0d5b',
+        id: 'af08f3b5-0514-43e2-9a50-6b97bcbc1c92',
         metadata: [],
         name: 'Barton, Gorczany and Marks',
         status: Shared\AdsInsertionorderStatus::Unspecified,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-29T07:01:32.261Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-29T07:14:10.677Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1901,6 +2798,73 @@ if ($response->adsInsertionorder !== null) {
 ### Response
 
 **[?Operations\PatchAdsInsertionorderResponse](../../Models/Operations/PatchAdsInsertionorderResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## patchAdsKeyword
+
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchAdsKeyword" method="patch" path="/ads/{connection_id}/keyword/{id}" example="ads_keyword" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchAdsKeywordRequest(
+    adsKeywordPatch: new Shared\AdsKeywordPatch(
+        approvalStatus: Shared\AdsKeywordPatchApprovalStatus::ApprovedLimited,
+        bidAmount: 1.4326869390904902,
+        createdAt: Utils\Utils::parseDateTime('2019-02-09T06:31:13.682Z'),
+        finalUrl: 'https://focused-utilization.info/',
+        id: '2854cd07-be1b-4f94-8b83-bdd4d5dcebc6',
+        isNegative: false,
+        matchType: Shared\AdsKeywordPatchMatchType::Phrase,
+        metadata: [],
+        qualityScore: 10,
+        status: Shared\AdsKeywordPatchStatus::Paused,
+        text: 'trail running shoes',
+        updatedAt: Utils\Utils::parseDateTime('2020-12-15T11:16:08.146Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->ads->patchAdsKeyword(
+    request: $request
+);
+
+if ($response->adsKeyword !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                              | Type                                                                                   | Required                                                                               | Description                                                                            |
+| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `$request`                                                                             | [Operations\PatchAdsKeywordRequest](../../Models/Operations/PatchAdsKeywordRequest.md) | :heavy_check_mark:                                                                     | The request object to use for the request.                                             |
+
+### Response
+
+**[?Operations\PatchAdsKeywordResponse](../../Models/Operations/PatchAdsKeywordResponse.md)**
 
 ### Errors
 
@@ -1936,13 +2900,13 @@ $request = new Operations\PatchAdsOrganizationRequest(
         accountNumber: 'TgWQyrQXzW',
         createdAt: Utils\Utils::parseDateTime('2020-07-23T21:47:11.440Z'),
         currency: 'USD',
-        id: '3fde8ba0-3e03-4d48-806e-cbd167e45fad',
+        id: '9114ee76-9d92-4f27-bb53-ee36c821f8fd',
         managers: [],
         metadata: [],
         name: 'Ullrich, Collier and Metz',
         status: Shared\AdsOrganizationStatus::Processing,
         timezone: 'Pacific/Kanton',
-        updatedAt: Utils\Utils::parseDateTime('2026-05-14T12:43:02.800Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-15T09:36:04.870Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2024,6 +2988,57 @@ if ($response->statusCode === 200) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## removeAdsAudience
+
+Deletes the AdsAudience identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="removeAdsAudience" method="delete" path="/ads/{connection_id}/audience/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\RemoveAdsAudienceRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->ads->removeAdsAudience(
+    request: $request
+);
+
+if ($response->statusCode === 200) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `$request`                                                                                 | [Operations\RemoveAdsAudienceRequest](../../Models/Operations/RemoveAdsAudienceRequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+
+### Response
+
+**[?Operations\RemoveAdsAudienceResponse](../../Models/Operations/RemoveAdsAudienceResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## removeAdsCampaign
 
 Deletes the AdsCampaign identified by `id`.
@@ -2068,6 +3083,57 @@ if ($response->statusCode === 200) {
 ### Response
 
 **[?Operations\RemoveAdsCampaignResponse](../../Models/Operations/RemoveAdsCampaignResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## removeAdsConversion
+
+Deletes the AdsConversion identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="removeAdsConversion" method="delete" path="/ads/{connection_id}/conversion/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\RemoveAdsConversionRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->ads->removeAdsConversion(
+    request: $request
+);
+
+if ($response->statusCode === 200) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\RemoveAdsConversionRequest](../../Models/Operations/RemoveAdsConversionRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\RemoveAdsConversionResponse](../../Models/Operations/RemoveAdsConversionResponse.md)**
 
 ### Errors
 
@@ -2228,6 +3294,57 @@ if ($response->statusCode === 200) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## removeAdsKeyword
+
+Deletes the AdsKeyword identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="removeAdsKeyword" method="delete" path="/ads/{connection_id}/keyword/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\RemoveAdsKeywordRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->ads->removeAdsKeyword(
+    request: $request
+);
+
+if ($response->statusCode === 200) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `$request`                                                                               | [Operations\RemoveAdsKeywordRequest](../../Models/Operations/RemoveAdsKeywordRequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+
+### Response
+
+**[?Operations\RemoveAdsKeywordResponse](../../Models/Operations/RemoveAdsKeywordResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## removeAdsOrganization
 
 Deletes the AdsOrganization identified by `id`.
@@ -2310,12 +3427,13 @@ $request = new Operations\UpdateAdsAdRequest(
         createdAt: Utils\Utils::parseDateTime('2022-11-08T03:38:20.978Z'),
         creativeAssetUrl: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
         description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
+        effectiveStatus: Shared\EffectiveStatus::Removed,
         finalUrl: 'https://tight-horde.biz',
-        id: '2dde4232-4c3f-4c5c-ac36-133a540dd0dc',
+        id: 'ff224003-6ec8-40ce-82d5-a9f21fb3f77f',
         metadata: [],
         name: 'Rau, Runolfsson and Leannon',
         status: Shared\AdsAdStatus::Archived,
-        updatedAt: Utils\Utils::parseDateTime('2024-07-09T08:53:54.993Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-07-09T18:15:38.749Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2339,6 +3457,140 @@ if ($response->adsAd !== null) {
 ### Response
 
 **[?Operations\UpdateAdsAdResponse](../../Models/Operations/UpdateAdsAdResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updateAdsAsset
+
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updateAdsAsset" method="put" path="/ads/{connection_id}/asset/{id}" example="ads_asset" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdateAdsAssetRequest(
+    adsAsset: new Shared\AdsAsset(
+        createdAt: Utils\Utils::parseDateTime('2020-03-27T20:14:38.603Z'),
+        descriptions: [
+            'incidunt terga nobis',
+            'talus coma alienus',
+        ],
+        finalUrl: 'https://distant-rosemary.org/',
+        id: 'ae1c636f-cb30-4a37-9446-dd3f641b9048',
+        isOrganizationLevel: false,
+        metadata: [],
+        name: 'Gibson and Sons',
+        text: 'Shop now',
+        type: Shared\AdsAssetType::Sitelink,
+        updatedAt: Utils\Utils::parseDateTime('2020-07-11T05:48:59.315Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->ads->updateAdsAsset(
+    request: $request
+);
+
+if ($response->adsAsset !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                            | Type                                                                                 | Required                                                                             | Description                                                                          |
+| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| `$request`                                                                           | [Operations\UpdateAdsAssetRequest](../../Models/Operations/UpdateAdsAssetRequest.md) | :heavy_check_mark:                                                                   | The request object to use for the request.                                           |
+
+### Response
+
+**[?Operations\UpdateAdsAssetResponse](../../Models/Operations/UpdateAdsAssetResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updateAdsAudience
+
+Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updateAdsAudience" method="put" path="/ads/{connection_id}/audience/{id}" example="ads_audience" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdateAdsAudienceRequest(
+    adsAudience: new Shared\AdsAudience(
+        createdAt: Utils\Utils::parseDateTime('2023-11-10T10:18:59.315Z'),
+        id: '25f085c7-182b-478c-93a1-1a8c2fa28bf7',
+        isReadOnly: false,
+        matchRatePercent: 32,
+        membershipDurationDays: 30,
+        metadata: [],
+        name: 'Customers',
+        size: 352652,
+        status: Shared\AdsAudienceStatus::Active,
+        type: Shared\AdsAudienceType::Lookalike,
+        updatedAt: Utils\Utils::parseDateTime('2024-09-18T22:45:56.528Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->ads->updateAdsAudience(
+    request: $request
+);
+
+if ($response->adsAudience !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `$request`                                                                                 | [Operations\UpdateAdsAudienceRequest](../../Models/Operations/UpdateAdsAudienceRequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+
+### Response
+
+**[?Operations\UpdateAdsAudienceResponse](../../Models/Operations/UpdateAdsAudienceResponse.md)**
 
 ### Errors
 
@@ -2376,19 +3628,19 @@ $request = new Operations\UpdateAdsCampaignRequest(
         category: 'CREDIT',
         createdAt: Utils\Utils::parseDateTime('2022-05-21T08:51:41.868Z'),
         currency: 'USD',
-        effectiveStatus: Shared\EffectiveStatus::NotEligible,
-        endAt: Utils\Utils::parseDateTime('2025-07-05T23:01:49.229Z'),
-        id: 'f410e076-6927-4412-8c54-955c2a8da7c3',
+        effectiveStatus: Shared\AdsCampaignEffectiveStatus::NotEligible,
+        endAt: Utils\Utils::parseDateTime('2025-07-06T14:46:25.758Z'),
+        id: 'c4eb01c1-af3d-44fe-8458-2c5b1a0896d7',
         labels: [
             'adsuesco',
         ],
         metadata: [],
         name: 'Davis-Ziemann - Gerhold',
-        startAt: Utils\Utils::parseDateTime('2022-07-23T09:10:44.722Z'),
+        startAt: Utils\Utils::parseDateTime('2022-07-23T10:02:53.140Z'),
         status: Shared\AdsCampaignStatus::ProcessingFailed,
         targeting: new Shared\PropertyAdsCampaignTargeting(),
         totalSpendAmount: 2349.8642875347286,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-12T08:27:59.383Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-13T03:15:47.417Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2412,6 +3664,80 @@ if ($response->adsCampaign !== null) {
 ### Response
 
 **[?Operations\UpdateAdsCampaignResponse](../../Models/Operations/UpdateAdsCampaignResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updateAdsConversion
+
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updateAdsConversion" method="put" path="/ads/{connection_id}/conversion/{id}" example="ads_conversion" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdateAdsConversionRequest(
+    adsConversion: new Shared\AdsConversion(
+        category: Shared\AdsConversionCategory::Download,
+        countType: Shared\CountType::One,
+        createdAt: Utils\Utils::parseDateTime('2023-01-11T01:33:27.791Z'),
+        currency: 'USD',
+        defaultValueAmount: 61.52031909348443,
+        id: '70f12c11-208d-4b43-92d0-9ce8ccb0996e',
+        metadata: [],
+        name: 'Phone call',
+        postClickWindowDays: 30,
+        postViewWindowDays: 1,
+        status: Shared\AdsConversionStatus::Active,
+        type: Shared\AdsConversionType::Other,
+        updatedAt: Utils\Utils::parseDateTime('2026-10-18T01:09:56.098Z'),
+        urlRules: [
+            new Shared\AdsConversionUrlRule(
+                matchType: Shared\MatchType::Contains,
+                value: 'thank-you',
+            ),
+        ],
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->ads->updateAdsConversion(
+    request: $request
+);
+
+if ($response->adsConversion !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\UpdateAdsConversionRequest](../../Models/Operations/UpdateAdsConversionRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\UpdateAdsConversionResponse](../../Models/Operations/UpdateAdsConversionResponse.md)**
 
 ### Errors
 
@@ -2445,7 +3771,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAdsCreativeRequest(
     adsCreative: new Shared\AdsCreative(
         createdAt: Utils\Utils::parseDateTime('2020-02-17T11:24:51.093Z'),
-        id: 'dcb81de2-0626-4663-a476-1f5f14b8caab',
+        id: '6f687f12-34c1-4a75-94cb-c873efcd3f93',
         labels: [
             'ventosus',
             'in',
@@ -2454,7 +3780,7 @@ $request = new Operations\UpdateAdsCreativeRequest(
         metadata: [],
         name: 'Sauer, Stiedemann and Bauch',
         status: Shared\AdsCreativeStatus::Paused,
-        updatedAt: Utils\Utils::parseDateTime('2021-07-08T03:32:11.022Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-08T08:12:37.566Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2510,21 +3836,23 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateAdsGroupRequest(
     adsGroup: new Shared\AdsGroup(
+        beneficiaryName: 'Wiza, Pollich-Wiegand and Frami',
         bidAmount: 26.16030164062977,
         budgetAmount: 5099.175239447504,
         budgetPeriod: Shared\AdsGroupBudgetPeriod::Monthly,
         createdAt: Utils\Utils::parseDateTime('2019-08-29T17:59:41.045Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsGroupEffectiveStatus::Paused,
-        endAt: Utils\Utils::parseDateTime('2026-08-12T18:25:07.295Z'),
-        id: '4fade107-5971-4553-9684-7b05e410d852',
+        endAt: Utils\Utils::parseDateTime('2026-08-13T16:20:15.958Z'),
+        finalUrl: 'https://extra-large-fort.info',
+        id: '999559e1-9b83-487d-9b6a-82acfddf50a5',
         languageLocale: 'fr-FR',
         metadata: [],
         name: 'Shanahan, Schumm and Emard',
-        startAt: Utils\Utils::parseDateTime('2026-02-23T17:24:33.506Z'),
+        startAt: Utils\Utils::parseDateTime('2026-02-24T13:51:39.612Z'),
         status: Shared\AdsGroupStatus::Processing,
         targeting: new Shared\PropertyAdsGroupTargeting(),
-        updatedAt: Utils\Utils::parseDateTime('2022-01-30T15:26:03.044Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-30T23:04:13.305Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2581,11 +3909,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAdsInsertionorderRequest(
     adsInsertionorder: new Shared\AdsInsertionorder(
         createdAt: Utils\Utils::parseDateTime('2021-04-10T06:57:36.611Z'),
-        id: 'd5829b86-52d4-409f-a0a5-7460aa6a0d5b',
+        id: 'af08f3b5-0514-43e2-9a50-6b97bcbc1c92',
         metadata: [],
         name: 'Barton, Gorczany and Marks',
         status: Shared\AdsInsertionorderStatus::Unspecified,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-29T07:01:32.261Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-29T07:14:10.677Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2609,6 +3937,73 @@ if ($response->adsInsertionorder !== null) {
 ### Response
 
 **[?Operations\UpdateAdsInsertionorderResponse](../../Models/Operations/UpdateAdsInsertionorderResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updateAdsKeyword
+
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updateAdsKeyword" method="put" path="/ads/{connection_id}/keyword/{id}" example="ads_keyword" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdateAdsKeywordRequest(
+    adsKeyword: new Shared\AdsKeyword(
+        approvalStatus: Shared\AdsKeywordApprovalStatus::ApprovedLimited,
+        bidAmount: 1.4326869390904902,
+        createdAt: Utils\Utils::parseDateTime('2019-02-09T06:31:13.682Z'),
+        finalUrl: 'https://focused-utilization.info/',
+        id: 'c5bfb720-d48b-4a69-b3ba-1b83cd2821be',
+        isNegative: false,
+        matchType: Shared\AdsKeywordMatchType::Phrase,
+        metadata: [],
+        qualityScore: 10,
+        status: Shared\AdsKeywordStatus::Paused,
+        text: 'trail running shoes',
+        updatedAt: Utils\Utils::parseDateTime('2020-12-15T11:16:08.145Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->ads->updateAdsKeyword(
+    request: $request
+);
+
+if ($response->adsKeyword !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `$request`                                                                               | [Operations\UpdateAdsKeywordRequest](../../Models/Operations/UpdateAdsKeywordRequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+
+### Response
+
+**[?Operations\UpdateAdsKeywordResponse](../../Models/Operations/UpdateAdsKeywordResponse.md)**
 
 ### Errors
 
@@ -2644,13 +4039,13 @@ $request = new Operations\UpdateAdsOrganizationRequest(
         accountNumber: 'TgWQyrQXzW',
         createdAt: Utils\Utils::parseDateTime('2020-07-23T21:47:11.440Z'),
         currency: 'USD',
-        id: '3fde8ba0-3e03-4d48-806e-cbd167e45fad',
+        id: '9114ee76-9d92-4f27-bb53-ee36c821f8fd',
         managers: [],
         metadata: [],
         name: 'Ullrich, Collier and Metz',
         status: Shared\AdsOrganizationStatus::Processing,
         timezone: 'Pacific/Kanton',
-        updatedAt: Utils\Utils::parseDateTime('2026-05-14T12:43:02.800Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-15T09:36:04.870Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

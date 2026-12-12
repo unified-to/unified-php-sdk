@@ -94,7 +94,15 @@ class UnifiedTo
 
     public Asset $asset;
 
+    public Audience $audience;
+
+    public Audiencemember $audiencemember;
+
     public Campaign $campaign;
+
+    public Conversion $conversion;
+
+    public Conversionevent $conversionevent;
 
     public Creative $creative;
 
@@ -104,6 +112,8 @@ class UnifiedTo
 
     public Inventory $inventory;
 
+    public Keyword $keyword;
+
     public Promoted $promoted;
 
     public Report $report;
@@ -111,8 +121,6 @@ class UnifiedTo
     public Target $target;
 
     public Affiliate $affiliate;
-
-    public Conversion $conversion;
 
     public Partner $partner;
 
@@ -589,16 +597,20 @@ class UnifiedTo
         $this->ads = new Ads($this->sdkConfiguration);
         $this->ad = new Ad($this->sdkConfiguration);
         $this->asset = new Asset($this->sdkConfiguration);
+        $this->audience = new Audience($this->sdkConfiguration);
+        $this->audiencemember = new Audiencemember($this->sdkConfiguration);
         $this->campaign = new Campaign($this->sdkConfiguration);
+        $this->conversion = new Conversion($this->sdkConfiguration);
+        $this->conversionevent = new Conversionevent($this->sdkConfiguration);
         $this->creative = new Creative($this->sdkConfiguration);
         $this->group = new Group($this->sdkConfiguration);
         $this->insertionorder = new Insertionorder($this->sdkConfiguration);
         $this->inventory = new Inventory($this->sdkConfiguration);
+        $this->keyword = new Keyword($this->sdkConfiguration);
         $this->promoted = new Promoted($this->sdkConfiguration);
         $this->report = new Report($this->sdkConfiguration);
         $this->target = new Target($this->sdkConfiguration);
         $this->affiliate = new Affiliate($this->sdkConfiguration);
-        $this->conversion = new Conversion($this->sdkConfiguration);
         $this->partner = new Partner($this->sdkConfiguration);
         $this->program = new Program($this->sdkConfiguration);
         $this->analytics = new Analytics($this->sdkConfiguration);

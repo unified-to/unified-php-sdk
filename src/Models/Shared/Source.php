@@ -9,10 +9,16 @@ declare(strict_types=1);
 namespace Unified\Unified_to\Models\Shared;
 
 
-/** Whether a part is made in-house or bought */
+/** Where the conversion happened (Meta action_source) */
 enum Source: string
 {
-    case Make = 'MAKE';
-    case Buy = 'BUY';
+    case Website = 'WEBSITE';
+    case App = 'APP';
+    case Email = 'EMAIL';
+    case PhoneCall = 'PHONE_CALL';
+    case Chat = 'CHAT';
+    case PhysicalStore = 'PHYSICAL_STORE';
+    case BusinessMessaging = 'BUSINESS_MESSAGING';
+    case SystemGenerated = 'SYSTEM_GENERATED';
     case Other = 'OTHER';
 }

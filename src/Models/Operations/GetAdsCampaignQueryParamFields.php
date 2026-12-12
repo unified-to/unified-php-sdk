@@ -35,6 +35,12 @@ enum GetAdsCampaignQueryParamFields: string
     case HasEuPoliticalAds = 'has_eu_political_ads';
     case Labels = 'labels';
     case Kpi = 'kpi';
+    case BidStrategy = 'bid_strategy';
+    case TrackingUrlTemplate = 'tracking_url_template';
+    case FinalUrlSuffix = 'final_url_suffix';
+    case UrlCustomParameters = 'url_custom_parameters';
+    case Networks = 'networks';
+    case OptimizationScore = 'optimization_score';
     case Metadata = 'metadata';
     case Raw = 'raw';
 }

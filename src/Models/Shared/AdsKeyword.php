@@ -9,7 +9,7 @@ declare(strict_types=1);
 namespace Unified\Unified_to\Models\Shared;
 
 
-/** AdsKeyword - Content targeting (keywords, topics, placements, video) */
+/** AdsKeyword - A search keyword: a targeting entry ({ text, match_type }) or an ads_keyword object */
 class AdsKeyword
 {
     /**
@@ -21,21 +21,185 @@ class AdsKeyword
 
     /**
      *
-     * @var ?\Unified\Unified_to\Models\Shared\MatchType $matchType
+     * @var ?\Unified\Unified_to\Models\Shared\AdsKeywordApprovalStatus $approvalStatus
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('approval_status')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\AdsKeywordApprovalStatus|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?AdsKeywordApprovalStatus $approvalStatus = null;
+
+    /**
+     * Max cost-per-click bid for this keyword, overriding the ad group's bid
+     *
+     * @var ?float $bidAmount
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('bid_amount')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?float $bidAmount = null;
+
+    /**
+     *
+     * @var ?string $campaignId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('campaign_id')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $campaignId = null;
+
+    /**
+     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $createdAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('created_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $createdAt = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\AdsKeywordEffectiveStatus $effectiveStatus
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('effective_status')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\AdsKeywordEffectiveStatus|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?AdsKeywordEffectiveStatus $effectiveStatus = null;
+
+    /**
+     * Landing page for this keyword, overriding the ad's
+     *
+     * @var ?string $finalUrl
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('final_url')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $finalUrl = null;
+
+    /**
+     * Unset for campaign-level (negative) keywords (reference to AdsGroup)
+     *
+     * @var ?string $groupId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('group_id')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $groupId = null;
+
+    /**
+     * Set when the keyword is an ads_keyword object; targeting entries leave the fields below unset
+     *
+     * @var ?string $id
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('id')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $id = null;
+
+    /**
+     *
+     * @var ?bool $isNegative
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('is_negative')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $isNegative = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\AdsKeywordMatchType $matchType
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('match_type')]
-    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\MatchType|null')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\AdsKeywordMatchType|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public ?MatchType $matchType = null;
+    public ?AdsKeywordMatchType $matchType = null;
+
+    /**
+     * $metadata
+     *
+     * @var ?array<\Unified\Unified_to\Models\Shared\AdsMetadata> $metadata
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('metadata')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Unified\Unified_to\Models\Shared\AdsMetadata>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $metadata = null;
+
+    /**
+     *
+     * @var ?string $organizationId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('organization_id')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $organizationId = null;
+
+    /**
+     * Platform quality score (Google: 1-10)
+     *
+     * @var ?float $qualityScore
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('quality_score')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?float $qualityScore = null;
+
+    /**
+     * $raw
+     *
+     * @var ?array<string, mixed> $raw
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('raw')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $raw = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\AdsKeywordStatus $status
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('status')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\AdsKeywordStatus|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?AdsKeywordStatus $status = null;
+
+    /**
+     * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $updatedAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('updated_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $updatedAt = null;
 
     /**
      * @param  string  $text
-     * @param  ?\Unified\Unified_to\Models\Shared\MatchType  $matchType
+     * @param  ?\Unified\Unified_to\Models\Shared\AdsKeywordApprovalStatus  $approvalStatus
+     * @param  ?float  $bidAmount
+     * @param  ?string  $campaignId
+     * @param  ?\DateTime  $createdAt
+     * @param  ?\Unified\Unified_to\Models\Shared\AdsKeywordEffectiveStatus  $effectiveStatus
+     * @param  ?string  $finalUrl
+     * @param  ?string  $groupId
+     * @param  ?string  $id
+     * @param  ?bool  $isNegative
+     * @param  ?\Unified\Unified_to\Models\Shared\AdsKeywordMatchType  $matchType
+     * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
+     * @param  ?string  $organizationId
+     * @param  ?float  $qualityScore
+     * @param  ?array<string, mixed>  $raw
+     * @param  ?\Unified\Unified_to\Models\Shared\AdsKeywordStatus  $status
+     * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(string $text, ?MatchType $matchType = null)
+    public function __construct(string $text, ?AdsKeywordApprovalStatus $approvalStatus = null, ?float $bidAmount = null, ?string $campaignId = null, ?\DateTime $createdAt = null, ?AdsKeywordEffectiveStatus $effectiveStatus = null, ?string $finalUrl = null, ?string $groupId = null, ?string $id = null, ?bool $isNegative = null, ?AdsKeywordMatchType $matchType = null, ?array $metadata = null, ?string $organizationId = null, ?float $qualityScore = null, ?array $raw = null, ?AdsKeywordStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->text = $text;
+        $this->approvalStatus = $approvalStatus;
+        $this->bidAmount = $bidAmount;
+        $this->campaignId = $campaignId;
+        $this->createdAt = $createdAt;
+        $this->effectiveStatus = $effectiveStatus;
+        $this->finalUrl = $finalUrl;
+        $this->groupId = $groupId;
+        $this->id = $id;
+        $this->isNegative = $isNegative;
         $this->matchType = $matchType;
+        $this->metadata = $metadata;
+        $this->organizationId = $organizationId;
+        $this->qualityScore = $qualityScore;
+        $this->raw = $raw;
+        $this->status = $status;
+        $this->updatedAt = $updatedAt;
     }
 }

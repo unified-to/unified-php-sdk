@@ -7,6 +7,8 @@
 * [createAdsAsset](#createadsasset) - Create an asset
 * [getAdsAsset](#getadsasset) - Retrieve an asset
 * [listAdsAssets](#listadsassets) - List all assets
+* [patchAdsAsset](#patchadsasset) - Update an asset
+* [updateAdsAsset](#updateadsasset) - Update an asset
 
 ## createAdsAsset
 
@@ -34,15 +36,18 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAdsAssetRequest(
     adsAsset: new Shared\AdsAsset(
         createdAt: Utils\Utils::parseDateTime('2020-03-27T20:14:38.603Z'),
-        height: 400,
-        id: '84a0e527-8873-4a91-9a4d-32e331a957af',
+        descriptions: [
+            'incidunt terga nobis',
+            'talus coma alienus',
+        ],
+        finalUrl: 'https://distant-rosemary.org/',
+        id: '30115d77-04de-4250-9951-9676317c1a19',
+        isOrganizationLevel: false,
         metadata: [],
-        mimeType: 'IMAGE_PNG',
         name: 'Gibson and Sons',
-        type: Shared\AdsAssetType::Image,
-        updatedAt: Utils\Utils::parseDateTime('2022-04-09T15:56:09.831Z'),
-        url: 'https://soulful-mom.net',
-        width: 600,
+        text: 'Shop now',
+        type: Shared\AdsAssetType::Sitelink,
+        updatedAt: Utils\Utils::parseDateTime('2020-07-11T05:48:59.315Z'),
     ),
     connectionId: '<id>',
 );
@@ -166,6 +171,142 @@ if ($response->adsAssets !== null) {
 ### Response
 
 **[?Operations\ListAdsAssetsResponse](../../Models/Operations/ListAdsAssetsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## patchAdsAsset
+
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchAdsAsset" method="patch" path="/ads/{connection_id}/asset/{id}" example="ads_asset" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchAdsAssetRequest(
+    adsAsset: new Shared\AdsAsset(
+        createdAt: Utils\Utils::parseDateTime('2020-03-27T20:14:38.603Z'),
+        descriptions: [
+            'incidunt terga nobis',
+            'talus coma alienus',
+        ],
+        finalUrl: 'https://distant-rosemary.org/',
+        id: 'ae1c636f-cb30-4a37-9446-dd3f641b9048',
+        isOrganizationLevel: false,
+        metadata: [],
+        name: 'Gibson and Sons',
+        text: 'Shop now',
+        type: Shared\AdsAssetType::Sitelink,
+        updatedAt: Utils\Utils::parseDateTime('2020-07-11T05:48:59.315Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->asset->patchAdsAsset(
+    request: $request
+);
+
+if ($response->adsAsset !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                          | Type                                                                               | Required                                                                           | Description                                                                        |
+| ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| `$request`                                                                         | [Operations\PatchAdsAssetRequest](../../Models/Operations/PatchAdsAssetRequest.md) | :heavy_check_mark:                                                                 | The request object to use for the request.                                         |
+
+### Response
+
+**[?Operations\PatchAdsAssetResponse](../../Models/Operations/PatchAdsAssetResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updateAdsAsset
+
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updateAdsAsset" method="put" path="/ads/{connection_id}/asset/{id}" example="ads_asset" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+use Unified\Unified_to\Utils;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdateAdsAssetRequest(
+    adsAsset: new Shared\AdsAsset(
+        createdAt: Utils\Utils::parseDateTime('2020-03-27T20:14:38.603Z'),
+        descriptions: [
+            'incidunt terga nobis',
+            'talus coma alienus',
+        ],
+        finalUrl: 'https://distant-rosemary.org/',
+        id: 'ae1c636f-cb30-4a37-9446-dd3f641b9048',
+        isOrganizationLevel: false,
+        metadata: [],
+        name: 'Gibson and Sons',
+        text: 'Shop now',
+        type: Shared\AdsAssetType::Sitelink,
+        updatedAt: Utils\Utils::parseDateTime('2020-07-11T05:48:59.315Z'),
+    ),
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->asset->updateAdsAsset(
+    request: $request
+);
+
+if ($response->adsAsset !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                            | Type                                                                                 | Required                                                                             | Description                                                                          |
+| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| `$request`                                                                           | [Operations\UpdateAdsAssetRequest](../../Models/Operations/UpdateAdsAssetRequest.md) | :heavy_check_mark:                                                                   | The request object to use for the request.                                           |
+
+### Response
+
+**[?Operations\UpdateAdsAssetResponse](../../Models/Operations/UpdateAdsAssetResponse.md)**
 
 ### Errors
 

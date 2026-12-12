@@ -39,7 +39,7 @@ class PaymentAllocation
     public ?string $currency = null;
 
     /**
-     * The exchange rate at the time the payment was applied, for multi-currency
+     * The exchange rate at the time the payment was applied, for multi-currency; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)
      *
      * @var ?float $exchangeRate
      */

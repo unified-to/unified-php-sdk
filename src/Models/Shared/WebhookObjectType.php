@@ -169,6 +169,11 @@ enum WebhookObjectType: string
     case AdsGroup = 'ads_group';
     case AdsCreative = 'ads_creative';
     case AdsAsset = 'ads_asset';
+    case AdsConversion = 'ads_conversion';
+    case AdsConversionevent = 'ads_conversionevent';
+    case AdsAudience = 'ads_audience';
+    case AdsAudiencemember = 'ads_audiencemember';
+    case AdsKeyword = 'ads_keyword';
     case AdsInsertionorder = 'ads_insertionorder';
     case AdsTarget = 'ads_target';
     case AdsPromoted = 'ads_promoted';

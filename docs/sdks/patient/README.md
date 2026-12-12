@@ -46,7 +46,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-09',
+        birthdate: '1942-01-10',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -69,7 +69,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: '0dc0466c-baab-4287-a796-00facc5d42b1',
+        id: 'e8d650f4-bcdf-4b15-b3fb-26c1f320dd26',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -89,7 +89,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-09T17:33:11.413Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-10T15:06:16.826Z'),
     ),
     connectionId: '<id>',
 );
@@ -455,7 +455,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-09',
+        birthdate: '1942-01-10',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -478,7 +478,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: 'd84d8367-15a2-4c99-ac32-46252f4c7542',
+        id: 'fd6ae8d5-5591-4506-802a-c3ffdcf4b205',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -498,7 +498,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-09T17:33:11.435Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-10T15:06:16.837Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -561,7 +561,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-09',
+        birthdate: '1942-01-10',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -584,7 +584,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: 'd84d8367-15a2-4c99-ac32-46252f4c7542',
+        id: 'fd6ae8d5-5591-4506-802a-c3ffdcf4b205',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -604,7 +604,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-09T17:33:11.435Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-10T15:06:16.837Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

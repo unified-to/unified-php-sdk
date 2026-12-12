@@ -3,8 +3,8 @@
 
 ## Values
 
-| Name     | Value    |
-| -------- | -------- |
-| `Broad`  | BROAD    |
-| `Phrase` | PHRASE   |
-| `Exact`  | EXACT    |
+| Name         | Value        |
+| ------------ | ------------ |
+| `Contains`   | CONTAINS     |
+| `Equals`     | EQUALS       |
+| `StartsWith` | STARTS_WITH  |

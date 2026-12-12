@@ -43,7 +43,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: 'd3a91ff7-9b98-47c3-ae61-c5f7b96eb699',
+        id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -56,7 +56,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-19T20:51:51.629Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-20T02:41:59.834Z'),
     ),
     connectionId: '<id>',
 );
@@ -106,7 +106,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: 'd3a91ff7-9b98-47c3-ae61-c5f7b96eb699',
+        id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -119,7 +119,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-19T20:51:51.629Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-20T02:41:59.834Z'),
     ),
     connectionId: '<id>',
 );
@@ -337,49 +337,71 @@ if ($response->accountingAccount !== null) {
 
 * [createAdsAd](docs/sdks/ads/README.md#createadsad) - Create an ad
 * [createAdsAsset](docs/sdks/ads/README.md#createadsasset) - Create an asset
+* [createAdsAudience](docs/sdks/ads/README.md#createadsaudience) - Create an audience
+* [createAdsAudiencemember](docs/sdks/ads/README.md#createadsaudiencemember) - Create an audiencemember
 * [createAdsCampaign](docs/sdks/ads/README.md#createadscampaign) - Create a campaign
+* [createAdsConversion](docs/sdks/ads/README.md#createadsconversion) - Create a conversion
+* [createAdsConversionevent](docs/sdks/ads/README.md#createadsconversionevent) - Create a conversionevent
 * [createAdsCreative](docs/sdks/ads/README.md#createadscreative) - Create a creative
 * [createAdsGroup](docs/sdks/ads/README.md#createadsgroup) - Create a group
 * [createAdsInsertionorder](docs/sdks/ads/README.md#createadsinsertionorder) - Create an insertionorder
+* [createAdsKeyword](docs/sdks/ads/README.md#createadskeyword) - Create a keyword
 * [createAdsOrganization](docs/sdks/ads/README.md#createadsorganization) - Create an organization
 * [getAdsAd](docs/sdks/ads/README.md#getadsad) - Retrieve an ad
 * [getAdsAsset](docs/sdks/ads/README.md#getadsasset) - Retrieve an asset
+* [getAdsAudience](docs/sdks/ads/README.md#getadsaudience) - Retrieve an audience
 * [getAdsCampaign](docs/sdks/ads/README.md#getadscampaign) - Retrieve a campaign
+* [getAdsConversion](docs/sdks/ads/README.md#getadsconversion) - Retrieve a conversion
 * [getAdsCreative](docs/sdks/ads/README.md#getadscreative) - Retrieve a creative
 * [getAdsGroup](docs/sdks/ads/README.md#getadsgroup) - Retrieve a group
 * [getAdsInsertionorder](docs/sdks/ads/README.md#getadsinsertionorder) - Retrieve an insertionorder
 * [getAdsInventory](docs/sdks/ads/README.md#getadsinventory) - Retrieve an inventory
+* [getAdsKeyword](docs/sdks/ads/README.md#getadskeyword) - Retrieve a keyword
 * [getAdsOrganization](docs/sdks/ads/README.md#getadsorganization) - Retrieve an organization
 * [getAdsPromoted](docs/sdks/ads/README.md#getadspromoted) - Retrieve a promoted
 * [getAdsTarget](docs/sdks/ads/README.md#getadstarget) - Retrieve a target
 * [listAdsAds](docs/sdks/ads/README.md#listadsads) - List all ads
 * [listAdsAssets](docs/sdks/ads/README.md#listadsassets) - List all assets
+* [listAdsAudiences](docs/sdks/ads/README.md#listadsaudiences) - List all audiences
 * [listAdsCampaigns](docs/sdks/ads/README.md#listadscampaigns) - List all campaigns
+* [listAdsConversions](docs/sdks/ads/README.md#listadsconversions) - List all conversions
 * [listAdsCreatives](docs/sdks/ads/README.md#listadscreatives) - List all creatives
 * [listAdsGroups](docs/sdks/ads/README.md#listadsgroups) - List all groups
 * [listAdsInsertionorders](docs/sdks/ads/README.md#listadsinsertionorders) - List all insertionorders
 * [listAdsInventories](docs/sdks/ads/README.md#listadsinventories) - List all inventories
+* [listAdsKeywords](docs/sdks/ads/README.md#listadskeywords) - List all keywords
 * [listAdsOrganizations](docs/sdks/ads/README.md#listadsorganizations) - List all organizations
 * [listAdsPromoteds](docs/sdks/ads/README.md#listadspromoteds) - List all promoteds
 * [listAdsReports](docs/sdks/ads/README.md#listadsreports) - List all reports
 * [listAdsTargets](docs/sdks/ads/README.md#listadstargets) - List all targets
 * [patchAdsAd](docs/sdks/ads/README.md#patchadsad) - Update an ad
+* [patchAdsAsset](docs/sdks/ads/README.md#patchadsasset) - Update an asset
+* [patchAdsAudience](docs/sdks/ads/README.md#patchadsaudience) - Update an audience
 * [patchAdsCampaign](docs/sdks/ads/README.md#patchadscampaign) - Update a campaign
+* [patchAdsConversion](docs/sdks/ads/README.md#patchadsconversion) - Update a conversion
 * [patchAdsCreative](docs/sdks/ads/README.md#patchadscreative) - Update a creative
 * [patchAdsGroup](docs/sdks/ads/README.md#patchadsgroup) - Update a group
 * [patchAdsInsertionorder](docs/sdks/ads/README.md#patchadsinsertionorder) - Update an insertionorder
+* [patchAdsKeyword](docs/sdks/ads/README.md#patchadskeyword) - Update a keyword
 * [patchAdsOrganization](docs/sdks/ads/README.md#patchadsorganization) - Update an organization
 * [removeAdsAd](docs/sdks/ads/README.md#removeadsad) - Remove an ad
+* [removeAdsAudience](docs/sdks/ads/README.md#removeadsaudience) - Remove an audience
 * [removeAdsCampaign](docs/sdks/ads/README.md#removeadscampaign) - Remove a campaign
+* [removeAdsConversion](docs/sdks/ads/README.md#removeadsconversion) - Remove a conversion
 * [removeAdsCreative](docs/sdks/ads/README.md#removeadscreative) - Remove a creative
 * [removeAdsGroup](docs/sdks/ads/README.md#removeadsgroup) - Remove a group
 * [removeAdsInsertionorder](docs/sdks/ads/README.md#removeadsinsertionorder) - Remove an insertionorder
+* [removeAdsKeyword](docs/sdks/ads/README.md#removeadskeyword) - Remove a keyword
 * [removeAdsOrganization](docs/sdks/ads/README.md#removeadsorganization) - Remove an organization
 * [updateAdsAd](docs/sdks/ads/README.md#updateadsad) - Update an ad
+* [updateAdsAsset](docs/sdks/ads/README.md#updateadsasset) - Update an asset
+* [updateAdsAudience](docs/sdks/ads/README.md#updateadsaudience) - Update an audience
 * [updateAdsCampaign](docs/sdks/ads/README.md#updateadscampaign) - Update a campaign
+* [updateAdsConversion](docs/sdks/ads/README.md#updateadsconversion) - Update a conversion
 * [updateAdsCreative](docs/sdks/ads/README.md#updateadscreative) - Update a creative
 * [updateAdsGroup](docs/sdks/ads/README.md#updateadsgroup) - Update a group
 * [updateAdsInsertionorder](docs/sdks/ads/README.md#updateadsinsertionorder) - Update an insertionorder
+* [updateAdsKeyword](docs/sdks/ads/README.md#updateadskeyword) - Update a keyword
 * [updateAdsOrganization](docs/sdks/ads/README.md#updateadsorganization) - Update an organization
 
 ### [Affiliate](docs/sdks/affiliate/README.md)
@@ -505,6 +527,8 @@ if ($response->accountingAccount !== null) {
 * [createAdsAsset](docs/sdks/asset/README.md#createadsasset) - Create an asset
 * [getAdsAsset](docs/sdks/asset/README.md#getadsasset) - Retrieve an asset
 * [listAdsAssets](docs/sdks/asset/README.md#listadsassets) - List all assets
+* [patchAdsAsset](docs/sdks/asset/README.md#patchadsasset) - Update an asset
+* [updateAdsAsset](docs/sdks/asset/README.md#updateadsasset) - Update an asset
 
 ### [Ats](docs/sdks/ats/README.md)
 
@@ -567,6 +591,19 @@ if ($response->accountingAccount !== null) {
 * [patchHrisAttendance](docs/sdks/attendance/README.md#patchhrisattendance) - Update an attendance
 * [removeHrisAttendance](docs/sdks/attendance/README.md#removehrisattendance) - Remove an attendance
 * [updateHrisAttendance](docs/sdks/attendance/README.md#updatehrisattendance) - Update an attendance
+
+### [Audience](docs/sdks/audience/README.md)
+
+* [createAdsAudience](docs/sdks/audience/README.md#createadsaudience) - Create an audience
+* [getAdsAudience](docs/sdks/audience/README.md#getadsaudience) - Retrieve an audience
+* [listAdsAudiences](docs/sdks/audience/README.md#listadsaudiences) - List all audiences
+* [patchAdsAudience](docs/sdks/audience/README.md#patchadsaudience) - Update an audience
+* [removeAdsAudience](docs/sdks/audience/README.md#removeadsaudience) - Remove an audience
+* [updateAdsAudience](docs/sdks/audience/README.md#updateadsaudience) - Update an audience
+
+### [Audiencemember](docs/sdks/audiencemember/README.md)
+
+* [createAdsAudiencemember](docs/sdks/audiencemember/README.md#createadsaudiencemember) - Create an audiencemember
 
 ### [Audit](docs/sdks/audit/README.md)
 
@@ -1118,8 +1155,18 @@ if ($response->accountingAccount !== null) {
 
 ### [Conversion](docs/sdks/conversion/README.md)
 
+* [createAdsConversion](docs/sdks/conversion/README.md#createadsconversion) - Create a conversion
+* [getAdsConversion](docs/sdks/conversion/README.md#getadsconversion) - Retrieve a conversion
 * [getAffiliateConversion](docs/sdks/conversion/README.md#getaffiliateconversion) - Retrieve a conversion
+* [listAdsConversions](docs/sdks/conversion/README.md#listadsconversions) - List all conversions
 * [listAffiliateConversions](docs/sdks/conversion/README.md#listaffiliateconversions) - List all conversions
+* [patchAdsConversion](docs/sdks/conversion/README.md#patchadsconversion) - Update a conversion
+* [removeAdsConversion](docs/sdks/conversion/README.md#removeadsconversion) - Remove a conversion
+* [updateAdsConversion](docs/sdks/conversion/README.md#updateadsconversion) - Update a conversion
+
+### [Conversionevent](docs/sdks/conversionevent/README.md)
+
+* [createAdsConversionevent](docs/sdks/conversionevent/README.md#createadsconversionevent) - Create a conversionevent
 
 ### [Course](docs/sdks/course/README.md)
 
@@ -1933,6 +1980,15 @@ if ($response->accountingAccount !== null) {
 * [patchComputeKey](docs/sdks/key/README.md#patchcomputekey) - Update a key
 * [removeComputeKey](docs/sdks/key/README.md#removecomputekey) - Remove a key
 * [updateComputeKey](docs/sdks/key/README.md#updatecomputekey) - Update a key
+
+### [Keyword](docs/sdks/keyword/README.md)
+
+* [createAdsKeyword](docs/sdks/keyword/README.md#createadskeyword) - Create a keyword
+* [getAdsKeyword](docs/sdks/keyword/README.md#getadskeyword) - Retrieve a keyword
+* [listAdsKeywords](docs/sdks/keyword/README.md#listadskeywords) - List all keywords
+* [patchAdsKeyword](docs/sdks/keyword/README.md#patchadskeyword) - Update a keyword
+* [removeAdsKeyword](docs/sdks/keyword/README.md#removeadskeyword) - Remove a keyword
+* [updateAdsKeyword](docs/sdks/keyword/README.md#updateadskeyword) - Update a keyword
 
 ### [Kms](docs/sdks/kms/README.md)
 
@@ -3564,7 +3620,7 @@ try {
             currency: 'CAD',
             customerDefinedCode: '6170',
             description: 'Comedo vilitas harum cupiditate animus quo iste.',
-            id: 'd3a91ff7-9b98-47c3-ae61-c5f7b96eb699',
+            id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
             isPayable: false,
             metadata: [],
             name: 'Savings Account',
@@ -3577,7 +3633,7 @@ try {
                 ),
             ],
             type: Shared\Type::AccountsReceivable,
-            updatedAt: Utils\Utils::parseDateTime('2023-08-19T20:51:51.629Z'),
+            updatedAt: Utils\Utils::parseDateTime('2023-08-20T02:41:59.834Z'),
         ),
         connectionId: '<id>',
     );
@@ -3635,7 +3691,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: 'd3a91ff7-9b98-47c3-ae61-c5f7b96eb699',
+        id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -3648,7 +3704,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-19T20:51:51.629Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-20T02:41:59.834Z'),
     ),
     connectionId: '<id>',
 );
@@ -3689,7 +3745,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: 'd3a91ff7-9b98-47c3-ae61-c5f7b96eb699',
+        id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -3702,7 +3758,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-19T20:51:51.629Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-20T02:41:59.834Z'),
     ),
     connectionId: '<id>',
 );

@@ -12,6 +12,15 @@ namespace Unified\Unified_to\Models\Shared;
 class PropertyAdsReportMetricsGroup
 {
     /**
+     * Person or organization the ads benefit, shown in the EU ad transparency disclosure (Meta dsa_beneficiary)
+     *
+     * @var ?string $beneficiaryName
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('beneficiary_name')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $beneficiaryName = null;
+
+    /**
      *
      * @var ?float $bidAmount
      */
@@ -179,6 +188,16 @@ class PropertyAdsReportMetricsGroup
     public ?PropertyAdsReportMetricsGroupDeliveryType $deliveryType = null;
 
     /**
+     * Where people go when they act on the ad
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroupDestinationType $destinationType
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('destination_type')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroupDestinationType|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?PropertyAdsReportMetricsGroupDestinationType $destinationType = null;
+
+    /**
      *
      * @var ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroupEffectiveStatus $effectiveStatus
      */
@@ -195,6 +214,15 @@ class PropertyAdsReportMetricsGroup
     #[\Speakeasy\Serializer\Annotation\SerializedName('end_at')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?\DateTime $endAt = null;
+
+    /**
+     * Landing page for the group (Google Ads Performance Max asset group final_urls)
+     *
+     * @var ?string $finalUrl
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('final_url')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $finalUrl = null;
 
     /**
      *
@@ -293,6 +321,15 @@ class PropertyAdsReportMetricsGroup
     public ?string $parentId = null;
 
     /**
+     * Person or organization paying for the ads, if different from the beneficiary (Meta dsa_payor)
+     *
+     * @var ?string $payerName
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('payer_name')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $payerName = null;
+
+    /**
      * Ad server delivery priority, lower serves first (Google Ad Manager priority, Kevel priority)
      *
      * @var ?float $priority
@@ -367,6 +404,7 @@ class PropertyAdsReportMetricsGroup
     public ?\DateTime $updatedAt = null;
 
     /**
+     * @param  ?string  $beneficiaryName
      * @param  ?float  $bidAmount
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroupBidStrategy  $bidStrategy
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroupBillingEvent  $billingEvent
@@ -385,8 +423,10 @@ class PropertyAdsReportMetricsGroup
      * @param  ?string  $currency
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroupDeliveryGoal  $deliveryGoal
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroupDeliveryType  $deliveryType
+     * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroupDestinationType  $destinationType
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroupEffectiveStatus  $effectiveStatus
      * @param  ?\DateTime  $endAt
+     * @param  ?string  $finalUrl
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroupFrequencyCap  $frequencyCap
      * @param  ?bool  $hasEuPoliticalAds
      * @param  ?string  $id
@@ -398,6 +438,7 @@ class PropertyAdsReportMetricsGroup
      * @param  ?string  $organizationId
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroupPacing  $pacing
      * @param  ?string  $parentId
+     * @param  ?string  $payerName
      * @param  ?float  $priority
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsPromoted>  $promoted
      * @param  ?array<string, mixed>  $raw
@@ -408,8 +449,9 @@ class PropertyAdsReportMetricsGroup
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?float $bidAmount = null, ?PropertyAdsReportMetricsGroupBidStrategy $bidStrategy = null, ?PropertyAdsReportMetricsGroupBillingEvent $billingEvent = null, ?PropertyAdsReportMetricsGroupBudgetAllocationType $budgetAllocationType = null, ?float $budgetAmount = null, ?float $budgetMaxAmount = null, ?PropertyAdsReportMetricsGroupBudgetPeriod $budgetPeriod = null, ?PropertyAdsReportMetricsGroupBudgetUnit $budgetUnit = null, ?string $campaignId = null, ?array $conversionTracking = null, ?PropertyAdsReportMetricsGroupCostType $costType = null, ?\DateTime $createdAt = null, ?array $creativeIds = null, ?PropertyAdsReportMetricsGroupCreativeSelection $creativeSelection = null, ?array $creativeSizes = null, ?string $currency = null, ?PropertyAdsReportMetricsGroupDeliveryGoal $deliveryGoal = null, ?PropertyAdsReportMetricsGroupDeliveryType $deliveryType = null, ?PropertyAdsReportMetricsGroupEffectiveStatus $effectiveStatus = null, ?\DateTime $endAt = null, ?PropertyAdsReportMetricsGroupFrequencyCap $frequencyCap = null, ?bool $hasEuPoliticalAds = null, ?string $id = null, ?string $insertionorderId = null, ?string $languageLocale = null, ?array $metadata = null, ?string $name = null, ?PropertyAdsReportMetricsGroupOptimizationGoal $optimizationGoal = null, ?string $organizationId = null, ?PropertyAdsReportMetricsGroupPacing $pacing = null, ?string $parentId = null, ?float $priority = null, ?array $promoted = null, ?array $raw = null, ?\DateTime $startAt = null, ?PropertyAdsReportMetricsGroupStatus $status = null, ?PropertyAdsReportMetricsGroupTargeting $targeting = null, ?PropertyAdsReportMetricsGroupType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $beneficiaryName = null, ?float $bidAmount = null, ?PropertyAdsReportMetricsGroupBidStrategy $bidStrategy = null, ?PropertyAdsReportMetricsGroupBillingEvent $billingEvent = null, ?PropertyAdsReportMetricsGroupBudgetAllocationType $budgetAllocationType = null, ?float $budgetAmount = null, ?float $budgetMaxAmount = null, ?PropertyAdsReportMetricsGroupBudgetPeriod $budgetPeriod = null, ?PropertyAdsReportMetricsGroupBudgetUnit $budgetUnit = null, ?string $campaignId = null, ?array $conversionTracking = null, ?PropertyAdsReportMetricsGroupCostType $costType = null, ?\DateTime $createdAt = null, ?array $creativeIds = null, ?PropertyAdsReportMetricsGroupCreativeSelection $creativeSelection = null, ?array $creativeSizes = null, ?string $currency = null, ?PropertyAdsReportMetricsGroupDeliveryGoal $deliveryGoal = null, ?PropertyAdsReportMetricsGroupDeliveryType $deliveryType = null, ?PropertyAdsReportMetricsGroupDestinationType $destinationType = null, ?PropertyAdsReportMetricsGroupEffectiveStatus $effectiveStatus = null, ?\DateTime $endAt = null, ?string $finalUrl = null, ?PropertyAdsReportMetricsGroupFrequencyCap $frequencyCap = null, ?bool $hasEuPoliticalAds = null, ?string $id = null, ?string $insertionorderId = null, ?string $languageLocale = null, ?array $metadata = null, ?string $name = null, ?PropertyAdsReportMetricsGroupOptimizationGoal $optimizationGoal = null, ?string $organizationId = null, ?PropertyAdsReportMetricsGroupPacing $pacing = null, ?string $parentId = null, ?string $payerName = null, ?float $priority = null, ?array $promoted = null, ?array $raw = null, ?\DateTime $startAt = null, ?PropertyAdsReportMetricsGroupStatus $status = null, ?PropertyAdsReportMetricsGroupTargeting $targeting = null, ?PropertyAdsReportMetricsGroupType $type = null, ?\DateTime $updatedAt = null)
     {
+        $this->beneficiaryName = $beneficiaryName;
         $this->bidAmount = $bidAmount;
         $this->bidStrategy = $bidStrategy;
         $this->billingEvent = $billingEvent;
@@ -428,8 +470,10 @@ class PropertyAdsReportMetricsGroup
         $this->currency = $currency;
         $this->deliveryGoal = $deliveryGoal;
         $this->deliveryType = $deliveryType;
+        $this->destinationType = $destinationType;
         $this->effectiveStatus = $effectiveStatus;
         $this->endAt = $endAt;
+        $this->finalUrl = $finalUrl;
         $this->frequencyCap = $frequencyCap;
         $this->hasEuPoliticalAds = $hasEuPoliticalAds;
         $this->id = $id;
@@ -441,6 +485,7 @@ class PropertyAdsReportMetricsGroup
         $this->organizationId = $organizationId;
         $this->pacing = $pacing;
         $this->parentId = $parentId;
+        $this->payerName = $payerName;
         $this->priority = $priority;
         $this->promoted = $promoted;
         $this->raw = $raw;
