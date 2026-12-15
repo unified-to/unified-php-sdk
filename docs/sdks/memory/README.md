@@ -38,7 +38,7 @@ $request = new Operations\CreateGenaiMemoryRequest(
     genaiMemory: new Shared\GenaiMemory(
         content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
         createdAt: Utils\Utils::parseDateTime('2021-10-22T04:14:41.668Z'),
-        id: '222943ce-37bd-4a3d-82ca-64d666d1c446',
+        id: '45fe8808-0db1-445b-a6a4-0edbea253fd8',
         metadata: [
             new Shared\GenaiMetadata(
                 extraData: [
@@ -53,7 +53,7 @@ $request = new Operations\CreateGenaiMemoryRequest(
         ],
         name: 'tabella.md',
         type: Shared\GenaiMemoryType::Memory,
-        updatedAt: Utils\Utils::parseDateTime('2023-05-11T13:51:23.754Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-05-12T10:58:49.614Z'),
         userIdentifier: '70613433-847d-4db6-a8ea-96a2d7513dad',
     ),
     connectionId: '<id>',
@@ -212,7 +212,7 @@ $request = new Operations\PatchGenaiMemoryRequest(
     genaiMemory: new Shared\GenaiMemory(
         content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
         createdAt: Utils\Utils::parseDateTime('2021-10-22T04:14:41.668Z'),
-        id: '338f42be-8c8e-44c7-8e7b-9fe9d550a6ec',
+        id: 'de2111b5-3bd1-4370-ab23-91559399ec7c',
         metadata: [
             new Shared\GenaiMetadata(
                 extraData: [
@@ -227,7 +227,7 @@ $request = new Operations\PatchGenaiMemoryRequest(
         ],
         name: 'tabella.md',
         type: Shared\GenaiMemoryType::Memory,
-        updatedAt: Utils\Utils::parseDateTime('2023-05-11T13:51:23.754Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-05-12T10:58:49.616Z'),
         userIdentifier: '70613433-847d-4db6-a8ea-96a2d7513dad',
     ),
     connectionId: '<id>',
@@ -337,7 +337,7 @@ $request = new Operations\UpdateGenaiMemoryRequest(
     genaiMemory: new Shared\GenaiMemory(
         content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
         createdAt: Utils\Utils::parseDateTime('2021-10-22T04:14:41.668Z'),
-        id: '338f42be-8c8e-44c7-8e7b-9fe9d550a6ec',
+        id: 'de2111b5-3bd1-4370-ab23-91559399ec7c',
         metadata: [
             new Shared\GenaiMetadata(
                 extraData: [
@@ -352,7 +352,7 @@ $request = new Operations\UpdateGenaiMemoryRequest(
         ],
         name: 'tabella.md',
         type: Shared\GenaiMemoryType::Memory,
-        updatedAt: Utils\Utils::parseDateTime('2023-05-11T13:51:23.754Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-05-12T10:58:49.616Z'),
         userIdentifier: '70613433-847d-4db6-a8ea-96a2d7513dad',
     ),
     connectionId: '<id>',

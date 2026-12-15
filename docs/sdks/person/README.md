@@ -8,6 +8,7 @@
 * [listEnrichPeople](#listenrichpeople) - Retrieve enrichment information for a person
 * [listUnifiedPeople](#listunifiedpeople) - Search for persons by email addresses
 * [removeUnifiedPerson](#removeunifiedperson) - Erase email addresses from the unified persons
+* [searchEnrichPeople](#searchenrichpeople) - Search for people
 
 ## getUnifiedPerson
 
@@ -202,6 +203,56 @@ if ($response->statusCode === 200) {
 ### Response
 
 **[?Operations\RemoveUnifiedPersonResponse](../../Models/Operations/RemoveUnifiedPersonResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## searchEnrichPeople
+
+Returns the people matching the search parameters. Search results may hold fewer fields than a lookup; enrich a result by its id for the rest.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="searchEnrichPeople" method="get" path="/enrich/{connection_id}/person/search" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\SearchEnrichPeopleRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->person->searchEnrichPeople(
+    request: $request
+);
+
+if ($response->enrichPersons !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `$request`                                                                                   | [Operations\SearchEnrichPeopleRequest](../../Models/Operations/SearchEnrichPeopleRequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+
+### Response
+
+**[?Operations\SearchEnrichPeopleResponse](../../Models/Operations/SearchEnrichPeopleResponse.md)**
 
 ### Errors
 

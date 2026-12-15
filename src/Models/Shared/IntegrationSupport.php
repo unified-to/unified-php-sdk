@@ -221,6 +221,15 @@ class IntegrationSupport
 
     /**
      *
+     * @var ?\Unified\Unified_to\Models\Shared\ListCompanyDomain $listCompanyDomain
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_company_domain')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListCompanyDomain|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListCompanyDomain $listCompanyDomain = null;
+
+    /**
+     *
      * @var ?\Unified\Unified_to\Models\Shared\ListCompanyId $listCompanyId
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('list_company_id')]
@@ -245,6 +254,15 @@ class IntegrationSupport
     #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListContentId|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?ListContentId $listContentId = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ListCountry $listCountry
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_country')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListCountry|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListCountry $listCountry = null;
 
     /**
      *
@@ -335,6 +353,24 @@ class IntegrationSupport
     #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListEmail|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?ListEmail $listEmail = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ListEmployeesGte $listEmployeesGte
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_employees_gte')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListEmployeesGte|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListEmployeesGte $listEmployeesGte = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ListEmployeesLte $listEmployeesLte
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_employees_lte')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListEmployeesLte|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListEmployeesLte $listEmployeesLte = null;
 
     /**
      *
@@ -497,6 +533,51 @@ class IntegrationSupport
     #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListLabelId|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?ListLabelId $listLabelId = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ListLastFundedGte $listLastFundedGte
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_last_funded_gte')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListLastFundedGte|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListLastFundedGte $listLastFundedGte = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ListLastFundedLte $listLastFundedLte
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_last_funded_lte')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListLastFundedLte|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListLastFundedLte $listLastFundedLte = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ListLastFundingAmountGte $listLastFundingAmountGte
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_last_funding_amount_gte')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListLastFundingAmountGte|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListLastFundingAmountGte $listLastFundingAmountGte = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ListLastFundingAmountLte $listLastFundingAmountLte
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_last_funding_amount_lte')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListLastFundingAmountLte|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListLastFundingAmountLte $listLastFundingAmountLte = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ListLastFundingType $listLastFundingType
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_last_funding_type')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListLastFundingType|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListLastFundingType $listLastFundingType = null;
 
     /**
      *
@@ -1013,6 +1094,15 @@ class IntegrationSupport
 
     /**
      *
+     * @var ?\Unified\Unified_to\Models\Shared\ListTags $listTags
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_tags')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListTags|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListTags $listTags = null;
+
+    /**
+     *
      * @var ?\Unified\Unified_to\Models\Shared\ListTaskId $listTaskId
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('list_task_id')]
@@ -1046,6 +1136,33 @@ class IntegrationSupport
     #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListTicketId|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?ListTicketId $listTicketId = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ListTitle $listTitle
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_title')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListTitle|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListTitle $listTitle = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ListTotalFundingAmountGte $listTotalFundingAmountGte
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_total_funding_amount_gte')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListTotalFundingAmountGte|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListTotalFundingAmountGte $listTotalFundingAmountGte = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ListTotalFundingAmountLte $listTotalFundingAmountLte
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('list_total_funding_amount_lte')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ListTotalFundingAmountLte|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ListTotalFundingAmountLte $listTotalFundingAmountLte = null;
 
     /**
      *
@@ -1381,6 +1498,15 @@ class IntegrationSupport
     #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\SearchEmail|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?SearchEmail $searchEmail = null;
+
+    /**
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\SearchId $searchId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('search_id')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\SearchId|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?SearchId $searchId = null;
 
     /**
      *
@@ -2208,9 +2334,11 @@ class IntegrationSupport
      * @param  ?\Unified\Unified_to\Models\Shared\ListChannelId  $listChannelId
      * @param  ?\Unified\Unified_to\Models\Shared\ListClassId  $listClassId
      * @param  ?\Unified\Unified_to\Models\Shared\ListCollectionId  $listCollectionId
+     * @param  ?\Unified\Unified_to\Models\Shared\ListCompanyDomain  $listCompanyDomain
      * @param  ?\Unified\Unified_to\Models\Shared\ListCompanyId  $listCompanyId
      * @param  ?\Unified\Unified_to\Models\Shared\ListContactId  $listContactId
      * @param  ?\Unified\Unified_to\Models\Shared\ListContentId  $listContentId
+     * @param  ?\Unified\Unified_to\Models\Shared\ListCountry  $listCountry
      * @param  ?\Unified\Unified_to\Models\Shared\ListCourseId  $listCourseId
      * @param  ?\Unified\Unified_to\Models\Shared\ListCustomerId  $listCustomerId
      * @param  ?\Unified\Unified_to\Models\Shared\ListCycleId  $listCycleId
@@ -2221,6 +2349,8 @@ class IntegrationSupport
      * @param  ?\Unified\Unified_to\Models\Shared\ListDocumentId  $listDocumentId
      * @param  ?\Unified\Unified_to\Models\Shared\ListEffectiveStatus  $listEffectiveStatus
      * @param  ?\Unified\Unified_to\Models\Shared\ListEmail  $listEmail
+     * @param  ?\Unified\Unified_to\Models\Shared\ListEmployeesGte  $listEmployeesGte
+     * @param  ?\Unified\Unified_to\Models\Shared\ListEmployeesLte  $listEmployeesLte
      * @param  ?\Unified\Unified_to\Models\Shared\ListEndLt  $listEndLt
      * @param  ?\Unified\Unified_to\Models\Shared\ListEventId  $listEventId
      * @param  ?\Unified\Unified_to\Models\Shared\ListExpand  $listExpand
@@ -2239,6 +2369,11 @@ class IntegrationSupport
      * @param  ?\Unified\Unified_to\Models\Shared\ListItemVariantId  $listItemVariantId
      * @param  ?\Unified\Unified_to\Models\Shared\ListJobId  $listJobId
      * @param  ?\Unified\Unified_to\Models\Shared\ListLabelId  $listLabelId
+     * @param  ?\Unified\Unified_to\Models\Shared\ListLastFundedGte  $listLastFundedGte
+     * @param  ?\Unified\Unified_to\Models\Shared\ListLastFundedLte  $listLastFundedLte
+     * @param  ?\Unified\Unified_to\Models\Shared\ListLastFundingAmountGte  $listLastFundingAmountGte
+     * @param  ?\Unified\Unified_to\Models\Shared\ListLastFundingAmountLte  $listLastFundingAmountLte
+     * @param  ?\Unified\Unified_to\Models\Shared\ListLastFundingType  $listLastFundingType
      * @param  ?\Unified\Unified_to\Models\Shared\ListLeadId  $listLeadId
      * @param  ?\Unified\Unified_to\Models\Shared\ListLeaseId  $listLeaseId
      * @param  ?\Unified\Unified_to\Models\Shared\ListLimit  $listLimit
@@ -2296,10 +2431,14 @@ class IntegrationSupport
      * @param  ?\Unified\Unified_to\Models\Shared\ListStatus  $listStatus
      * @param  ?\Unified\Unified_to\Models\Shared\ListStudentId  $listStudentId
      * @param  ?\Unified\Unified_to\Models\Shared\ListTableId  $listTableId
+     * @param  ?\Unified\Unified_to\Models\Shared\ListTags  $listTags
      * @param  ?\Unified\Unified_to\Models\Shared\ListTaskId  $listTaskId
      * @param  ?\Unified\Unified_to\Models\Shared\ListTeacherId  $listTeacherId
      * @param  ?\Unified\Unified_to\Models\Shared\ListTemplateId  $listTemplateId
      * @param  ?\Unified\Unified_to\Models\Shared\ListTicketId  $listTicketId
+     * @param  ?\Unified\Unified_to\Models\Shared\ListTitle  $listTitle
+     * @param  ?\Unified\Unified_to\Models\Shared\ListTotalFundingAmountGte  $listTotalFundingAmountGte
+     * @param  ?\Unified\Unified_to\Models\Shared\ListTotalFundingAmountLte  $listTotalFundingAmountLte
      * @param  ?\Unified\Unified_to\Models\Shared\ListType  $listType
      * @param  ?\Unified\Unified_to\Models\Shared\ListUnitId  $listUnitId
      * @param  ?\Unified\Unified_to\Models\Shared\ListUnittypeId  $listUnittypeId
@@ -2337,6 +2476,7 @@ class IntegrationSupport
      * @param  ?array<string, string>  $outboundFields
      * @param  ?\Unified\Unified_to\Models\Shared\SearchDomain  $searchDomain
      * @param  ?\Unified\Unified_to\Models\Shared\SearchEmail  $searchEmail
+     * @param  ?\Unified\Unified_to\Models\Shared\SearchId  $searchId
      * @param  ?\Unified\Unified_to\Models\Shared\SearchLinkedinurl  $searchLinkedinurl
      * @param  ?\Unified\Unified_to\Models\Shared\SearchName  $searchName
      * @param  ?\Unified\Unified_to\Models\Shared\SearchTwitter  $searchTwitter
@@ -2428,7 +2568,7 @@ class IntegrationSupport
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyIntegrationSupportWebhookEvents  $webhookEvents
      * @phpstan-pure
      */
-    public function __construct(array $rawObjects, ?FromWebhook $fromWebhook = null, ?array $inboundFields = null, ?ListAccountId $listAccountId = null, ?ListAdId $listAdId = null, ?ListAgentId $listAgentId = null, ?ListApplicationId $listApplicationId = null, ?ListApproverUserId $listApproverUserId = null, ?ListAssignedUserId $listAssignedUserId = null, ?ListBankfeedaccountId $listBankfeedaccountId = null, ?ListBenefitId $listBenefitId = null, ?ListBillId $listBillId = null, ?ListBranchId $listBranchId = null, ?ListBuildingId $listBuildingId = null, ?ListCalendarId $listCalendarId = null, ?ListCallId $listCallId = null, ?ListCampaignId $listCampaignId = null, ?ListCandidateId $listCandidateId = null, ?ListCarrierId $listCarrierId = null, ?ListCategoryId $listCategoryId = null, ?ListChannelId $listChannelId = null, ?ListClassId $listClassId = null, ?ListCollectionId $listCollectionId = null, ?ListCompanyId $listCompanyId = null, ?ListContactId $listContactId = null, ?ListContentId $listContentId = null, ?ListCourseId $listCourseId = null, ?ListCustomerId $listCustomerId = null, ?ListCycleId $listCycleId = null, ?ListDatabaseId $listDatabaseId = null, ?ListDealId $listDealId = null, ?ListDestinationId $listDestinationId = null, ?ListDimension $listDimension = null, ?ListDocumentId $listDocumentId = null, ?ListEffectiveStatus $listEffectiveStatus = null, ?ListEmail $listEmail = null, ?ListEndLt $listEndLt = null, ?ListEventId $listEventId = null, ?ListExpand $listExpand = null, ?ListFormId $listFormId = null, ?ListFulltext $listFulltext = null, ?ListGoal $listGoal = null, ?ListGroupId $listGroupId = null, ?ListGuestId $listGuestId = null, ?ListInstanceId $listInstanceId = null, ?ListInstructorId $listInstructorId = null, ?ListInterviewId $listInterviewId = null, ?ListInvoiceId $listInvoiceId = null, ?ListIoId $listIoId = null, ?ListIssueId $listIssueId = null, ?ListItemId $listItemId = null, ?ListItemVariantId $listItemVariantId = null, ?ListJobId $listJobId = null, ?ListLabelId $listLabelId = null, ?ListLeadId $listLeadId = null, ?ListLeaseId $listLeaseId = null, ?ListLimit $listLimit = null, ?ListLinkId $listLinkId = null, ?ListListId $listListId = null, ?ListListingId $listListingId = null, ?ListLocationId $listLocationId = null, ?ListMatterId $listMatterId = null, ?ListMedium $listMedium = null, ?ListMeetingUrl $listMeetingUrl = null, ?ListMemberId $listMemberId = null, ?ListOffset $listOffset = null, ?ListOrder $listOrder = null, ?ListOrderId $listOrderId = null, ?ListOrgId $listOrgId = null, ?ListPackageId $listPackageId = null, ?ListPageId $listPageId = null, ?ListParentId $listParentId = null, ?ListPartId $listPartId = null, ?ListPartnerId $listPartnerId = null, ?ListPatientId $listPatientId = null, ?ListPaymentId $listPaymentId = null, ?ListPayslipId $listPayslipId = null, ?ListPipelineId $listPipelineId = null, ?ListPostId $listPostId = null, ?ListPracticeareaId $listPracticeareaId = null, ?ListPractitionerId $listPractitionerId = null, ?ListProfileId $listProfileId = null, ?ListProgramId $listProgramId = null, ?ListProjectId $listProjectId = null, ?ListPropertyId $listPropertyId = null, ?ListQuery $listQuery = null, ?ListRateplanId $listRateplanId = null, ?ListRawFields $listRawFields = null, ?ListReference $listReference = null, ?ListRegionId $listRegionId = null, ?ListRepoId $listRepoId = null, ?ListReservationId $listReservationId = null, ?ListResidentId $listResidentId = null, ?ListRoleId $listRoleId = null, ?ListRoomId $listRoomId = null, ?ListRootId $listRootId = null, ?ListSaleschannelId $listSaleschannelId = null, ?ListSegmentId $listSegmentId = null, ?ListServiceId $listServiceId = null, ?ListSessionId $listSessionId = null, ?ListShipmentId $listShipmentId = null, ?ListSize $listSize = null, ?ListSortByCreatedAt $listSortByCreatedAt = null, ?ListSortByName $listSortByName = null, ?ListSortByUpdatedAt $listSortByUpdatedAt = null, ?ListSource $listSource = null, ?ListSpaceId $listSpaceId = null, ?ListStartGte $listStartGte = null, ?ListStatus $listStatus = null, ?ListStudentId $listStudentId = null, ?ListTableId $listTableId = null, ?ListTaskId $listTaskId = null, ?ListTeacherId $listTeacherId = null, ?ListTemplateId $listTemplateId = null, ?ListTicketId $listTicketId = null, ?ListType $listType = null, ?ListUnitId $listUnitId = null, ?ListUnittypeId $listUnittypeId = null, ?ListUpdatedGte $listUpdatedGte = null, ?ListUserId $listUserId = null, ?ListUserMentionedId $listUserMentionedId = null, ?ListVehicleId $listVehicleId = null, ?ListVisitorId $listVisitorId = null, ?array $methods = null, ?NativeWebhookCalendarId $nativeWebhookCalendarId = null, ?NativeWebhookCarrierId $nativeWebhookCarrierId = null, ?NativeWebhookChannelId $nativeWebhookChannelId = null, ?NativeWebhookCompanyId $nativeWebhookCompanyId = null, ?NativeWebhookCourseId $nativeWebhookCourseId = null, ?NativeWebhookDatabaseId $nativeWebhookDatabaseId = null, ?NativeWebhookEventId $nativeWebhookEventId = null, ?NativeWebhookFormId $nativeWebhookFormId = null, ?NativeWebhookIoId $nativeWebhookIoId = null, ?NativeWebhookLabelId $nativeWebhookLabelId = null, ?NativeWebhookListId $nativeWebhookListId = null, ?NativeWebhookMemberId $nativeWebhookMemberId = null, ?NativeWebhookOrderId $nativeWebhookOrderId = null, ?NativeWebhookParentId $nativeWebhookParentId = null, ?NativeWebhookProjectId $nativeWebhookProjectId = null, ?NativeWebhookPropertyId $nativeWebhookPropertyId = null, ?NativeWebhookSessionId $nativeWebhookSessionId = null, ?NativeWebhookShipmentId $nativeWebhookShipmentId = null, ?NativeWebhookStudentId $nativeWebhookStudentId = null, ?NativeWebhookTableId $nativeWebhookTableId = null, ?NativeWebhookTaskId $nativeWebhookTaskId = null, ?NativeWebhookTemplateId $nativeWebhookTemplateId = null, ?NativeWebhookType $nativeWebhookType = null, ?NativeWebhookUpdatedGte $nativeWebhookUpdatedGte = null, ?NativeWebhookVisitorId $nativeWebhookVisitorId = null, ?array $outboundFields = null, ?SearchDomain $searchDomain = null, ?SearchEmail $searchEmail = null, ?SearchLinkedinurl $searchLinkedinurl = null, ?SearchName $searchName = null, ?SearchTwitter $searchTwitter = null, ?array $slowFields = null, ?VirtualWebhookAccountId $virtualWebhookAccountId = null, ?VirtualWebhookAdId $virtualWebhookAdId = null, ?VirtualWebhookApplicationId $virtualWebhookApplicationId = null, ?VirtualWebhookApproverUserId $virtualWebhookApproverUserId = null, ?VirtualWebhookAssignedUserId $virtualWebhookAssignedUserId = null, ?VirtualWebhookBankfeedaccountId $virtualWebhookBankfeedaccountId = null, ?VirtualWebhookBenefitId $virtualWebhookBenefitId = null, ?VirtualWebhookBillId $virtualWebhookBillId = null, ?VirtualWebhookBranchId $virtualWebhookBranchId = null, ?VirtualWebhookBuildingId $virtualWebhookBuildingId = null, ?VirtualWebhookCalendarId $virtualWebhookCalendarId = null, ?VirtualWebhookCallId $virtualWebhookCallId = null, ?VirtualWebhookCampaignId $virtualWebhookCampaignId = null, ?VirtualWebhookCandidateId $virtualWebhookCandidateId = null, ?VirtualWebhookCarrierId $virtualWebhookCarrierId = null, ?VirtualWebhookChannelId $virtualWebhookChannelId = null, ?VirtualWebhookCollectionId $virtualWebhookCollectionId = null, ?VirtualWebhookCompanyId $virtualWebhookCompanyId = null, ?VirtualWebhookContactId $virtualWebhookContactId = null, ?VirtualWebhookCourseId $virtualWebhookCourseId = null, ?VirtualWebhookCustomerId $virtualWebhookCustomerId = null, ?VirtualWebhookCycleId $virtualWebhookCycleId = null, ?VirtualWebhookDatabaseId $virtualWebhookDatabaseId = null, ?VirtualWebhookDealId $virtualWebhookDealId = null, ?VirtualWebhookEffectiveStatus $virtualWebhookEffectiveStatus = null, ?VirtualWebhookEndLt $virtualWebhookEndLt = null, ?VirtualWebhookEventId $virtualWebhookEventId = null, ?VirtualWebhookExpand $virtualWebhookExpand = null, ?VirtualWebhookFields $virtualWebhookFields = null, ?VirtualWebhookFormId $virtualWebhookFormId = null, ?VirtualWebhookGroupId $virtualWebhookGroupId = null, ?VirtualWebhookGuestId $virtualWebhookGuestId = null, ?VirtualWebhookInvoiceId $virtualWebhookInvoiceId = null, ?VirtualWebhookIoId $virtualWebhookIoId = null, ?VirtualWebhookIssueId $virtualWebhookIssueId = null, ?VirtualWebhookItemId $virtualWebhookItemId = null, ?VirtualWebhookItemVariantId $virtualWebhookItemVariantId = null, ?VirtualWebhookJobId $virtualWebhookJobId = null, ?VirtualWebhookLabelId $virtualWebhookLabelId = null, ?VirtualWebhookLeadId $virtualWebhookLeadId = null, ?VirtualWebhookLeaseId $virtualWebhookLeaseId = null, ?VirtualWebhookLimit $virtualWebhookLimit = null, ?VirtualWebhookLinkId $virtualWebhookLinkId = null, ?VirtualWebhookListId $virtualWebhookListId = null, ?VirtualWebhookListingId $virtualWebhookListingId = null, ?VirtualWebhookLocationId $virtualWebhookLocationId = null, ?VirtualWebhookMatterId $virtualWebhookMatterId = null, ?VirtualWebhookMemberId $virtualWebhookMemberId = null, ?VirtualWebhookOrderId $virtualWebhookOrderId = null, ?VirtualWebhookOrgId $virtualWebhookOrgId = null, ?VirtualWebhookPageId $virtualWebhookPageId = null, ?VirtualWebhookParentId $virtualWebhookParentId = null, ?VirtualWebhookPartId $virtualWebhookPartId = null, ?VirtualWebhookPatientId $virtualWebhookPatientId = null, ?VirtualWebhookPaymentId $virtualWebhookPaymentId = null, ?VirtualWebhookPipelineId $virtualWebhookPipelineId = null, ?VirtualWebhookPostId $virtualWebhookPostId = null, ?VirtualWebhookPracticeareaId $virtualWebhookPracticeareaId = null, ?VirtualWebhookPractitionerId $virtualWebhookPractitionerId = null, ?VirtualWebhookProfileId $virtualWebhookProfileId = null, ?VirtualWebhookProjectId $virtualWebhookProjectId = null, ?VirtualWebhookPropertyId $virtualWebhookPropertyId = null, ?VirtualWebhookReference $virtualWebhookReference = null, ?VirtualWebhookRepoId $virtualWebhookRepoId = null, ?VirtualWebhookReservationId $virtualWebhookReservationId = null, ?VirtualWebhookResidentId $virtualWebhookResidentId = null, ?VirtualWebhookSaleschannelId $virtualWebhookSaleschannelId = null, ?VirtualWebhookSessionId $virtualWebhookSessionId = null, ?VirtualWebhookShipmentId $virtualWebhookShipmentId = null, ?VirtualWebhookSpaceId $virtualWebhookSpaceId = null, ?VirtualWebhookStartGte $virtualWebhookStartGte = null, ?VirtualWebhookStatus $virtualWebhookStatus = null, ?VirtualWebhookStudentId $virtualWebhookStudentId = null, ?VirtualWebhookTableId $virtualWebhookTableId = null, ?VirtualWebhookTaskId $virtualWebhookTaskId = null, ?VirtualWebhookTemplateId $virtualWebhookTemplateId = null, ?VirtualWebhookTicketId $virtualWebhookTicketId = null, ?VirtualWebhookType $virtualWebhookType = null, ?VirtualWebhookUnitId $virtualWebhookUnitId = null, ?VirtualWebhookUpdatedGte $virtualWebhookUpdatedGte = null, ?VirtualWebhookUserId $virtualWebhookUserId = null, ?VirtualWebhookUserMentionedId $virtualWebhookUserMentionedId = null, ?VirtualWebhookVehicleId $virtualWebhookVehicleId = null, ?VirtualWebhookVisitorId $virtualWebhookVisitorId = null, ?PropertyIntegrationSupportWebhookEvents $webhookEvents = null)
+    public function __construct(array $rawObjects, ?FromWebhook $fromWebhook = null, ?array $inboundFields = null, ?ListAccountId $listAccountId = null, ?ListAdId $listAdId = null, ?ListAgentId $listAgentId = null, ?ListApplicationId $listApplicationId = null, ?ListApproverUserId $listApproverUserId = null, ?ListAssignedUserId $listAssignedUserId = null, ?ListBankfeedaccountId $listBankfeedaccountId = null, ?ListBenefitId $listBenefitId = null, ?ListBillId $listBillId = null, ?ListBranchId $listBranchId = null, ?ListBuildingId $listBuildingId = null, ?ListCalendarId $listCalendarId = null, ?ListCallId $listCallId = null, ?ListCampaignId $listCampaignId = null, ?ListCandidateId $listCandidateId = null, ?ListCarrierId $listCarrierId = null, ?ListCategoryId $listCategoryId = null, ?ListChannelId $listChannelId = null, ?ListClassId $listClassId = null, ?ListCollectionId $listCollectionId = null, ?ListCompanyDomain $listCompanyDomain = null, ?ListCompanyId $listCompanyId = null, ?ListContactId $listContactId = null, ?ListContentId $listContentId = null, ?ListCountry $listCountry = null, ?ListCourseId $listCourseId = null, ?ListCustomerId $listCustomerId = null, ?ListCycleId $listCycleId = null, ?ListDatabaseId $listDatabaseId = null, ?ListDealId $listDealId = null, ?ListDestinationId $listDestinationId = null, ?ListDimension $listDimension = null, ?ListDocumentId $listDocumentId = null, ?ListEffectiveStatus $listEffectiveStatus = null, ?ListEmail $listEmail = null, ?ListEmployeesGte $listEmployeesGte = null, ?ListEmployeesLte $listEmployeesLte = null, ?ListEndLt $listEndLt = null, ?ListEventId $listEventId = null, ?ListExpand $listExpand = null, ?ListFormId $listFormId = null, ?ListFulltext $listFulltext = null, ?ListGoal $listGoal = null, ?ListGroupId $listGroupId = null, ?ListGuestId $listGuestId = null, ?ListInstanceId $listInstanceId = null, ?ListInstructorId $listInstructorId = null, ?ListInterviewId $listInterviewId = null, ?ListInvoiceId $listInvoiceId = null, ?ListIoId $listIoId = null, ?ListIssueId $listIssueId = null, ?ListItemId $listItemId = null, ?ListItemVariantId $listItemVariantId = null, ?ListJobId $listJobId = null, ?ListLabelId $listLabelId = null, ?ListLastFundedGte $listLastFundedGte = null, ?ListLastFundedLte $listLastFundedLte = null, ?ListLastFundingAmountGte $listLastFundingAmountGte = null, ?ListLastFundingAmountLte $listLastFundingAmountLte = null, ?ListLastFundingType $listLastFundingType = null, ?ListLeadId $listLeadId = null, ?ListLeaseId $listLeaseId = null, ?ListLimit $listLimit = null, ?ListLinkId $listLinkId = null, ?ListListId $listListId = null, ?ListListingId $listListingId = null, ?ListLocationId $listLocationId = null, ?ListMatterId $listMatterId = null, ?ListMedium $listMedium = null, ?ListMeetingUrl $listMeetingUrl = null, ?ListMemberId $listMemberId = null, ?ListOffset $listOffset = null, ?ListOrder $listOrder = null, ?ListOrderId $listOrderId = null, ?ListOrgId $listOrgId = null, ?ListPackageId $listPackageId = null, ?ListPageId $listPageId = null, ?ListParentId $listParentId = null, ?ListPartId $listPartId = null, ?ListPartnerId $listPartnerId = null, ?ListPatientId $listPatientId = null, ?ListPaymentId $listPaymentId = null, ?ListPayslipId $listPayslipId = null, ?ListPipelineId $listPipelineId = null, ?ListPostId $listPostId = null, ?ListPracticeareaId $listPracticeareaId = null, ?ListPractitionerId $listPractitionerId = null, ?ListProfileId $listProfileId = null, ?ListProgramId $listProgramId = null, ?ListProjectId $listProjectId = null, ?ListPropertyId $listPropertyId = null, ?ListQuery $listQuery = null, ?ListRateplanId $listRateplanId = null, ?ListRawFields $listRawFields = null, ?ListReference $listReference = null, ?ListRegionId $listRegionId = null, ?ListRepoId $listRepoId = null, ?ListReservationId $listReservationId = null, ?ListResidentId $listResidentId = null, ?ListRoleId $listRoleId = null, ?ListRoomId $listRoomId = null, ?ListRootId $listRootId = null, ?ListSaleschannelId $listSaleschannelId = null, ?ListSegmentId $listSegmentId = null, ?ListServiceId $listServiceId = null, ?ListSessionId $listSessionId = null, ?ListShipmentId $listShipmentId = null, ?ListSize $listSize = null, ?ListSortByCreatedAt $listSortByCreatedAt = null, ?ListSortByName $listSortByName = null, ?ListSortByUpdatedAt $listSortByUpdatedAt = null, ?ListSource $listSource = null, ?ListSpaceId $listSpaceId = null, ?ListStartGte $listStartGte = null, ?ListStatus $listStatus = null, ?ListStudentId $listStudentId = null, ?ListTableId $listTableId = null, ?ListTags $listTags = null, ?ListTaskId $listTaskId = null, ?ListTeacherId $listTeacherId = null, ?ListTemplateId $listTemplateId = null, ?ListTicketId $listTicketId = null, ?ListTitle $listTitle = null, ?ListTotalFundingAmountGte $listTotalFundingAmountGte = null, ?ListTotalFundingAmountLte $listTotalFundingAmountLte = null, ?ListType $listType = null, ?ListUnitId $listUnitId = null, ?ListUnittypeId $listUnittypeId = null, ?ListUpdatedGte $listUpdatedGte = null, ?ListUserId $listUserId = null, ?ListUserMentionedId $listUserMentionedId = null, ?ListVehicleId $listVehicleId = null, ?ListVisitorId $listVisitorId = null, ?array $methods = null, ?NativeWebhookCalendarId $nativeWebhookCalendarId = null, ?NativeWebhookCarrierId $nativeWebhookCarrierId = null, ?NativeWebhookChannelId $nativeWebhookChannelId = null, ?NativeWebhookCompanyId $nativeWebhookCompanyId = null, ?NativeWebhookCourseId $nativeWebhookCourseId = null, ?NativeWebhookDatabaseId $nativeWebhookDatabaseId = null, ?NativeWebhookEventId $nativeWebhookEventId = null, ?NativeWebhookFormId $nativeWebhookFormId = null, ?NativeWebhookIoId $nativeWebhookIoId = null, ?NativeWebhookLabelId $nativeWebhookLabelId = null, ?NativeWebhookListId $nativeWebhookListId = null, ?NativeWebhookMemberId $nativeWebhookMemberId = null, ?NativeWebhookOrderId $nativeWebhookOrderId = null, ?NativeWebhookParentId $nativeWebhookParentId = null, ?NativeWebhookProjectId $nativeWebhookProjectId = null, ?NativeWebhookPropertyId $nativeWebhookPropertyId = null, ?NativeWebhookSessionId $nativeWebhookSessionId = null, ?NativeWebhookShipmentId $nativeWebhookShipmentId = null, ?NativeWebhookStudentId $nativeWebhookStudentId = null, ?NativeWebhookTableId $nativeWebhookTableId = null, ?NativeWebhookTaskId $nativeWebhookTaskId = null, ?NativeWebhookTemplateId $nativeWebhookTemplateId = null, ?NativeWebhookType $nativeWebhookType = null, ?NativeWebhookUpdatedGte $nativeWebhookUpdatedGte = null, ?NativeWebhookVisitorId $nativeWebhookVisitorId = null, ?array $outboundFields = null, ?SearchDomain $searchDomain = null, ?SearchEmail $searchEmail = null, ?SearchId $searchId = null, ?SearchLinkedinurl $searchLinkedinurl = null, ?SearchName $searchName = null, ?SearchTwitter $searchTwitter = null, ?array $slowFields = null, ?VirtualWebhookAccountId $virtualWebhookAccountId = null, ?VirtualWebhookAdId $virtualWebhookAdId = null, ?VirtualWebhookApplicationId $virtualWebhookApplicationId = null, ?VirtualWebhookApproverUserId $virtualWebhookApproverUserId = null, ?VirtualWebhookAssignedUserId $virtualWebhookAssignedUserId = null, ?VirtualWebhookBankfeedaccountId $virtualWebhookBankfeedaccountId = null, ?VirtualWebhookBenefitId $virtualWebhookBenefitId = null, ?VirtualWebhookBillId $virtualWebhookBillId = null, ?VirtualWebhookBranchId $virtualWebhookBranchId = null, ?VirtualWebhookBuildingId $virtualWebhookBuildingId = null, ?VirtualWebhookCalendarId $virtualWebhookCalendarId = null, ?VirtualWebhookCallId $virtualWebhookCallId = null, ?VirtualWebhookCampaignId $virtualWebhookCampaignId = null, ?VirtualWebhookCandidateId $virtualWebhookCandidateId = null, ?VirtualWebhookCarrierId $virtualWebhookCarrierId = null, ?VirtualWebhookChannelId $virtualWebhookChannelId = null, ?VirtualWebhookCollectionId $virtualWebhookCollectionId = null, ?VirtualWebhookCompanyId $virtualWebhookCompanyId = null, ?VirtualWebhookContactId $virtualWebhookContactId = null, ?VirtualWebhookCourseId $virtualWebhookCourseId = null, ?VirtualWebhookCustomerId $virtualWebhookCustomerId = null, ?VirtualWebhookCycleId $virtualWebhookCycleId = null, ?VirtualWebhookDatabaseId $virtualWebhookDatabaseId = null, ?VirtualWebhookDealId $virtualWebhookDealId = null, ?VirtualWebhookEffectiveStatus $virtualWebhookEffectiveStatus = null, ?VirtualWebhookEndLt $virtualWebhookEndLt = null, ?VirtualWebhookEventId $virtualWebhookEventId = null, ?VirtualWebhookExpand $virtualWebhookExpand = null, ?VirtualWebhookFields $virtualWebhookFields = null, ?VirtualWebhookFormId $virtualWebhookFormId = null, ?VirtualWebhookGroupId $virtualWebhookGroupId = null, ?VirtualWebhookGuestId $virtualWebhookGuestId = null, ?VirtualWebhookInvoiceId $virtualWebhookInvoiceId = null, ?VirtualWebhookIoId $virtualWebhookIoId = null, ?VirtualWebhookIssueId $virtualWebhookIssueId = null, ?VirtualWebhookItemId $virtualWebhookItemId = null, ?VirtualWebhookItemVariantId $virtualWebhookItemVariantId = null, ?VirtualWebhookJobId $virtualWebhookJobId = null, ?VirtualWebhookLabelId $virtualWebhookLabelId = null, ?VirtualWebhookLeadId $virtualWebhookLeadId = null, ?VirtualWebhookLeaseId $virtualWebhookLeaseId = null, ?VirtualWebhookLimit $virtualWebhookLimit = null, ?VirtualWebhookLinkId $virtualWebhookLinkId = null, ?VirtualWebhookListId $virtualWebhookListId = null, ?VirtualWebhookListingId $virtualWebhookListingId = null, ?VirtualWebhookLocationId $virtualWebhookLocationId = null, ?VirtualWebhookMatterId $virtualWebhookMatterId = null, ?VirtualWebhookMemberId $virtualWebhookMemberId = null, ?VirtualWebhookOrderId $virtualWebhookOrderId = null, ?VirtualWebhookOrgId $virtualWebhookOrgId = null, ?VirtualWebhookPageId $virtualWebhookPageId = null, ?VirtualWebhookParentId $virtualWebhookParentId = null, ?VirtualWebhookPartId $virtualWebhookPartId = null, ?VirtualWebhookPatientId $virtualWebhookPatientId = null, ?VirtualWebhookPaymentId $virtualWebhookPaymentId = null, ?VirtualWebhookPipelineId $virtualWebhookPipelineId = null, ?VirtualWebhookPostId $virtualWebhookPostId = null, ?VirtualWebhookPracticeareaId $virtualWebhookPracticeareaId = null, ?VirtualWebhookPractitionerId $virtualWebhookPractitionerId = null, ?VirtualWebhookProfileId $virtualWebhookProfileId = null, ?VirtualWebhookProjectId $virtualWebhookProjectId = null, ?VirtualWebhookPropertyId $virtualWebhookPropertyId = null, ?VirtualWebhookReference $virtualWebhookReference = null, ?VirtualWebhookRepoId $virtualWebhookRepoId = null, ?VirtualWebhookReservationId $virtualWebhookReservationId = null, ?VirtualWebhookResidentId $virtualWebhookResidentId = null, ?VirtualWebhookSaleschannelId $virtualWebhookSaleschannelId = null, ?VirtualWebhookSessionId $virtualWebhookSessionId = null, ?VirtualWebhookShipmentId $virtualWebhookShipmentId = null, ?VirtualWebhookSpaceId $virtualWebhookSpaceId = null, ?VirtualWebhookStartGte $virtualWebhookStartGte = null, ?VirtualWebhookStatus $virtualWebhookStatus = null, ?VirtualWebhookStudentId $virtualWebhookStudentId = null, ?VirtualWebhookTableId $virtualWebhookTableId = null, ?VirtualWebhookTaskId $virtualWebhookTaskId = null, ?VirtualWebhookTemplateId $virtualWebhookTemplateId = null, ?VirtualWebhookTicketId $virtualWebhookTicketId = null, ?VirtualWebhookType $virtualWebhookType = null, ?VirtualWebhookUnitId $virtualWebhookUnitId = null, ?VirtualWebhookUpdatedGte $virtualWebhookUpdatedGte = null, ?VirtualWebhookUserId $virtualWebhookUserId = null, ?VirtualWebhookUserMentionedId $virtualWebhookUserMentionedId = null, ?VirtualWebhookVehicleId $virtualWebhookVehicleId = null, ?VirtualWebhookVisitorId $virtualWebhookVisitorId = null, ?PropertyIntegrationSupportWebhookEvents $webhookEvents = null)
     {
         $this->rawObjects = $rawObjects;
         $this->fromWebhook = $fromWebhook;
@@ -2453,9 +2593,11 @@ class IntegrationSupport
         $this->listChannelId = $listChannelId;
         $this->listClassId = $listClassId;
         $this->listCollectionId = $listCollectionId;
+        $this->listCompanyDomain = $listCompanyDomain;
         $this->listCompanyId = $listCompanyId;
         $this->listContactId = $listContactId;
         $this->listContentId = $listContentId;
+        $this->listCountry = $listCountry;
         $this->listCourseId = $listCourseId;
         $this->listCustomerId = $listCustomerId;
         $this->listCycleId = $listCycleId;
@@ -2466,6 +2608,8 @@ class IntegrationSupport
         $this->listDocumentId = $listDocumentId;
         $this->listEffectiveStatus = $listEffectiveStatus;
         $this->listEmail = $listEmail;
+        $this->listEmployeesGte = $listEmployeesGte;
+        $this->listEmployeesLte = $listEmployeesLte;
         $this->listEndLt = $listEndLt;
         $this->listEventId = $listEventId;
         $this->listExpand = $listExpand;
@@ -2484,6 +2628,11 @@ class IntegrationSupport
         $this->listItemVariantId = $listItemVariantId;
         $this->listJobId = $listJobId;
         $this->listLabelId = $listLabelId;
+        $this->listLastFundedGte = $listLastFundedGte;
+        $this->listLastFundedLte = $listLastFundedLte;
+        $this->listLastFundingAmountGte = $listLastFundingAmountGte;
+        $this->listLastFundingAmountLte = $listLastFundingAmountLte;
+        $this->listLastFundingType = $listLastFundingType;
         $this->listLeadId = $listLeadId;
         $this->listLeaseId = $listLeaseId;
         $this->listLimit = $listLimit;
@@ -2541,10 +2690,14 @@ class IntegrationSupport
         $this->listStatus = $listStatus;
         $this->listStudentId = $listStudentId;
         $this->listTableId = $listTableId;
+        $this->listTags = $listTags;
         $this->listTaskId = $listTaskId;
         $this->listTeacherId = $listTeacherId;
         $this->listTemplateId = $listTemplateId;
         $this->listTicketId = $listTicketId;
+        $this->listTitle = $listTitle;
+        $this->listTotalFundingAmountGte = $listTotalFundingAmountGte;
+        $this->listTotalFundingAmountLte = $listTotalFundingAmountLte;
         $this->listType = $listType;
         $this->listUnitId = $listUnitId;
         $this->listUnittypeId = $listUnittypeId;
@@ -2582,6 +2735,7 @@ class IntegrationSupport
         $this->outboundFields = $outboundFields;
         $this->searchDomain = $searchDomain;
         $this->searchEmail = $searchEmail;
+        $this->searchId = $searchId;
         $this->searchLinkedinurl = $searchLinkedinurl;
         $this->searchName = $searchName;
         $this->searchTwitter = $searchTwitter;

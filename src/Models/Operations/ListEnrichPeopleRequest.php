@@ -36,6 +36,14 @@ class ListEnrichPeopleRequest
     public ?string $email = null;
 
     /**
+     * The integration's id of the person (from a person search)
+     *
+     * @var ?string $id
+     */
+    #[SpeakeasyMetadata('queryParam:style=form,explode=true,name=id')]
+    public ?string $id = null;
+
+    /**
      * The LinkedIn URL of the person to search
      *
      * @var ?string $linkedinUrl
@@ -63,16 +71,18 @@ class ListEnrichPeopleRequest
      * @param  string  $connectionId
      * @param  ?string  $companyName
      * @param  ?string  $email
+     * @param  ?string  $id
      * @param  ?string  $linkedinUrl
      * @param  ?string  $name
      * @param  ?string  $twitter
      * @phpstan-pure
      */
-    public function __construct(string $connectionId, ?string $companyName = null, ?string $email = null, ?string $linkedinUrl = null, ?string $name = null, ?string $twitter = null)
+    public function __construct(string $connectionId, ?string $companyName = null, ?string $email = null, ?string $id = null, ?string $linkedinUrl = null, ?string $name = null, ?string $twitter = null)
     {
         $this->connectionId = $connectionId;
         $this->companyName = $companyName;
         $this->email = $email;
+        $this->id = $id;
         $this->linkedinUrl = $linkedinUrl;
         $this->name = $name;
         $this->twitter = $twitter;

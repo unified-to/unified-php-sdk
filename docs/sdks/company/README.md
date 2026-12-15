@@ -20,6 +20,7 @@
 * [removeAtsCompany](#removeatscompany) - Remove a company
 * [removeCrmCompany](#removecrmcompany) - Remove a company
 * [removeHrisCompany](#removehriscompany) - Remove a company
+* [searchEnrichCompanies](#searchenrichcompanies) - Search for companies
 * [updateAtsCompany](#updateatscompany) - Update a company
 * [updateCrmCompany](#updatecrmcompany) - Update a company
 * [updateHrisCompany](#updatehriscompany) - Update a company
@@ -56,10 +57,10 @@ $request = new Operations\CreateAtsCompanyRequest(
                 type: Shared\AtsFeeType::Contingency,
             ),
         ],
-        id: '887a2428-0100-4755-8ca5-ffe2b5b837d5',
+        id: 'cc29d7bd-5661-4a29-aa65-04fbb08e0173',
         name: 'Streich, Mohr and Barton',
         phone: '245-586-5728 x0090',
-        updatedAt: Utils\Utils::parseDateTime('2020-10-11T04:38:14.520Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-10-11T18:07:53.173Z'),
         websiteUrl: 'https://www.streichmohr.com',
     ),
     connectionId: '<id>',
@@ -144,7 +145,7 @@ $request = new Operations\CreateCrmCompanyRequest(
             ),
         ],
         employees: 4177,
-        id: '8e680c60-5924-4e81-9c16-a67a2339ccce',
+        id: '4f23c231-6e2e-4e46-8907-c3868335a4bc',
         industry: 'Accounts',
         isActive: true,
         linkUrls: [
@@ -156,7 +157,7 @@ $request = new Operations\CreateCrmCompanyRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '9093cd68-ca79-4dd1-9b82-89d6fb8a1e55',
+                id: 'ff6ccc06-6a3a-42bc-b33a-88607fb11bef',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'crur',
@@ -175,7 +176,7 @@ $request = new Operations\CreateCrmCompanyRequest(
             ),
         ],
         timezone: 'Australia/Hobart',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-10T22:33:41.640Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-13T02:48:12.456Z'),
         websites: [
             'https://www.muellergroup.com',
         ],
@@ -242,11 +243,11 @@ $request = new Operations\CreateHrisCompanyRequest(
             regionCode: 'DE',
         ),
         createdAt: Utils\Utils::parseDateTime('2021-05-02T22:27:38.970Z'),
-        id: 'ddd50e41-669a-4ab2-8ace-1a61cd4441d6',
+        id: 'ee81a609-975a-4b74-904d-31553554f301',
         legalName: 'Robel LLC LLC',
         metadata: [],
         name: 'Robel LLC',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-29T07:49:04.451Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-02T05:22:50.440Z'),
     ),
     connectionId: '<id>',
 );
@@ -661,10 +662,10 @@ $request = new Operations\PatchAtsCompanyRequest(
                 type: Shared\AtsFeeType::Contingency,
             ),
         ],
-        id: 'd41798ab-7719-4c33-b783-c23399104332',
+        id: '7715c813-7a5c-4ea6-96d1-7e9acebbb679',
         name: 'Streich, Mohr and Barton',
         phone: '245-586-5728 x0090',
-        updatedAt: Utils\Utils::parseDateTime('2020-10-11T04:38:14.521Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-10-11T18:07:53.174Z'),
         websiteUrl: 'https://www.streichmohr.com',
     ),
     connectionId: '<id>',
@@ -750,7 +751,7 @@ $request = new Operations\PatchCrmCompanyRequest(
             ),
         ],
         employees: 4177,
-        id: 'ea9f8932-f234-4ed4-a0c6-8571bd2eea38',
+        id: '5b510746-9eb6-4487-89fa-269069ba725e',
         industry: 'Accounts',
         isActive: true,
         linkUrls: [
@@ -762,7 +763,7 @@ $request = new Operations\PatchCrmCompanyRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'fcf450e3-dc63-4941-bcc4-65a61f84720f',
+                id: '2e2b26b9-c3e9-4779-b258-725b058c7ca4',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'crur',
@@ -781,7 +782,7 @@ $request = new Operations\PatchCrmCompanyRequest(
             ),
         ],
         timezone: 'Australia/Hobart',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-10T22:33:41.645Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-13T02:48:12.463Z'),
         websites: [
             'https://www.muellergroup.com',
         ],
@@ -849,11 +850,11 @@ $request = new Operations\PatchHrisCompanyRequest(
             regionCode: 'DE',
         ),
         createdAt: Utils\Utils::parseDateTime('2021-05-02T22:27:38.970Z'),
-        id: '62e6e573-ee22-42b4-b0be-02710e43b59d',
+        id: '00fcf312-ad5d-422c-bc6b-dc43d08ed3d1',
         legalName: 'Robel LLC LLC',
         metadata: [],
         name: 'Robel LLC',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-29T07:49:04.454Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-02T05:22:50.444Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1037,6 +1038,56 @@ if ($response->statusCode === 200) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## searchEnrichCompanies
+
+Returns the companies matching the search parameters. Search results may hold fewer fields than a lookup; enrich a result by its domain for the rest.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="searchEnrichCompanies" method="get" path="/enrich/{connection_id}/company/search" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\SearchEnrichCompaniesRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->company->searchEnrichCompanies(
+    request: $request
+);
+
+if ($response->enrichCompanies !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                         | [Operations\SearchEnrichCompaniesRequest](../../Models/Operations/SearchEnrichCompaniesRequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+
+### Response
+
+**[?Operations\SearchEnrichCompaniesResponse](../../Models/Operations/SearchEnrichCompaniesResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## updateAtsCompany
 
 Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
@@ -1069,10 +1120,10 @@ $request = new Operations\UpdateAtsCompanyRequest(
                 type: Shared\AtsFeeType::Contingency,
             ),
         ],
-        id: 'd41798ab-7719-4c33-b783-c23399104332',
+        id: '7715c813-7a5c-4ea6-96d1-7e9acebbb679',
         name: 'Streich, Mohr and Barton',
         phone: '245-586-5728 x0090',
-        updatedAt: Utils\Utils::parseDateTime('2020-10-11T04:38:14.521Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-10-11T18:07:53.174Z'),
         websiteUrl: 'https://www.streichmohr.com',
     ),
     connectionId: '<id>',
@@ -1158,7 +1209,7 @@ $request = new Operations\UpdateCrmCompanyRequest(
             ),
         ],
         employees: 4177,
-        id: 'ea9f8932-f234-4ed4-a0c6-8571bd2eea38',
+        id: '5b510746-9eb6-4487-89fa-269069ba725e',
         industry: 'Accounts',
         isActive: true,
         linkUrls: [
@@ -1170,7 +1221,7 @@ $request = new Operations\UpdateCrmCompanyRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'fcf450e3-dc63-4941-bcc4-65a61f84720f',
+                id: '2e2b26b9-c3e9-4779-b258-725b058c7ca4',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'crur',
@@ -1189,7 +1240,7 @@ $request = new Operations\UpdateCrmCompanyRequest(
             ),
         ],
         timezone: 'Australia/Hobart',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-10T22:33:41.645Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-13T02:48:12.463Z'),
         websites: [
             'https://www.muellergroup.com',
         ],
@@ -1257,11 +1308,11 @@ $request = new Operations\UpdateHrisCompanyRequest(
             regionCode: 'DE',
         ),
         createdAt: Utils\Utils::parseDateTime('2021-05-02T22:27:38.970Z'),
-        id: '62e6e573-ee22-42b4-b0be-02710e43b59d',
+        id: '00fcf312-ad5d-422c-bc6b-dc43d08ed3d1',
         legalName: 'Robel LLC LLC',
         metadata: [],
         name: 'Robel LLC',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-29T07:49:04.454Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-02T05:22:50.444Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

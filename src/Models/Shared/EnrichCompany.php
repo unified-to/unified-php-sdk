@@ -122,6 +122,34 @@ class EnrichCompany
     public ?string $instagramUrl = null;
 
     /**
+     * The amount raised in the company's latest funding round, in USD
+     *
+     * @var ?float $lastFundingAmount
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('last_funding_amount')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?float $lastFundingAmount = null;
+
+    /**
+     * When the company's latest funding round was announced (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+     *
+     * @var ?\DateTime $lastFundingAt
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('last_funding_at')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $lastFundingAt = null;
+
+    /**
+     * The type of the company's latest funding round
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\LastFundingType $lastFundingType
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('last_funding_type')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\LastFundingType|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?LastFundingType $lastFundingType = null;
+
+    /**
      * The LinkedIn URL of the company
      *
      * @var ?string $linkedinUrl
@@ -195,6 +223,16 @@ class EnrichCompany
     public ?string $stock = null;
 
     /**
+     * Keyword tags or categories that the integration gives the company
+     *
+     * @var ?array<string> $tags
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('tags')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $tags = null;
+
+    /**
      * An array of telephones for this company
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\EnrichTelephone> $telephones
@@ -203,6 +241,15 @@ class EnrichCompany
     #[\Speakeasy\Serializer\Annotation\Type('array<\Unified\Unified_to\Models\Shared\EnrichTelephone>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?array $telephones = null;
+
+    /**
+     * The total amount the company has raised across all funding rounds, in USD
+     *
+     * @var ?float $totalFundingAmount
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('total_funding_amount')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?float $totalFundingAmount = null;
 
     /**
      * The twitter handle of the company
@@ -271,6 +318,9 @@ class EnrichCompany
      * @param  ?string  $id
      * @param  ?string  $industry
      * @param  ?string  $instagramUrl
+     * @param  ?float  $lastFundingAmount
+     * @param  ?\DateTime  $lastFundingAt
+     * @param  ?\Unified\Unified_to\Models\Shared\LastFundingType  $lastFundingType
      * @param  ?string  $linkedinUrl
      * @param  ?string  $logoUrl
      * @param  ?float  $naicsCode
@@ -279,7 +329,9 @@ class EnrichCompany
      * @param  ?string  $revenue
      * @param  ?float  $sicCode
      * @param  ?string  $stock
+     * @param  ?array<string>  $tags
      * @param  ?array<\Unified\Unified_to\Models\Shared\EnrichTelephone>  $telephones
+     * @param  ?float  $totalFundingAmount
      * @param  ?string  $twitterHandle
      * @param  ?string  $twitterUrl
      * @param  ?\DateTime  $updatedAt
@@ -288,7 +340,7 @@ class EnrichCompany
      * @param  ?string  $youtubeUrl
      * @phpstan-pure
      */
-    public function __construct(?PropertyEnrichCompanyAddress $address = null, ?float $alexaRank = null, ?\DateTime $createdAt = null, ?string $crunchbaseUrl = null, ?string $description = null, ?string $domain = null, ?string $employees = null, ?string $exchange = null, ?string $facebookUrl = null, ?string $id = null, ?string $industry = null, ?string $instagramUrl = null, ?string $linkedinUrl = null, ?string $logoUrl = null, ?float $naicsCode = null, ?string $name = null, ?array $raw = null, ?string $revenue = null, ?float $sicCode = null, ?string $stock = null, ?array $telephones = null, ?string $twitterHandle = null, ?string $twitterUrl = null, ?\DateTime $updatedAt = null, ?float $yearFounded = null, ?string $yelpUrl = null, ?string $youtubeUrl = null)
+    public function __construct(?PropertyEnrichCompanyAddress $address = null, ?float $alexaRank = null, ?\DateTime $createdAt = null, ?string $crunchbaseUrl = null, ?string $description = null, ?string $domain = null, ?string $employees = null, ?string $exchange = null, ?string $facebookUrl = null, ?string $id = null, ?string $industry = null, ?string $instagramUrl = null, ?float $lastFundingAmount = null, ?\DateTime $lastFundingAt = null, ?LastFundingType $lastFundingType = null, ?string $linkedinUrl = null, ?string $logoUrl = null, ?float $naicsCode = null, ?string $name = null, ?array $raw = null, ?string $revenue = null, ?float $sicCode = null, ?string $stock = null, ?array $tags = null, ?array $telephones = null, ?float $totalFundingAmount = null, ?string $twitterHandle = null, ?string $twitterUrl = null, ?\DateTime $updatedAt = null, ?float $yearFounded = null, ?string $yelpUrl = null, ?string $youtubeUrl = null)
     {
         $this->address = $address;
         $this->alexaRank = $alexaRank;
@@ -302,6 +354,9 @@ class EnrichCompany
         $this->id = $id;
         $this->industry = $industry;
         $this->instagramUrl = $instagramUrl;
+        $this->lastFundingAmount = $lastFundingAmount;
+        $this->lastFundingAt = $lastFundingAt;
+        $this->lastFundingType = $lastFundingType;
         $this->linkedinUrl = $linkedinUrl;
         $this->logoUrl = $logoUrl;
         $this->naicsCode = $naicsCode;
@@ -310,7 +365,9 @@ class EnrichCompany
         $this->revenue = $revenue;
         $this->sicCode = $sicCode;
         $this->stock = $stock;
+        $this->tags = $tags;
         $this->telephones = $telephones;
+        $this->totalFundingAmount = $totalFundingAmount;
         $this->twitterHandle = $twitterHandle;
         $this->twitterUrl = $twitterUrl;
         $this->updatedAt = $updatedAt;

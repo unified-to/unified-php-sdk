@@ -43,7 +43,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
+        id: '67b19629-ac2b-4e79-b2fc-5c4ed0832ca9',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -56,7 +56,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-20T02:41:59.834Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-20T20:29:32.892Z'),
     ),
     connectionId: '<id>',
 );
@@ -106,7 +106,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
+        id: '67b19629-ac2b-4e79-b2fc-5c4ed0832ca9',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -119,7 +119,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-20T02:41:59.834Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-20T20:29:32.892Z'),
     ),
     connectionId: '<id>',
 );
@@ -1034,6 +1034,7 @@ if ($response->accountingAccount !== null) {
 * [removeAtsCompany](docs/sdks/company/README.md#removeatscompany) - Remove a company
 * [removeCrmCompany](docs/sdks/company/README.md#removecrmcompany) - Remove a company
 * [removeHrisCompany](docs/sdks/company/README.md#removehriscompany) - Remove a company
+* [searchEnrichCompanies](docs/sdks/company/README.md#searchenrichcompanies) - Search for companies
 * [updateAtsCompany](docs/sdks/company/README.md#updateatscompany) - Update a company
 * [updateCrmCompany](docs/sdks/company/README.md#updatecrmcompany) - Update a company
 * [updateHrisCompany](docs/sdks/company/README.md#updatehriscompany) - Update a company
@@ -1452,6 +1453,8 @@ if ($response->accountingAccount !== null) {
 
 * [listEnrichCompanies](docs/sdks/enrich/README.md#listenrichcompanies) - Retrieve enrichment information for a company
 * [listEnrichPeople](docs/sdks/enrich/README.md#listenrichpeople) - Retrieve enrichment information for a person
+* [searchEnrichCompanies](docs/sdks/enrich/README.md#searchenrichcompanies) - Search for companies
+* [searchEnrichPeople](docs/sdks/enrich/README.md#searchenrichpeople) - Search for people
 
 ### [Environment](docs/sdks/environment/README.md)
 
@@ -2499,6 +2502,7 @@ if ($response->accountingAccount !== null) {
 * [listEnrichPeople](docs/sdks/person/README.md#listenrichpeople) - Retrieve enrichment information for a person
 * [listUnifiedPeople](docs/sdks/person/README.md#listunifiedpeople) - Search for persons by email addresses
 * [removeUnifiedPerson](docs/sdks/person/README.md#removeunifiedperson) - Erase email addresses from the unified persons
+* [searchEnrichPeople](docs/sdks/person/README.md#searchenrichpeople) - Search for people
 
 ### [Pipeline](docs/sdks/pipeline/README.md)
 
@@ -3620,7 +3624,7 @@ try {
             currency: 'CAD',
             customerDefinedCode: '6170',
             description: 'Comedo vilitas harum cupiditate animus quo iste.',
-            id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
+            id: '67b19629-ac2b-4e79-b2fc-5c4ed0832ca9',
             isPayable: false,
             metadata: [],
             name: 'Savings Account',
@@ -3633,7 +3637,7 @@ try {
                 ),
             ],
             type: Shared\Type::AccountsReceivable,
-            updatedAt: Utils\Utils::parseDateTime('2023-08-20T02:41:59.834Z'),
+            updatedAt: Utils\Utils::parseDateTime('2023-08-20T20:29:32.892Z'),
         ),
         connectionId: '<id>',
     );
@@ -3691,7 +3695,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
+        id: '67b19629-ac2b-4e79-b2fc-5c4ed0832ca9',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -3704,7 +3708,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-20T02:41:59.834Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-20T20:29:32.892Z'),
     ),
     connectionId: '<id>',
 );
@@ -3745,7 +3749,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
+        id: '67b19629-ac2b-4e79-b2fc-5c4ed0832ca9',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -3758,7 +3762,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-20T02:41:59.834Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-20T20:29:32.892Z'),
     ),
     connectionId: '<id>',
 );

@@ -46,6 +46,15 @@ class TicketingNote
     public ?string $id = null;
 
     /**
+     * Whether the note is internal (visible to agents only) rather than a reply the customer can see. Defaults to true (internal) on create
+     *
+     * @var ?bool $isPrivate
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('is_private')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $isPrivate = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\TicketingMetadata> $metadata
@@ -97,6 +106,7 @@ class TicketingNote
      * @param  ?string  $customerId
      * @param  ?string  $description
      * @param  ?string  $id
+     * @param  ?bool  $isPrivate
      * @param  ?array<\Unified\Unified_to\Models\Shared\TicketingMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
      * @param  ?string  $ticketId
@@ -104,12 +114,13 @@ class TicketingNote
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $customerId = null, ?string $description = null, ?string $id = null, ?array $metadata = null, ?array $raw = null, ?string $ticketId = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $customerId = null, ?string $description = null, ?string $id = null, ?bool $isPrivate = null, ?array $metadata = null, ?array $raw = null, ?string $ticketId = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->createdAt = $createdAt;
         $this->customerId = $customerId;
         $this->description = $description;
         $this->id = $id;
+        $this->isPrivate = $isPrivate;
         $this->metadata = $metadata;
         $this->raw = $raw;
         $this->ticketId = $ticketId;

@@ -37,13 +37,13 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateComputeSnapshotRequest(
     computeSnapshot: new Shared\ComputeSnapshot(
         createdAt: Utils\Utils::parseDateTime('2021-09-24T14:40:06.110Z'),
-        id: '2f2267ff-a45c-411f-afa0-230405ce7863',
+        id: '41af5909-3c71-4ca1-9b66-70d1f6e592f8',
         metadata: [],
         name: 'snap-cito',
         sizeMb: 169984,
         status: Shared\ComputeSnapshotStatus::Deleting,
         type: Shared\ComputeSnapshotType::Disk,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-16T03:07:03.950Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-18T17:23:59.790Z'),
     ),
     connectionId: '<id>',
 );
@@ -200,13 +200,13 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchComputeSnapshotRequest(
     computeSnapshot: new Shared\ComputeSnapshot(
         createdAt: Utils\Utils::parseDateTime('2021-09-24T14:40:06.110Z'),
-        id: '9f6fe909-5110-41bf-bcff-06d4179e30eb',
+        id: 'e39b4d61-7d7b-4eea-8ce2-a13a82d06331',
         metadata: [],
         name: 'snap-cito',
         sizeMb: 169984,
         status: Shared\ComputeSnapshotStatus::Deleting,
         type: Shared\ComputeSnapshotType::Disk,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-16T03:07:03.953Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-18T17:23:59.792Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -314,13 +314,13 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateComputeSnapshotRequest(
     computeSnapshot: new Shared\ComputeSnapshot(
         createdAt: Utils\Utils::parseDateTime('2021-09-24T14:40:06.110Z'),
-        id: '9f6fe909-5110-41bf-bcff-06d4179e30eb',
+        id: 'e39b4d61-7d7b-4eea-8ce2-a13a82d06331',
         metadata: [],
         name: 'snap-cito',
         sizeMb: 169984,
         status: Shared\ComputeSnapshotStatus::Deleting,
         type: Shared\ComputeSnapshotType::Disk,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-16T03:07:03.953Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-18T17:23:59.792Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

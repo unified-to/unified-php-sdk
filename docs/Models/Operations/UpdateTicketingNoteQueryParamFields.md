@@ -14,3 +14,4 @@
 | `UserId`      | user_id       |
 | `Metadata`    | metadata      |
 | `Raw`         | raw           |
+| `IsPrivate`   | is_private    |

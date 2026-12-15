@@ -48,17 +48,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateShippingLabelRequest(
     shippingLabel: new Shared\ShippingLabel(
         createdAt: Utils\Utils::parseDateTime('2022-11-18T16:45:38.067Z'),
-        id: '9f61847b-9c6c-44b2-a2f2-0347d9b4a366',
+        id: '603b275d-5b98-4fb2-9972-c5a96223fd72',
         isVoided: false,
         labelCost: 40.83653403213248,
         labelCostCurrency: 'USD',
         labelFormat: Shared\LabelFormat::Png,
-        labelUrl: 'https://labels.example.com/9f61847b-9c6c-44b2-a2f2-0347d9b4a366.pdf',
+        labelUrl: 'https://labels.example.com/603b275d-5b98-4fb2-9972-c5a96223fd72.pdf',
         metadata: [],
         serviceCode: 'GIz',
         status: Shared\ShippingLabelStatus::Exception,
         trackingNumber: '0FOIBUJ6DZYJ',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-18T00:57:06.642Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-19T02:42:58.060Z'),
     ),
     connectionId: '<id>',
 );
@@ -114,7 +114,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateShippingRateRequest(
     shippingRate: new Shared\ShippingRate(
         currency: 'USD',
-        id: 'cfb19c9a-5044-4ad9-9a05-ebae0a39bd9a',
+        id: '97967b10-1986-47c0-bd0e-607ef6f8fd91',
         metadata: [],
         rates: [
             new Shared\ShippingRateRate(
@@ -186,7 +186,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateShippingShipmentRequest(
     shippingShipment: new Shared\ShippingShipment(
         createdAt: Utils\Utils::parseDateTime('2022-09-12T03:11:28.960Z'),
-        id: 'ff0cf2af-ee76-4d60-a276-4d6b8eb8e237',
+        id: '903f84f0-e6d0-4f45-acce-747dc75140ef',
         isReturn: false,
         lineitems: [],
         metadata: [],
@@ -196,7 +196,7 @@ $request = new Operations\CreateShippingShipmentRequest(
         serviceCode: 'OVERNIGHT',
         shippedAt: Utils\Utils::parseDateTime('2022-09-12T07:26:48.479Z'),
         status: Shared\ShippingShipmentStatus::Delivered,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-17T12:06:43.576Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-17T15:06:20.789Z'),
     ),
     connectionId: '<id>',
 );
@@ -656,17 +656,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchShippingLabelRequest(
     shippingLabel: new Shared\ShippingLabel(
         createdAt: Utils\Utils::parseDateTime('2022-11-18T16:45:38.067Z'),
-        id: 'c9603d72-c6a3-47cc-b027-779cf9925317',
+        id: '0bfe3ff1-b4c1-4c27-b07c-cb22a8023106',
         isVoided: false,
         labelCost: 40.83653403213248,
         labelCostCurrency: 'USD',
         labelFormat: Shared\LabelFormat::Png,
-        labelUrl: 'https://labels.example.com/c9603d72-c6a3-47cc-b027-779cf9925317.pdf',
+        labelUrl: 'https://labels.example.com/0bfe3ff1-b4c1-4c27-b07c-cb22a8023106.pdf',
         metadata: [],
         serviceCode: 'GIz',
         status: Shared\ShippingLabelStatus::Exception,
         trackingNumber: '0FOIBUJ6DZYJ',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-18T00:57:06.643Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-19T02:42:58.062Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -723,7 +723,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchShippingShipmentRequest(
     shippingShipment: new Shared\ShippingShipment(
         createdAt: Utils\Utils::parseDateTime('2022-09-12T03:11:28.960Z'),
-        id: '9525def9-eb39-4b5a-ac45-5b1ba09733f5',
+        id: '214aaddd-9c3b-4111-badf-7ec22996d1cb',
         isReturn: false,
         lineitems: [],
         metadata: [],
@@ -733,7 +733,7 @@ $request = new Operations\PatchShippingShipmentRequest(
         serviceCode: 'OVERNIGHT',
         shippedAt: Utils\Utils::parseDateTime('2022-09-12T07:26:48.479Z'),
         status: Shared\ShippingShipmentStatus::Delivered,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-17T12:06:43.577Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-17T15:06:20.790Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -892,17 +892,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateShippingLabelRequest(
     shippingLabel: new Shared\ShippingLabel(
         createdAt: Utils\Utils::parseDateTime('2022-11-18T16:45:38.067Z'),
-        id: 'c9603d72-c6a3-47cc-b027-779cf9925317',
+        id: '0bfe3ff1-b4c1-4c27-b07c-cb22a8023106',
         isVoided: false,
         labelCost: 40.83653403213248,
         labelCostCurrency: 'USD',
         labelFormat: Shared\LabelFormat::Png,
-        labelUrl: 'https://labels.example.com/c9603d72-c6a3-47cc-b027-779cf9925317.pdf',
+        labelUrl: 'https://labels.example.com/0bfe3ff1-b4c1-4c27-b07c-cb22a8023106.pdf',
         metadata: [],
         serviceCode: 'GIz',
         status: Shared\ShippingLabelStatus::Exception,
         trackingNumber: '0FOIBUJ6DZYJ',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-18T00:57:06.643Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-19T02:42:58.062Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -959,7 +959,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateShippingShipmentRequest(
     shippingShipment: new Shared\ShippingShipment(
         createdAt: Utils\Utils::parseDateTime('2022-09-12T03:11:28.960Z'),
-        id: '9525def9-eb39-4b5a-ac45-5b1ba09733f5',
+        id: '214aaddd-9c3b-4111-badf-7ec22996d1cb',
         isReturn: false,
         lineitems: [],
         metadata: [],
@@ -969,7 +969,7 @@ $request = new Operations\UpdateShippingShipmentRequest(
         serviceCode: 'OVERNIGHT',
         shippedAt: Utils\Utils::parseDateTime('2022-09-12T07:26:48.479Z'),
         status: Shared\ShippingShipmentStatus::Delivered,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-17T12:06:43.577Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-17T15:06:20.790Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
