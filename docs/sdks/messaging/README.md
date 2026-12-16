@@ -47,13 +47,13 @@ $request = new Operations\CreateMessagingChannelRequest(
         createdAt: Utils\Utils::parseDateTime('2023-10-05T02:09:22.795Z'),
         description: 'Triduana tenuis.',
         hasSubchannels: true,
-        id: '056ccee4-17ca-4e38-a799-0b5c2aadb78e',
+        id: '8a317773-8d4a-4379-accf-e450c143228c',
         isActive: false,
         isPrivate: true,
         members: [],
         metadata: [],
         name: 'tutis',
-        updatedAt: Utils\Utils::parseDateTime('2026-07-07T22:28:13.587Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-08T20:03:14.838Z'),
         webUrl: 'https://blue-intent.biz',
     ),
     connectionId: '<id>',
@@ -111,17 +111,17 @@ $request = new Operations\CreateMessagingMessageRequest(
     messagingMessage: new Shared\MessagingMessage(
         attachments: [
             new Shared\MessagingAttachment(
-                contentIdentifier: 'b94ec4a8-d513-4e02-87ec-acbcead623e8',
+                contentIdentifier: '13b3acdf-5e06-4e8a-a883-de8e0fbc8494',
                 contentType: 'coaegresco',
                 downloadUrl: 'https://rotating-advertisement.org',
                 filename: 'super',
-                messageId: 'd53fa8bf-4f14-4a23-8689-96f0dd4fe8d2',
+                messageId: 'ebef0796-62ca-4f6b-b98a-5c1c1dddfe09',
                 size: 327,
             ),
         ],
         buttons: [
             new Shared\MessagingButton(
-                id: 'c54f838f-40af-4f86-8b2f-50d327505a3a',
+                id: '3807b396-4eb7-48e6-83ed-c03a634dae8f',
                 text: 'comparo',
             ),
         ],
@@ -129,7 +129,7 @@ $request = new Operations\CreateMessagingMessageRequest(
         destinationMembers: [],
         hasChildren: true,
         hiddenMembers: [],
-        id: 'd53fa8bf-4f14-4a23-8689-96f0dd4fe8d2',
+        id: 'ebef0796-62ca-4f6b-b98a-5c1c1dddfe09',
         isUnread: false,
         mentionedMembers: [],
         message: 'Sum utique aliquid.',
@@ -138,7 +138,7 @@ $request = new Operations\CreateMessagingMessageRequest(
         metadata: [],
         reactions: [],
         subject: 'Summisse in.',
-        updatedAt: Utils\Utils::parseDateTime('2023-08-04T20:08:19.548Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-05T04:29:53.202Z'),
         webUrl: 'https://grumpy-kit.net',
     ),
     connectionId: '<id>',
@@ -273,7 +273,7 @@ if ($response->messagingMessage !== null) {
 
 ## listMessagingChannels
 
-Returns a list of MessagingChannels. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of MessagingChannels. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -323,7 +323,7 @@ if ($response->messagingChannels !== null) {
 
 ## listMessagingMessages
 
-Returns a list of MessagingMessages. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of MessagingMessages. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -399,13 +399,13 @@ $request = new Operations\PatchMessagingChannelRequest(
         createdAt: Utils\Utils::parseDateTime('2023-10-05T02:09:22.795Z'),
         description: 'Triduana tenuis.',
         hasSubchannels: true,
-        id: 'b37c55e3-d1e3-4f64-a551-585b879fd4f2',
+        id: '6bb993e1-95c4-4ecf-bf53-c361288a7e9b',
         isActive: false,
         isPrivate: true,
         members: [],
         metadata: [],
         name: 'tutis',
-        updatedAt: Utils\Utils::parseDateTime('2026-07-07T22:28:13.592Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-08T20:03:14.842Z'),
         webUrl: 'https://blue-intent.biz',
     ),
     connectionId: '<id>',
@@ -467,7 +467,7 @@ $request = new Operations\PatchMessagingEventRequest(
             name: '',
         ),
         createdAt: Utils\Utils::parseDateTime('2019-05-30T19:44:46.461Z'),
-        id: '56b40dd0-837e-4b0c-8c37-61d22c09130e',
+        id: 'eb81fee7-ef47-4689-b1d1-1a42cb720462',
         isReplacingOriginal: false,
         metadata: [],
         type: Shared\MessagingEventType::ButtonClick,
@@ -528,17 +528,17 @@ $request = new Operations\PatchMessagingMessageRequest(
     messagingMessage: new Shared\MessagingMessage(
         attachments: [
             new Shared\MessagingAttachment(
-                contentIdentifier: 'dac8c8d1-37cd-41c0-baf9-e590f7d418f0',
+                contentIdentifier: '68a7c561-2cdd-4692-b29d-1b44321e1c52',
                 contentType: 'coaegresco',
                 downloadUrl: 'https://rotating-advertisement.org',
                 filename: 'super',
-                messageId: 'd7fb75c1-c44d-4b34-9900-9668e1135266',
+                messageId: '7d3f2a34-6c90-4548-8f94-b789a4afe566',
                 size: 327,
             ),
         ],
         buttons: [
             new Shared\MessagingButton(
-                id: '18010e02-49c4-46dd-ac61-77cae19326a0',
+                id: 'fc811e55-1ab2-4504-ac39-b9c67ac51a9d',
                 text: 'comparo',
             ),
         ],
@@ -546,7 +546,7 @@ $request = new Operations\PatchMessagingMessageRequest(
         destinationMembers: [],
         hasChildren: true,
         hiddenMembers: [],
-        id: 'd7fb75c1-c44d-4b34-9900-9668e1135266',
+        id: '7d3f2a34-6c90-4548-8f94-b789a4afe566',
         isUnread: false,
         mentionedMembers: [],
         message: 'Sum utique aliquid.',
@@ -555,7 +555,7 @@ $request = new Operations\PatchMessagingMessageRequest(
         metadata: [],
         reactions: [],
         subject: 'Summisse in.',
-        updatedAt: Utils\Utils::parseDateTime('2023-08-04T20:08:19.551Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-05T04:29:53.206Z'),
         webUrl: 'https://grumpy-kit.net',
     ),
     connectionId: '<id>',
@@ -717,13 +717,13 @@ $request = new Operations\UpdateMessagingChannelRequest(
         createdAt: Utils\Utils::parseDateTime('2023-10-05T02:09:22.795Z'),
         description: 'Triduana tenuis.',
         hasSubchannels: true,
-        id: 'b37c55e3-d1e3-4f64-a551-585b879fd4f2',
+        id: '6bb993e1-95c4-4ecf-bf53-c361288a7e9b',
         isActive: false,
         isPrivate: true,
         members: [],
         metadata: [],
         name: 'tutis',
-        updatedAt: Utils\Utils::parseDateTime('2026-07-07T22:28:13.592Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-08T20:03:14.842Z'),
         webUrl: 'https://blue-intent.biz',
     ),
     connectionId: '<id>',
@@ -785,7 +785,7 @@ $request = new Operations\UpdateMessagingEventRequest(
             name: '',
         ),
         createdAt: Utils\Utils::parseDateTime('2019-05-30T19:44:46.461Z'),
-        id: '56b40dd0-837e-4b0c-8c37-61d22c09130e',
+        id: 'eb81fee7-ef47-4689-b1d1-1a42cb720462',
         isReplacingOriginal: false,
         metadata: [],
         type: Shared\MessagingEventType::ButtonClick,
@@ -846,17 +846,17 @@ $request = new Operations\UpdateMessagingMessageRequest(
     messagingMessage: new Shared\MessagingMessage(
         attachments: [
             new Shared\MessagingAttachment(
-                contentIdentifier: 'dac8c8d1-37cd-41c0-baf9-e590f7d418f0',
+                contentIdentifier: '68a7c561-2cdd-4692-b29d-1b44321e1c52',
                 contentType: 'coaegresco',
                 downloadUrl: 'https://rotating-advertisement.org',
                 filename: 'super',
-                messageId: 'd7fb75c1-c44d-4b34-9900-9668e1135266',
+                messageId: '7d3f2a34-6c90-4548-8f94-b789a4afe566',
                 size: 327,
             ),
         ],
         buttons: [
             new Shared\MessagingButton(
-                id: '18010e02-49c4-46dd-ac61-77cae19326a0',
+                id: 'fc811e55-1ab2-4504-ac39-b9c67ac51a9d',
                 text: 'comparo',
             ),
         ],
@@ -864,7 +864,7 @@ $request = new Operations\UpdateMessagingMessageRequest(
         destinationMembers: [],
         hasChildren: true,
         hiddenMembers: [],
-        id: 'd7fb75c1-c44d-4b34-9900-9668e1135266',
+        id: '7d3f2a34-6c90-4548-8f94-b789a4afe566',
         isUnread: false,
         mentionedMembers: [],
         message: 'Sum utique aliquid.',
@@ -873,7 +873,7 @@ $request = new Operations\UpdateMessagingMessageRequest(
         metadata: [],
         reactions: [],
         subject: 'Summisse in.',
-        updatedAt: Utils\Utils::parseDateTime('2023-08-04T20:08:19.551Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-05T04:29:53.206Z'),
         webUrl: 'https://grumpy-kit.net',
     ),
     connectionId: '<id>',

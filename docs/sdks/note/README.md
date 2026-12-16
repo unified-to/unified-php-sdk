@@ -38,10 +38,10 @@ $request = new Operations\CreateTicketingNoteRequest(
     ticketingNote: new Shared\TicketingNote(
         createdAt: Utils\Utils::parseDateTime('2019-07-23T15:05:03.241Z'),
         description: 'Vitiosus recusandae tristis.',
-        id: '5643125a-c34a-4583-9d23-a1ed20e7d364',
+        id: '4f75a703-164e-4cab-beeb-1e34943bff3e',
         isPrivate: true,
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2024-11-07T13:42:20.054Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-11-08T07:36:46.445Z'),
     ),
     connectionId: '<id>',
 );
@@ -124,7 +124,7 @@ if ($response->ticketingNote !== null) {
 
 ## listTicketingNotes
 
-Returns a list of TicketingNotes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of TicketingNotes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -199,10 +199,10 @@ $request = new Operations\PatchTicketingNoteRequest(
     ticketingNote: new Shared\TicketingNote(
         createdAt: Utils\Utils::parseDateTime('2019-07-23T15:05:03.241Z'),
         description: 'Vitiosus recusandae tristis.',
-        id: 'b24e120e-41fc-44ec-aaf0-c321a0d16b2d',
+        id: '5b838755-8c81-4b0a-b339-c0c5099f558f',
         isPrivate: true,
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2024-11-07T13:42:20.056Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-11-08T07:36:46.450Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -311,10 +311,10 @@ $request = new Operations\UpdateTicketingNoteRequest(
     ticketingNote: new Shared\TicketingNote(
         createdAt: Utils\Utils::parseDateTime('2019-07-23T15:05:03.241Z'),
         description: 'Vitiosus recusandae tristis.',
-        id: 'b24e120e-41fc-44ec-aaf0-c321a0d16b2d',
+        id: '5b838755-8c81-4b0a-b339-c0c5099f558f',
         isPrivate: true,
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2024-11-07T13:42:20.056Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-11-08T07:36:46.450Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

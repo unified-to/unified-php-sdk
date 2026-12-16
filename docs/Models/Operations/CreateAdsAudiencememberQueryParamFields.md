@@ -11,6 +11,9 @@
 | `OrganizationId`           | organization_id            |
 | `AudienceId`               | audience_id                |
 | `Action`                   | action                     |
+| `Members`                  | members                    |
+| `IsHashed`                 | is_hashed                  |
+| `MemberCount`              | member_count               |
 | `Emails`                   | emails                     |
 | `Telephones`               | telephones                 |
 | `FirstName`                | first_name                 |

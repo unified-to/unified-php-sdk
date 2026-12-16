@@ -54,7 +54,7 @@ $request = new Operations\CreateComputeInstanceRequest(
         ],
         gpuCount: 0,
         hasInternetAccess: true,
-        id: 'ae910ec5-8911-46a4-a403-32ab72e16967',
+        id: 'dade6aef-e127-4c96-bcec-811fce830476',
         image: 'ubuntu:24.04',
         market: Shared\Market::Spot,
         memoryMb: 2048,
@@ -69,11 +69,11 @@ $request = new Operations\CreateComputeInstanceRequest(
             port: 22,
             username: 'root',
         ),
-        startedAt: Utils\Utils::parseDateTime('2025-04-26T09:50:42.074Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-04-27T01:05:07.867Z'),
         status: Shared\ComputeInstanceStatus::Error,
         statusReason: 'Alioqui reiciendis arca.',
         type: Shared\ComputeInstanceType::Baremetal,
-        updatedAt: Utils\Utils::parseDateTime('2025-07-22T18:38:00.445Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-23T11:18:10.415Z'),
     ),
     connectionId: '<id>',
 );
@@ -156,7 +156,7 @@ if ($response->computeInstance !== null) {
 
 ## listComputeInstances
 
-Returns a list of ComputeInstances. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ComputeInstances. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -247,7 +247,7 @@ $request = new Operations\PatchComputeInstanceRequest(
         ],
         gpuCount: 0,
         hasInternetAccess: true,
-        id: '2c82e58d-13a6-400c-b0f7-71c1412f7476',
+        id: '74aad929-1643-495d-9d40-0310f0a84f43',
         image: 'ubuntu:24.04',
         market: Shared\Market::Spot,
         memoryMb: 2048,
@@ -262,11 +262,11 @@ $request = new Operations\PatchComputeInstanceRequest(
             port: 22,
             username: 'root',
         ),
-        startedAt: Utils\Utils::parseDateTime('2025-04-26T09:50:42.080Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-04-27T01:05:07.878Z'),
         status: Shared\ComputeInstanceStatus::Error,
         statusReason: 'Alioqui reiciendis arca.',
         type: Shared\ComputeInstanceType::Baremetal,
-        updatedAt: Utils\Utils::parseDateTime('2025-07-22T18:38:00.452Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-23T11:18:10.427Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -391,7 +391,7 @@ $request = new Operations\UpdateComputeInstanceRequest(
         ],
         gpuCount: 0,
         hasInternetAccess: true,
-        id: '2c82e58d-13a6-400c-b0f7-71c1412f7476',
+        id: '74aad929-1643-495d-9d40-0310f0a84f43',
         image: 'ubuntu:24.04',
         market: Shared\Market::Spot,
         memoryMb: 2048,
@@ -406,11 +406,11 @@ $request = new Operations\UpdateComputeInstanceRequest(
             port: 22,
             username: 'root',
         ),
-        startedAt: Utils\Utils::parseDateTime('2025-04-26T09:50:42.080Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-04-27T01:05:07.878Z'),
         status: Shared\ComputeInstanceStatus::Error,
         statusReason: 'Alioqui reiciendis arca.',
         type: Shared\ComputeInstanceType::Baremetal,
-        updatedAt: Utils\Utils::parseDateTime('2025-07-22T18:38:00.452Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-23T11:18:10.427Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -43,7 +43,7 @@ $request = new Operations\CreateDmsVehicleRequest(
         description: '2023 Citroën Silverado',
         exteriorColor: 'lavender',
         fuelType: Shared\FuelType::Electric,
-        id: '5608ca51-7f05-4cd6-a7ad-e7d4163818bd',
+        id: '55b0171a-3529-4817-9084-f3671daf4b4a',
         imageUrls: [
             'https://picsum.photos/seed/tOUr5K/1358/1877',
         ],
@@ -83,7 +83,7 @@ $request = new Operations\CreateDmsVehicleRequest(
         transmission: 'Manual',
         trim: 'Base',
         type: Shared\DmsVehicleType::Suv,
-        updatedAt: Utils\Utils::parseDateTime('2023-11-12T00:27:50.013Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-11-12T12:17:08.021Z'),
         vin: 'C29ZDU474DDR70955',
         warrantyExpiresAt: Utils\Utils::parseDateTime('2022-03-28T09:10:09.889Z'),
         year: 2023,
@@ -169,7 +169,7 @@ if ($response->dmsVehicle !== null) {
 
 ## listDmsVehicles
 
-Returns a list of DmsVehicles. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DmsVehicles. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -250,7 +250,7 @@ $request = new Operations\PatchDmsVehicleRequest(
         description: '2023 Citroën Silverado',
         exteriorColor: 'lavender',
         fuelType: Shared\FuelType::Electric,
-        id: '3eeb971a-2ebb-4837-bee9-0b962b41b3fd',
+        id: '6ccdaa62-6b0d-4c18-b49e-b146b3d4fd8b',
         imageUrls: [
             'https://picsum.photos/seed/tOUr5K/1358/1877',
         ],
@@ -290,7 +290,7 @@ $request = new Operations\PatchDmsVehicleRequest(
         transmission: 'Manual',
         trim: 'Base',
         type: Shared\DmsVehicleType::Suv,
-        updatedAt: Utils\Utils::parseDateTime('2023-11-12T00:27:50.019Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-11-12T12:17:08.028Z'),
         vin: 'C29ZDU474DDR70955',
         warrantyExpiresAt: Utils\Utils::parseDateTime('2022-03-28T09:10:09.889Z'),
         year: 2023,
@@ -357,7 +357,7 @@ $request = new Operations\UpdateDmsVehicleRequest(
         description: '2023 Citroën Silverado',
         exteriorColor: 'lavender',
         fuelType: Shared\FuelType::Electric,
-        id: '3eeb971a-2ebb-4837-bee9-0b962b41b3fd',
+        id: '6ccdaa62-6b0d-4c18-b49e-b146b3d4fd8b',
         imageUrls: [
             'https://picsum.photos/seed/tOUr5K/1358/1877',
         ],
@@ -397,7 +397,7 @@ $request = new Operations\UpdateDmsVehicleRequest(
         transmission: 'Manual',
         trim: 'Base',
         type: Shared\DmsVehicleType::Suv,
-        updatedAt: Utils\Utils::parseDateTime('2023-11-12T00:27:50.019Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-11-12T12:17:08.028Z'),
         vin: 'C29ZDU474DDR70955',
         warrantyExpiresAt: Utils\Utils::parseDateTime('2022-03-28T09:10:09.889Z'),
         year: 2023,

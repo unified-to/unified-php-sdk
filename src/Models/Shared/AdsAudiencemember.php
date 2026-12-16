@@ -12,6 +12,7 @@ namespace Unified\Unified_to\Models\Shared;
 class AdsAudiencemember
 {
     /**
+     * ADD or REMOVE, for every person in this upload
      *
      * @var ?\Unified\Unified_to\Models\Shared\Action $action
      */
@@ -114,12 +115,22 @@ class AdsAudiencemember
     public ?string $firstName = null;
 
     /**
+     * The platform's upload / request id for this upload
      *
      * @var ?string $id
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('id')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $id = null;
+
+    /**
+     * emails and telephones are already normalized and SHA-256 hashed (lowercase hex), so they are sent as given
+     *
+     * @var ?bool $isHashed
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('is_hashed')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $isHashed = null;
 
     /**
      * Job title (LinkedIn contact lists)
@@ -137,6 +148,25 @@ class AdsAudiencemember
     #[\Speakeasy\Serializer\Annotation\SerializedName('last_name')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $lastName = null;
+
+    /**
+     * Number of people sent to the platform in this upload
+     *
+     * @var ?float $memberCount
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('member_count')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?float $memberCount = null;
+
+    /**
+     * The people in this upload
+     *
+     * @var ?array<\Unified\Unified_to\Models\Shared\AdsAudiencememberPerson> $members
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('members')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Unified\Unified_to\Models\Shared\AdsAudiencememberPerson>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $members = null;
 
     /**
      * $metadata
@@ -216,8 +246,11 @@ class AdsAudiencemember
      * @param  ?array<string>  $externalIdentifiers
      * @param  ?string  $firstName
      * @param  ?string  $id
+     * @param  ?bool  $isHashed
      * @param  ?string  $jobTitle
      * @param  ?string  $lastName
+     * @param  ?float  $memberCount
+     * @param  ?array<\Unified\Unified_to\Models\Shared\AdsAudiencememberPerson>  $members
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?array<string>  $mobileIdentifiers
      * @param  ?string  $organizationId
@@ -227,7 +260,7 @@ class AdsAudiencemember
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?Action $action = null, ?AdPersonalizationConsent $adPersonalizationConsent = null, ?AdUserDataConsent $adUserDataConsent = null, ?string $audienceId = null, ?string $companyDomain = null, ?string $companyName = null, ?string $country = null, ?\DateTime $createdAt = null, ?array $emails = null, ?array $externalIdentifiers = null, ?string $firstName = null, ?string $id = null, ?string $jobTitle = null, ?string $lastName = null, ?array $metadata = null, ?array $mobileIdentifiers = null, ?string $organizationId = null, ?string $postalCode = null, ?array $raw = null, ?array $telephones = null, ?\DateTime $updatedAt = null)
+    public function __construct(?Action $action = null, ?AdPersonalizationConsent $adPersonalizationConsent = null, ?AdUserDataConsent $adUserDataConsent = null, ?string $audienceId = null, ?string $companyDomain = null, ?string $companyName = null, ?string $country = null, ?\DateTime $createdAt = null, ?array $emails = null, ?array $externalIdentifiers = null, ?string $firstName = null, ?string $id = null, ?bool $isHashed = null, ?string $jobTitle = null, ?string $lastName = null, ?float $memberCount = null, ?array $members = null, ?array $metadata = null, ?array $mobileIdentifiers = null, ?string $organizationId = null, ?string $postalCode = null, ?array $raw = null, ?array $telephones = null, ?\DateTime $updatedAt = null)
     {
         $this->action = $action;
         $this->adPersonalizationConsent = $adPersonalizationConsent;
@@ -241,8 +274,11 @@ class AdsAudiencemember
         $this->externalIdentifiers = $externalIdentifiers;
         $this->firstName = $firstName;
         $this->id = $id;
+        $this->isHashed = $isHashed;
         $this->jobTitle = $jobTitle;
         $this->lastName = $lastName;
+        $this->memberCount = $memberCount;
+        $this->members = $members;
         $this->metadata = $metadata;
         $this->mobileIdentifiers = $mobileIdentifiers;
         $this->organizationId = $organizationId;

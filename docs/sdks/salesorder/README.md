@@ -47,13 +47,13 @@ $request = new Operations\CreateAccountingSalesorderRequest(
             regionCode: 'MT',
         ),
         categoryIds: [],
-        closedAt: Utils\Utils::parseDateTime('2023-04-08T04:22:02.627Z'),
+        closedAt: Utils\Utils::parseDateTime('2023-04-08T10:35:05.948Z'),
         createdAt: Utils\Utils::parseDateTime('2022-01-17T16:11:50.310Z'),
         currency: 'USD',
         discountAmount: 0,
         fees: [],
         fulfillmentType: Shared\FulfillmentType::Other,
-        id: '65bdbc9c-0624-4722-a9f0-22677aaa1dd8',
+        id: 'f0658ba0-00c3-4d30-a181-10ba21e33586',
         lineitems: [],
         metadata: [],
         orderNumber: '832663',
@@ -76,7 +76,7 @@ $request = new Operations\CreateAccountingSalesorderRequest(
         taxAmount: 0,
         tipAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-04-08T04:22:02.627Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-08T10:35:05.948Z'),
     ),
     connectionId: '<id>',
 );
@@ -159,7 +159,7 @@ if ($response->accountingSalesorder !== null) {
 
 ## listAccountingSalesorders
 
-Returns a list of AccountingSalesorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingSalesorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -243,13 +243,13 @@ $request = new Operations\PatchAccountingSalesorderRequest(
             regionCode: 'MT',
         ),
         categoryIds: [],
-        closedAt: Utils\Utils::parseDateTime('2023-04-08T04:22:02.633Z'),
+        closedAt: Utils\Utils::parseDateTime('2023-04-08T10:35:05.955Z'),
         createdAt: Utils\Utils::parseDateTime('2022-01-17T16:11:50.310Z'),
         currency: 'USD',
         discountAmount: 0,
         fees: [],
         fulfillmentType: Shared\FulfillmentType::Other,
-        id: 'd080d2f0-afc2-4017-9f77-2f2f3e4af970',
+        id: '92c1d1d0-16a1-47ac-b39f-389514c45a37',
         lineitems: [],
         metadata: [],
         orderNumber: '832663',
@@ -272,7 +272,7 @@ $request = new Operations\PatchAccountingSalesorderRequest(
         taxAmount: 0,
         tipAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-04-08T04:22:02.633Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-08T10:35:05.955Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -390,13 +390,13 @@ $request = new Operations\UpdateAccountingSalesorderRequest(
             regionCode: 'MT',
         ),
         categoryIds: [],
-        closedAt: Utils\Utils::parseDateTime('2023-04-08T04:22:02.633Z'),
+        closedAt: Utils\Utils::parseDateTime('2023-04-08T10:35:05.955Z'),
         createdAt: Utils\Utils::parseDateTime('2022-01-17T16:11:50.310Z'),
         currency: 'USD',
         discountAmount: 0,
         fees: [],
         fulfillmentType: Shared\FulfillmentType::Other,
-        id: 'd080d2f0-afc2-4017-9f77-2f2f3e4af970',
+        id: '92c1d1d0-16a1-47ac-b39f-389514c45a37',
         lineitems: [],
         metadata: [],
         orderNumber: '832663',
@@ -419,7 +419,7 @@ $request = new Operations\UpdateAccountingSalesorderRequest(
         taxAmount: 0,
         tipAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-04-08T04:22:02.633Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-08T10:35:05.955Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

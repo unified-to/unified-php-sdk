@@ -56,10 +56,10 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateGenaiTaskRequest(
     genaiTask: new Shared\GenaiTask(
-        completedAt: Utils\Utils::parseDateTime('2025-11-15T12:00:17.089Z'),
+        completedAt: Utils\Utils::parseDateTime('2025-11-16T08:36:55.480Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-25T20:19:33.247Z'),
         filesChanged: 19,
-        id: 'b88b3cd0-57ce-4708-a723-d73abbebed51',
+        id: '256b2426-c754-4de9-9f5d-5ac16395606a',
         instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
         linesAdded: 244,
         linesDeleted: 118,
@@ -74,12 +74,12 @@ $request = new Operations\CreateGenaiTaskRequest(
         pullrequestUrl: 'https://github.com/felicity.rowe61/eek-save/pull/383',
         repoUrl: 'https://github.com/felicity.rowe61/eek-save',
         sourceBranchIdentifier: 'main',
-        startedAt: Utils\Utils::parseDateTime('2024-06-23T03:53:24.593Z'),
+        startedAt: Utils\Utils::parseDateTime('2024-06-23T18:48:17.637Z'),
         status: Shared\GenaiTaskStatus::Blocked,
         summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
         targetBranchIdentifier: 'agent/eek-save',
         tokensUsed: 2165,
-        updatedAt: Utils\Utils::parseDateTime('2023-03-19T17:26:44.727Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-20T03:12:37.340Z'),
         webUrl: 'https://monstrous-honesty.net',
     ),
     connectionId: '<id>',
@@ -137,10 +137,10 @@ $request = new Operations\CreateTaskCommentRequest(
     taskComment: new Shared\TaskComment(
         createdAt: Utils\Utils::parseDateTime('2019-10-12T20:33:37.879Z'),
         hasChildren: false,
-        id: '4a992a34-5979-4100-a4a4-c3a01e6f97a3',
+        id: '4cd52217-262f-4db3-957c-ea4ad7ef9dab',
         metadata: [],
         text: 'Tabernus circumvenio demens placeat.',
-        updatedAt: Utils\Utils::parseDateTime('2021-10-18T18:26:54.046Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-10-19T01:29:00.101Z'),
     ),
     connectionId: '<id>',
 );
@@ -199,14 +199,14 @@ $request = new Operations\CreateTaskProjectRequest(
         description: 'Curiositas.',
         hasChildren: false,
         hasTasks: false,
-        id: '981222dd-84fa-429a-98b9-c38d5f4d1f99',
+        id: 'b9340242-7efc-4685-9dc0-7b9c56a32d53',
         metadata: [
             new Shared\TaskMetadata(
                 extraData: [
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: 'a18d2945-a4a1-4f99-9458-2723a7297622',
+                id: '53d3b271-0915-43d7-9f90-c99e68f350ea',
                 namespace: 'custom',
                 slug: 'vox',
                 value: 'decens',
@@ -216,14 +216,14 @@ $request = new Operations\CreateTaskProjectRequest(
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: 'd19d8d28-21c0-49da-b704-555ad07fef66',
+                id: 'a11ced56-8cd0-4bc7-b112-1dc58b8f8691',
                 namespace: 'custom',
                 slug: 'uterque',
                 value: 'benevolentia',
             ),
         ],
         name: 'Baby',
-        updatedAt: Utils\Utils::parseDateTime('2023-10-16T13:37:41.230Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-16T15:53:24.759Z'),
     ),
     connectionId: '<id>',
 );
@@ -280,16 +280,16 @@ $request = new Operations\CreateTaskTaskRequest(
     taskTask: new Shared\TaskTask(
         attachmentIds: [],
         createdAt: Utils\Utils::parseDateTime('2019-01-31T08:34:55.626Z'),
-        dueAt: Utils\Utils::parseDateTime('2025-10-28T05:08:45.026Z'),
+        dueAt: Utils\Utils::parseDateTime('2025-10-29T02:19:12.736Z'),
         hasChildren: true,
-        id: 'fd38d7a3-9521-4258-bdc9-864f238894fa',
+        id: 'fbb64088-8633-4eac-8887-9ba90c9df5f7',
         metadata: [],
         name: 'We need to connect the bluetooth IP sensor!',
         notes: 'Neque thymbra titulus absconditus peccatus crustulum tollo cometes. Vacuus eos cedo spero somnus utpote coadunatio denuncio adopto autus. Atrocitas vulnero concido rerum cura aveho torqueo tempore. Vomer tempore suscipit tutis clibanus valetudo vulnero pauper caput.',
         originalStatus: 'To Do',
         priority: 'MEDIUM',
         progress: 33,
-        startAt: Utils\Utils::parseDateTime('2025-09-29T19:17:16.064Z'),
+        startAt: Utils\Utils::parseDateTime('2025-09-30T16:27:43.774Z'),
         status: Shared\TaskTaskStatus::Opened,
         storyPoints: 0,
         tags: [
@@ -299,7 +299,7 @@ $request = new Operations\CreateTaskTaskRequest(
         timeSpent: 5359,
         timeSpentUnit: 'SECONDS',
         type: 'antiquus',
-        updatedAt: Utils\Utils::parseDateTime('2022-04-29T16:52:18.767Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-04-30T03:10:38.393Z'),
         url: 'https://knotty-heroine.info',
     ),
     connectionId: '<id>',
@@ -587,7 +587,7 @@ if ($response->taskTask !== null) {
 
 ## listGenaiTasks
 
-Returns a list of GenaiTasks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of GenaiTasks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -637,7 +637,7 @@ if ($response->genaiTasks !== null) {
 
 ## listTaskChanges
 
-Returns a list of TaskChanges. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of TaskChanges. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -687,7 +687,7 @@ if ($response->taskChanges !== null) {
 
 ## listTaskComments
 
-Returns a list of TaskComments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of TaskComments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -737,7 +737,7 @@ if ($response->taskComments !== null) {
 
 ## listTaskProjects
 
-Returns a list of TaskProjects. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of TaskProjects. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -787,7 +787,7 @@ if ($response->taskProjects !== null) {
 
 ## listTaskTasks
 
-Returns a list of TaskTasks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of TaskTasks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -860,10 +860,10 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchGenaiTaskRequest(
     genaiTask: new Shared\GenaiTask(
-        completedAt: Utils\Utils::parseDateTime('2025-11-15T12:00:17.096Z'),
+        completedAt: Utils\Utils::parseDateTime('2025-11-16T08:36:55.485Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-25T20:19:33.247Z'),
         filesChanged: 19,
-        id: 'bf0cdec8-9557-45e1-9258-11b8b5b58ba0',
+        id: 'ef9bf8a7-b8f5-467c-89c2-31c40ee63129',
         instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
         linesAdded: 244,
         linesDeleted: 118,
@@ -878,12 +878,12 @@ $request = new Operations\PatchGenaiTaskRequest(
         pullrequestUrl: 'https://github.com/felicity.rowe61/eek-save/pull/383',
         repoUrl: 'https://github.com/felicity.rowe61/eek-save',
         sourceBranchIdentifier: 'main',
-        startedAt: Utils\Utils::parseDateTime('2024-06-23T03:53:24.597Z'),
+        startedAt: Utils\Utils::parseDateTime('2024-06-23T18:48:17.640Z'),
         status: Shared\GenaiTaskStatus::Blocked,
         summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
         targetBranchIdentifier: 'agent/eek-save',
         tokensUsed: 2165,
-        updatedAt: Utils\Utils::parseDateTime('2023-03-19T17:26:44.730Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-20T03:12:37.343Z'),
         webUrl: 'https://monstrous-honesty.net',
     ),
     connectionId: '<id>',
@@ -942,10 +942,10 @@ $request = new Operations\PatchTaskCommentRequest(
     taskComment: new Shared\TaskComment(
         createdAt: Utils\Utils::parseDateTime('2019-10-12T20:33:37.879Z'),
         hasChildren: false,
-        id: 'c04a2ee9-00e4-40f5-8385-f67c49d4e1fb',
+        id: 'fa3a3cc7-2420-47a4-b066-63f36144d419',
         metadata: [],
         text: 'Tabernus circumvenio demens placeat.',
-        updatedAt: Utils\Utils::parseDateTime('2021-10-18T18:26:54.046Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-10-19T01:29:00.102Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1005,14 +1005,14 @@ $request = new Operations\PatchTaskProjectRequest(
         description: 'Curiositas.',
         hasChildren: false,
         hasTasks: false,
-        id: '3bf12005-3b23-4790-af1b-dde32501d88c',
+        id: 'aa1b8cc7-8515-45d3-bb44-bea99266c006',
         metadata: [
             new Shared\TaskMetadata(
                 extraData: [
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: 'f02a2467-5556-40e0-a035-c87cc861837c',
+                id: '5589b7f9-2ae9-48d2-a7ca-eb0b5fe63f6a',
                 namespace: 'custom',
                 slug: 'vox',
                 value: 'decens',
@@ -1022,14 +1022,14 @@ $request = new Operations\PatchTaskProjectRequest(
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: '5ebe8c6d-a0d8-48d4-844a-8ed00f0cb871',
+                id: 'b53fc706-0ead-46f8-8dae-61b2d3951400',
                 namespace: 'custom',
                 slug: 'uterque',
                 value: 'benevolentia',
             ),
         ],
         name: 'Baby',
-        updatedAt: Utils\Utils::parseDateTime('2023-10-16T13:37:41.231Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-16T15:53:24.759Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1087,16 +1087,16 @@ $request = new Operations\PatchTaskTaskRequest(
     taskTask: new Shared\TaskTask(
         attachmentIds: [],
         createdAt: Utils\Utils::parseDateTime('2019-01-31T08:34:55.626Z'),
-        dueAt: Utils\Utils::parseDateTime('2025-10-28T05:08:45.032Z'),
+        dueAt: Utils\Utils::parseDateTime('2025-10-29T02:19:12.746Z'),
         hasChildren: true,
-        id: '8cfb23b7-5342-4086-b6b5-60d52bf65a33',
+        id: '725cb3f7-c86a-4423-87bc-f028e60c6941',
         metadata: [],
         name: 'We need to connect the bluetooth IP sensor!',
         notes: 'Neque thymbra titulus absconditus peccatus crustulum tollo cometes. Vacuus eos cedo spero somnus utpote coadunatio denuncio adopto autus. Atrocitas vulnero concido rerum cura aveho torqueo tempore. Vomer tempore suscipit tutis clibanus valetudo vulnero pauper caput.',
         originalStatus: 'To Do',
         priority: 'MEDIUM',
         progress: 33,
-        startAt: Utils\Utils::parseDateTime('2025-09-29T19:17:16.070Z'),
+        startAt: Utils\Utils::parseDateTime('2025-09-30T16:27:43.784Z'),
         status: Shared\TaskTaskStatus::Opened,
         storyPoints: 0,
         tags: [
@@ -1106,7 +1106,7 @@ $request = new Operations\PatchTaskTaskRequest(
         timeSpent: 5359,
         timeSpentUnit: 'SECONDS',
         type: 'antiquus',
-        updatedAt: Utils\Utils::parseDateTime('2022-04-29T16:52:18.770Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-04-30T03:10:38.398Z'),
         url: 'https://knotty-heroine.info',
     ),
     connectionId: '<id>',
@@ -1367,10 +1367,10 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateGenaiTaskRequest(
     genaiTask: new Shared\GenaiTask(
-        completedAt: Utils\Utils::parseDateTime('2025-11-15T12:00:17.096Z'),
+        completedAt: Utils\Utils::parseDateTime('2025-11-16T08:36:55.485Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-25T20:19:33.247Z'),
         filesChanged: 19,
-        id: 'bf0cdec8-9557-45e1-9258-11b8b5b58ba0',
+        id: 'ef9bf8a7-b8f5-467c-89c2-31c40ee63129',
         instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
         linesAdded: 244,
         linesDeleted: 118,
@@ -1385,12 +1385,12 @@ $request = new Operations\UpdateGenaiTaskRequest(
         pullrequestUrl: 'https://github.com/felicity.rowe61/eek-save/pull/383',
         repoUrl: 'https://github.com/felicity.rowe61/eek-save',
         sourceBranchIdentifier: 'main',
-        startedAt: Utils\Utils::parseDateTime('2024-06-23T03:53:24.597Z'),
+        startedAt: Utils\Utils::parseDateTime('2024-06-23T18:48:17.640Z'),
         status: Shared\GenaiTaskStatus::Blocked,
         summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
         targetBranchIdentifier: 'agent/eek-save',
         tokensUsed: 2165,
-        updatedAt: Utils\Utils::parseDateTime('2023-03-19T17:26:44.730Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-20T03:12:37.343Z'),
         webUrl: 'https://monstrous-honesty.net',
     ),
     connectionId: '<id>',
@@ -1449,10 +1449,10 @@ $request = new Operations\UpdateTaskCommentRequest(
     taskComment: new Shared\TaskComment(
         createdAt: Utils\Utils::parseDateTime('2019-10-12T20:33:37.879Z'),
         hasChildren: false,
-        id: 'c04a2ee9-00e4-40f5-8385-f67c49d4e1fb',
+        id: 'fa3a3cc7-2420-47a4-b066-63f36144d419',
         metadata: [],
         text: 'Tabernus circumvenio demens placeat.',
-        updatedAt: Utils\Utils::parseDateTime('2021-10-18T18:26:54.046Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-10-19T01:29:00.102Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1512,14 +1512,14 @@ $request = new Operations\UpdateTaskProjectRequest(
         description: 'Curiositas.',
         hasChildren: false,
         hasTasks: false,
-        id: '3bf12005-3b23-4790-af1b-dde32501d88c',
+        id: 'aa1b8cc7-8515-45d3-bb44-bea99266c006',
         metadata: [
             new Shared\TaskMetadata(
                 extraData: [
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: 'f02a2467-5556-40e0-a035-c87cc861837c',
+                id: '5589b7f9-2ae9-48d2-a7ca-eb0b5fe63f6a',
                 namespace: 'custom',
                 slug: 'vox',
                 value: 'decens',
@@ -1529,14 +1529,14 @@ $request = new Operations\UpdateTaskProjectRequest(
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: '5ebe8c6d-a0d8-48d4-844a-8ed00f0cb871',
+                id: 'b53fc706-0ead-46f8-8dae-61b2d3951400',
                 namespace: 'custom',
                 slug: 'uterque',
                 value: 'benevolentia',
             ),
         ],
         name: 'Baby',
-        updatedAt: Utils\Utils::parseDateTime('2023-10-16T13:37:41.231Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-16T15:53:24.759Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1594,16 +1594,16 @@ $request = new Operations\UpdateTaskTaskRequest(
     taskTask: new Shared\TaskTask(
         attachmentIds: [],
         createdAt: Utils\Utils::parseDateTime('2019-01-31T08:34:55.626Z'),
-        dueAt: Utils\Utils::parseDateTime('2025-10-28T05:08:45.032Z'),
+        dueAt: Utils\Utils::parseDateTime('2025-10-29T02:19:12.746Z'),
         hasChildren: true,
-        id: '8cfb23b7-5342-4086-b6b5-60d52bf65a33',
+        id: '725cb3f7-c86a-4423-87bc-f028e60c6941',
         metadata: [],
         name: 'We need to connect the bluetooth IP sensor!',
         notes: 'Neque thymbra titulus absconditus peccatus crustulum tollo cometes. Vacuus eos cedo spero somnus utpote coadunatio denuncio adopto autus. Atrocitas vulnero concido rerum cura aveho torqueo tempore. Vomer tempore suscipit tutis clibanus valetudo vulnero pauper caput.',
         originalStatus: 'To Do',
         priority: 'MEDIUM',
         progress: 33,
-        startAt: Utils\Utils::parseDateTime('2025-09-29T19:17:16.070Z'),
+        startAt: Utils\Utils::parseDateTime('2025-09-30T16:27:43.784Z'),
         status: Shared\TaskTaskStatus::Opened,
         storyPoints: 0,
         tags: [
@@ -1613,7 +1613,7 @@ $request = new Operations\UpdateTaskTaskRequest(
         timeSpent: 5359,
         timeSpentUnit: 'SECONDS',
         type: 'antiquus',
-        updatedAt: Utils\Utils::parseDateTime('2022-04-29T16:52:18.770Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-04-30T03:10:38.398Z'),
         url: 'https://knotty-heroine.info',
     ),
     connectionId: '<id>',

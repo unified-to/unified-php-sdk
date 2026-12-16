@@ -40,7 +40,7 @@ $request = new Operations\CreateAccountingVendorcreditRequest(
         balanceAmount: 0,
         createdAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         currency: 'USD',
-        id: '3a6dc6e6-36cb-4425-ab37-4b3805ce7951',
+        id: '971a6be8-c2b5-4699-bec7-8c786f077c7c',
         issuedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         lineitems: [],
         metadata: [],
@@ -48,7 +48,7 @@ $request = new Operations\CreateAccountingVendorcreditRequest(
         postedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         status: Shared\AccountingVendorcreditStatus::Authorized,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-10T08:15:52.913Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-10T11:34:46.712Z'),
     ),
     connectionId: '<id>',
 );
@@ -131,7 +131,7 @@ if ($response->accountingVendorcredit !== null) {
 
 ## listAccountingVendorcredits
 
-Returns a list of AccountingVendorcredits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingVendorcredits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -208,7 +208,7 @@ $request = new Operations\PatchAccountingVendorcreditRequest(
         balanceAmount: 0,
         createdAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         currency: 'USD',
-        id: '28d4f65a-b434-4808-a4f7-bd5bc08e01cb',
+        id: '9e439437-f6bd-484a-8c46-9bbd82fa6e30',
         issuedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         lineitems: [],
         metadata: [],
@@ -216,7 +216,7 @@ $request = new Operations\PatchAccountingVendorcreditRequest(
         postedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         status: Shared\AccountingVendorcreditStatus::Authorized,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-10T08:15:52.914Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-10T11:34:46.714Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -327,7 +327,7 @@ $request = new Operations\UpdateAccountingVendorcreditRequest(
         balanceAmount: 0,
         createdAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         currency: 'USD',
-        id: '28d4f65a-b434-4808-a4f7-bd5bc08e01cb',
+        id: '9e439437-f6bd-484a-8c46-9bbd82fa6e30',
         issuedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         lineitems: [],
         metadata: [],
@@ -335,7 +335,7 @@ $request = new Operations\UpdateAccountingVendorcreditRequest(
         postedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         status: Shared\AccountingVendorcreditStatus::Authorized,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-10T08:15:52.914Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-10T11:34:46.714Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

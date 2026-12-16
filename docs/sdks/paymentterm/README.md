@@ -45,12 +45,12 @@ $request = new Operations\CreateAccountingPaymenttermRequest(
         discountPercent: 5,
         dueDays: 57,
         dueNextMonthDays: 9,
-        id: 'ef8d3c22-3ac5-48e4-b5fa-06a883af5e22',
+        id: '1ad675b1-11d3-4d57-ab64-68e971c69f22',
         isActive: false,
         metadata: [],
         name: 'Net 30',
         type: Shared\AccountingPaymenttermType::Net15,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-24T00:49:40.692Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-24T22:03:05.945Z'),
     ),
     connectionId: '<id>',
 );
@@ -133,7 +133,7 @@ if ($response->accountingPaymentterm !== null) {
 
 ## listAccountingPaymentterms
 
-Returns a list of AccountingPaymentterms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingPaymentterms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -215,12 +215,12 @@ $request = new Operations\PatchAccountingPaymenttermRequest(
         discountPercent: 5,
         dueDays: 57,
         dueNextMonthDays: 9,
-        id: '2e7f4696-4822-44f2-8136-c463d6bcbf72',
+        id: 'a5f559e5-5de2-4eb0-8551-f28f9efcb7bd',
         isActive: false,
         metadata: [],
         name: 'Net 30',
         type: Shared\AccountingPaymenttermType::Net15,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-24T00:49:40.695Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-24T22:03:05.950Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -336,12 +336,12 @@ $request = new Operations\UpdateAccountingPaymenttermRequest(
         discountPercent: 5,
         dueDays: 57,
         dueNextMonthDays: 9,
-        id: '2e7f4696-4822-44f2-8136-c463d6bcbf72',
+        id: 'a5f559e5-5de2-4eb0-8551-f28f9efcb7bd',
         isActive: false,
         metadata: [],
         name: 'Net 30',
         type: Shared\AccountingPaymenttermType::Net15,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-24T00:49:40.695Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-24T22:03:05.950Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

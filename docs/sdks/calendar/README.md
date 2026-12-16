@@ -121,12 +121,12 @@ $request = new Operations\CreateCalendarCalendarRequest(
     calendarCalendar: new Shared\CalendarCalendar(
         createdAt: Utils\Utils::parseDateTime('2020-01-09T23:11:34.147Z'),
         description: 'Suasoria thesaurus omnis condico cognomen.',
-        id: '9acc841b-1b71-4aea-991a-76b9934593dc',
+        id: 'c8114db8-4537-4c47-ada0-8e972fb96578',
         isPrimary: false,
         metadata: [],
         name: 'Interviews',
         timezone: 'Africa/Bangui',
-        updatedAt: Utils\Utils::parseDateTime('2023-04-23T03:30:53.672Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-23T15:21:57.935Z'),
     ),
     connectionId: '<id>',
 );
@@ -184,9 +184,9 @@ $request = new Operations\CreateCalendarEventRequest(
         attachments: [],
         conference: [],
         createdAt: '2019-08-04T14:33:51.814Z',
-        endAt: '2020-05-30T09:51:12.284Z',
+        endAt: '2020-05-30T12:38:30.560Z',
         hasConference: false,
-        id: 'f81dc209-8892-4037-8ec5-d6cf739d4085',
+        id: 'dbf39869-8cc4-4f82-991f-7628ee3701ad',
         isAllDay: false,
         isFree: false,
         isPrivate: false,
@@ -196,15 +196,15 @@ $request = new Operations\CreateCalendarEventRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 4,
-                endAt: Utils\Utils::parseDateTime('2025-05-06T13:08:51.316Z'),
+                endAt: Utils\Utils::parseDateTime('2025-05-07T08:41:50.242Z'),
                 excludedDates: [
-                    '2024-03-08T00:17:58.144Z',
+                    '2024-03-08T15:54:02.426Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Yearly,
                 includedDates: [
-                    '2023-08-05T21:39:16.270Z',
-                    '2025-03-06T13:15:47.551Z',
-                    '2024-05-07T10:49:37.180Z',
+                    '2023-08-06T11:15:18.054Z',
+                    '2025-03-07T08:14:44.186Z',
+                    '2024-05-08T02:59:25.119Z',
                 ],
                 interval: 7,
                 onDays: [
@@ -541,11 +541,11 @@ $request = new Operations\CreateCalendarEventRequest(
                 weekStart: Shared\WeekStart::Tu,
             ),
         ],
-        startAt: '2020-05-30T00:26:03.072Z',
+        startAt: '2020-05-30T03:13:08.207Z',
         status: Shared\CalendarEventStatus::Confirmed,
         subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
         timezone: 'Europe/Moscow',
-        updatedAt: '2020-07-07T02:41:43.143Z',
+        updatedAt: '2020-07-07T05:50:03.779Z',
         webUrl: 'https://good-natured-numeracy.net',
     ),
     connectionId: '<id>',
@@ -603,13 +603,13 @@ $request = new Operations\CreateCalendarLinkRequest(
         createdAt: '2023-03-07T13:34:11.959Z',
         description: 'Vito confero utilis.',
         duration: 74,
-        id: 'daa0fec9-72cb-4c61-a0a7-49601d994150',
+        id: '0ba869be-b0f9-4ea7-a2c3-31f0e0a61ad6',
         isActive: true,
         metadata: [],
         name: 'Animus anser.',
         priceAmount: 44,
         priceCurrency: 'USD',
-        updatedAt: '2024-03-31T01:13:39.406Z',
+        updatedAt: '2024-03-31T08:17:44.404Z',
         url: 'https://whirlwind-entry.name',
     ),
     connectionId: '<id>',
@@ -667,10 +667,10 @@ $request = new Operations\CreateCalendarWebinarRequest(
     calendarWebinar: new Shared\CalendarWebinar(
         conference: [],
         createdAt: Utils\Utils::parseDateTime('2022-07-06T11:45:14.631Z'),
-        endAt: Utils\Utils::parseDateTime('2025-12-10T02:16:46.844Z'),
+        endAt: Utils\Utils::parseDateTime('2025-12-10T21:35:28.075Z'),
         hasPolls: false,
         hasRecording: false,
-        id: 'dd22752b-09e9-4474-908a-f056c3e7c0d2',
+        id: '83871eb6-ae49-4779-ba6c-05831be779f1',
         isAutoApprove: false,
         isEnabled: true,
         isWebcast: false,
@@ -680,13 +680,13 @@ $request = new Operations\CreateCalendarWebinarRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 10,
-                endAt: Utils\Utils::parseDateTime('2023-09-15T08:39:59.294Z'),
+                endAt: Utils\Utils::parseDateTime('2023-09-15T15:23:10.725Z'),
                 excludedDates: [
-                    '2025-03-18T08:58:57.160Z',
+                    '2025-03-19T00:10:55.042Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Monthly,
                 includedDates: [
-                    '2024-05-21T10:52:17.599Z',
+                    '2024-05-21T21:25:53.956Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -1077,16 +1077,16 @@ $request = new Operations\CreateCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 3,
-                endAt: Utils\Utils::parseDateTime('2022-10-03T16:38:49.450Z'),
+                endAt: Utils\Utils::parseDateTime('2022-10-03T18:01:20.382Z'),
                 excludedDates: [
-                    '2024-09-29T08:27:24.686Z',
-                    '2024-09-13T06:25:53.731Z',
+                    '2024-09-29T21:02:06.130Z',
+                    '2024-09-13T18:45:42.470Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Daily,
                 includedDates: [
-                    '2024-04-16T03:37:36.833Z',
-                    '2026-02-27T11:01:54.465Z',
-                    '2023-08-28T09:39:03.242Z',
+                    '2024-04-16T13:38:33.890Z',
+                    '2026-02-28T07:34:00.541Z',
+                    '2023-08-28T16:05:37.926Z',
                 ],
                 interval: 1,
                 onDays: [
@@ -1230,16 +1230,16 @@ $request = new Operations\CreateCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 8,
-                endAt: Utils\Utils::parseDateTime('2026-09-16T09:17:38.425Z'),
+                endAt: Utils\Utils::parseDateTime('2026-09-17T08:55:36.245Z'),
                 excludedDates: [
-                    '2023-06-30T18:09:34.207Z',
-                    '2023-06-19T09:47:14.757Z',
+                    '2023-06-30T23:41:53.990Z',
+                    '2023-06-19T15:09:04.665Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Weekly,
                 includedDates: [
-                    '2024-04-24T11:15:05.272Z',
-                    '2023-09-03T09:57:34.302Z',
-                    '2024-10-25T10:24:47.359Z',
+                    '2024-04-24T21:23:43.972Z',
+                    '2023-09-03T16:29:42.707Z',
+                    '2024-10-25T23:23:36.362Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -1392,11 +1392,11 @@ $request = new Operations\CreateCalendarWebinarRequest(
         registrantPassword: '0W7J6Dhk',
         requireAddress: false,
         requireJobTitle: false,
-        startAt: Utils\Utils::parseDateTime('2025-06-05T14:31:10.567Z'),
+        startAt: Utils\Utils::parseDateTime('2025-06-06T06:56:25.857Z'),
         status: Shared\CalendarWebinarStatus::Tentative,
         subject: 'Ex cubo ancilla cresco textor.',
         timezone: 'Pacific/Pohnpei',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-23T15:59:44.233Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-24T16:40:51.639Z'),
         webUrl: 'https://nervous-perp.name/',
     ),
     connectionId: '<id>',
@@ -1837,7 +1837,7 @@ if ($response->calendarWebinar !== null) {
 
 ## listCalendarBots
 
-Returns a list of CalendarBots. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CalendarBots. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1887,7 +1887,7 @@ if ($response->calendarBots !== null) {
 
 ## listCalendarBusies
 
-Returns a list of CalendarBusies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CalendarBusies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1937,7 +1937,7 @@ if ($response->calendarBusies !== null) {
 
 ## listCalendarCalendars
 
-Returns a list of CalendarCalendars. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CalendarCalendars. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1987,7 +1987,7 @@ if ($response->calendarCalendars !== null) {
 
 ## listCalendarEvents
 
-Returns a list of CalendarEvents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CalendarEvents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2037,7 +2037,7 @@ if ($response->calendarEvents !== null) {
 
 ## listCalendarLinks
 
-Returns a list of CalendarLinks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CalendarLinks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2087,7 +2087,7 @@ if ($response->calendarLinks !== null) {
 
 ## listCalendarLocations
 
-Returns a list of CalendarLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CalendarLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2137,7 +2137,7 @@ if ($response->calendarLocations !== null) {
 
 ## listCalendarRecordings
 
-Returns a list of CalendarRecordings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CalendarRecordings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2187,7 +2187,7 @@ if ($response->calendarRecordings !== null) {
 
 ## listCalendarRooms
 
-Returns a list of CalendarRooms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CalendarRooms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2237,7 +2237,7 @@ if ($response->calendarRooms !== null) {
 
 ## listCalendarWebinars
 
-Returns a list of CalendarWebinars. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CalendarWebinars. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2365,12 +2365,12 @@ $request = new Operations\PatchCalendarCalendarRequest(
     calendarCalendar: new Shared\CalendarCalendar(
         createdAt: Utils\Utils::parseDateTime('2020-01-09T23:11:34.147Z'),
         description: 'Suasoria thesaurus omnis condico cognomen.',
-        id: '33b4706c-ed7b-46c7-b650-f87fdff8cb06',
+        id: '6345adcc-cf1a-4175-baf0-ebd88168ef48',
         isPrimary: false,
         metadata: [],
         name: 'Interviews',
         timezone: 'Africa/Bangui',
-        updatedAt: Utils\Utils::parseDateTime('2023-04-23T03:30:53.675Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-23T15:21:57.937Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2429,9 +2429,9 @@ $request = new Operations\PatchCalendarEventRequest(
         attachments: [],
         conference: [],
         createdAt: '2019-08-04T14:33:51.814Z',
-        endAt: '2020-05-30T09:51:12.286Z',
+        endAt: '2020-05-30T12:38:30.562Z',
         hasConference: false,
-        id: 'ff0a10c8-827e-4b94-a5a2-f4ef5ce6e4e3',
+        id: 'a8428aa8-ce9a-4f15-9bd5-c62b6fe1d0ec',
         isAllDay: false,
         isFree: false,
         isPrivate: false,
@@ -2441,15 +2441,15 @@ $request = new Operations\PatchCalendarEventRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 4,
-                endAt: Utils\Utils::parseDateTime('2025-05-06T13:08:51.326Z'),
+                endAt: Utils\Utils::parseDateTime('2025-05-07T08:41:50.253Z'),
                 excludedDates: [
-                    '2024-03-08T00:17:58.152Z',
+                    '2024-03-08T15:54:02.435Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Yearly,
                 includedDates: [
-                    '2023-08-05T21:39:16.277Z',
-                    '2025-03-06T13:15:47.561Z',
-                    '2024-05-07T10:49:37.188Z',
+                    '2023-08-06T11:15:18.062Z',
+                    '2025-03-07T08:14:44.197Z',
+                    '2024-05-08T02:59:25.128Z',
                 ],
                 interval: 7,
                 onDays: [
@@ -2786,11 +2786,11 @@ $request = new Operations\PatchCalendarEventRequest(
                 weekStart: Shared\WeekStart::Tu,
             ),
         ],
-        startAt: '2020-05-30T00:26:03.074Z',
+        startAt: '2020-05-30T03:13:08.209Z',
         status: Shared\CalendarEventStatus::Confirmed,
         subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
         timezone: 'Europe/Moscow',
-        updatedAt: '2020-07-07T02:41:43.144Z',
+        updatedAt: '2020-07-07T05:50:03.781Z',
         webUrl: 'https://good-natured-numeracy.net',
     ),
     connectionId: '<id>',
@@ -2849,13 +2849,13 @@ $request = new Operations\PatchCalendarLinkRequest(
         createdAt: '2023-03-07T13:34:11.959Z',
         description: 'Vito confero utilis.',
         duration: 74,
-        id: '373d4f6e-8bdd-420e-8f9f-1e84c79e5f1e',
+        id: 'ca1f7c7d-6be9-4f40-b09d-42c6b7aee42a',
         isActive: true,
         metadata: [],
         name: 'Animus anser.',
         priceAmount: 44,
         priceCurrency: 'USD',
-        updatedAt: '2024-03-31T01:13:39.406Z',
+        updatedAt: '2024-03-31T08:17:44.405Z',
         url: 'https://whirlwind-entry.name',
     ),
     connectionId: '<id>',
@@ -2914,10 +2914,10 @@ $request = new Operations\PatchCalendarWebinarRequest(
     calendarWebinar: new Shared\CalendarWebinar(
         conference: [],
         createdAt: Utils\Utils::parseDateTime('2022-07-06T11:45:14.631Z'),
-        endAt: Utils\Utils::parseDateTime('2025-12-10T02:16:46.855Z'),
+        endAt: Utils\Utils::parseDateTime('2025-12-10T21:35:28.089Z'),
         hasPolls: false,
         hasRecording: false,
-        id: '5e777451-20e4-4228-b6e7-852bdd079329',
+        id: 'd1027015-a5b6-4f2a-a46c-d823c8a5fa01',
         isAutoApprove: false,
         isEnabled: true,
         isWebcast: false,
@@ -2927,13 +2927,13 @@ $request = new Operations\PatchCalendarWebinarRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 10,
-                endAt: Utils\Utils::parseDateTime('2023-09-15T08:39:59.298Z'),
+                endAt: Utils\Utils::parseDateTime('2023-09-15T15:23:10.730Z'),
                 excludedDates: [
-                    '2025-03-18T08:58:57.168Z',
+                    '2025-03-19T00:10:55.054Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Monthly,
                 includedDates: [
-                    '2024-05-21T10:52:17.605Z',
+                    '2024-05-21T21:25:53.964Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -3324,16 +3324,16 @@ $request = new Operations\PatchCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 3,
-                endAt: Utils\Utils::parseDateTime('2022-10-03T16:38:49.451Z'),
+                endAt: Utils\Utils::parseDateTime('2022-10-03T18:01:20.383Z'),
                 excludedDates: [
-                    '2024-09-29T08:27:24.693Z',
-                    '2024-09-13T06:25:53.738Z',
+                    '2024-09-29T21:02:06.140Z',
+                    '2024-09-13T18:45:42.480Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Daily,
                 includedDates: [
-                    '2024-04-16T03:37:36.838Z',
-                    '2026-02-27T11:01:54.477Z',
-                    '2023-08-28T09:39:03.246Z',
+                    '2024-04-16T13:38:33.898Z',
+                    '2026-02-28T07:34:00.556Z',
+                    '2023-08-28T16:05:37.931Z',
                 ],
                 interval: 1,
                 onDays: [
@@ -3477,16 +3477,16 @@ $request = new Operations\PatchCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 8,
-                endAt: Utils\Utils::parseDateTime('2026-09-16T09:17:38.438Z'),
+                endAt: Utils\Utils::parseDateTime('2026-09-17T08:55:36.262Z'),
                 excludedDates: [
-                    '2023-06-30T18:09:34.210Z',
-                    '2023-06-19T09:47:14.760Z',
+                    '2023-06-30T23:41:53.994Z',
+                    '2023-06-19T15:09:04.669Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Weekly,
                 includedDates: [
-                    '2024-04-24T11:15:05.277Z',
-                    '2023-09-03T09:57:34.306Z',
-                    '2024-10-25T10:24:47.367Z',
+                    '2024-04-24T21:23:43.979Z',
+                    '2023-09-03T16:29:42.712Z',
+                    '2024-10-25T23:23:36.372Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -3639,11 +3639,11 @@ $request = new Operations\PatchCalendarWebinarRequest(
         registrantPassword: '0W7J6Dhk',
         requireAddress: false,
         requireJobTitle: false,
-        startAt: Utils\Utils::parseDateTime('2025-06-05T14:31:10.576Z'),
+        startAt: Utils\Utils::parseDateTime('2025-06-06T06:56:25.869Z'),
         status: Shared\CalendarWebinarStatus::Tentative,
         subject: 'Ex cubo ancilla cresco textor.',
         timezone: 'Pacific/Pohnpei',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-23T15:59:44.247Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-24T16:40:51.658Z'),
         webUrl: 'https://nervous-perp.name/',
     ),
     connectionId: '<id>',
@@ -4010,12 +4010,12 @@ $request = new Operations\UpdateCalendarCalendarRequest(
     calendarCalendar: new Shared\CalendarCalendar(
         createdAt: Utils\Utils::parseDateTime('2020-01-09T23:11:34.147Z'),
         description: 'Suasoria thesaurus omnis condico cognomen.',
-        id: '33b4706c-ed7b-46c7-b650-f87fdff8cb06',
+        id: '6345adcc-cf1a-4175-baf0-ebd88168ef48',
         isPrimary: false,
         metadata: [],
         name: 'Interviews',
         timezone: 'Africa/Bangui',
-        updatedAt: Utils\Utils::parseDateTime('2023-04-23T03:30:53.675Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-23T15:21:57.937Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4074,9 +4074,9 @@ $request = new Operations\UpdateCalendarEventRequest(
         attachments: [],
         conference: [],
         createdAt: '2019-08-04T14:33:51.814Z',
-        endAt: '2020-05-30T09:51:12.286Z',
+        endAt: '2020-05-30T12:38:30.562Z',
         hasConference: false,
-        id: 'ff0a10c8-827e-4b94-a5a2-f4ef5ce6e4e3',
+        id: 'a8428aa8-ce9a-4f15-9bd5-c62b6fe1d0ec',
         isAllDay: false,
         isFree: false,
         isPrivate: false,
@@ -4086,15 +4086,15 @@ $request = new Operations\UpdateCalendarEventRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 4,
-                endAt: Utils\Utils::parseDateTime('2025-05-06T13:08:51.326Z'),
+                endAt: Utils\Utils::parseDateTime('2025-05-07T08:41:50.253Z'),
                 excludedDates: [
-                    '2024-03-08T00:17:58.152Z',
+                    '2024-03-08T15:54:02.435Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Yearly,
                 includedDates: [
-                    '2023-08-05T21:39:16.277Z',
-                    '2025-03-06T13:15:47.561Z',
-                    '2024-05-07T10:49:37.188Z',
+                    '2023-08-06T11:15:18.062Z',
+                    '2025-03-07T08:14:44.197Z',
+                    '2024-05-08T02:59:25.128Z',
                 ],
                 interval: 7,
                 onDays: [
@@ -4431,11 +4431,11 @@ $request = new Operations\UpdateCalendarEventRequest(
                 weekStart: Shared\WeekStart::Tu,
             ),
         ],
-        startAt: '2020-05-30T00:26:03.074Z',
+        startAt: '2020-05-30T03:13:08.209Z',
         status: Shared\CalendarEventStatus::Confirmed,
         subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
         timezone: 'Europe/Moscow',
-        updatedAt: '2020-07-07T02:41:43.144Z',
+        updatedAt: '2020-07-07T05:50:03.781Z',
         webUrl: 'https://good-natured-numeracy.net',
     ),
     connectionId: '<id>',
@@ -4494,13 +4494,13 @@ $request = new Operations\UpdateCalendarLinkRequest(
         createdAt: '2023-03-07T13:34:11.959Z',
         description: 'Vito confero utilis.',
         duration: 74,
-        id: '373d4f6e-8bdd-420e-8f9f-1e84c79e5f1e',
+        id: 'ca1f7c7d-6be9-4f40-b09d-42c6b7aee42a',
         isActive: true,
         metadata: [],
         name: 'Animus anser.',
         priceAmount: 44,
         priceCurrency: 'USD',
-        updatedAt: '2024-03-31T01:13:39.406Z',
+        updatedAt: '2024-03-31T08:17:44.405Z',
         url: 'https://whirlwind-entry.name',
     ),
     connectionId: '<id>',
@@ -4559,10 +4559,10 @@ $request = new Operations\UpdateCalendarWebinarRequest(
     calendarWebinar: new Shared\CalendarWebinar(
         conference: [],
         createdAt: Utils\Utils::parseDateTime('2022-07-06T11:45:14.631Z'),
-        endAt: Utils\Utils::parseDateTime('2025-12-10T02:16:46.855Z'),
+        endAt: Utils\Utils::parseDateTime('2025-12-10T21:35:28.089Z'),
         hasPolls: false,
         hasRecording: false,
-        id: '5e777451-20e4-4228-b6e7-852bdd079329',
+        id: 'd1027015-a5b6-4f2a-a46c-d823c8a5fa01',
         isAutoApprove: false,
         isEnabled: true,
         isWebcast: false,
@@ -4572,13 +4572,13 @@ $request = new Operations\UpdateCalendarWebinarRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 10,
-                endAt: Utils\Utils::parseDateTime('2023-09-15T08:39:59.298Z'),
+                endAt: Utils\Utils::parseDateTime('2023-09-15T15:23:10.730Z'),
                 excludedDates: [
-                    '2025-03-18T08:58:57.168Z',
+                    '2025-03-19T00:10:55.054Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Monthly,
                 includedDates: [
-                    '2024-05-21T10:52:17.605Z',
+                    '2024-05-21T21:25:53.964Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -4969,16 +4969,16 @@ $request = new Operations\UpdateCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 3,
-                endAt: Utils\Utils::parseDateTime('2022-10-03T16:38:49.451Z'),
+                endAt: Utils\Utils::parseDateTime('2022-10-03T18:01:20.383Z'),
                 excludedDates: [
-                    '2024-09-29T08:27:24.693Z',
-                    '2024-09-13T06:25:53.738Z',
+                    '2024-09-29T21:02:06.140Z',
+                    '2024-09-13T18:45:42.480Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Daily,
                 includedDates: [
-                    '2024-04-16T03:37:36.838Z',
-                    '2026-02-27T11:01:54.477Z',
-                    '2023-08-28T09:39:03.246Z',
+                    '2024-04-16T13:38:33.898Z',
+                    '2026-02-28T07:34:00.556Z',
+                    '2023-08-28T16:05:37.931Z',
                 ],
                 interval: 1,
                 onDays: [
@@ -5122,16 +5122,16 @@ $request = new Operations\UpdateCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 8,
-                endAt: Utils\Utils::parseDateTime('2026-09-16T09:17:38.438Z'),
+                endAt: Utils\Utils::parseDateTime('2026-09-17T08:55:36.262Z'),
                 excludedDates: [
-                    '2023-06-30T18:09:34.210Z',
-                    '2023-06-19T09:47:14.760Z',
+                    '2023-06-30T23:41:53.994Z',
+                    '2023-06-19T15:09:04.669Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Weekly,
                 includedDates: [
-                    '2024-04-24T11:15:05.277Z',
-                    '2023-09-03T09:57:34.306Z',
-                    '2024-10-25T10:24:47.367Z',
+                    '2024-04-24T21:23:43.979Z',
+                    '2023-09-03T16:29:42.712Z',
+                    '2024-10-25T23:23:36.372Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -5284,11 +5284,11 @@ $request = new Operations\UpdateCalendarWebinarRequest(
         registrantPassword: '0W7J6Dhk',
         requireAddress: false,
         requireJobTitle: false,
-        startAt: Utils\Utils::parseDateTime('2025-06-05T14:31:10.576Z'),
+        startAt: Utils\Utils::parseDateTime('2025-06-06T06:56:25.869Z'),
         status: Shared\CalendarWebinarStatus::Tentative,
         subject: 'Ex cubo ancilla cresco textor.',
         timezone: 'Pacific/Pohnpei',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-23T15:59:44.247Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-24T16:40:51.658Z'),
         webUrl: 'https://nervous-perp.name/',
     ),
     connectionId: '<id>',

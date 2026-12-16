@@ -50,13 +50,13 @@ $request = new Operations\CreateAnalyticsEventRequest(
     analyticsEvent: new Shared\AnalyticsEvent(
         createdAt: Utils\Utils::parseDateTime('2023-06-21T03:13:22.954Z'),
         eventType: Shared\EventType::ScreenView,
-        id: '6045b874-0162-40e3-bb8e-98129ba41fc5',
+        id: '333b8093-ddc7-4952-b2c0-015ed8987568',
         metadata: [
             'key' => new Shared\PropertyAnalyticsEventMetadata(),
         ],
         name: 'page_view',
         pageUrl: 'https://colossal-intellect.info/',
-        updatedAt: Utils\Utils::parseDateTime('2023-09-28T23:43:13.268Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-09-29T01:40:57.829Z'),
     ),
     connectionId: '<id>',
 );
@@ -113,10 +113,10 @@ $request = new Operations\CreateAnalyticsPropertyRequest(
     analyticsProperty: new Shared\AnalyticsProperty(
         createdAt: Utils\Utils::parseDateTime('2021-09-05T19:04:58.430Z'),
         currency: 'USD',
-        id: 'e24c3923-7e3e-4e21-8db2-78a97e0ea589',
+        id: 'b04167f6-1755-4402-97a6-b78912f76b04',
         name: 'Graham - Glover',
         timezone: 'UTC',
-        updatedAt: Utils\Utils::parseDateTime('2021-09-15T02:48:47.449Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-09-15T02:56:03.260Z'),
     ),
     connectionId: '<id>',
 );
@@ -174,13 +174,13 @@ $request = new Operations\CreateAnalyticsVisitorRequest(
         createdAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
         email: 'madisen.jenkins@icloud.com',
         firstSeenAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
-        id: 'ede51f58-4f20-4f5d-9fa2-724691167216',
-        lastSeenAt: Utils\Utils::parseDateTime('2025-02-20T05:56:05.063Z'),
+        id: '62e17b27-dd2a-4586-8486-13e57e542f92',
+        lastSeenAt: Utils\Utils::parseDateTime('2025-02-21T00:08:06.260Z'),
         metadata: [
             'segment' => new Shared\PropertyAnalyticsVisitorMetadata(),
         ],
         totalEvents: 2916,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-12T13:28:28.663Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-13T09:27:24.113Z'),
     ),
     connectionId: '<id>',
 );
@@ -416,7 +416,7 @@ if ($response->analyticsVisitor !== null) {
 
 ## listAnalyticsEvents
 
-Returns a list of AnalyticsEvents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AnalyticsEvents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -466,7 +466,7 @@ if ($response->analyticsEvents !== null) {
 
 ## listAnalyticsProperties
 
-Returns a list of AnalyticsProperties. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AnalyticsProperties. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -516,7 +516,7 @@ if ($response->analyticsProperties !== null) {
 
 ## listAnalyticsReports
 
-Returns a list of AnalyticsReports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AnalyticsReports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -566,7 +566,7 @@ if ($response->analyticsReports !== null) {
 
 ## listAnalyticsSessions
 
-Returns a list of AnalyticsSessions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AnalyticsSessions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -616,7 +616,7 @@ if ($response->analyticsSessions !== null) {
 
 ## listAnalyticsVisitors
 
-Returns a list of AnalyticsVisitors. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AnalyticsVisitors. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -691,10 +691,10 @@ $request = new Operations\PatchAnalyticsPropertyRequest(
     analyticsProperty: new Shared\AnalyticsProperty(
         createdAt: Utils\Utils::parseDateTime('2021-09-05T19:04:58.430Z'),
         currency: 'USD',
-        id: '8e902664-b485-41e7-a486-d2fd8efb829f',
+        id: 'e53adb71-b7aa-4230-9494-a3f42ae91cc9',
         name: 'Graham - Glover',
         timezone: 'UTC',
-        updatedAt: Utils\Utils::parseDateTime('2021-09-15T02:48:47.449Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-09-15T02:56:03.260Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -753,13 +753,13 @@ $request = new Operations\PatchAnalyticsVisitorRequest(
         createdAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
         email: 'madisen.jenkins@icloud.com',
         firstSeenAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
-        id: 'edd1330d-584a-45fd-b03f-0bacbe38c9eb',
-        lastSeenAt: Utils\Utils::parseDateTime('2025-02-20T05:56:05.066Z'),
+        id: '691f958d-5575-4809-8fbc-eadc9243abfd',
+        lastSeenAt: Utils\Utils::parseDateTime('2025-02-21T00:08:06.266Z'),
         metadata: [
             'segment' => new Shared\PropertyAnalyticsVisitorMetadata(),
         ],
         totalEvents: 2916,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-12T13:28:28.666Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-13T09:27:24.120Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -919,10 +919,10 @@ $request = new Operations\UpdateAnalyticsPropertyRequest(
     analyticsProperty: new Shared\AnalyticsProperty(
         createdAt: Utils\Utils::parseDateTime('2021-09-05T19:04:58.430Z'),
         currency: 'USD',
-        id: '8e902664-b485-41e7-a486-d2fd8efb829f',
+        id: 'e53adb71-b7aa-4230-9494-a3f42ae91cc9',
         name: 'Graham - Glover',
         timezone: 'UTC',
-        updatedAt: Utils\Utils::parseDateTime('2021-09-15T02:48:47.449Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-09-15T02:56:03.260Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -981,13 +981,13 @@ $request = new Operations\UpdateAnalyticsVisitorRequest(
         createdAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
         email: 'madisen.jenkins@icloud.com',
         firstSeenAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
-        id: 'edd1330d-584a-45fd-b03f-0bacbe38c9eb',
-        lastSeenAt: Utils\Utils::parseDateTime('2025-02-20T05:56:05.066Z'),
+        id: '691f958d-5575-4809-8fbc-eadc9243abfd',
+        lastSeenAt: Utils\Utils::parseDateTime('2025-02-21T00:08:06.266Z'),
         metadata: [
             'segment' => new Shared\PropertyAnalyticsVisitorMetadata(),
         ],
         totalEvents: 2916,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-12T13:28:28.666Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-13T09:27:24.120Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

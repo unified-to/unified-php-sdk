@@ -9,6 +9,7 @@ declare(strict_types=1);
 namespace Unified\Unified_to\Models\Shared;
 
 
+/** ADD or REMOVE, for every person in this upload */
 enum Action: string
 {
     case Add = 'ADD';

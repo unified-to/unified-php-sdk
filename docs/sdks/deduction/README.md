@@ -43,15 +43,15 @@ $request = new Operations\CreateHrisDeductionRequest(
         employerType: Shared\EmployerType::Percentage,
         frequency: Shared\HrisDeductionFrequency::OneTime,
         garnishmentType: Shared\GarnishmentType::ChildSupport,
-        id: '0ae6e98b-65b9-4282-8bf2-73bd6e7b9b92',
+        id: 'fde45c83-0b5b-49f2-94fb-76ecbfe62c24',
         isActive: true,
         loanIdentifier: '9M6VMN15',
         maxAmount: 21794,
         metadata: [],
         notes: 'Tepidus colligo.',
-        startAt: Utils\Utils::parseDateTime('2025-04-26T02:27:59.568Z'),
+        startAt: Utils\Utils::parseDateTime('2025-04-26T21:30:34.582Z'),
         type: Shared\HrisDeductionType::Fixed,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-25T01:17:49.867Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-25T16:41:05.942Z'),
     ),
     connectionId: '<id>',
 );
@@ -134,7 +134,7 @@ if ($response->hrisDeduction !== null) {
 
 ## listHrisDeductions
 
-Returns a list of HrisDeductions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisDeductions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -214,15 +214,15 @@ $request = new Operations\PatchHrisDeductionRequest(
         employerType: Shared\EmployerType::Percentage,
         frequency: Shared\HrisDeductionFrequency::OneTime,
         garnishmentType: Shared\GarnishmentType::ChildSupport,
-        id: 'efd926e2-cb46-4c46-bd12-95a759c7140b',
+        id: '712e8fd9-8775-4632-952e-9118ba1c9010',
         isActive: true,
         loanIdentifier: '9M6VMN15',
         maxAmount: 21794,
         metadata: [],
         notes: 'Tepidus colligo.',
-        startAt: Utils\Utils::parseDateTime('2025-04-26T02:27:59.572Z'),
+        startAt: Utils\Utils::parseDateTime('2025-04-26T21:30:34.587Z'),
         type: Shared\HrisDeductionType::Fixed,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-25T01:17:49.870Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-25T16:41:05.946Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -336,15 +336,15 @@ $request = new Operations\UpdateHrisDeductionRequest(
         employerType: Shared\EmployerType::Percentage,
         frequency: Shared\HrisDeductionFrequency::OneTime,
         garnishmentType: Shared\GarnishmentType::ChildSupport,
-        id: 'efd926e2-cb46-4c46-bd12-95a759c7140b',
+        id: '712e8fd9-8775-4632-952e-9118ba1c9010',
         isActive: true,
         loanIdentifier: '9M6VMN15',
         maxAmount: 21794,
         metadata: [],
         notes: 'Tepidus colligo.',
-        startAt: Utils\Utils::parseDateTime('2025-04-26T02:27:59.572Z'),
+        startAt: Utils\Utils::parseDateTime('2025-04-26T21:30:34.587Z'),
         type: Shared\HrisDeductionType::Fixed,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-25T01:17:49.870Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-25T16:41:05.946Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

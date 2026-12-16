@@ -41,16 +41,16 @@ $request = new Operations\CreateAccountingJournalRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T15:14:55.881Z'),
         currency: 'CAD',
         description: 'Constans adipisci.',
-        id: '9a4ca356-3e4a-4199-b18e-5e74b516ba0e',
+        id: '838e122d-a7da-4d62-986d-4fde8b3db2d6',
         isInclusiveOfTax: true,
         lineitems: [],
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2023-12-06T23:42:18.486Z'),
+        postedAt: Utils\Utils::parseDateTime('2023-12-07T13:37:31.308Z'),
         reference: 'JE-78884',
         source: 'crustulum',
         status: Shared\AccountingJournalStatus::Void,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2022-01-26T09:08:30.107Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-26T16:13:59.281Z'),
     ),
     connectionId: '<id>',
 );
@@ -133,7 +133,7 @@ if ($response->accountingJournal !== null) {
 
 ## listAccountingJournals
 
-Returns a list of AccountingJournals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingJournals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -211,16 +211,16 @@ $request = new Operations\PatchAccountingJournalRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T15:14:55.881Z'),
         currency: 'CAD',
         description: 'Constans adipisci.',
-        id: '6d5bb487-0882-4065-ab47-9bf85025aedd',
+        id: '098f8883-726c-4055-a353-cae5756733e2',
         isInclusiveOfTax: true,
         lineitems: [],
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2023-12-06T23:42:18.492Z'),
+        postedAt: Utils\Utils::parseDateTime('2023-12-07T13:37:31.315Z'),
         reference: 'JE-78884',
         source: 'crustulum',
         status: Shared\AccountingJournalStatus::Void,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2022-01-26T09:08:30.110Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-26T16:13:59.284Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -332,16 +332,16 @@ $request = new Operations\UpdateAccountingJournalRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T15:14:55.881Z'),
         currency: 'CAD',
         description: 'Constans adipisci.',
-        id: '6d5bb487-0882-4065-ab47-9bf85025aedd',
+        id: '098f8883-726c-4055-a353-cae5756733e2',
         isInclusiveOfTax: true,
         lineitems: [],
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2023-12-06T23:42:18.492Z'),
+        postedAt: Utils\Utils::parseDateTime('2023-12-07T13:37:31.315Z'),
         reference: 'JE-78884',
         source: 'crustulum',
         status: Shared\AccountingJournalStatus::Void,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2022-01-26T09:08:30.110Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-26T16:13:59.284Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

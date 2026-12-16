@@ -46,7 +46,7 @@ $request = new Operations\CreatePropertyResidentRequest(
             ),
         ],
         firstName: 'Sallie',
-        id: '93b3f4a4-1f80-4460-bb3b-31e23de238d8',
+        id: 'fa51e138-7c6c-4a4a-a8a8-b46b139cc3f2',
         lastName: 'Daniel',
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
@@ -60,7 +60,7 @@ $request = new Operations\CreatePropertyResidentRequest(
             ),
         ],
         type: Shared\PropertyResidentType::CoResident,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-30T19:29:50.369Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-31T01:14:30.738Z'),
     ),
     connectionId: '<id>',
 );
@@ -143,7 +143,7 @@ if ($response->propertyResident !== null) {
 
 ## listPropertyResidents
 
-Returns a list of PropertyResidents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PropertyResidents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -226,7 +226,7 @@ $request = new Operations\PatchPropertyResidentRequest(
             ),
         ],
         firstName: 'Sallie',
-        id: '99db0d87-6baf-4590-be85-368a20d39e61',
+        id: '91a6e0cd-55a3-49f9-ba5b-51c99b6578ad',
         lastName: 'Daniel',
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
@@ -240,7 +240,7 @@ $request = new Operations\PatchPropertyResidentRequest(
             ),
         ],
         type: Shared\PropertyResidentType::CoResident,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-30T19:29:50.371Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-31T01:14:30.740Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -357,7 +357,7 @@ $request = new Operations\UpdatePropertyResidentRequest(
             ),
         ],
         firstName: 'Sallie',
-        id: '99db0d87-6baf-4590-be85-368a20d39e61',
+        id: '91a6e0cd-55a3-49f9-ba5b-51c99b6578ad',
         lastName: 'Daniel',
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
@@ -371,7 +371,7 @@ $request = new Operations\UpdatePropertyResidentRequest(
             ),
         ],
         type: Shared\PropertyResidentType::CoResident,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-30T19:29:50.371Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-31T01:14:30.740Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

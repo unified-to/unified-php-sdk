@@ -57,16 +57,16 @@ $request = new Operations\CreateAdsGroupRequest(
         createdAt: Utils\Utils::parseDateTime('2019-08-29T17:59:41.045Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsGroupEffectiveStatus::Paused,
-        endAt: Utils\Utils::parseDateTime('2026-08-16T11:10:06.814Z'),
+        endAt: Utils\Utils::parseDateTime('2026-08-17T11:03:01.531Z'),
         finalUrl: 'https://extra-large-fort.info',
-        id: 'ab4f0664-06de-4451-a54f-8bed887bb60c',
+        id: '889dafe5-0669-4fe0-b820-0c931ac4f22a',
         languageLocale: 'fr-FR',
         metadata: [],
         name: 'Shanahan, Schumm and Emard',
-        startAt: Utils\Utils::parseDateTime('2026-02-27T04:13:04.058Z'),
+        startAt: Utils\Utils::parseDateTime('2026-02-28T02:30:03.178Z'),
         status: Shared\AdsGroupStatus::Processing,
         targeting: new Shared\PropertyAdsGroupTargeting(),
-        updatedAt: Utils\Utils::parseDateTime('2022-01-31T22:21:10.533Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-01T06:40:22.471Z'),
     ),
     connectionId: '<id>',
 );
@@ -123,12 +123,12 @@ $request = new Operations\CreateHrisGroupRequest(
     hrisGroup: new Shared\HrisGroup(
         createdAt: Utils\Utils::parseDateTime('2023-11-01T13:13:40.714Z'),
         description: 'Umbra comptus temporibus.',
-        id: 'b069003f-e286-4e5b-8f16-66ccff431b9f',
+        id: '8f2cff51-a021-41ef-aaec-ea43c3a90555',
         isActive: false,
         metadata: [],
         name: 'Computers',
         type: Shared\HrisGroupType::Branch,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-08T03:57:02.963Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-09T01:27:24.951Z'),
     ),
     connectionId: '<id>',
 );
@@ -418,7 +418,7 @@ if ($response->scimGroup !== null) {
 
 ## listAdsGroups
 
-Returns a list of AdsGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -468,7 +468,7 @@ if ($response->adsGroups !== null) {
 
 ## listClubsGroups
 
-Returns a list of ClubsGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ClubsGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -518,7 +518,7 @@ if ($response->clubsGroups !== null) {
 
 ## listHrisGroups
 
-Returns a list of HrisGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -648,16 +648,16 @@ $request = new Operations\PatchAdsGroupRequest(
         createdAt: Utils\Utils::parseDateTime('2019-08-29T17:59:41.045Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsGroupEffectiveStatus::Paused,
-        endAt: Utils\Utils::parseDateTime('2026-08-16T11:10:06.878Z'),
+        endAt: Utils\Utils::parseDateTime('2026-08-17T11:03:01.609Z'),
         finalUrl: 'https://extra-large-fort.info',
-        id: '90af5c69-f05b-4731-a308-d304a6aed957',
+        id: 'eb473516-ffd4-48c3-9cf6-58c54f131506',
         languageLocale: 'fr-FR',
         metadata: [],
         name: 'Shanahan, Schumm and Emard',
-        startAt: Utils\Utils::parseDateTime('2026-02-27T04:13:04.118Z'),
+        startAt: Utils\Utils::parseDateTime('2026-02-28T02:30:03.252Z'),
         status: Shared\AdsGroupStatus::Processing,
         targeting: new Shared\PropertyAdsGroupTargeting(),
-        updatedAt: Utils\Utils::parseDateTime('2022-01-31T22:21:10.555Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-01T06:40:22.498Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -715,12 +715,12 @@ $request = new Operations\PatchHrisGroupRequest(
     hrisGroup: new Shared\HrisGroup(
         createdAt: Utils\Utils::parseDateTime('2023-11-01T13:13:40.714Z'),
         description: 'Umbra comptus temporibus.',
-        id: '4e849fd0-0565-4b95-95e2-1468b7628847',
+        id: '60b753a5-dcb7-45fe-aa8a-83a8d63158fe',
         isActive: false,
         metadata: [],
         name: 'Computers',
         type: Shared\HrisGroupType::Branch,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-08T03:57:02.967Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-09T01:27:24.959Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -991,16 +991,16 @@ $request = new Operations\UpdateAdsGroupRequest(
         createdAt: Utils\Utils::parseDateTime('2019-08-29T17:59:41.045Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsGroupEffectiveStatus::Paused,
-        endAt: Utils\Utils::parseDateTime('2026-08-16T11:10:06.878Z'),
+        endAt: Utils\Utils::parseDateTime('2026-08-17T11:03:01.609Z'),
         finalUrl: 'https://extra-large-fort.info',
-        id: '90af5c69-f05b-4731-a308-d304a6aed957',
+        id: 'eb473516-ffd4-48c3-9cf6-58c54f131506',
         languageLocale: 'fr-FR',
         metadata: [],
         name: 'Shanahan, Schumm and Emard',
-        startAt: Utils\Utils::parseDateTime('2026-02-27T04:13:04.118Z'),
+        startAt: Utils\Utils::parseDateTime('2026-02-28T02:30:03.252Z'),
         status: Shared\AdsGroupStatus::Processing,
         targeting: new Shared\PropertyAdsGroupTargeting(),
-        updatedAt: Utils\Utils::parseDateTime('2022-01-31T22:21:10.555Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-01T06:40:22.498Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1058,12 +1058,12 @@ $request = new Operations\UpdateHrisGroupRequest(
     hrisGroup: new Shared\HrisGroup(
         createdAt: Utils\Utils::parseDateTime('2023-11-01T13:13:40.714Z'),
         description: 'Umbra comptus temporibus.',
-        id: '4e849fd0-0565-4b95-95e2-1468b7628847',
+        id: '60b753a5-dcb7-45fe-aa8a-83a8d63158fe',
         isActive: false,
         metadata: [],
         name: 'Computers',
         type: Shared\HrisGroupType::Branch,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-08T03:57:02.967Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-09T01:27:24.959Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

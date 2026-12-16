@@ -39,13 +39,13 @@ $request = new Operations\CreateMessagingChannelRequest(
         createdAt: Utils\Utils::parseDateTime('2023-10-05T02:09:22.795Z'),
         description: 'Triduana tenuis.',
         hasSubchannels: true,
-        id: '056ccee4-17ca-4e38-a799-0b5c2aadb78e',
+        id: '8a317773-8d4a-4379-accf-e450c143228c',
         isActive: false,
         isPrivate: true,
         members: [],
         metadata: [],
         name: 'tutis',
-        updatedAt: Utils\Utils::parseDateTime('2026-07-07T22:28:13.587Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-08T20:03:14.838Z'),
         webUrl: 'https://blue-intent.biz',
     ),
     connectionId: '<id>',
@@ -129,7 +129,7 @@ if ($response->messagingChannel !== null) {
 
 ## listMessagingChannels
 
-Returns a list of MessagingChannels. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of MessagingChannels. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -205,13 +205,13 @@ $request = new Operations\PatchMessagingChannelRequest(
         createdAt: Utils\Utils::parseDateTime('2023-10-05T02:09:22.795Z'),
         description: 'Triduana tenuis.',
         hasSubchannels: true,
-        id: 'b37c55e3-d1e3-4f64-a551-585b879fd4f2',
+        id: '6bb993e1-95c4-4ecf-bf53-c361288a7e9b',
         isActive: false,
         isPrivate: true,
         members: [],
         metadata: [],
         name: 'tutis',
-        updatedAt: Utils\Utils::parseDateTime('2026-07-07T22:28:13.592Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-08T20:03:14.842Z'),
         webUrl: 'https://blue-intent.biz',
     ),
     connectionId: '<id>',
@@ -322,13 +322,13 @@ $request = new Operations\UpdateMessagingChannelRequest(
         createdAt: Utils\Utils::parseDateTime('2023-10-05T02:09:22.795Z'),
         description: 'Triduana tenuis.',
         hasSubchannels: true,
-        id: 'b37c55e3-d1e3-4f64-a551-585b879fd4f2',
+        id: '6bb993e1-95c4-4ecf-bf53-c361288a7e9b',
         isActive: false,
         isPrivate: true,
         members: [],
         metadata: [],
         name: 'tutis',
-        updatedAt: Utils\Utils::parseDateTime('2026-07-07T22:28:13.592Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-08T20:03:14.842Z'),
         webUrl: 'https://blue-intent.biz',
     ),
     connectionId: '<id>',

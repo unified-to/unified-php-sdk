@@ -37,12 +37,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateComputeDomainRequest(
     computeDomain: new Shared\ComputeDomain(
         createdAt: Utils\Utils::parseDateTime('2019-11-22T16:38:26.009Z'),
-        id: '87445b50-e9b8-4585-9b26-a5629626a13a',
+        id: '8f833177-e660-4717-b576-5c0c4bbd0f5f',
         isPrimary: false,
         metadata: [],
         name: 'steel-hovercraft.humiliating-lender.com',
         status: Shared\ComputeDomainStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-04T23:33:53.451Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-05T13:51:09.093Z'),
     ),
     connectionId: '<id>',
 );
@@ -125,7 +125,7 @@ if ($response->computeDomain !== null) {
 
 ## listComputeDomains
 
-Returns a list of ComputeDomains. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ComputeDomains. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -199,12 +199,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchComputeDomainRequest(
     computeDomain: new Shared\ComputeDomain(
         createdAt: Utils\Utils::parseDateTime('2019-11-22T16:38:26.009Z'),
-        id: '59e82699-e684-40b5-9a2d-64965ee48fc3',
+        id: '0b0bfa26-cc14-4ba4-94ea-1da08d9d2d56',
         isPrimary: false,
         metadata: [],
         name: 'steel-hovercraft.humiliating-lender.com',
         status: Shared\ComputeDomainStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-04T23:33:53.452Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-05T13:51:09.096Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -312,12 +312,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateComputeDomainRequest(
     computeDomain: new Shared\ComputeDomain(
         createdAt: Utils\Utils::parseDateTime('2019-11-22T16:38:26.009Z'),
-        id: '59e82699-e684-40b5-9a2d-64965ee48fc3',
+        id: '0b0bfa26-cc14-4ba4-94ea-1da08d9d2d56',
         isPrimary: false,
         metadata: [],
         name: 'steel-hovercraft.humiliating-lender.com',
         status: Shared\ComputeDomainStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-04T23:33:53.452Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-05T13:51:09.096Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

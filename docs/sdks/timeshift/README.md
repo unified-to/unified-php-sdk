@@ -36,7 +36,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-09T22:51:20.288Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-10T09:16:52.654Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -48,13 +48,13 @@ $request = new Operations\CreateHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-20T10:44:52.447Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-21T11:32:08.701Z'),
         hours: 6,
-        id: '06485a4b-2ab8-4a65-ae74-fedb58d5cc1b',
+        id: 'f6045f25-0054-40a0-9c3c-88c817896fc6',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-12T07:12:29.876Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-16T22:43:00.362Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-12T21:00:30.228Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-17T05:34:08.534Z'),
     ),
     connectionId: '<id>',
 );
@@ -137,7 +137,7 @@ if ($response->hrisTimeshift !== null) {
 
 ## listHrisTimeshifts
 
-Returns a list of HrisTimeshifts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTimeshifts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -210,7 +210,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-09T22:51:20.289Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-10T09:16:52.657Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -222,13 +222,13 @@ $request = new Operations\PatchHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-20T10:44:52.452Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-21T11:32:08.708Z'),
         hours: 6,
-        id: 'f568f395-97fd-410a-8d7e-dd8faa6aaa24',
+        id: '9cb2cc83-afc2-42ba-a069-8c2995ad12b1',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-12T07:12:29.878Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-16T22:43:00.363Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-12T21:00:30.232Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-17T05:34:08.536Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -335,7 +335,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-09T22:51:20.289Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-10T09:16:52.657Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -347,13 +347,13 @@ $request = new Operations\UpdateHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-20T10:44:52.452Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-21T11:32:08.708Z'),
         hours: 6,
-        id: 'f568f395-97fd-410a-8d7e-dd8faa6aaa24',
+        id: '9cb2cc83-afc2-42ba-a069-8c2995ad12b1',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-12T07:12:29.878Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-16T22:43:00.363Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-12T21:00:30.232Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-17T05:34:08.536Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

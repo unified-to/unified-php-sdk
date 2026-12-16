@@ -49,7 +49,7 @@ $request = new Operations\CreateLmsStudentRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Lazaro',
-        id: '17e3ea06-34e9-4603-ae7a-9f7724c15cfa',
+        id: '93a515c2-86cb-4368-a257-bb4d785a8031',
         imageUrl: 'https://avatars.githubusercontent.com/u/3245424',
         lastName: 'Zulauf-Schowalter',
         metadata: [],
@@ -68,7 +68,7 @@ $request = new Operations\CreateLmsStudentRequest(
                 type: Shared\LmsTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-07-19T22:15:53.039Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-20T06:54:06.606Z'),
     ),
     connectionId: '<id>',
 );
@@ -151,7 +151,7 @@ if ($response->lmsStudent !== null) {
 
 ## listLmsStudents
 
-Returns a list of LmsStudents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LmsStudents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -237,7 +237,7 @@ $request = new Operations\PatchLmsStudentRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Lazaro',
-        id: '560f4aa0-dbe7-4f79-8c2f-6ed878839a3c',
+        id: 'ec852b53-0e86-40a3-bd6f-50c19f20da63',
         imageUrl: 'https://avatars.githubusercontent.com/u/3245424',
         lastName: 'Zulauf-Schowalter',
         metadata: [],
@@ -256,7 +256,7 @@ $request = new Operations\PatchLmsStudentRequest(
                 type: Shared\LmsTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-07-19T22:15:53.042Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-20T06:54:06.609Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -376,7 +376,7 @@ $request = new Operations\UpdateLmsStudentRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Lazaro',
-        id: '560f4aa0-dbe7-4f79-8c2f-6ed878839a3c',
+        id: 'ec852b53-0e86-40a3-bd6f-50c19f20da63',
         imageUrl: 'https://avatars.githubusercontent.com/u/3245424',
         lastName: 'Zulauf-Schowalter',
         metadata: [],
@@ -395,7 +395,7 @@ $request = new Operations\UpdateLmsStudentRequest(
                 type: Shared\LmsTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-07-19T22:15:53.042Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-20T06:54:06.609Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

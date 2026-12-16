@@ -37,11 +37,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateComputeKeyRequest(
     computeKey: new Shared\ComputeKey(
         createdAt: Utils\Utils::parseDateTime('2023-08-19T14:31:46.492Z'),
-        id: 'a44d366f-80ae-4024-b4ca-fdf195f878af',
+        id: 'fa827d56-7744-457a-b646-cffbe316d20e',
         metadata: [],
         name: 'huels-secret',
         type: Shared\ComputeKeyType::Secret,
-        updatedAt: Utils\Utils::parseDateTime('2024-10-26T14:29:34.712Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-26T23:26:24.721Z'),
     ),
     connectionId: '<id>',
 );
@@ -124,7 +124,7 @@ if ($response->computeKey !== null) {
 
 ## listComputeKeys
 
-Returns a list of ComputeKeys. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ComputeKeys. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -198,11 +198,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchComputeKeyRequest(
     computeKey: new Shared\ComputeKey(
         createdAt: Utils\Utils::parseDateTime('2023-08-19T14:31:46.492Z'),
-        id: '724baf57-2607-411a-946b-eb72f26dae8f',
+        id: '06809532-9072-4430-a9e6-23271fcc699d',
         metadata: [],
         name: 'huels-secret',
         type: Shared\ComputeKeyType::Secret,
-        updatedAt: Utils\Utils::parseDateTime('2024-10-26T14:29:34.714Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-26T23:26:24.723Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -310,11 +310,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateComputeKeyRequest(
     computeKey: new Shared\ComputeKey(
         createdAt: Utils\Utils::parseDateTime('2023-08-19T14:31:46.492Z'),
-        id: '724baf57-2607-411a-946b-eb72f26dae8f',
+        id: '06809532-9072-4430-a9e6-23271fcc699d',
         metadata: [],
         name: 'huels-secret',
         type: Shared\ComputeKeyType::Secret,
-        updatedAt: Utils\Utils::parseDateTime('2024-10-26T14:29:34.714Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-26T23:26:24.723Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

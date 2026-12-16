@@ -46,7 +46,7 @@ $request = new Operations\CreateMartechListRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2019-09-18T02:01:36.950Z'),
         description: 'Adamo currus at tutamen cubo.',
-        id: '0b55d1ad-0897-40f5-972e-db11112951dd',
+        id: 'b991995f-5c64-47a2-aafe-f4dc2fb4a191',
         isActive: true,
         language: 'pl',
         metadata: [],
@@ -56,7 +56,7 @@ $request = new Operations\CreateMartechListRequest(
         senderName: 'Kaci Weissnat',
         senderPhone: '595.823.3882 x724',
         subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-        updatedAt: Utils\Utils::parseDateTime('2022-10-06T13:09:11.844Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-06T23:41:34.573Z'),
     ),
     connectionId: '<id>',
 );
@@ -139,7 +139,7 @@ if ($response->marketingList !== null) {
 
 ## listMartechLists
 
-Returns a list of MarketingLists. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of MarketingLists. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -222,7 +222,7 @@ $request = new Operations\PatchMartechListRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2019-09-18T02:01:36.950Z'),
         description: 'Adamo currus at tutamen cubo.',
-        id: '40c0e28f-61a3-4820-bd75-ddcd827444a3',
+        id: '68a856d5-2e09-4022-ae79-5bb2084e1e2a',
         isActive: true,
         language: 'pl',
         metadata: [],
@@ -232,7 +232,7 @@ $request = new Operations\PatchMartechListRequest(
         senderName: 'Kaci Weissnat',
         senderPhone: '595.823.3882 x724',
         subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-        updatedAt: Utils\Utils::parseDateTime('2022-10-06T13:09:11.847Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-06T23:41:34.578Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -349,7 +349,7 @@ $request = new Operations\UpdateMartechListRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2019-09-18T02:01:36.950Z'),
         description: 'Adamo currus at tutamen cubo.',
-        id: '40c0e28f-61a3-4820-bd75-ddcd827444a3',
+        id: '68a856d5-2e09-4022-ae79-5bb2084e1e2a',
         isActive: true,
         language: 'pl',
         metadata: [],
@@ -359,7 +359,7 @@ $request = new Operations\UpdateMartechListRequest(
         senderName: 'Kaci Weissnat',
         senderPhone: '595.823.3882 x724',
         subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-        updatedAt: Utils\Utils::parseDateTime('2022-10-06T13:09:11.847Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-06T23:41:34.578Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

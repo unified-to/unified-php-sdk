@@ -46,11 +46,11 @@ $request = new Operations\CreateAccountingCategoryRequest(
     accountingCategory: new Shared\AccountingCategory(
         createdAt: Utils\Utils::parseDateTime('2023-05-30T12:29:04.257Z'),
         description: 'Labore basium corrumpo crinis ars subito pecto.',
-        id: 'c1538ad4-6f27-4570-8c8d-53c572f05806',
+        id: 'de84c0ac-4f4f-4d40-8f8b-e2bc528f2bfb',
         isActive: false,
         metadata: [],
         name: 'Automotive',
-        updatedAt: Utils\Utils::parseDateTime('2025-10-18T11:28:46.048Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T04:19:45.657Z'),
     ),
     connectionId: '<id>',
 );
@@ -107,11 +107,11 @@ $request = new Operations\CreateTicketingCategoryRequest(
     ticketingCategory: new Shared\TicketingCategory(
         createdAt: Utils\Utils::parseDateTime('2019-10-19T22:02:51.067Z'),
         description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-        id: 'e81bdb1c-8403-495d-b7bf-e141c51564a2',
+        id: 'b6df4595-6549-4a21-bd5c-139dbf60f4d8',
         isActive: true,
         metadata: [],
         name: 'tempus',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-03T21:31:54.207Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-04T19:48:23.114Z'),
     ),
     connectionId: '<id>',
 );
@@ -296,7 +296,7 @@ if ($response->ticketingCategory !== null) {
 
 ## listAccountingCategories
 
-Returns a list of AccountingCategories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingCategories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -346,7 +346,7 @@ if ($response->accountingCategories !== null) {
 
 ## listPlmCategories
 
-Returns a list of PlmCategories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PlmCategories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -396,7 +396,7 @@ if ($response->plmCategories !== null) {
 
 ## listTicketingCategories
 
-Returns a list of TicketingCategories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of TicketingCategories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -471,11 +471,11 @@ $request = new Operations\PatchAccountingCategoryRequest(
     accountingCategory: new Shared\AccountingCategory(
         createdAt: Utils\Utils::parseDateTime('2023-05-30T12:29:04.257Z'),
         description: 'Labore basium corrumpo crinis ars subito pecto.',
-        id: '20bccf09-5e0e-419e-8cf8-87fa078645f2',
+        id: '4e49a6bf-7964-471e-bf2a-3d8d7aeeb176',
         isActive: false,
         metadata: [],
         name: 'Automotive',
-        updatedAt: Utils\Utils::parseDateTime('2025-10-18T11:28:46.052Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T04:19:45.660Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -533,11 +533,11 @@ $request = new Operations\PatchTicketingCategoryRequest(
     ticketingCategory: new Shared\TicketingCategory(
         createdAt: Utils\Utils::parseDateTime('2019-10-19T22:02:51.067Z'),
         description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-        id: 'e95c0cf4-c9d0-4ede-bcaf-6c7e70ff390e',
+        id: '249eea0c-bd7b-455b-a6c3-5b577f2ba71e',
         isActive: true,
         metadata: [],
         name: 'tempus',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-03T21:31:54.211Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-04T19:48:23.117Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -697,11 +697,11 @@ $request = new Operations\UpdateAccountingCategoryRequest(
     accountingCategory: new Shared\AccountingCategory(
         createdAt: Utils\Utils::parseDateTime('2023-05-30T12:29:04.257Z'),
         description: 'Labore basium corrumpo crinis ars subito pecto.',
-        id: '20bccf09-5e0e-419e-8cf8-87fa078645f2',
+        id: '4e49a6bf-7964-471e-bf2a-3d8d7aeeb176',
         isActive: false,
         metadata: [],
         name: 'Automotive',
-        updatedAt: Utils\Utils::parseDateTime('2025-10-18T11:28:46.052Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T04:19:45.660Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -759,11 +759,11 @@ $request = new Operations\UpdateTicketingCategoryRequest(
     ticketingCategory: new Shared\TicketingCategory(
         createdAt: Utils\Utils::parseDateTime('2019-10-19T22:02:51.067Z'),
         description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-        id: 'e95c0cf4-c9d0-4ede-bcaf-6c7e70ff390e',
+        id: '249eea0c-bd7b-455b-a6c3-5b577f2ba71e',
         isActive: true,
         metadata: [],
         name: 'tempus',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-03T21:31:54.211Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-04T19:48:23.117Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -48,18 +48,18 @@ $request = new Operations\CreateAdsCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2022-05-21T08:51:41.868Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsCampaignEffectiveStatus::NotEligible,
-        endAt: Utils\Utils::parseDateTime('2025-07-08T14:46:31.357Z'),
-        id: 'cf8f4d5f-00c3-49e6-bfca-b8d40a61f019',
+        endAt: Utils\Utils::parseDateTime('2025-07-09T07:55:43.084Z'),
+        id: '81b1a4ce-d176-41a5-a1e8-9768cced1cd5',
         labels: [
             'adsuesco',
         ],
         metadata: [],
         name: 'Davis-Ziemann - Gerhold',
-        startAt: Utils\Utils::parseDateTime('2022-07-23T12:41:51.621Z'),
+        startAt: Utils\Utils::parseDateTime('2022-07-23T13:38:40.178Z'),
         status: Shared\AdsCampaignStatus::ProcessingFailed,
         targeting: new Shared\PropertyAdsCampaignTargeting(),
         totalSpendAmount: 2349.8642875347286,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-15T12:34:25.895Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-16T09:03:13.380Z'),
     ),
     connectionId: '<id>',
 );
@@ -117,7 +117,7 @@ $request = new Operations\CreateMartechCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2019-05-19T11:18:15.589Z'),
         fromEmail: 'liana.dare@gmail.com',
         fromName: 'Liana Dare',
-        id: '7671e1f0-51de-4925-a3a5-ebd4e5e6c655',
+        id: 'da4bd61a-d02e-46f0-be56-ad71f5c954ba',
         metadata: [],
         name: 'Sumo trepide utpote conculco tibi solio supplanto.',
         previewText: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -126,7 +126,7 @@ $request = new Operations\CreateMartechCampaignRequest(
         status: Shared\MarketingCampaignStatus::Scheduled,
         subjectLine: 'Tibi volo auctus votum ver umbra corroboro.',
         type: 'absplit',
-        updatedAt: Utils\Utils::parseDateTime('2022-07-14T23:33:49.909Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-15T09:59:03.042Z'),
     ),
     connectionId: '<id>',
 );
@@ -260,7 +260,7 @@ if ($response->marketingCampaign !== null) {
 
 ## listAdsCampaigns
 
-Returns a list of AdsCampaigns. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsCampaigns. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -310,7 +310,7 @@ if ($response->adsCampaigns !== null) {
 
 ## listMartechCampaigns
 
-Returns a list of MarketingCampaigns. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of MarketingCampaigns. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -389,18 +389,18 @@ $request = new Operations\PatchAdsCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2022-05-21T08:51:41.868Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsCampaignEffectiveStatus::NotEligible,
-        endAt: Utils\Utils::parseDateTime('2025-07-08T14:46:31.398Z'),
-        id: '4137a532-8f29-4936-bf70-6b6d4a911102',
+        endAt: Utils\Utils::parseDateTime('2025-07-09T07:55:43.134Z'),
+        id: '58c1a0b0-515f-46c2-b000-c5a77fe53ee2',
         labels: [
             'adsuesco',
         ],
         metadata: [],
         name: 'Davis-Ziemann - Gerhold',
-        startAt: Utils\Utils::parseDateTime('2022-07-23T12:41:51.623Z'),
+        startAt: Utils\Utils::parseDateTime('2022-07-23T13:38:40.181Z'),
         status: Shared\AdsCampaignStatus::ProcessingFailed,
         targeting: new Shared\PropertyAdsCampaignTargeting(),
         totalSpendAmount: 2349.8642875347286,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-15T12:34:25.945Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-16T09:03:13.439Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -459,7 +459,7 @@ $request = new Operations\PatchMartechCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2019-05-19T11:18:15.589Z'),
         fromEmail: 'liana.dare@gmail.com',
         fromName: 'Liana Dare',
-        id: 'f9d9fbf8-7ce7-41c0-ac76-c756cce19348',
+        id: '1e4272cc-be1e-40c4-82cc-fdefdccddda3',
         metadata: [],
         name: 'Sumo trepide utpote conculco tibi solio supplanto.',
         previewText: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -468,7 +468,7 @@ $request = new Operations\PatchMartechCampaignRequest(
         status: Shared\MarketingCampaignStatus::Scheduled,
         subjectLine: 'Tibi volo auctus votum ver umbra corroboro.',
         type: 'absplit',
-        updatedAt: Utils\Utils::parseDateTime('2022-07-14T23:33:49.911Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-15T09:59:03.044Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -632,18 +632,18 @@ $request = new Operations\UpdateAdsCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2022-05-21T08:51:41.868Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsCampaignEffectiveStatus::NotEligible,
-        endAt: Utils\Utils::parseDateTime('2025-07-08T14:46:31.398Z'),
-        id: '4137a532-8f29-4936-bf70-6b6d4a911102',
+        endAt: Utils\Utils::parseDateTime('2025-07-09T07:55:43.134Z'),
+        id: '58c1a0b0-515f-46c2-b000-c5a77fe53ee2',
         labels: [
             'adsuesco',
         ],
         metadata: [],
         name: 'Davis-Ziemann - Gerhold',
-        startAt: Utils\Utils::parseDateTime('2022-07-23T12:41:51.623Z'),
+        startAt: Utils\Utils::parseDateTime('2022-07-23T13:38:40.181Z'),
         status: Shared\AdsCampaignStatus::ProcessingFailed,
         targeting: new Shared\PropertyAdsCampaignTargeting(),
         totalSpendAmount: 2349.8642875347286,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-15T12:34:25.945Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-16T09:03:13.439Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -702,7 +702,7 @@ $request = new Operations\UpdateMartechCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2019-05-19T11:18:15.589Z'),
         fromEmail: 'liana.dare@gmail.com',
         fromName: 'Liana Dare',
-        id: 'f9d9fbf8-7ce7-41c0-ac76-c756cce19348',
+        id: '1e4272cc-be1e-40c4-82cc-fdefdccddda3',
         metadata: [],
         name: 'Sumo trepide utpote conculco tibi solio supplanto.',
         previewText: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -711,7 +711,7 @@ $request = new Operations\UpdateMartechCampaignRequest(
         status: Shared\MarketingCampaignStatus::Scheduled,
         subjectLine: 'Tibi volo auctus votum ver umbra corroboro.',
         type: 'absplit',
-        updatedAt: Utils\Utils::parseDateTime('2022-07-14T23:33:49.911Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-15T09:59:03.044Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

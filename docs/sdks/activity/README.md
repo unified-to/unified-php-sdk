@@ -46,7 +46,7 @@ $request = new Operations\CreateAtsActivityRequest(
     atsActivity: new Shared\AtsActivity(
         createdAt: Utils\Utils::parseDateTime('2022-08-07T03:16:43.865Z'),
         description: 'Reprehenderit.',
-        id: 'c9e8ef44-d99e-49f3-a6e7-2be94c53741d',
+        id: '92bd5be4-9ea5-4f8e-9f45-d60ed077096e',
         isPrivate: false,
         metadata: [
             new Shared\AtsMetadata(
@@ -54,7 +54,7 @@ $request = new Operations\CreateAtsActivityRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '862aca2a-f168-453e-b015-57b18486384a',
+                id: '35c6773c-04fa-4130-979d-a1e3649058fd',
                 namespace: 'activity',
                 slug: 'verto',
                 value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.',
@@ -63,7 +63,7 @@ $request = new Operations\CreateAtsActivityRequest(
         subType: 'TASK',
         title: 'Amplus sapiente cimentarius.',
         type: Shared\AtsActivityType::Task,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-22T00:29:01.649Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-22T22:14:36.707Z'),
     ),
     connectionId: '<id>',
 );
@@ -119,15 +119,15 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateLmsActivityRequest(
     lmsActivity: new Shared\LmsActivity(
         assignedGrade: 'deserunt',
-        completedAt: Utils\Utils::parseDateTime('2024-01-03T14:42:56.554Z'),
+        completedAt: Utils\Utils::parseDateTime('2024-01-04T03:45:45.793Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-17T01:25:21.745Z'),
         durationMinutes: 55,
-        id: 'd2ad1938-02e8-4c73-8a7b-61fc6423d24d',
+        id: '4fc333c4-6761-4a9d-9ee2-7ab8b51a9e65',
         isCompleted: true,
         metadata: [],
         progressPercentage: 100,
-        startedAt: Utils\Utils::parseDateTime('2021-04-29T22:28:48.697Z'),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-11T18:16:45.736Z'),
+        startedAt: Utils\Utils::parseDateTime('2021-04-30T00:38:48.290Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-11T23:38:44.971Z'),
     ),
     connectionId: '<id>',
 );
@@ -312,7 +312,7 @@ if ($response->lmsActivity !== null) {
 
 ## listAtsActivities
 
-Returns a list of AtsActivities. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AtsActivities. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -362,7 +362,7 @@ if ($response->atsActivities !== null) {
 
 ## listClubsActivities
 
-Returns a list of ClubsActivities. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ClubsActivities. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -412,7 +412,7 @@ if ($response->clubsActivities !== null) {
 
 ## listLmsActivities
 
-Returns a list of LmsActivities. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LmsActivities. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -487,7 +487,7 @@ $request = new Operations\PatchAtsActivityRequest(
     atsActivity: new Shared\AtsActivity(
         createdAt: Utils\Utils::parseDateTime('2022-08-07T03:16:43.865Z'),
         description: 'Reprehenderit.',
-        id: 'e63569e1-c262-4ef7-8678-451f4f51f434',
+        id: 'ba6c0a95-c672-4ca7-b6ff-60e783abaee5',
         isPrivate: false,
         metadata: [
             new Shared\AtsMetadata(
@@ -495,7 +495,7 @@ $request = new Operations\PatchAtsActivityRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '8da4f45a-5b76-4df0-ab09-cc909e0c9525',
+                id: '48ef2872-7e2c-4e08-8259-c2986831e0e4',
                 namespace: 'activity',
                 slug: 'verto',
                 value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.',
@@ -504,7 +504,7 @@ $request = new Operations\PatchAtsActivityRequest(
         subType: 'TASK',
         title: 'Amplus sapiente cimentarius.',
         type: Shared\AtsActivityType::Task,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-22T00:29:01.655Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-22T22:14:36.718Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -561,15 +561,15 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchLmsActivityRequest(
     lmsActivity: new Shared\LmsActivity(
         assignedGrade: 'deserunt',
-        completedAt: Utils\Utils::parseDateTime('2024-01-03T14:42:56.557Z'),
+        completedAt: Utils\Utils::parseDateTime('2024-01-04T03:45:45.794Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-17T01:25:21.745Z'),
         durationMinutes: 55,
-        id: '01689216-a51e-4f5b-9dc1-75fe3ac408ef',
+        id: 'ca43d975-ca03-4709-a182-5f402dd24d13',
         isCompleted: true,
         metadata: [],
         progressPercentage: 100,
-        startedAt: Utils\Utils::parseDateTime('2021-04-29T22:28:48.697Z'),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-11T18:16:45.738Z'),
+        startedAt: Utils\Utils::parseDateTime('2021-04-30T00:38:48.290Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-11T23:38:44.971Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -729,7 +729,7 @@ $request = new Operations\UpdateAtsActivityRequest(
     atsActivity: new Shared\AtsActivity(
         createdAt: Utils\Utils::parseDateTime('2022-08-07T03:16:43.865Z'),
         description: 'Reprehenderit.',
-        id: 'e63569e1-c262-4ef7-8678-451f4f51f434',
+        id: 'ba6c0a95-c672-4ca7-b6ff-60e783abaee5',
         isPrivate: false,
         metadata: [
             new Shared\AtsMetadata(
@@ -737,7 +737,7 @@ $request = new Operations\UpdateAtsActivityRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '8da4f45a-5b76-4df0-ab09-cc909e0c9525',
+                id: '48ef2872-7e2c-4e08-8259-c2986831e0e4',
                 namespace: 'activity',
                 slug: 'verto',
                 value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.',
@@ -746,7 +746,7 @@ $request = new Operations\UpdateAtsActivityRequest(
         subType: 'TASK',
         title: 'Amplus sapiente cimentarius.',
         type: Shared\AtsActivityType::Task,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-22T00:29:01.655Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-22T22:14:36.718Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -803,15 +803,15 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateLmsActivityRequest(
     lmsActivity: new Shared\LmsActivity(
         assignedGrade: 'deserunt',
-        completedAt: Utils\Utils::parseDateTime('2024-01-03T14:42:56.557Z'),
+        completedAt: Utils\Utils::parseDateTime('2024-01-04T03:45:45.794Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-17T01:25:21.745Z'),
         durationMinutes: 55,
-        id: '01689216-a51e-4f5b-9dc1-75fe3ac408ef',
+        id: 'ca43d975-ca03-4709-a182-5f402dd24d13',
         isCompleted: true,
         metadata: [],
         progressPercentage: 100,
-        startedAt: Utils\Utils::parseDateTime('2021-04-29T22:28:48.697Z'),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-11T18:16:45.738Z'),
+        startedAt: Utils\Utils::parseDateTime('2021-04-30T00:38:48.290Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-11T23:38:44.971Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

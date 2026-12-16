@@ -44,13 +44,13 @@ $request = new Operations\CreateCalendarLinkRequest(
         createdAt: '2023-03-07T13:34:11.959Z',
         description: 'Vito confero utilis.',
         duration: 74,
-        id: 'daa0fec9-72cb-4c61-a0a7-49601d994150',
+        id: '0ba869be-b0f9-4ea7-a2c3-31f0e0a61ad6',
         isActive: true,
         metadata: [],
         name: 'Animus anser.',
         priceAmount: 44,
         priceCurrency: 'USD',
-        updatedAt: '2024-03-31T01:13:39.406Z',
+        updatedAt: '2024-03-31T08:17:44.404Z',
         url: 'https://whirlwind-entry.name',
     ),
     connectionId: '<id>',
@@ -113,13 +113,13 @@ $request = new Operations\CreatePaymentLinkRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
         currency: 'CAD',
         description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-        id: '7876bc27-df0d-43f9-b423-0b9ad4d4cc6e',
+        id: '8be634c9-5872-4568-b39a-288d3a19f70e',
         isActive: true,
         isChargeableNow: true,
         lineitems: [
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '908a7634-c8dd-468f-bede-ae5d905ebcdd',
+                id: '14461ea2-66f5-4041-84d6-b5ffc125f16c',
                 itemDescription: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
                 itemName: 'Electronic Metal Tuna',
                 taxAmount: 0,
@@ -131,7 +131,7 @@ $request = new Operations\CreatePaymentLinkRequest(
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
                 discountAmount: 424.32,
-                id: '38236cb0-ed1f-4b74-80a4-935d6283488b',
+                id: '67e956c3-1c1b-4fa8-a5c5-6fd373d26e93',
                 itemDescription: 'Soft Computer designed with Bronze for junior performance',
                 itemName: 'Rustic Concrete Shoes',
                 notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -143,7 +143,7 @@ $request = new Operations\CreatePaymentLinkRequest(
             ),
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '9f42ad6a-c86e-4335-b819-b43629ecfd8c',
+                id: '3c83d7f4-6e0c-47da-bee2-6535accee59a',
                 itemDescription: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
                 itemName: 'Intelligent Marble Keyboard',
                 notes: 'Damnatio aut bene.',
@@ -156,8 +156,8 @@ $request = new Operations\CreatePaymentLinkRequest(
         ],
         metadata: [],
         successUrl: 'https://finished-retention.com',
-        updatedAt: Utils\Utils::parseDateTime('2024-04-27T08:17:29.223Z'),
-        url: 'https://pay.example.com/7876bc27-df0d-43f9-b423-0b9ad4d4cc6e',
+        updatedAt: Utils\Utils::parseDateTime('2024-04-27T14:38:55.485Z'),
+        url: 'https://pay.example.com/8be634c9-5872-4568-b39a-288d3a19f70e',
     ),
     connectionId: '<id>',
 );
@@ -291,7 +291,7 @@ if ($response->paymentLink !== null) {
 
 ## listCalendarLinks
 
-Returns a list of CalendarLinks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CalendarLinks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -341,7 +341,7 @@ if ($response->calendarLinks !== null) {
 
 ## listPaymentLinks
 
-Returns a list of PaymentLinks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PaymentLinks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -416,13 +416,13 @@ $request = new Operations\PatchCalendarLinkRequest(
         createdAt: '2023-03-07T13:34:11.959Z',
         description: 'Vito confero utilis.',
         duration: 74,
-        id: '373d4f6e-8bdd-420e-8f9f-1e84c79e5f1e',
+        id: 'ca1f7c7d-6be9-4f40-b09d-42c6b7aee42a',
         isActive: true,
         metadata: [],
         name: 'Animus anser.',
         priceAmount: 44,
         priceCurrency: 'USD',
-        updatedAt: '2024-03-31T01:13:39.406Z',
+        updatedAt: '2024-03-31T08:17:44.405Z',
         url: 'https://whirlwind-entry.name',
     ),
     connectionId: '<id>',
@@ -486,13 +486,13 @@ $request = new Operations\PatchPaymentLinkRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
         currency: 'CAD',
         description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-        id: '11858ab1-feea-43fb-bb5e-1febdfa94ac3',
+        id: '42e80a02-fab3-44e4-b9a2-2679c391a2dc',
         isActive: true,
         isChargeableNow: true,
         lineitems: [
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '3463f368-e54a-4e18-9edd-21bd3a22b005',
+                id: 'c57b081c-25ed-40f4-b734-87271bdca14d',
                 itemDescription: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
                 itemName: 'Electronic Metal Tuna',
                 taxAmount: 0,
@@ -504,7 +504,7 @@ $request = new Operations\PatchPaymentLinkRequest(
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
                 discountAmount: 424.32,
-                id: 'f1ea4498-eb28-49f5-8bd4-efec140da8b6',
+                id: '123d920e-f95e-429c-b5ac-3e65d4a3dec0',
                 itemDescription: 'Soft Computer designed with Bronze for junior performance',
                 itemName: 'Rustic Concrete Shoes',
                 notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -516,7 +516,7 @@ $request = new Operations\PatchPaymentLinkRequest(
             ),
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '7cff4860-32a2-4948-9d0e-ba7340707c5d',
+                id: '08dbdde7-d0c4-4cd8-898a-b8b6b3439f1c',
                 itemDescription: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
                 itemName: 'Intelligent Marble Keyboard',
                 notes: 'Damnatio aut bene.',
@@ -529,8 +529,8 @@ $request = new Operations\PatchPaymentLinkRequest(
         ],
         metadata: [],
         successUrl: 'https://finished-retention.com',
-        updatedAt: Utils\Utils::parseDateTime('2024-04-27T08:17:29.225Z'),
-        url: 'https://pay.example.com/11858ab1-feea-43fb-bb5e-1febdfa94ac3',
+        updatedAt: Utils\Utils::parseDateTime('2024-04-27T14:38:55.487Z'),
+        url: 'https://pay.example.com/42e80a02-fab3-44e4-b9a2-2679c391a2dc',
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -690,13 +690,13 @@ $request = new Operations\UpdateCalendarLinkRequest(
         createdAt: '2023-03-07T13:34:11.959Z',
         description: 'Vito confero utilis.',
         duration: 74,
-        id: '373d4f6e-8bdd-420e-8f9f-1e84c79e5f1e',
+        id: 'ca1f7c7d-6be9-4f40-b09d-42c6b7aee42a',
         isActive: true,
         metadata: [],
         name: 'Animus anser.',
         priceAmount: 44,
         priceCurrency: 'USD',
-        updatedAt: '2024-03-31T01:13:39.406Z',
+        updatedAt: '2024-03-31T08:17:44.405Z',
         url: 'https://whirlwind-entry.name',
     ),
     connectionId: '<id>',
@@ -760,13 +760,13 @@ $request = new Operations\UpdatePaymentLinkRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
         currency: 'CAD',
         description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-        id: '11858ab1-feea-43fb-bb5e-1febdfa94ac3',
+        id: '42e80a02-fab3-44e4-b9a2-2679c391a2dc',
         isActive: true,
         isChargeableNow: true,
         lineitems: [
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '3463f368-e54a-4e18-9edd-21bd3a22b005',
+                id: 'c57b081c-25ed-40f4-b734-87271bdca14d',
                 itemDescription: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
                 itemName: 'Electronic Metal Tuna',
                 taxAmount: 0,
@@ -778,7 +778,7 @@ $request = new Operations\UpdatePaymentLinkRequest(
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
                 discountAmount: 424.32,
-                id: 'f1ea4498-eb28-49f5-8bd4-efec140da8b6',
+                id: '123d920e-f95e-429c-b5ac-3e65d4a3dec0',
                 itemDescription: 'Soft Computer designed with Bronze for junior performance',
                 itemName: 'Rustic Concrete Shoes',
                 notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -790,7 +790,7 @@ $request = new Operations\UpdatePaymentLinkRequest(
             ),
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '7cff4860-32a2-4948-9d0e-ba7340707c5d',
+                id: '08dbdde7-d0c4-4cd8-898a-b8b6b3439f1c',
                 itemDescription: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
                 itemName: 'Intelligent Marble Keyboard',
                 notes: 'Damnatio aut bene.',
@@ -803,8 +803,8 @@ $request = new Operations\UpdatePaymentLinkRequest(
         ],
         metadata: [],
         successUrl: 'https://finished-retention.com',
-        updatedAt: Utils\Utils::parseDateTime('2024-04-27T08:17:29.225Z'),
-        url: 'https://pay.example.com/11858ab1-feea-43fb-bb5e-1febdfa94ac3',
+        updatedAt: Utils\Utils::parseDateTime('2024-04-27T14:38:55.487Z'),
+        url: 'https://pay.example.com/42e80a02-fab3-44e4-b9a2-2679c391a2dc',
     ),
     connectionId: '<id>',
     id: '<id>',

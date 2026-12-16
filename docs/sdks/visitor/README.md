@@ -39,13 +39,13 @@ $request = new Operations\CreateAnalyticsVisitorRequest(
         createdAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
         email: 'madisen.jenkins@icloud.com',
         firstSeenAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
-        id: 'ede51f58-4f20-4f5d-9fa2-724691167216',
-        lastSeenAt: Utils\Utils::parseDateTime('2025-02-20T05:56:05.063Z'),
+        id: '62e17b27-dd2a-4586-8486-13e57e542f92',
+        lastSeenAt: Utils\Utils::parseDateTime('2025-02-21T00:08:06.260Z'),
         metadata: [
             'segment' => new Shared\PropertyAnalyticsVisitorMetadata(),
         ],
         totalEvents: 2916,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-12T13:28:28.663Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-13T09:27:24.113Z'),
     ),
     connectionId: '<id>',
 );
@@ -128,7 +128,7 @@ if ($response->analyticsVisitor !== null) {
 
 ## listAnalyticsVisitors
 
-Returns a list of AnalyticsVisitors. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AnalyticsVisitors. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -204,13 +204,13 @@ $request = new Operations\PatchAnalyticsVisitorRequest(
         createdAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
         email: 'madisen.jenkins@icloud.com',
         firstSeenAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
-        id: 'edd1330d-584a-45fd-b03f-0bacbe38c9eb',
-        lastSeenAt: Utils\Utils::parseDateTime('2025-02-20T05:56:05.066Z'),
+        id: '691f958d-5575-4809-8fbc-eadc9243abfd',
+        lastSeenAt: Utils\Utils::parseDateTime('2025-02-21T00:08:06.266Z'),
         metadata: [
             'segment' => new Shared\PropertyAnalyticsVisitorMetadata(),
         ],
         totalEvents: 2916,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-12T13:28:28.666Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-13T09:27:24.120Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -320,13 +320,13 @@ $request = new Operations\UpdateAnalyticsVisitorRequest(
         createdAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
         email: 'madisen.jenkins@icloud.com',
         firstSeenAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
-        id: 'edd1330d-584a-45fd-b03f-0bacbe38c9eb',
-        lastSeenAt: Utils\Utils::parseDateTime('2025-02-20T05:56:05.066Z'),
+        id: '691f958d-5575-4809-8fbc-eadc9243abfd',
+        lastSeenAt: Utils\Utils::parseDateTime('2025-02-21T00:08:06.266Z'),
         metadata: [
             'segment' => new Shared\PropertyAnalyticsVisitorMetadata(),
         ],
         totalEvents: 2916,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-12T13:28:28.666Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-13T09:27:24.120Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -37,20 +37,20 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreatePropertyWorkorderRequest(
     propertyWorkorder: new Shared\PropertyWorkorder(
         category: 'General',
-        completedAt: Utils\Utils::parseDateTime('2021-12-14T04:27:03.887Z'),
+        completedAt: Utils\Utils::parseDateTime('2021-12-14T11:02:33.439Z'),
         costAmount: 1363,
         createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
         currency: 'USD',
         description: 'Substantia confido accommodo verumtamen valetudo numquam.',
         dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
-        id: '8e0ebc01-1e09-4234-b45a-3fd37330d9db',
+        id: 'a4868314-0233-4a94-a9ce-91bae0d3c5d5',
         isEntryPermitted: false,
         metadata: [],
         name: 'Broken dishwasher',
         priority: Shared\Priority::High,
         scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
         status: Shared\PropertyWorkorderStatus::Completed,
-        updatedAt: Utils\Utils::parseDateTime('2020-11-28T10:34:12.615Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-11-28T13:19:19.774Z'),
     ),
     connectionId: '<id>',
 );
@@ -133,7 +133,7 @@ if ($response->propertyWorkorder !== null) {
 
 ## listPropertyWorkorders
 
-Returns a list of PropertyWorkorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PropertyWorkorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -207,20 +207,20 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchPropertyWorkorderRequest(
     propertyWorkorder: new Shared\PropertyWorkorder(
         category: 'General',
-        completedAt: Utils\Utils::parseDateTime('2021-12-14T04:27:03.889Z'),
+        completedAt: Utils\Utils::parseDateTime('2021-12-14T11:02:33.441Z'),
         costAmount: 1363,
         createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
         currency: 'USD',
         description: 'Substantia confido accommodo verumtamen valetudo numquam.',
         dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
-        id: '275ca75e-2411-4998-8aae-35c4184494d4',
+        id: '993a738c-28aa-4251-818a-e5bc19789eea',
         isEntryPermitted: false,
         metadata: [],
         name: 'Broken dishwasher',
         priority: Shared\Priority::High,
         scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
         status: Shared\PropertyWorkorderStatus::Completed,
-        updatedAt: Utils\Utils::parseDateTime('2020-11-28T10:34:12.615Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-11-28T13:19:19.775Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -328,20 +328,20 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdatePropertyWorkorderRequest(
     propertyWorkorder: new Shared\PropertyWorkorder(
         category: 'General',
-        completedAt: Utils\Utils::parseDateTime('2021-12-14T04:27:03.889Z'),
+        completedAt: Utils\Utils::parseDateTime('2021-12-14T11:02:33.441Z'),
         costAmount: 1363,
         createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
         currency: 'USD',
         description: 'Substantia confido accommodo verumtamen valetudo numquam.',
         dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
-        id: '275ca75e-2411-4998-8aae-35c4184494d4',
+        id: '993a738c-28aa-4251-818a-e5bc19789eea',
         isEntryPermitted: false,
         metadata: [],
         name: 'Broken dishwasher',
         priority: Shared\Priority::High,
         scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
         status: Shared\PropertyWorkorderStatus::Completed,
-        updatedAt: Utils\Utils::parseDateTime('2020-11-28T10:34:12.615Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-11-28T13:19:19.775Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

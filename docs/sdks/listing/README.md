@@ -67,7 +67,7 @@ $request = new Operations\CreatePropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: 'f298227d-2267-4c35-8931-722844560672',
+        id: 'dde5b578-7053-4bc7-9f6a-1c0da75a8fd1',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -84,7 +84,7 @@ $request = new Operations\CreatePropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-21T14:16:58.245Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-22T14:40:07.071Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',
@@ -168,7 +168,7 @@ if ($response->propertyListing !== null) {
 
 ## listPropertyListings
 
-Returns a list of PropertyListings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PropertyListings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -272,7 +272,7 @@ $request = new Operations\PatchPropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: '719cd21b-fa8e-4418-b559-fbbd96453775',
+        id: '8c3211f8-fe23-4fa3-a3eb-5b2ec106aa26',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -289,7 +289,7 @@ $request = new Operations\PatchPropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-21T14:16:58.254Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-22T14:40:07.083Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',
@@ -428,7 +428,7 @@ $request = new Operations\UpdatePropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: '719cd21b-fa8e-4418-b559-fbbd96453775',
+        id: '8c3211f8-fe23-4fa3-a3eb-5b2ec106aa26',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -445,7 +445,7 @@ $request = new Operations\UpdatePropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-21T14:16:58.254Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-22T14:40:07.083Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',

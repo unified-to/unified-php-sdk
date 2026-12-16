@@ -140,32 +140,32 @@ $request = new Operations\CreateHrisAttendanceRequest(
             region: 'Vermont',
             regionCode: 'MI',
         ),
-        approvedAt: Utils\Utils::parseDateTime('2021-09-20T17:42:58.552Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-09-20T18:14:25.942Z'),
         breaks: [
             new Shared\HrisAttendanceBreak(
                 durationMinutes: 51,
-                endAt: Utils\Utils::parseDateTime('2024-03-12T02:24:16.844Z'),
-                id: 'ee9e5ee2-eaf6-43bc-bee7-41311ff9e8e7',
+                endAt: Utils\Utils::parseDateTime('2024-03-12T14:30:14.452Z'),
+                id: 'f75755d3-745d-4672-925a-f91696597de4',
                 isPaid: false,
                 name: 'Lunch',
-                startAt: Utils\Utils::parseDateTime('2023-11-22T09:29:29.817Z'),
+                startAt: Utils\Utils::parseDateTime('2023-11-22T20:10:20.846Z'),
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2021-08-10T19:43:18.452Z'),
         currency: 'EUR',
         declaredTipsAmount: 54,
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2024-05-21T20:41:11.727Z'),
+        endAt: Utils\Utils::parseDateTime('2024-05-22T09:41:33.427Z'),
         hourlyRate: 16,
         hours: 10,
-        id: 'cee702f4-12bd-4288-bd10-b606b8df34ee',
+        id: '84619be9-2833-485f-9e0b-bc807640a3ac',
         jobName: 'Human Accountability Administrator',
         metadata: [],
         nonCashTipsAmount: 167,
-        startAt: Utils\Utils::parseDateTime('2021-11-13T16:57:21.321Z'),
+        startAt: Utils\Utils::parseDateTime('2021-11-13T18:10:18.158Z'),
         status: Shared\HrisAttendanceStatus::Open,
         timezone: 'Africa/Ouagadougou',
-        updatedAt: Utils\Utils::parseDateTime('2022-01-24T13:35:04.430Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-24T15:43:15.998Z'),
     ),
     connectionId: '<id>',
 );
@@ -227,7 +227,7 @@ $request = new Operations\CreateHrisBankaccountRequest(
         countryCode: 'US',
         createdAt: Utils\Utils::parseDateTime('2019-11-16T16:43:45.976Z'),
         currency: 'USD',
-        id: '0c5b0f2c-3ae4-4ad1-ad54-82032244f168',
+        id: '024f3015-6ea3-4b42-94ef-9905cdf2a114',
         isPrimary: true,
         metadata: [],
         name: 'Rafaela Romaguera - Checking',
@@ -235,7 +235,7 @@ $request = new Operations\CreateHrisBankaccountRequest(
         routingNumber: '021172195',
         splitAmount: 98,
         splitType: Shared\SplitType::Percentage,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-14T19:18:59.881Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-15T15:36:58.870Z'),
     ),
     connectionId: '<id>',
 );
@@ -299,13 +299,13 @@ $request = new Operations\CreateHrisBenefitRequest(
         employerContributionMaxAmount: 179093,
         employerContributionType: Shared\EmployerContributionType::Percentage,
         frequency: Shared\HrisBenefitFrequency::Month,
-        id: '69b750a5-79da-48b4-83ae-f5c227a30782',
+        id: 'c738a689-e106-4b88-a201-e6f081185f76',
         isActive: false,
         metadata: [],
         name: 'Unbranded Wooden Keyboard',
         tax: Shared\Tax::PreTax,
         type: Shared\HrisBenefitType::EmployerTaxContribution,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-07T00:59:35.458Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-07T20:48:01.000Z'),
     ),
     connectionId: '<id>',
 );
@@ -369,11 +369,11 @@ $request = new Operations\CreateHrisCompanyRequest(
             regionCode: 'DE',
         ),
         createdAt: Utils\Utils::parseDateTime('2021-05-02T22:27:38.970Z'),
-        id: 'ee81a609-975a-4b74-904d-31553554f301',
+        id: '611ad369-6519-4c5b-a9eb-a803fa00ae4d',
         legalName: 'Robel LLC LLC',
         metadata: [],
         name: 'Robel LLC',
-        updatedAt: Utils\Utils::parseDateTime('2026-12-02T05:22:50.440Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-03T06:14:19.375Z'),
     ),
     connectionId: '<id>',
 );
@@ -435,15 +435,15 @@ $request = new Operations\CreateHrisDeductionRequest(
         employerType: Shared\EmployerType::Percentage,
         frequency: Shared\HrisDeductionFrequency::OneTime,
         garnishmentType: Shared\GarnishmentType::ChildSupport,
-        id: '0ae6e98b-65b9-4282-8bf2-73bd6e7b9b92',
+        id: 'fde45c83-0b5b-49f2-94fb-76ecbfe62c24',
         isActive: true,
         loanIdentifier: '9M6VMN15',
         maxAmount: 21794,
         metadata: [],
         notes: 'Tepidus colligo.',
-        startAt: Utils\Utils::parseDateTime('2025-04-26T02:27:59.568Z'),
+        startAt: Utils\Utils::parseDateTime('2025-04-26T21:30:34.582Z'),
         type: Shared\HrisDeductionType::Fixed,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-25T01:17:49.867Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-25T16:41:05.942Z'),
     ),
     connectionId: '<id>',
 );
@@ -506,7 +506,7 @@ $request = new Operations\CreateHrisDeviceRequest(
         hasHdEncrypted: true,
         hasPasswordManager: true,
         hasScreenlock: false,
-        id: 'fbc9f51c-919a-493d-b2e2-c9702233d718',
+        id: '82fba468-4ec3-47da-af7b-77f8aa970cea',
         isMissing: false,
         manufacturer: 'Erdman - Huels',
         metadata: [],
@@ -514,7 +514,7 @@ $request = new Operations\CreateHrisDeviceRequest(
         name: 'nedra-laptop',
         os: 'program',
         osVersion: '4.14.16',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-08T16:22:07.315Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-09T06:12:46.346Z'),
         version: '2.15.16',
     ),
     connectionId: '<id>',
@@ -573,10 +573,10 @@ $request = new Operations\CreateHrisDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-27T11:47:26.086Z'),
         documentUrl: 'https://important-puppet.biz/',
         filename: 'soupy_traditionalism.map',
-        id: '3b115306-07d4-422b-8927-33229cd95629',
+        id: 'c3d1b0c9-923f-4b11-8fb7-4f8f599687e4',
         metadata: [],
         type: Shared\HrisDocumentType::Policy,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-21T08:10:44.256Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-22T02:45:10.042Z'),
     ),
     connectionId: '<id>',
 );
@@ -635,12 +635,12 @@ $request = new Operations\CreateHrisEarningRequest(
         createdAt: Utils\Utils::parseDateTime('2019-01-26T12:44:52.326Z'),
         currency: 'USD',
         frequency: Shared\HrisEarningFrequency::Semimonthly,
-        id: 'bb13e8b0-d427-4afd-9b14-75d7f253343b',
+        id: 'e20d60dd-7ab9-48d7-a4e0-a4bc42170aaa',
         metadata: [],
         notes: 'Beatae degusto decipio volo sum.',
-        startAt: Utils\Utils::parseDateTime('2022-08-19T06:49:31.645Z'),
+        startAt: Utils\Utils::parseDateTime('2022-08-19T18:07:29.335Z'),
         status: Shared\HrisEarningStatus::Ended,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-16T04:58:12.436Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-16T08:19:13.452Z'),
     ),
     connectionId: '<id>',
 );
@@ -696,114 +696,113 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateHrisEmployeeRequest(
     hrisEmployee: new Shared\HrisEmployee(
         address: new Shared\PropertyHrisEmployeeAddress(
-            address1: '2702 Orlo Lake',
-            address2: 'Apt. 163',
-            city: 'Emardton',
+            address1: '1636 Anissa Circle',
+            address2: 'Suite 844',
+            city: 'North Breanneberg',
             countryCode: 'US',
-            postalCode: '84400-1711',
-            region: 'California',
-            regionCode: 'AZ',
+            postalCode: '18978',
+            region: 'South Dakota',
+            regionCode: 'MN',
         ),
-        bio: 'awareness supporter, grad',
+        bio: 'sushi devotee, singer',
         compensation: [
             new Shared\HrisCompensation(
-                amount: 152000,
+                amount: 159000,
                 currency: 'USD',
                 frequency: Shared\HrisCompensationFrequency::Year,
-                notes: 'Tergeo laborum laboriosam tutis.',
+                notes: 'Soleo.',
                 startAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-                type: Shared\HrisCompensationType::Hourly,
+                type: Shared\HrisCompensationType::Commission,
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
         currency: 'USD',
-        dateOfBirth: Utils\Utils::parseDateTime('2001-04-22'),
+        dateOfBirth: Utils\Utils::parseDateTime('1989-02-27'),
         emails: [
             new Shared\HrisEmail(
                 email: 'milo.padberg@known-petal.com',
                 type: Shared\HrisEmailType::Work,
             ),
         ],
-        employeeNumber: 'Ot169CGuCk',
+        employeeNumber: '3qaL1eiPnL',
         employmentStatus: Shared\EmploymentStatus::Active,
-        employmentType: Shared\HrisEmployeeEmploymentType::PartTime,
+        employmentType: Shared\HrisEmployeeEmploymentType::Intern,
         firstName: 'Milo',
-        flsaStatus: Shared\FlsaStatus::Exempt,
-        gender: Shared\HrisEmployeeGender::Intersex,
-        hasMfa: false,
+        flsaStatus: Shared\FlsaStatus::NonExempt,
+        gender: Shared\HrisEmployeeGender::Trans,
+        hasMfa: true,
         hiredAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        id: 'fec07afc-8ce5-4a76-ba73-ae42ff6c0e9c',
-        imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
+        id: '4fd04585-4c8e-4b2e-a9ee-2a4b66be279e',
+        imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
         isI9Verified: false,
         jobLevel: 'Intermediate',
-        languageLocale: 'in',
+        languageLocale: 'en',
         lastName: 'Padberg',
         locations: [],
-        maritalStatus: Shared\HrisEmployeeMaritalStatus::Married,
+        maritalStatus: Shared\HrisEmployeeMaritalStatus::Single,
         metadata: [
             new Shared\HrisMetadata(
                 extraData: [
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\HrisMetadataFormat::Text,
-                id: '94b15355-b0f4-471c-828f-77a153f3fa7c',
+                id: 'a848a1bf-ac65-4f1a-a25f-a8014b59d171',
                 namespace: 'custom',
                 slug: 'custom_property',
-                value: 'celo',
+                value: 'teneo',
             ),
         ],
         name: 'Milo Padberg',
-        payFrequency: Shared\PayFrequency::Week,
-        pronouns: 'she/her',
+        payFrequency: Shared\PayFrequency::Biweekly,
+        pronouns: 'he/him',
         relationships: [
             new Shared\HrisEmployeerelationship(
                 emails: [
                     new Shared\HrisEmail(
-                        email: 'oscar.padberg@gmail.com',
+                        email: 'amanda.padberg@outlook.com',
                     ),
                 ],
-                name: 'Oscar Padberg',
-                type: Shared\HrisEmployeerelationshipType::Sibling,
+                name: 'Amanda Padberg',
+                type: Shared\HrisEmployeerelationshipType::Child,
             ),
             new Shared\HrisEmployeerelationship(
                 emails: [
                     new Shared\HrisEmail(
-                        email: 'norene.padberg@outlook.com',
+                        email: 'alex.padberg@hotmail.com',
                     ),
                 ],
-                name: 'Norene Padberg',
-                type: Shared\HrisEmployeerelationshipType::Other,
+                name: 'Alex Padberg',
+                type: Shared\HrisEmployeerelationshipType::Emergency,
             ),
         ],
-        salutation: 'Mr.',
+        salutation: 'Miss',
         seniorityStartedAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
         serviceStartedAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        ssnSin: '578-43-0805',
-        storageQuotaAllocated: 1590710,
-        storageQuotaAvailable: 7688906,
-        storageQuotaUsed: 952356,
+        skills: [
+            new Shared\HrisSkill(
+                level: 'Advanced',
+                name: 'Customer Service',
+            ),
+        ],
+        ssnSin: '755-85-7843',
+        storageQuotaAllocated: 8366932,
+        storageQuotaAvailable: 1546194,
+        storageQuotaUsed: 657657,
         telephones: [
             new Shared\HrisTelephone(
                 telephone: '(980) 337-0594',
-                type: Shared\HrisTelephoneType::Fax,
+                type: Shared\HrisTelephoneType::Work,
+            ),
+            new Shared\HrisTelephone(
+                telephone: '(840) 216-6463',
+                type: Shared\HrisTelephoneType::Work,
             ),
         ],
         timeoffDaysTotal: 17,
-        timeoffDaysUsed: 9,
-        timezone: 'Europe/Ljubljana',
+        timeoffDaysUsed: 11,
+        timezone: 'America/Nome',
         title: 'Corporate Functionality Executive',
-        updatedAt: Utils\Utils::parseDateTime('2023-03-25T11:12:43.562Z'),
-        visas: [
-            new Shared\HrisVisa(
-                countryCode: 'GB',
-                expiresAt: Utils\Utils::parseDateTime('2024-12-12'),
-                issuedAt: Utils\Utils::parseDateTime('2019-09-16'),
-                number: '5IAUGV7U7',
-                originalType: 'L-1',
-                status: Shared\HrisVisaStatus::Active,
-                type: Shared\HrisVisaType::Visa,
-            ),
-        ],
+        updatedAt: Utils\Utils::parseDateTime('2023-11-30T00:38:56.602Z'),
     ),
     connectionId: '<id>',
 );
@@ -860,12 +859,12 @@ $request = new Operations\CreateHrisGroupRequest(
     hrisGroup: new Shared\HrisGroup(
         createdAt: Utils\Utils::parseDateTime('2023-11-01T13:13:40.714Z'),
         description: 'Umbra comptus temporibus.',
-        id: 'b069003f-e286-4e5b-8f16-66ccff431b9f',
+        id: '8f2cff51-a021-41ef-aaec-ea43c3a90555',
         isActive: false,
         metadata: [],
         name: 'Computers',
         type: Shared\HrisGroupType::Branch,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-08T03:57:02.963Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-09T01:27:24.951Z'),
     ),
     connectionId: '<id>',
 );
@@ -924,11 +923,11 @@ $request = new Operations\CreateHrisJobRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-28T01:13:19.491Z'),
         description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
         employmentType: Shared\HrisJobEmploymentType::Freelance,
-        id: '360c9ac6-109c-4c67-89aa-ad172a2a2be0',
+        id: 'ebe7e55a-4ed8-4997-8b21-5d0f3c840669',
         isActive: false,
         metadata: [],
         name: 'Customer Security Assistant',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-19T22:21:41.414Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-20T07:48:01.978Z'),
     ),
     connectionId: '<id>',
 );
@@ -995,7 +994,7 @@ $request = new Operations\CreateHrisLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2021-07-18T10:32:01.414Z'),
         currency: 'ALL',
         description: 'Accendo sophismata verus.',
-        id: 'f3267b50-83c8-4c3e-8551-eec19a5661e7',
+        id: 'af342a15-a2ab-402e-9b59-c0249d7d28c0',
         isActive: false,
         isHq: true,
         languageLocale: 'it',
@@ -1016,7 +1015,7 @@ $request = new Operations\CreateHrisLocationRequest(
             ),
         ],
         timezone: 'America/Toronto',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-11T04:20:49.177Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-11T13:29:53.131Z'),
     ),
     connectionId: '<id>',
 );
@@ -1078,13 +1077,13 @@ $request = new Operations\CreateHrisTaxonomyRequest(
         createdAt: Utils\Utils::parseDateTime('2022-06-23T02:10:00.789Z'),
         description: 'Ea commodo turbo.',
         domain: 'Music',
-        id: '8812b495-6bbe-4239-9961-cf143a552e76',
+        id: 'db705136-9476-4df9-a3c2-4662f5cf5236',
         isActive: false,
         metadata: [],
         name: 'Chief Accountability Representative',
         subcategory: 'Granite',
         type: Shared\HrisTaxonomyType::Knowledge,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-10T02:52:07.094Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-10T08:15:05.082Z'),
         url: 'https://happy-go-lucky-devastation.com',
     ),
     connectionId: '<id>',
@@ -1147,7 +1146,7 @@ $request = new Operations\CreateHrisTaxwithholdingRequest(
         extraWithholdingAmount: 10,
         filingStatus: Shared\FilingStatus::QualifyingSurvivor,
         form: Shared\Form::StateForm,
-        id: 'cac0012a-bf43-42c7-a374-b150ea911356',
+        id: 'b131f9c9-7219-470b-ae6d-7b0b9560ceac',
         isExempt: false,
         isResident: true,
         jurisdiction: 'MI',
@@ -1155,7 +1154,7 @@ $request = new Operations\CreateHrisTaxwithholdingRequest(
         metadata: [],
         overrideAmount: 19,
         overrideType: Shared\OverrideType::FixedAmount,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-25T08:26:11.004Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-26T08:39:02.557Z'),
     ),
     connectionId: '<id>',
 );
@@ -1210,7 +1209,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateHrisTimeoffRequest(
     hrisTimeoff: new Shared\HrisTimeoff(
-        approvedAt: Utils\Utils::parseDateTime('2022-02-27T13:04:55.494Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-02-27T14:58:47.702Z'),
         attachments: [
             new Shared\HrisAttachment(
                 contentType: 'application/pdf',
@@ -1224,16 +1223,16 @@ $request = new Operations\CreateHrisTimeoffRequest(
         createdAt: Utils\Utils::parseDateTime('2021-10-06T18:00:20.615Z'),
         duration: 4,
         durationType: Shared\DurationType::Day,
-        endAt: Utils\Utils::parseDateTime('2025-02-01T21:07:48.476Z'),
-        id: '1b9f789c-8ace-403e-ba1c-d0529e2349d1',
+        endAt: Utils\Utils::parseDateTime('2025-02-02T13:09:16.149Z'),
+        id: 'a027017f-26b0-4b8b-b083-ee621217d3f6',
         isPaid: true,
         metadata: [],
         originalType: 'blandior ventus',
         reason: 'tam',
-        startAt: Utils\Utils::parseDateTime('2023-09-25T15:01:39.799Z'),
+        startAt: Utils\Utils::parseDateTime('2023-09-26T00:30:56.168Z'),
         status: Shared\HrisTimeoffStatus::Denied,
         type: Shared\HrisTimeoffType::InLieu,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-21T03:26:22.039Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T07:13:57.113Z'),
         userId: '<id>',
     ),
     connectionId: '<id>',
@@ -1289,7 +1288,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-09T22:51:20.288Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-10T09:16:52.654Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -1301,13 +1300,13 @@ $request = new Operations\CreateHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-20T10:44:52.447Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-21T11:32:08.701Z'),
         hours: 6,
-        id: '06485a4b-2ab8-4a65-ae74-fedb58d5cc1b',
+        id: 'f6045f25-0054-40a0-9c3c-88c817896fc6',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-12T07:12:29.876Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-16T22:43:00.362Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-12T21:00:30.228Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-17T05:34:08.534Z'),
     ),
     connectionId: '<id>',
 );
@@ -2308,7 +2307,7 @@ if ($response->hrisTimeshift !== null) {
 
 ## listHrisAttendances
 
-Returns a list of HrisAttendances. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisAttendances. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2358,7 +2357,7 @@ if ($response->hrisAttendances !== null) {
 
 ## listHrisBankaccounts
 
-Returns a list of HrisBankaccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisBankaccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2408,7 +2407,7 @@ if ($response->hrisBankaccounts !== null) {
 
 ## listHrisBenefits
 
-Returns a list of HrisBenefits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisBenefits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2458,7 +2457,7 @@ if ($response->hrisBenefits !== null) {
 
 ## listHrisCompanies
 
-Returns a list of HrisCompanies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisCompanies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2508,7 +2507,7 @@ if ($response->hrisCompanies !== null) {
 
 ## listHrisDeductions
 
-Returns a list of HrisDeductions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisDeductions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2558,7 +2557,7 @@ if ($response->hrisDeductions !== null) {
 
 ## listHrisDevices
 
-Returns a list of HrisDevices. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisDevices. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2608,7 +2607,7 @@ if ($response->hrisDevices !== null) {
 
 ## listHrisDocuments
 
-Returns a list of HrisDocuments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisDocuments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2658,7 +2657,7 @@ if ($response->hrisDocuments !== null) {
 
 ## listHrisEarnings
 
-Returns a list of HrisEarnings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisEarnings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2708,7 +2707,7 @@ if ($response->hrisEarnings !== null) {
 
 ## listHrisEmployees
 
-Returns a list of HrisEmployees. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisEmployees. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2758,7 +2757,7 @@ if ($response->hrisEmployees !== null) {
 
 ## listHrisGroups
 
-Returns a list of HrisGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2808,7 +2807,7 @@ if ($response->hrisGroups !== null) {
 
 ## listHrisJobs
 
-Returns a list of HrisJobs. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisJobs. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2858,7 +2857,7 @@ if ($response->hrisJobs !== null) {
 
 ## listHrisLocations
 
-Returns a list of HrisLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2908,7 +2907,7 @@ if ($response->hrisLocations !== null) {
 
 ## listHrisPaycodes
 
-Returns a list of HrisPaycodes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisPaycodes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2958,7 +2957,7 @@ if ($response->hrisPaycodes !== null) {
 
 ## listHrisPayrolls
 
-Returns a list of HrisPayrolls. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisPayrolls. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3008,7 +3007,7 @@ if ($response->hrisPayrolls !== null) {
 
 ## listHrisPayslips
 
-Returns a list of HrisPayslips. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisPayslips. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3058,7 +3057,7 @@ if ($response->hrisPayslips !== null) {
 
 ## listHrisTaxonomies
 
-Returns a list of HrisTaxonomies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTaxonomies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3108,7 +3107,7 @@ if ($response->hrisTaxonomies !== null) {
 
 ## listHrisTaxwithholdings
 
-Returns a list of HrisTaxwithholdings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTaxwithholdings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3158,7 +3157,7 @@ if ($response->hrisTaxwithholdings !== null) {
 
 ## listHrisTimeoffs
 
-Returns a list of HrisTimeoffs. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTimeoffs. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3208,7 +3207,7 @@ if ($response->hrisTimeoffs !== null) {
 
 ## listHrisTimeshifts
 
-Returns a list of HrisTimeshifts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTimeshifts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3289,32 +3288,32 @@ $request = new Operations\PatchHrisAttendanceRequest(
             region: 'Vermont',
             regionCode: 'MI',
         ),
-        approvedAt: Utils\Utils::parseDateTime('2021-09-20T17:42:58.552Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-09-20T18:14:25.942Z'),
         breaks: [
             new Shared\HrisAttendanceBreak(
                 durationMinutes: 51,
-                endAt: Utils\Utils::parseDateTime('2024-03-12T02:24:16.849Z'),
-                id: 'e12cd7f1-da72-4fa3-b035-c86654174a30',
+                endAt: Utils\Utils::parseDateTime('2024-03-12T14:30:14.456Z'),
+                id: '3b6cc735-a17f-455e-a86e-ce4d328016a5',
                 isPaid: false,
                 name: 'Lunch',
-                startAt: Utils\Utils::parseDateTime('2023-11-22T09:29:29.821Z'),
+                startAt: Utils\Utils::parseDateTime('2023-11-22T20:10:20.850Z'),
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2021-08-10T19:43:18.452Z'),
         currency: 'EUR',
         declaredTipsAmount: 54,
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2024-05-21T20:41:11.732Z'),
+        endAt: Utils\Utils::parseDateTime('2024-05-22T09:41:33.432Z'),
         hourlyRate: 16,
         hours: 10,
-        id: '7ff02414-a10d-4bc8-ab93-1b40cfa36241',
+        id: '7a568b15-8b63-4061-b265-67d2919b2f40',
         jobName: 'Human Accountability Administrator',
         metadata: [],
         nonCashTipsAmount: 167,
-        startAt: Utils\Utils::parseDateTime('2021-11-13T16:57:21.321Z'),
+        startAt: Utils\Utils::parseDateTime('2021-11-13T18:10:18.158Z'),
         status: Shared\HrisAttendanceStatus::Open,
         timezone: 'Africa/Ouagadougou',
-        updatedAt: Utils\Utils::parseDateTime('2022-01-24T13:35:04.431Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-24T15:43:15.999Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3377,7 +3376,7 @@ $request = new Operations\PatchHrisBankaccountRequest(
         countryCode: 'US',
         createdAt: Utils\Utils::parseDateTime('2019-11-16T16:43:45.976Z'),
         currency: 'USD',
-        id: '32fe4b65-98a2-4b12-898b-323caa57e74d',
+        id: 'e1dde661-82e6-4583-9565-47b311a5fdd2',
         isPrimary: true,
         metadata: [],
         name: 'Rafaela Romaguera - Checking',
@@ -3385,7 +3384,7 @@ $request = new Operations\PatchHrisBankaccountRequest(
         routingNumber: '021172195',
         splitAmount: 98,
         splitType: Shared\SplitType::Percentage,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-14T19:18:59.886Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-15T15:36:58.877Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3450,13 +3449,13 @@ $request = new Operations\PatchHrisBenefitRequest(
         employerContributionMaxAmount: 179093,
         employerContributionType: Shared\EmployerContributionType::Percentage,
         frequency: Shared\HrisBenefitFrequency::Month,
-        id: '624e02d9-d141-4c14-b954-ab03dbcef9ef',
+        id: 'c3f091e2-c949-4c16-a808-d370a852b1e1',
         isActive: false,
         metadata: [],
         name: 'Unbranded Wooden Keyboard',
         tax: Shared\Tax::PreTax,
         type: Shared\HrisBenefitType::EmployerTaxContribution,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-07T00:59:35.464Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-07T20:48:01.012Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3521,11 +3520,11 @@ $request = new Operations\PatchHrisCompanyRequest(
             regionCode: 'DE',
         ),
         createdAt: Utils\Utils::parseDateTime('2021-05-02T22:27:38.970Z'),
-        id: '00fcf312-ad5d-422c-bc6b-dc43d08ed3d1',
+        id: 'aef5c933-2228-4b5b-91c9-4affff95cbb5',
         legalName: 'Robel LLC LLC',
         metadata: [],
         name: 'Robel LLC',
-        updatedAt: Utils\Utils::parseDateTime('2026-12-02T05:22:50.444Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-03T06:14:19.382Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3588,15 +3587,15 @@ $request = new Operations\PatchHrisDeductionRequest(
         employerType: Shared\EmployerType::Percentage,
         frequency: Shared\HrisDeductionFrequency::OneTime,
         garnishmentType: Shared\GarnishmentType::ChildSupport,
-        id: 'efd926e2-cb46-4c46-bd12-95a759c7140b',
+        id: '712e8fd9-8775-4632-952e-9118ba1c9010',
         isActive: true,
         loanIdentifier: '9M6VMN15',
         maxAmount: 21794,
         metadata: [],
         notes: 'Tepidus colligo.',
-        startAt: Utils\Utils::parseDateTime('2025-04-26T02:27:59.572Z'),
+        startAt: Utils\Utils::parseDateTime('2025-04-26T21:30:34.587Z'),
         type: Shared\HrisDeductionType::Fixed,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-25T01:17:49.870Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-25T16:41:05.946Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3660,7 +3659,7 @@ $request = new Operations\PatchHrisDeviceRequest(
         hasHdEncrypted: true,
         hasPasswordManager: true,
         hasScreenlock: false,
-        id: 'aa887e6e-bff2-4718-ab34-bec34b1bbaa2',
+        id: '48a646fe-42ba-4fee-ae9b-16193213f93e',
         isMissing: false,
         manufacturer: 'Erdman - Huels',
         metadata: [],
@@ -3668,7 +3667,7 @@ $request = new Operations\PatchHrisDeviceRequest(
         name: 'nedra-laptop',
         os: 'program',
         osVersion: '4.14.16',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-08T16:22:07.318Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-09T06:12:46.349Z'),
         version: '2.15.16',
     ),
     connectionId: '<id>',
@@ -3728,10 +3727,10 @@ $request = new Operations\PatchHrisDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-27T11:47:26.086Z'),
         documentUrl: 'https://important-puppet.biz/',
         filename: 'soupy_traditionalism.map',
-        id: 'cde5b31f-a61a-453f-87af-d9a8b63e04db',
+        id: '5f8783aa-2d0a-49e3-bede-bf77d3ed250b',
         metadata: [],
         type: Shared\HrisDocumentType::Policy,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-21T08:10:44.259Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-22T02:45:10.046Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3791,12 +3790,12 @@ $request = new Operations\PatchHrisEarningRequest(
         createdAt: Utils\Utils::parseDateTime('2019-01-26T12:44:52.326Z'),
         currency: 'USD',
         frequency: Shared\HrisEarningFrequency::Semimonthly,
-        id: '8f6a8d7e-06cf-4a33-b955-af24a357aecd',
+        id: 'ab15a943-6a09-4f32-89ea-cb74cd6b9a22',
         metadata: [],
         notes: 'Beatae degusto decipio volo sum.',
-        startAt: Utils\Utils::parseDateTime('2022-08-19T06:49:31.648Z'),
+        startAt: Utils\Utils::parseDateTime('2022-08-19T18:07:29.339Z'),
         status: Shared\HrisEarningStatus::Ended,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-16T04:58:12.437Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-16T08:19:13.454Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3853,114 +3852,113 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchHrisEmployeeRequest(
     hrisEmployee: new Shared\HrisEmployee(
         address: new Shared\PropertyHrisEmployeeAddress(
-            address1: '2702 Orlo Lake',
-            address2: 'Apt. 163',
-            city: 'Emardton',
+            address1: '1636 Anissa Circle',
+            address2: 'Suite 844',
+            city: 'North Breanneberg',
             countryCode: 'US',
-            postalCode: '84400-1711',
-            region: 'California',
-            regionCode: 'AZ',
+            postalCode: '18978',
+            region: 'South Dakota',
+            regionCode: 'MN',
         ),
-        bio: 'awareness supporter, grad',
+        bio: 'sushi devotee, singer',
         compensation: [
             new Shared\HrisCompensation(
-                amount: 152000,
+                amount: 159000,
                 currency: 'USD',
                 frequency: Shared\HrisCompensationFrequency::Year,
-                notes: 'Tergeo laborum laboriosam tutis.',
+                notes: 'Soleo.',
                 startAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-                type: Shared\HrisCompensationType::Hourly,
+                type: Shared\HrisCompensationType::Commission,
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
         currency: 'USD',
-        dateOfBirth: Utils\Utils::parseDateTime('2001-04-22'),
+        dateOfBirth: Utils\Utils::parseDateTime('1989-02-27'),
         emails: [
             new Shared\HrisEmail(
                 email: 'milo.padberg@known-petal.com',
                 type: Shared\HrisEmailType::Work,
             ),
         ],
-        employeeNumber: 'Ot169CGuCk',
+        employeeNumber: '3qaL1eiPnL',
         employmentStatus: Shared\EmploymentStatus::Active,
-        employmentType: Shared\HrisEmployeeEmploymentType::PartTime,
+        employmentType: Shared\HrisEmployeeEmploymentType::Intern,
         firstName: 'Milo',
-        flsaStatus: Shared\FlsaStatus::Exempt,
-        gender: Shared\HrisEmployeeGender::Intersex,
-        hasMfa: false,
+        flsaStatus: Shared\FlsaStatus::NonExempt,
+        gender: Shared\HrisEmployeeGender::Trans,
+        hasMfa: true,
         hiredAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        id: '7f3d3542-b56f-46dc-8699-a076f6ac0dd6',
-        imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
+        id: '893cc2fc-66dd-49ea-9343-5dfcf9679921',
+        imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
         isI9Verified: false,
         jobLevel: 'Intermediate',
-        languageLocale: 'in',
+        languageLocale: 'en',
         lastName: 'Padberg',
         locations: [],
-        maritalStatus: Shared\HrisEmployeeMaritalStatus::Married,
+        maritalStatus: Shared\HrisEmployeeMaritalStatus::Single,
         metadata: [
             new Shared\HrisMetadata(
                 extraData: [
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\HrisMetadataFormat::Text,
-                id: '6317dfc9-45dd-4bc6-a0a5-e15b38afdc55',
+                id: 'dc06fbd7-5e42-42f7-94a0-9f16d3571817',
                 namespace: 'custom',
                 slug: 'custom_property',
-                value: 'celo',
+                value: 'teneo',
             ),
         ],
         name: 'Milo Padberg',
-        payFrequency: Shared\PayFrequency::Week,
-        pronouns: 'she/her',
+        payFrequency: Shared\PayFrequency::Biweekly,
+        pronouns: 'he/him',
         relationships: [
             new Shared\HrisEmployeerelationship(
                 emails: [
                     new Shared\HrisEmail(
-                        email: 'oscar.padberg@gmail.com',
+                        email: 'amanda.padberg@outlook.com',
                     ),
                 ],
-                name: 'Oscar Padberg',
-                type: Shared\HrisEmployeerelationshipType::Sibling,
+                name: 'Amanda Padberg',
+                type: Shared\HrisEmployeerelationshipType::Child,
             ),
             new Shared\HrisEmployeerelationship(
                 emails: [
                     new Shared\HrisEmail(
-                        email: 'norene.padberg@outlook.com',
+                        email: 'alex.padberg@hotmail.com',
                     ),
                 ],
-                name: 'Norene Padberg',
-                type: Shared\HrisEmployeerelationshipType::Other,
+                name: 'Alex Padberg',
+                type: Shared\HrisEmployeerelationshipType::Emergency,
             ),
         ],
-        salutation: 'Mr.',
+        salutation: 'Miss',
         seniorityStartedAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
         serviceStartedAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        ssnSin: '578-43-0805',
-        storageQuotaAllocated: 1590710,
-        storageQuotaAvailable: 7688906,
-        storageQuotaUsed: 952356,
+        skills: [
+            new Shared\HrisSkill(
+                level: 'Advanced',
+                name: 'Customer Service',
+            ),
+        ],
+        ssnSin: '755-85-7843',
+        storageQuotaAllocated: 8366932,
+        storageQuotaAvailable: 1546194,
+        storageQuotaUsed: 657657,
         telephones: [
             new Shared\HrisTelephone(
                 telephone: '(980) 337-0594',
-                type: Shared\HrisTelephoneType::Fax,
+                type: Shared\HrisTelephoneType::Work,
+            ),
+            new Shared\HrisTelephone(
+                telephone: '(840) 216-6463',
+                type: Shared\HrisTelephoneType::Work,
             ),
         ],
         timeoffDaysTotal: 17,
-        timeoffDaysUsed: 9,
-        timezone: 'Europe/Ljubljana',
+        timeoffDaysUsed: 11,
+        timezone: 'America/Nome',
         title: 'Corporate Functionality Executive',
-        updatedAt: Utils\Utils::parseDateTime('2023-03-25T11:12:43.577Z'),
-        visas: [
-            new Shared\HrisVisa(
-                countryCode: 'GB',
-                expiresAt: Utils\Utils::parseDateTime('2024-12-12'),
-                issuedAt: Utils\Utils::parseDateTime('2019-09-16'),
-                number: '5IAUGV7U7',
-                originalType: 'L-1',
-                status: Shared\HrisVisaStatus::Active,
-                type: Shared\HrisVisaType::Visa,
-            ),
-        ],
+        updatedAt: Utils\Utils::parseDateTime('2023-11-30T00:38:56.629Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4018,12 +4016,12 @@ $request = new Operations\PatchHrisGroupRequest(
     hrisGroup: new Shared\HrisGroup(
         createdAt: Utils\Utils::parseDateTime('2023-11-01T13:13:40.714Z'),
         description: 'Umbra comptus temporibus.',
-        id: '4e849fd0-0565-4b95-95e2-1468b7628847',
+        id: '60b753a5-dcb7-45fe-aa8a-83a8d63158fe',
         isActive: false,
         metadata: [],
         name: 'Computers',
         type: Shared\HrisGroupType::Branch,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-08T03:57:02.967Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-09T01:27:24.959Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4083,11 +4081,11 @@ $request = new Operations\PatchHrisJobRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-28T01:13:19.491Z'),
         description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
         employmentType: Shared\HrisJobEmploymentType::Freelance,
-        id: '7cddadcc-c746-41e1-a42b-482e3ff9687b',
+        id: '13fc5606-64ac-48d9-81fa-5479a86394bc',
         isActive: false,
         metadata: [],
         name: 'Customer Security Assistant',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-19T22:21:41.431Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-20T07:48:02.001Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4155,7 +4153,7 @@ $request = new Operations\PatchHrisLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2021-07-18T10:32:01.414Z'),
         currency: 'ALL',
         description: 'Accendo sophismata verus.',
-        id: 'b4f3e65a-5b44-47fd-a6ec-72aac85806cc',
+        id: 'afa30a6b-0367-41c3-b3ff-d17b2fce8a2f',
         isActive: false,
         isHq: true,
         languageLocale: 'it',
@@ -4176,7 +4174,7 @@ $request = new Operations\PatchHrisLocationRequest(
             ),
         ],
         timezone: 'America/Toronto',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-11T04:20:49.180Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-11T13:29:53.133Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4239,13 +4237,13 @@ $request = new Operations\PatchHrisTaxonomyRequest(
         createdAt: Utils\Utils::parseDateTime('2022-06-23T02:10:00.789Z'),
         description: 'Ea commodo turbo.',
         domain: 'Music',
-        id: '6936664c-aa4f-4d43-804d-ab2348683076',
+        id: '6796dd06-85ce-403b-8f65-fddc9d5e5bed',
         isActive: false,
         metadata: [],
         name: 'Chief Accountability Representative',
         subcategory: 'Granite',
         type: Shared\HrisTaxonomyType::Knowledge,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-10T02:52:07.095Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-10T08:15:05.083Z'),
         url: 'https://happy-go-lucky-devastation.com',
     ),
     connectionId: '<id>',
@@ -4309,7 +4307,7 @@ $request = new Operations\PatchHrisTaxwithholdingRequest(
         extraWithholdingAmount: 10,
         filingStatus: Shared\FilingStatus::QualifyingSurvivor,
         form: Shared\Form::StateForm,
-        id: '6b23e19d-6c83-4c88-ab4f-c2d2b1283542',
+        id: 'e7022842-e2cd-4f28-a150-497324e96df7',
         isExempt: false,
         isResident: true,
         jurisdiction: 'MI',
@@ -4317,7 +4315,7 @@ $request = new Operations\PatchHrisTaxwithholdingRequest(
         metadata: [],
         overrideAmount: 19,
         overrideType: Shared\OverrideType::FixedAmount,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-25T08:26:11.010Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-26T08:39:02.565Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4373,7 +4371,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchHrisTimeoffRequest(
     hrisTimeoff: new Shared\HrisTimeoff(
-        approvedAt: Utils\Utils::parseDateTime('2022-02-27T13:04:55.494Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-02-27T14:58:47.703Z'),
         attachments: [
             new Shared\HrisAttachment(
                 contentType: 'application/pdf',
@@ -4387,16 +4385,16 @@ $request = new Operations\PatchHrisTimeoffRequest(
         createdAt: Utils\Utils::parseDateTime('2021-10-06T18:00:20.615Z'),
         duration: 4,
         durationType: Shared\DurationType::Day,
-        endAt: Utils\Utils::parseDateTime('2025-02-01T21:07:48.480Z'),
-        id: 'e2f18875-706a-4545-85ca-5ac3face01a1',
+        endAt: Utils\Utils::parseDateTime('2025-02-02T13:09:16.154Z'),
+        id: '337e0498-a332-4680-ba06-33632a951001',
         isPaid: true,
         metadata: [],
         originalType: 'blandior ventus',
         reason: 'tam',
-        startAt: Utils\Utils::parseDateTime('2023-09-25T15:01:39.801Z'),
+        startAt: Utils\Utils::parseDateTime('2023-09-26T00:30:56.171Z'),
         status: Shared\HrisTimeoffStatus::Denied,
         type: Shared\HrisTimeoffType::InLieu,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-21T03:26:22.039Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T07:13:57.114Z'),
         userId: '<id>',
     ),
     connectionId: '<id>',
@@ -4453,7 +4451,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-09T22:51:20.289Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-10T09:16:52.657Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -4465,13 +4463,13 @@ $request = new Operations\PatchHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-20T10:44:52.452Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-21T11:32:08.708Z'),
         hours: 6,
-        id: 'f568f395-97fd-410a-8d7e-dd8faa6aaa24',
+        id: '9cb2cc83-afc2-42ba-a069-8c2995ad12b1',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-12T07:12:29.878Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-16T22:43:00.363Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-12T21:00:30.232Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-17T05:34:08.536Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5351,32 +5349,32 @@ $request = new Operations\UpdateHrisAttendanceRequest(
             region: 'Vermont',
             regionCode: 'MI',
         ),
-        approvedAt: Utils\Utils::parseDateTime('2021-09-20T17:42:58.552Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-09-20T18:14:25.942Z'),
         breaks: [
             new Shared\HrisAttendanceBreak(
                 durationMinutes: 51,
-                endAt: Utils\Utils::parseDateTime('2024-03-12T02:24:16.849Z'),
-                id: 'e12cd7f1-da72-4fa3-b035-c86654174a30',
+                endAt: Utils\Utils::parseDateTime('2024-03-12T14:30:14.456Z'),
+                id: '3b6cc735-a17f-455e-a86e-ce4d328016a5',
                 isPaid: false,
                 name: 'Lunch',
-                startAt: Utils\Utils::parseDateTime('2023-11-22T09:29:29.821Z'),
+                startAt: Utils\Utils::parseDateTime('2023-11-22T20:10:20.850Z'),
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2021-08-10T19:43:18.452Z'),
         currency: 'EUR',
         declaredTipsAmount: 54,
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2024-05-21T20:41:11.732Z'),
+        endAt: Utils\Utils::parseDateTime('2024-05-22T09:41:33.432Z'),
         hourlyRate: 16,
         hours: 10,
-        id: '7ff02414-a10d-4bc8-ab93-1b40cfa36241',
+        id: '7a568b15-8b63-4061-b265-67d2919b2f40',
         jobName: 'Human Accountability Administrator',
         metadata: [],
         nonCashTipsAmount: 167,
-        startAt: Utils\Utils::parseDateTime('2021-11-13T16:57:21.321Z'),
+        startAt: Utils\Utils::parseDateTime('2021-11-13T18:10:18.158Z'),
         status: Shared\HrisAttendanceStatus::Open,
         timezone: 'Africa/Ouagadougou',
-        updatedAt: Utils\Utils::parseDateTime('2022-01-24T13:35:04.431Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-24T15:43:15.999Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5439,7 +5437,7 @@ $request = new Operations\UpdateHrisBankaccountRequest(
         countryCode: 'US',
         createdAt: Utils\Utils::parseDateTime('2019-11-16T16:43:45.976Z'),
         currency: 'USD',
-        id: '32fe4b65-98a2-4b12-898b-323caa57e74d',
+        id: 'e1dde661-82e6-4583-9565-47b311a5fdd2',
         isPrimary: true,
         metadata: [],
         name: 'Rafaela Romaguera - Checking',
@@ -5447,7 +5445,7 @@ $request = new Operations\UpdateHrisBankaccountRequest(
         routingNumber: '021172195',
         splitAmount: 98,
         splitType: Shared\SplitType::Percentage,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-14T19:18:59.886Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-15T15:36:58.877Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5512,13 +5510,13 @@ $request = new Operations\UpdateHrisBenefitRequest(
         employerContributionMaxAmount: 179093,
         employerContributionType: Shared\EmployerContributionType::Percentage,
         frequency: Shared\HrisBenefitFrequency::Month,
-        id: '624e02d9-d141-4c14-b954-ab03dbcef9ef',
+        id: 'c3f091e2-c949-4c16-a808-d370a852b1e1',
         isActive: false,
         metadata: [],
         name: 'Unbranded Wooden Keyboard',
         tax: Shared\Tax::PreTax,
         type: Shared\HrisBenefitType::EmployerTaxContribution,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-07T00:59:35.464Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-07T20:48:01.012Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5583,11 +5581,11 @@ $request = new Operations\UpdateHrisCompanyRequest(
             regionCode: 'DE',
         ),
         createdAt: Utils\Utils::parseDateTime('2021-05-02T22:27:38.970Z'),
-        id: '00fcf312-ad5d-422c-bc6b-dc43d08ed3d1',
+        id: 'aef5c933-2228-4b5b-91c9-4affff95cbb5',
         legalName: 'Robel LLC LLC',
         metadata: [],
         name: 'Robel LLC',
-        updatedAt: Utils\Utils::parseDateTime('2026-12-02T05:22:50.444Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-03T06:14:19.382Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5650,15 +5648,15 @@ $request = new Operations\UpdateHrisDeductionRequest(
         employerType: Shared\EmployerType::Percentage,
         frequency: Shared\HrisDeductionFrequency::OneTime,
         garnishmentType: Shared\GarnishmentType::ChildSupport,
-        id: 'efd926e2-cb46-4c46-bd12-95a759c7140b',
+        id: '712e8fd9-8775-4632-952e-9118ba1c9010',
         isActive: true,
         loanIdentifier: '9M6VMN15',
         maxAmount: 21794,
         metadata: [],
         notes: 'Tepidus colligo.',
-        startAt: Utils\Utils::parseDateTime('2025-04-26T02:27:59.572Z'),
+        startAt: Utils\Utils::parseDateTime('2025-04-26T21:30:34.587Z'),
         type: Shared\HrisDeductionType::Fixed,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-25T01:17:49.870Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-25T16:41:05.946Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5722,7 +5720,7 @@ $request = new Operations\UpdateHrisDeviceRequest(
         hasHdEncrypted: true,
         hasPasswordManager: true,
         hasScreenlock: false,
-        id: 'aa887e6e-bff2-4718-ab34-bec34b1bbaa2',
+        id: '48a646fe-42ba-4fee-ae9b-16193213f93e',
         isMissing: false,
         manufacturer: 'Erdman - Huels',
         metadata: [],
@@ -5730,7 +5728,7 @@ $request = new Operations\UpdateHrisDeviceRequest(
         name: 'nedra-laptop',
         os: 'program',
         osVersion: '4.14.16',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-08T16:22:07.318Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-09T06:12:46.349Z'),
         version: '2.15.16',
     ),
     connectionId: '<id>',
@@ -5790,10 +5788,10 @@ $request = new Operations\UpdateHrisDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-27T11:47:26.086Z'),
         documentUrl: 'https://important-puppet.biz/',
         filename: 'soupy_traditionalism.map',
-        id: 'cde5b31f-a61a-453f-87af-d9a8b63e04db',
+        id: '5f8783aa-2d0a-49e3-bede-bf77d3ed250b',
         metadata: [],
         type: Shared\HrisDocumentType::Policy,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-21T08:10:44.259Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-22T02:45:10.046Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5853,12 +5851,12 @@ $request = new Operations\UpdateHrisEarningRequest(
         createdAt: Utils\Utils::parseDateTime('2019-01-26T12:44:52.326Z'),
         currency: 'USD',
         frequency: Shared\HrisEarningFrequency::Semimonthly,
-        id: '8f6a8d7e-06cf-4a33-b955-af24a357aecd',
+        id: 'ab15a943-6a09-4f32-89ea-cb74cd6b9a22',
         metadata: [],
         notes: 'Beatae degusto decipio volo sum.',
-        startAt: Utils\Utils::parseDateTime('2022-08-19T06:49:31.648Z'),
+        startAt: Utils\Utils::parseDateTime('2022-08-19T18:07:29.339Z'),
         status: Shared\HrisEarningStatus::Ended,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-16T04:58:12.437Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-16T08:19:13.454Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5915,114 +5913,113 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateHrisEmployeeRequest(
     hrisEmployee: new Shared\HrisEmployee(
         address: new Shared\PropertyHrisEmployeeAddress(
-            address1: '2702 Orlo Lake',
-            address2: 'Apt. 163',
-            city: 'Emardton',
+            address1: '1636 Anissa Circle',
+            address2: 'Suite 844',
+            city: 'North Breanneberg',
             countryCode: 'US',
-            postalCode: '84400-1711',
-            region: 'California',
-            regionCode: 'AZ',
+            postalCode: '18978',
+            region: 'South Dakota',
+            regionCode: 'MN',
         ),
-        bio: 'awareness supporter, grad',
+        bio: 'sushi devotee, singer',
         compensation: [
             new Shared\HrisCompensation(
-                amount: 152000,
+                amount: 159000,
                 currency: 'USD',
                 frequency: Shared\HrisCompensationFrequency::Year,
-                notes: 'Tergeo laborum laboriosam tutis.',
+                notes: 'Soleo.',
                 startAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-                type: Shared\HrisCompensationType::Hourly,
+                type: Shared\HrisCompensationType::Commission,
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
         currency: 'USD',
-        dateOfBirth: Utils\Utils::parseDateTime('2001-04-22'),
+        dateOfBirth: Utils\Utils::parseDateTime('1989-02-27'),
         emails: [
             new Shared\HrisEmail(
                 email: 'milo.padberg@known-petal.com',
                 type: Shared\HrisEmailType::Work,
             ),
         ],
-        employeeNumber: 'Ot169CGuCk',
+        employeeNumber: '3qaL1eiPnL',
         employmentStatus: Shared\EmploymentStatus::Active,
-        employmentType: Shared\HrisEmployeeEmploymentType::PartTime,
+        employmentType: Shared\HrisEmployeeEmploymentType::Intern,
         firstName: 'Milo',
-        flsaStatus: Shared\FlsaStatus::Exempt,
-        gender: Shared\HrisEmployeeGender::Intersex,
-        hasMfa: false,
+        flsaStatus: Shared\FlsaStatus::NonExempt,
+        gender: Shared\HrisEmployeeGender::Trans,
+        hasMfa: true,
         hiredAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        id: '7f3d3542-b56f-46dc-8699-a076f6ac0dd6',
-        imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
+        id: '893cc2fc-66dd-49ea-9343-5dfcf9679921',
+        imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
         isI9Verified: false,
         jobLevel: 'Intermediate',
-        languageLocale: 'in',
+        languageLocale: 'en',
         lastName: 'Padberg',
         locations: [],
-        maritalStatus: Shared\HrisEmployeeMaritalStatus::Married,
+        maritalStatus: Shared\HrisEmployeeMaritalStatus::Single,
         metadata: [
             new Shared\HrisMetadata(
                 extraData: [
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\HrisMetadataFormat::Text,
-                id: '6317dfc9-45dd-4bc6-a0a5-e15b38afdc55',
+                id: 'dc06fbd7-5e42-42f7-94a0-9f16d3571817',
                 namespace: 'custom',
                 slug: 'custom_property',
-                value: 'celo',
+                value: 'teneo',
             ),
         ],
         name: 'Milo Padberg',
-        payFrequency: Shared\PayFrequency::Week,
-        pronouns: 'she/her',
+        payFrequency: Shared\PayFrequency::Biweekly,
+        pronouns: 'he/him',
         relationships: [
             new Shared\HrisEmployeerelationship(
                 emails: [
                     new Shared\HrisEmail(
-                        email: 'oscar.padberg@gmail.com',
+                        email: 'amanda.padberg@outlook.com',
                     ),
                 ],
-                name: 'Oscar Padberg',
-                type: Shared\HrisEmployeerelationshipType::Sibling,
+                name: 'Amanda Padberg',
+                type: Shared\HrisEmployeerelationshipType::Child,
             ),
             new Shared\HrisEmployeerelationship(
                 emails: [
                     new Shared\HrisEmail(
-                        email: 'norene.padberg@outlook.com',
+                        email: 'alex.padberg@hotmail.com',
                     ),
                 ],
-                name: 'Norene Padberg',
-                type: Shared\HrisEmployeerelationshipType::Other,
+                name: 'Alex Padberg',
+                type: Shared\HrisEmployeerelationshipType::Emergency,
             ),
         ],
-        salutation: 'Mr.',
+        salutation: 'Miss',
         seniorityStartedAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
         serviceStartedAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        ssnSin: '578-43-0805',
-        storageQuotaAllocated: 1590710,
-        storageQuotaAvailable: 7688906,
-        storageQuotaUsed: 952356,
+        skills: [
+            new Shared\HrisSkill(
+                level: 'Advanced',
+                name: 'Customer Service',
+            ),
+        ],
+        ssnSin: '755-85-7843',
+        storageQuotaAllocated: 8366932,
+        storageQuotaAvailable: 1546194,
+        storageQuotaUsed: 657657,
         telephones: [
             new Shared\HrisTelephone(
                 telephone: '(980) 337-0594',
-                type: Shared\HrisTelephoneType::Fax,
+                type: Shared\HrisTelephoneType::Work,
+            ),
+            new Shared\HrisTelephone(
+                telephone: '(840) 216-6463',
+                type: Shared\HrisTelephoneType::Work,
             ),
         ],
         timeoffDaysTotal: 17,
-        timeoffDaysUsed: 9,
-        timezone: 'Europe/Ljubljana',
+        timeoffDaysUsed: 11,
+        timezone: 'America/Nome',
         title: 'Corporate Functionality Executive',
-        updatedAt: Utils\Utils::parseDateTime('2023-03-25T11:12:43.577Z'),
-        visas: [
-            new Shared\HrisVisa(
-                countryCode: 'GB',
-                expiresAt: Utils\Utils::parseDateTime('2024-12-12'),
-                issuedAt: Utils\Utils::parseDateTime('2019-09-16'),
-                number: '5IAUGV7U7',
-                originalType: 'L-1',
-                status: Shared\HrisVisaStatus::Active,
-                type: Shared\HrisVisaType::Visa,
-            ),
-        ],
+        updatedAt: Utils\Utils::parseDateTime('2023-11-30T00:38:56.629Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -6080,12 +6077,12 @@ $request = new Operations\UpdateHrisGroupRequest(
     hrisGroup: new Shared\HrisGroup(
         createdAt: Utils\Utils::parseDateTime('2023-11-01T13:13:40.714Z'),
         description: 'Umbra comptus temporibus.',
-        id: '4e849fd0-0565-4b95-95e2-1468b7628847',
+        id: '60b753a5-dcb7-45fe-aa8a-83a8d63158fe',
         isActive: false,
         metadata: [],
         name: 'Computers',
         type: Shared\HrisGroupType::Branch,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-08T03:57:02.967Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-09T01:27:24.959Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -6145,11 +6142,11 @@ $request = new Operations\UpdateHrisJobRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-28T01:13:19.491Z'),
         description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
         employmentType: Shared\HrisJobEmploymentType::Freelance,
-        id: '7cddadcc-c746-41e1-a42b-482e3ff9687b',
+        id: '13fc5606-64ac-48d9-81fa-5479a86394bc',
         isActive: false,
         metadata: [],
         name: 'Customer Security Assistant',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-19T22:21:41.431Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-20T07:48:02.001Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -6217,7 +6214,7 @@ $request = new Operations\UpdateHrisLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2021-07-18T10:32:01.414Z'),
         currency: 'ALL',
         description: 'Accendo sophismata verus.',
-        id: 'b4f3e65a-5b44-47fd-a6ec-72aac85806cc',
+        id: 'afa30a6b-0367-41c3-b3ff-d17b2fce8a2f',
         isActive: false,
         isHq: true,
         languageLocale: 'it',
@@ -6238,7 +6235,7 @@ $request = new Operations\UpdateHrisLocationRequest(
             ),
         ],
         timezone: 'America/Toronto',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-11T04:20:49.180Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-11T13:29:53.133Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -6301,13 +6298,13 @@ $request = new Operations\UpdateHrisTaxonomyRequest(
         createdAt: Utils\Utils::parseDateTime('2022-06-23T02:10:00.789Z'),
         description: 'Ea commodo turbo.',
         domain: 'Music',
-        id: '6936664c-aa4f-4d43-804d-ab2348683076',
+        id: '6796dd06-85ce-403b-8f65-fddc9d5e5bed',
         isActive: false,
         metadata: [],
         name: 'Chief Accountability Representative',
         subcategory: 'Granite',
         type: Shared\HrisTaxonomyType::Knowledge,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-10T02:52:07.095Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-10T08:15:05.083Z'),
         url: 'https://happy-go-lucky-devastation.com',
     ),
     connectionId: '<id>',
@@ -6371,7 +6368,7 @@ $request = new Operations\UpdateHrisTaxwithholdingRequest(
         extraWithholdingAmount: 10,
         filingStatus: Shared\FilingStatus::QualifyingSurvivor,
         form: Shared\Form::StateForm,
-        id: '6b23e19d-6c83-4c88-ab4f-c2d2b1283542',
+        id: 'e7022842-e2cd-4f28-a150-497324e96df7',
         isExempt: false,
         isResident: true,
         jurisdiction: 'MI',
@@ -6379,7 +6376,7 @@ $request = new Operations\UpdateHrisTaxwithholdingRequest(
         metadata: [],
         overrideAmount: 19,
         overrideType: Shared\OverrideType::FixedAmount,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-25T08:26:11.010Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-26T08:39:02.565Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -6435,7 +6432,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateHrisTimeoffRequest(
     hrisTimeoff: new Shared\HrisTimeoff(
-        approvedAt: Utils\Utils::parseDateTime('2022-02-27T13:04:55.494Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-02-27T14:58:47.703Z'),
         attachments: [
             new Shared\HrisAttachment(
                 contentType: 'application/pdf',
@@ -6449,16 +6446,16 @@ $request = new Operations\UpdateHrisTimeoffRequest(
         createdAt: Utils\Utils::parseDateTime('2021-10-06T18:00:20.615Z'),
         duration: 4,
         durationType: Shared\DurationType::Day,
-        endAt: Utils\Utils::parseDateTime('2025-02-01T21:07:48.480Z'),
-        id: 'e2f18875-706a-4545-85ca-5ac3face01a1',
+        endAt: Utils\Utils::parseDateTime('2025-02-02T13:09:16.154Z'),
+        id: '337e0498-a332-4680-ba06-33632a951001',
         isPaid: true,
         metadata: [],
         originalType: 'blandior ventus',
         reason: 'tam',
-        startAt: Utils\Utils::parseDateTime('2023-09-25T15:01:39.801Z'),
+        startAt: Utils\Utils::parseDateTime('2023-09-26T00:30:56.171Z'),
         status: Shared\HrisTimeoffStatus::Denied,
         type: Shared\HrisTimeoffType::InLieu,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-21T03:26:22.039Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T07:13:57.114Z'),
         userId: '<id>',
     ),
     connectionId: '<id>',
@@ -6515,7 +6512,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-09T22:51:20.289Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-10T09:16:52.657Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -6527,13 +6524,13 @@ $request = new Operations\UpdateHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-20T10:44:52.452Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-21T11:32:08.708Z'),
         hours: 6,
-        id: 'f568f395-97fd-410a-8d7e-dd8faa6aaa24',
+        id: '9cb2cc83-afc2-42ba-a069-8c2995ad12b1',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-12T07:12:29.878Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-16T22:43:00.363Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-12T21:00:30.232Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-17T05:34:08.536Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

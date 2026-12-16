@@ -37,14 +37,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateRepoCommitRequest(
     repoCommit: new Shared\RepoCommit(
         createdAt: Utils\Utils::parseDateTime('2020-07-12T16:20:42.520Z'),
-        id: '380b8c24-0f0e-4999-bf56-854b4d204cc5',
+        id: 'afca2622-0310-43ae-90b6-6bb4d4b1acc9',
         linesAdded: 313,
         linesChanged: 659,
         linesDeleted: 482,
         message: 'input bluetooth circuit',
         metadata: [],
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2023-06-25T11:55:37.299Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-25T23:25:02.779Z'),
     ),
     connectionId: '<id>',
 );
@@ -127,7 +127,7 @@ if ($response->repoCommit !== null) {
 
 ## listRepoCommits
 
-Returns a list of RepoCommits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of RepoCommits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -201,14 +201,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchRepoCommitRequest(
     repoCommit: new Shared\RepoCommit(
         createdAt: Utils\Utils::parseDateTime('2020-07-12T16:20:42.520Z'),
-        id: 'ecfa1385-14fe-40d1-84ce-f6d6201f82e9',
+        id: '9b3abefd-f56c-4957-96b9-dd8ccb302176',
         linesAdded: 313,
         linesChanged: 659,
         linesDeleted: 482,
         message: 'input bluetooth circuit',
         metadata: [],
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2023-06-25T11:55:37.301Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-25T23:25:02.781Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -316,14 +316,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateRepoCommitRequest(
     repoCommit: new Shared\RepoCommit(
         createdAt: Utils\Utils::parseDateTime('2020-07-12T16:20:42.520Z'),
-        id: 'ecfa1385-14fe-40d1-84ce-f6d6201f82e9',
+        id: '9b3abefd-f56c-4957-96b9-dd8ccb302176',
         linesAdded: 313,
         linesChanged: 659,
         linesDeleted: 482,
         message: 'input bluetooth circuit',
         metadata: [],
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2023-06-25T11:55:37.301Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-25T23:25:02.781Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

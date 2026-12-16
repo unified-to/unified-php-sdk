@@ -38,12 +38,12 @@ $request = new Operations\CreateSigningSignatoryRequest(
     signingSignatory: new Shared\SigningSignatory(
         createdAt: Utils\Utils::parseDateTime('2022-04-16T19:25:01.966Z'),
         email: 'karli.fisher@icloud.com',
-        id: '2274fe55-f045-49f1-a2f8-5048c04f71ac',
+        id: '0295d125-095a-4eee-bf69-b1c6c443f51e',
         metadata: [],
         name: 'Karli Fisher',
         role: Shared\SigningSignatoryRole::Signer,
         status: Shared\SigningSignatoryStatus::Error,
-        updatedAt: Utils\Utils::parseDateTime('2024-06-12T04:55:14.880Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-06-12T16:29:06.183Z'),
     ),
     connectionId: '<id>',
 );
@@ -126,7 +126,7 @@ if ($response->signingSignatory !== null) {
 
 ## listSigningSignatories
 
-Returns a list of SigningSignatories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of SigningSignatories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -201,12 +201,12 @@ $request = new Operations\PatchSigningSignatoryRequest(
     signingSignatory: new Shared\SigningSignatory(
         createdAt: Utils\Utils::parseDateTime('2022-04-16T19:25:01.966Z'),
         email: 'karli.fisher@icloud.com',
-        id: '0afb9591-3008-47b6-9ccb-df1823cdcf72',
+        id: '97b0f13a-a8f1-4aea-b9a2-5a46968c7d3d',
         metadata: [],
         name: 'Karli Fisher',
         role: Shared\SigningSignatoryRole::Signer,
         status: Shared\SigningSignatoryStatus::Error,
-        updatedAt: Utils\Utils::parseDateTime('2024-06-12T04:55:14.881Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-06-12T16:29:06.186Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -315,12 +315,12 @@ $request = new Operations\UpdateSigningSignatoryRequest(
     signingSignatory: new Shared\SigningSignatory(
         createdAt: Utils\Utils::parseDateTime('2022-04-16T19:25:01.966Z'),
         email: 'karli.fisher@icloud.com',
-        id: '0afb9591-3008-47b6-9ccb-df1823cdcf72',
+        id: '97b0f13a-a8f1-4aea-b9a2-5a46968c7d3d',
         metadata: [],
         name: 'Karli Fisher',
         role: Shared\SigningSignatoryRole::Signer,
         status: Shared\SigningSignatoryStatus::Error,
-        updatedAt: Utils\Utils::parseDateTime('2024-06-12T04:55:14.881Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-06-12T16:29:06.186Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

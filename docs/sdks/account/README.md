@@ -41,7 +41,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '67b19629-ac2b-4e79-b2fc-5c4ed0832ca9',
+        id: '6476382c-7701-47f0-bb3d-da13f79eaae1',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -54,7 +54,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-20T20:29:32.892Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-21T02:51:02.071Z'),
     ),
     connectionId: '<id>',
 );
@@ -137,7 +137,7 @@ if ($response->accountingAccount !== null) {
 
 ## listAccountingAccounts
 
-Returns a list of AccountingAccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingAccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -215,7 +215,7 @@ $request = new Operations\PatchAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '1b66ba7a-0287-4765-86a7-c98f2872cb31',
+        id: '699416e1-53c7-44c7-bd7a-9f1747a61f6c',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -228,7 +228,7 @@ $request = new Operations\PatchAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-20T20:29:32.894Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-21T02:51:02.072Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -340,7 +340,7 @@ $request = new Operations\UpdateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '1b66ba7a-0287-4765-86a7-c98f2872cb31',
+        id: '699416e1-53c7-44c7-bd7a-9f1747a61f6c',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -353,7 +353,7 @@ $request = new Operations\UpdateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-20T20:29:32.894Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-21T02:51:02.072Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

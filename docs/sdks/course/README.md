@@ -44,7 +44,7 @@ $request = new Operations\CreateLmsCourseRequest(
         currency: 'DZD',
         description: 'Aut.',
         durationMinutes: 148,
-        id: 'f68c575a-53cc-4855-a39e-0fe6c6851d7f',
+        id: 'c73041cb-af7b-44c1-a01b-6ce3d3b20937',
         instructors: [],
         isActive: true,
         isPrivate: false,
@@ -71,14 +71,14 @@ $request = new Operations\CreateLmsCourseRequest(
         name: 'vinco',
         priceAmount: 84,
         providerName: 'Roberts Group',
-        publishedAt: Utils\Utils::parseDateTime('2022-11-06T21:16:06.664Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-11-06T21:46:58.222Z'),
         skills: [
             'aveho',
             'via',
         ],
         students: [],
         timeEstimateMinutes: 100,
-        updatedAt: Utils\Utils::parseDateTime('2023-02-14T11:06:56.202Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-14T13:15:26.379Z'),
     ),
     connectionId: '<id>',
 );
@@ -161,7 +161,7 @@ if ($response->lmsCourse !== null) {
 
 ## listLmsCourses
 
-Returns a list of LmsCourses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LmsCourses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -242,7 +242,7 @@ $request = new Operations\PatchLmsCourseRequest(
         currency: 'DZD',
         description: 'Aut.',
         durationMinutes: 148,
-        id: '8eaad096-31ea-4b65-9ed4-a93b7126cde3',
+        id: '307c6cfe-7948-4068-ba07-00575787c927',
         instructors: [],
         isActive: true,
         isPrivate: false,
@@ -269,14 +269,14 @@ $request = new Operations\PatchLmsCourseRequest(
         name: 'vinco',
         priceAmount: 84,
         providerName: 'Roberts Group',
-        publishedAt: Utils\Utils::parseDateTime('2022-11-06T21:16:06.665Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-11-06T21:46:58.222Z'),
         skills: [
             'aveho',
             'via',
         ],
         students: [],
         timeEstimateMinutes: 100,
-        updatedAt: Utils\Utils::parseDateTime('2023-02-14T11:06:56.202Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-14T13:15:26.380Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -391,7 +391,7 @@ $request = new Operations\UpdateLmsCourseRequest(
         currency: 'DZD',
         description: 'Aut.',
         durationMinutes: 148,
-        id: '8eaad096-31ea-4b65-9ed4-a93b7126cde3',
+        id: '307c6cfe-7948-4068-ba07-00575787c927',
         instructors: [],
         isActive: true,
         isPrivate: false,
@@ -418,14 +418,14 @@ $request = new Operations\UpdateLmsCourseRequest(
         name: 'vinco',
         priceAmount: 84,
         providerName: 'Roberts Group',
-        publishedAt: Utils\Utils::parseDateTime('2022-11-06T21:16:06.665Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-11-06T21:46:58.222Z'),
         skills: [
             'aveho',
             'via',
         ],
         students: [],
         timeEstimateMinutes: 100,
-        updatedAt: Utils\Utils::parseDateTime('2023-02-14T11:06:56.202Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-14T13:15:26.380Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

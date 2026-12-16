@@ -49,8 +49,8 @@ $request = new Operations\CreateDmsPartRequest(
         createdAt: Utils\Utils::parseDateTime('2020-07-02T08:18:03.858Z'),
         currency: 'USD',
         description: 'Cabin filter',
-        id: 'ddc67a8f-ee19-4f57-8da4-464b90cb8b9c',
-        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T06:55:20.701Z'),
+        id: '2448f4f8-3437-4dce-baac-112f9ffbc69b',
+        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T08:27:39.080Z'),
         listPriceAmount: 39.61,
         manufacturerCode: 'TOY',
         maxStockQuantity: 21,
@@ -63,7 +63,7 @@ $request = new Operations\CreateDmsPartRequest(
         quantityOnOrder: 14,
         sourceCode: '30',
         tradePriceAmount: 29.05,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-02T18:12:59.712Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-03T07:28:02.640Z'),
     ),
     connectionId: '<id>',
 );
@@ -122,10 +122,10 @@ $request = new Operations\CreatePlmPartRequest(
         description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
         documentIds: [],
         fileIds: [],
-        id: 'b919bb72-fa2c-4d15-9213-ac8f6126c4fd',
+        id: '16e2cf3c-4802-452d-acd4-b2c8ec53af4f',
         isAssembly: false,
         lifecycleState: 'Design',
-        masterIdentifier: '3907bcbb-187e-4f74-a17c-754ab71fb607',
+        masterIdentifier: '681e4ba8-a7cd-438c-bcc7-eed913e26637',
         metadata: [],
         name: 'speedy PCB',
         number: 'PRT-009154',
@@ -135,7 +135,7 @@ $request = new Operations\CreatePlmPartRequest(
         status: Shared\PlmPartStatus::InWork,
         type: Shared\PlmPartType::Software,
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2021-04-20T13:28:50.935Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-20T20:04:11.541Z'),
         url: 'https://digital-pop.com',
     ),
     connectionId: '<id>',
@@ -270,7 +270,7 @@ if ($response->plmPart !== null) {
 
 ## listDmsParts
 
-Returns a list of DmsParts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DmsParts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -320,7 +320,7 @@ if ($response->dmsParts !== null) {
 
 ## listPlmParts
 
-Returns a list of PlmParts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PlmParts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -401,8 +401,8 @@ $request = new Operations\PatchDmsPartRequest(
         createdAt: Utils\Utils::parseDateTime('2020-07-02T08:18:03.858Z'),
         currency: 'USD',
         description: 'Cabin filter',
-        id: '4400b047-e1c5-4f1f-a302-c2c034f71e1f',
-        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T06:55:20.702Z'),
+        id: 'd712a1bf-c349-4349-a349-c086cbb7148a',
+        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T08:27:39.080Z'),
         listPriceAmount: 39.61,
         manufacturerCode: 'TOY',
         maxStockQuantity: 21,
@@ -415,7 +415,7 @@ $request = new Operations\PatchDmsPartRequest(
         quantityOnOrder: 14,
         sourceCode: '30',
         tradePriceAmount: 29.05,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-02T18:12:59.715Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-03T07:28:02.645Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -475,10 +475,10 @@ $request = new Operations\PatchPlmPartRequest(
         description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
         documentIds: [],
         fileIds: [],
-        id: '04a07a7a-eee6-4e58-bda3-7cab1b5777d9',
+        id: '72a29298-45c0-46c9-913c-5317f874660e',
         isAssembly: false,
         lifecycleState: 'Design',
-        masterIdentifier: '5028de07-cf86-4011-b5af-0863ea4350b7',
+        masterIdentifier: '01c04bef-181d-4cb3-8f07-4a45760295dd',
         metadata: [],
         name: 'speedy PCB',
         number: 'PRT-009154',
@@ -488,7 +488,7 @@ $request = new Operations\PatchPlmPartRequest(
         status: Shared\PlmPartStatus::InWork,
         type: Shared\PlmPartType::Software,
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2021-04-20T13:28:50.936Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-20T20:04:11.543Z'),
         url: 'https://digital-pop.com',
     ),
     connectionId: '<id>',
@@ -604,8 +604,8 @@ $request = new Operations\UpdateDmsPartRequest(
         createdAt: Utils\Utils::parseDateTime('2020-07-02T08:18:03.858Z'),
         currency: 'USD',
         description: 'Cabin filter',
-        id: '4400b047-e1c5-4f1f-a302-c2c034f71e1f',
-        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T06:55:20.702Z'),
+        id: 'd712a1bf-c349-4349-a349-c086cbb7148a',
+        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T08:27:39.080Z'),
         listPriceAmount: 39.61,
         manufacturerCode: 'TOY',
         maxStockQuantity: 21,
@@ -618,7 +618,7 @@ $request = new Operations\UpdateDmsPartRequest(
         quantityOnOrder: 14,
         sourceCode: '30',
         tradePriceAmount: 29.05,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-02T18:12:59.715Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-03T07:28:02.645Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -678,10 +678,10 @@ $request = new Operations\UpdatePlmPartRequest(
         description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
         documentIds: [],
         fileIds: [],
-        id: '04a07a7a-eee6-4e58-bda3-7cab1b5777d9',
+        id: '72a29298-45c0-46c9-913c-5317f874660e',
         isAssembly: false,
         lifecycleState: 'Design',
-        masterIdentifier: '5028de07-cf86-4011-b5af-0863ea4350b7',
+        masterIdentifier: '01c04bef-181d-4cb3-8f07-4a45760295dd',
         metadata: [],
         name: 'speedy PCB',
         number: 'PRT-009154',
@@ -691,7 +691,7 @@ $request = new Operations\UpdatePlmPartRequest(
         status: Shared\PlmPartStatus::InWork,
         type: Shared\PlmPartType::Software,
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2021-04-20T13:28:50.936Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-20T20:04:11.543Z'),
         url: 'https://digital-pop.com',
     ),
     connectionId: '<id>',

@@ -17,6 +17,9 @@ enum CreateAdsAudiencememberQueryParamFields: string
     case OrganizationId = 'organization_id';
     case AudienceId = 'audience_id';
     case Action = 'action';
+    case Members = 'members';
+    case IsHashed = 'is_hashed';
+    case MemberCount = 'member_count';
     case Emails = 'emails';
     case Telephones = 'telephones';
     case FirstName = 'first_name';

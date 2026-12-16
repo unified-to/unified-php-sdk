@@ -39,9 +39,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateCommerceInventoryRequest(
     commerceInventory: new Shared\CommerceInventory(
         available: 337,
-        id: 'a773ce98-587a-494e-a68a-9c73725fbb99',
+        id: 'dfa76ade-3955-485d-be1c-9617ad272803',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2026-01-03T15:03:37.344Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-01-04T11:12:49.301Z'),
     ),
     connectionId: '<id>',
 );
@@ -175,7 +175,7 @@ if ($response->commerceInventory !== null) {
 
 ## listAdsInventories
 
-Returns a list of AdsInventories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsInventories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -225,7 +225,7 @@ if ($response->adsInventories !== null) {
 
 ## listCommerceInventories
 
-Returns a list of CommerceInventories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CommerceInventories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -299,9 +299,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchCommerceInventoryRequest(
     commerceInventory: new Shared\CommerceInventory(
         available: 337,
-        id: 'f99a2c21-256c-41ba-bb14-6e7b319f8eb4',
+        id: 'f918c052-36da-4365-8f61-26454b6f8359',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2026-01-03T15:03:37.348Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-01-04T11:12:49.309Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -409,9 +409,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateCommerceInventoryRequest(
     commerceInventory: new Shared\CommerceInventory(
         available: 337,
-        id: 'f99a2c21-256c-41ba-bb14-6e7b319f8eb4',
+        id: 'f918c052-36da-4365-8f61-26454b6f8359',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2026-01-03T15:03:37.348Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-01-04T11:12:49.309Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

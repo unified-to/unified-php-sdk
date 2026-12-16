@@ -43,7 +43,7 @@ $request = new Operations\CreateHrisBankaccountRequest(
         countryCode: 'US',
         createdAt: Utils\Utils::parseDateTime('2019-11-16T16:43:45.976Z'),
         currency: 'USD',
-        id: '0c5b0f2c-3ae4-4ad1-ad54-82032244f168',
+        id: '024f3015-6ea3-4b42-94ef-9905cdf2a114',
         isPrimary: true,
         metadata: [],
         name: 'Rafaela Romaguera - Checking',
@@ -51,7 +51,7 @@ $request = new Operations\CreateHrisBankaccountRequest(
         routingNumber: '021172195',
         splitAmount: 98,
         splitType: Shared\SplitType::Percentage,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-14T19:18:59.881Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-15T15:36:58.870Z'),
     ),
     connectionId: '<id>',
 );
@@ -134,7 +134,7 @@ if ($response->hrisBankaccount !== null) {
 
 ## listHrisBankaccounts
 
-Returns a list of HrisBankaccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisBankaccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -214,7 +214,7 @@ $request = new Operations\PatchHrisBankaccountRequest(
         countryCode: 'US',
         createdAt: Utils\Utils::parseDateTime('2019-11-16T16:43:45.976Z'),
         currency: 'USD',
-        id: '32fe4b65-98a2-4b12-898b-323caa57e74d',
+        id: 'e1dde661-82e6-4583-9565-47b311a5fdd2',
         isPrimary: true,
         metadata: [],
         name: 'Rafaela Romaguera - Checking',
@@ -222,7 +222,7 @@ $request = new Operations\PatchHrisBankaccountRequest(
         routingNumber: '021172195',
         splitAmount: 98,
         splitType: Shared\SplitType::Percentage,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-14T19:18:59.886Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-15T15:36:58.877Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -336,7 +336,7 @@ $request = new Operations\UpdateHrisBankaccountRequest(
         countryCode: 'US',
         createdAt: Utils\Utils::parseDateTime('2019-11-16T16:43:45.976Z'),
         currency: 'USD',
-        id: '32fe4b65-98a2-4b12-898b-323caa57e74d',
+        id: 'e1dde661-82e6-4583-9565-47b311a5fdd2',
         isPrimary: true,
         metadata: [],
         name: 'Rafaela Romaguera - Checking',
@@ -344,7 +344,7 @@ $request = new Operations\UpdateHrisBankaccountRequest(
         routingNumber: '021172195',
         splitAmount: 98,
         splitType: Shared\SplitType::Percentage,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-14T19:18:59.886Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-15T15:36:58.877Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -37,17 +37,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateShippingLabelRequest(
     shippingLabel: new Shared\ShippingLabel(
         createdAt: Utils\Utils::parseDateTime('2022-11-18T16:45:38.067Z'),
-        id: '603b275d-5b98-4fb2-9972-c5a96223fd72',
+        id: 'f559c3f3-a84a-4e84-a291-abb708441f0e',
         isVoided: false,
         labelCost: 40.83653403213248,
         labelCostCurrency: 'USD',
         labelFormat: Shared\LabelFormat::Png,
-        labelUrl: 'https://labels.example.com/603b275d-5b98-4fb2-9972-c5a96223fd72.pdf',
+        labelUrl: 'https://labels.example.com/f559c3f3-a84a-4e84-a291-abb708441f0e.pdf',
         metadata: [],
         serviceCode: 'GIz',
         status: Shared\ShippingLabelStatus::Exception,
         trackingNumber: '0FOIBUJ6DZYJ',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-19T02:42:58.060Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-19T11:55:22.644Z'),
     ),
     connectionId: '<id>',
 );
@@ -130,7 +130,7 @@ if ($response->shippingLabel !== null) {
 
 ## listShippingLabels
 
-Returns a list of ShippingLabels. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ShippingLabels. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -204,17 +204,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchShippingLabelRequest(
     shippingLabel: new Shared\ShippingLabel(
         createdAt: Utils\Utils::parseDateTime('2022-11-18T16:45:38.067Z'),
-        id: '0bfe3ff1-b4c1-4c27-b07c-cb22a8023106',
+        id: '815fd8d3-2c17-4b56-b35b-805d025a76b6',
         isVoided: false,
         labelCost: 40.83653403213248,
         labelCostCurrency: 'USD',
         labelFormat: Shared\LabelFormat::Png,
-        labelUrl: 'https://labels.example.com/0bfe3ff1-b4c1-4c27-b07c-cb22a8023106.pdf',
+        labelUrl: 'https://labels.example.com/815fd8d3-2c17-4b56-b35b-805d025a76b6.pdf',
         metadata: [],
         serviceCode: 'GIz',
         status: Shared\ShippingLabelStatus::Exception,
         trackingNumber: '0FOIBUJ6DZYJ',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-19T02:42:58.062Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-19T11:55:22.646Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -322,17 +322,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateShippingLabelRequest(
     shippingLabel: new Shared\ShippingLabel(
         createdAt: Utils\Utils::parseDateTime('2022-11-18T16:45:38.067Z'),
-        id: '0bfe3ff1-b4c1-4c27-b07c-cb22a8023106',
+        id: '815fd8d3-2c17-4b56-b35b-805d025a76b6',
         isVoided: false,
         labelCost: 40.83653403213248,
         labelCostCurrency: 'USD',
         labelFormat: Shared\LabelFormat::Png,
-        labelUrl: 'https://labels.example.com/0bfe3ff1-b4c1-4c27-b07c-cb22a8023106.pdf',
+        labelUrl: 'https://labels.example.com/815fd8d3-2c17-4b56-b35b-805d025a76b6.pdf',
         metadata: [],
         serviceCode: 'GIz',
         status: Shared\ShippingLabelStatus::Exception,
         trackingNumber: '0FOIBUJ6DZYJ',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-19T02:42:58.062Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-19T11:55:22.646Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

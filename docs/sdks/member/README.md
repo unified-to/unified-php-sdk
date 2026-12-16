@@ -47,7 +47,7 @@ $request = new Operations\CreateMartechMemberRequest(
             ),
         ],
         firstName: 'Jeremy',
-        id: '67bf39b1-373b-46d4-9d92-44ad13d942c7',
+        id: '8f0cdef4-3319-45fe-aaa8-2ee816cee6de',
         lastName: 'Franecki',
         metadata: [],
         name: 'Jeremy Franecki',
@@ -56,7 +56,7 @@ $request = new Operations\CreateMartechMemberRequest(
             'deleniti',
             'subvenio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-08-17T02:19:54.272Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-17T20:13:44.712Z'),
     ),
     connectionId: '<id>',
 );
@@ -190,7 +190,7 @@ if ($response->marketingMember !== null) {
 
 ## listClubsMembers
 
-Returns a list of ClubsMembers. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ClubsMembers. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -240,7 +240,7 @@ if ($response->clubsMembers !== null) {
 
 ## listMartechMembers
 
-Returns a list of MarketingMembers. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of MarketingMembers. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -322,7 +322,7 @@ $request = new Operations\PatchMartechMemberRequest(
             ),
         ],
         firstName: 'Jeremy',
-        id: '8521e7a9-3dae-4762-ae9d-49db2dd06ef7',
+        id: 'c32ed6ed-a9fd-4283-8c41-9068d93f1e7f',
         lastName: 'Franecki',
         metadata: [],
         name: 'Jeremy Franecki',
@@ -331,7 +331,7 @@ $request = new Operations\PatchMartechMemberRequest(
             'deleniti',
             'subvenio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-08-17T02:19:54.275Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-17T20:13:44.716Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -447,7 +447,7 @@ $request = new Operations\UpdateMartechMemberRequest(
             ),
         ],
         firstName: 'Jeremy',
-        id: '8521e7a9-3dae-4762-ae9d-49db2dd06ef7',
+        id: 'c32ed6ed-a9fd-4283-8c41-9068d93f1e7f',
         lastName: 'Franecki',
         metadata: [],
         name: 'Jeremy Franecki',
@@ -456,7 +456,7 @@ $request = new Operations\UpdateMartechMemberRequest(
             'deleniti',
             'subvenio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-08-17T02:19:54.275Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-17T20:13:44.716Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

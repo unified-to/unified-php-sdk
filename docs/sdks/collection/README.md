@@ -44,7 +44,7 @@ $request = new Operations\CreateCommerceCollectionRequest(
     commerceCollection: new Shared\CommerceCollection(
         createdAt: Utils\Utils::parseDateTime('2023-07-14T00:42:54.742Z'),
         description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-        id: '6b000480-6af9-4a5c-94d9-28e3184868a2',
+        id: '3ad73590-811a-45bd-9f8e-b6922cc7dd35',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -53,10 +53,10 @@ $request = new Operations\CreateCommerceCollectionRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Armarium amiculum amet defendo.',
                 height: 759,
-                id: '00920177-0e09-45ec-92d5-8bb47675a515',
+                id: '9f24697b-d746-4d30-a606-771ddaccc928',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '721b0424-93ed-4a21-9d74-147ebd12aa84',
+                        id: 'af3dc252-b8aa-4c23-87bc-99a0685adf18',
                         slug: 'cernuus',
                         value: 'torrens',
                     ),
@@ -69,7 +69,7 @@ $request = new Operations\CreateCommerceCollectionRequest(
         ],
         metadata: [
             new Shared\CommerceMetadata(
-                id: 'b60f612d-2b1a-4841-86ea-ee46b847dcbc',
+                id: '9742c5d6-6d41-4f40-b288-eac040c9b84c',
                 slug: 'velit',
                 value: 'aureus',
             ),
@@ -83,7 +83,7 @@ $request = new Operations\CreateCommerceCollectionRequest(
             'comparo',
         ],
         type: Shared\CommerceCollectionType::Collection,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-12T01:41:28.196Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-12T14:27:35.577Z'),
     ),
     connectionId: '<id>',
 );
@@ -140,7 +140,7 @@ $request = new Operations\CreateLmsCollectionRequest(
     lmsCollection: new Shared\LmsCollection(
         createdAt: Utils\Utils::parseDateTime('2019-08-19T14:40:29.227Z'),
         description: 'Defluo.',
-        id: '0327701e-a708-4f17-8db5-edf880c162ed',
+        id: 'c8900d88-99f8-4c58-8ded-94794669bc27',
         isActive: true,
         media: [
             new Shared\LmsMedia(
@@ -157,7 +157,7 @@ $request = new Operations\CreateLmsCollectionRequest(
         ],
         metadata: [],
         name: 'spargo',
-        updatedAt: Utils\Utils::parseDateTime('2026-09-21T10:36:53.881Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-22T10:50:15.455Z'),
     ),
     connectionId: '<id>',
 );
@@ -291,7 +291,7 @@ if ($response->lmsCollection !== null) {
 
 ## listCommerceCollections
 
-Returns a list of CommerceCollections. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CommerceCollections. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -341,7 +341,7 @@ if ($response->commerceCollections !== null) {
 
 ## listLmsCollections
 
-Returns a list of LmsCollections. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LmsCollections. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -416,7 +416,7 @@ $request = new Operations\PatchCommerceCollectionRequest(
     commerceCollection: new Shared\CommerceCollection(
         createdAt: Utils\Utils::parseDateTime('2023-07-14T00:42:54.742Z'),
         description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-        id: '58f1f1fe-4970-4471-a808-346013bfb322',
+        id: '585264cc-10a4-4143-bf09-94e13d1d42f2',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -425,10 +425,10 @@ $request = new Operations\PatchCommerceCollectionRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Armarium amiculum amet defendo.',
                 height: 759,
-                id: '2b04eb1c-bf99-47ad-a384-65571d4a66db',
+                id: '8a1fc79d-0df2-4490-8f51-b5be0f6b26d3',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'd176df4c-be7c-4a03-8ce7-5573d3880dad',
+                        id: '9c3c721a-53d9-4ef6-b1ef-4cdc6df69642',
                         slug: 'cernuus',
                         value: 'torrens',
                     ),
@@ -441,7 +441,7 @@ $request = new Operations\PatchCommerceCollectionRequest(
         ],
         metadata: [
             new Shared\CommerceMetadata(
-                id: '9a542ca4-b10d-4a15-ab5e-30dfd7f47ad0',
+                id: '223ccac5-f678-4bee-82a2-629b685ca97c',
                 slug: 'velit',
                 value: 'aureus',
             ),
@@ -455,7 +455,7 @@ $request = new Operations\PatchCommerceCollectionRequest(
             'comparo',
         ],
         type: Shared\CommerceCollectionType::Collection,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-12T01:41:28.202Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-12T14:27:35.583Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -513,7 +513,7 @@ $request = new Operations\PatchLmsCollectionRequest(
     lmsCollection: new Shared\LmsCollection(
         createdAt: Utils\Utils::parseDateTime('2019-08-19T14:40:29.227Z'),
         description: 'Defluo.',
-        id: 'a85edc71-b829-4d9a-afa1-7f39fe061bcd',
+        id: '91e4b720-36cc-4ba5-afe8-1e7d4233147f',
         isActive: true,
         media: [
             new Shared\LmsMedia(
@@ -530,7 +530,7 @@ $request = new Operations\PatchLmsCollectionRequest(
         ],
         metadata: [],
         name: 'spargo',
-        updatedAt: Utils\Utils::parseDateTime('2026-09-21T10:36:53.886Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-22T10:50:15.465Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -690,7 +690,7 @@ $request = new Operations\UpdateCommerceCollectionRequest(
     commerceCollection: new Shared\CommerceCollection(
         createdAt: Utils\Utils::parseDateTime('2023-07-14T00:42:54.742Z'),
         description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-        id: '58f1f1fe-4970-4471-a808-346013bfb322',
+        id: '585264cc-10a4-4143-bf09-94e13d1d42f2',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -699,10 +699,10 @@ $request = new Operations\UpdateCommerceCollectionRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Armarium amiculum amet defendo.',
                 height: 759,
-                id: '2b04eb1c-bf99-47ad-a384-65571d4a66db',
+                id: '8a1fc79d-0df2-4490-8f51-b5be0f6b26d3',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'd176df4c-be7c-4a03-8ce7-5573d3880dad',
+                        id: '9c3c721a-53d9-4ef6-b1ef-4cdc6df69642',
                         slug: 'cernuus',
                         value: 'torrens',
                     ),
@@ -715,7 +715,7 @@ $request = new Operations\UpdateCommerceCollectionRequest(
         ],
         metadata: [
             new Shared\CommerceMetadata(
-                id: '9a542ca4-b10d-4a15-ab5e-30dfd7f47ad0',
+                id: '223ccac5-f678-4bee-82a2-629b685ca97c',
                 slug: 'velit',
                 value: 'aureus',
             ),
@@ -729,7 +729,7 @@ $request = new Operations\UpdateCommerceCollectionRequest(
             'comparo',
         ],
         type: Shared\CommerceCollectionType::Collection,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-12T01:41:28.202Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-12T14:27:35.583Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -787,7 +787,7 @@ $request = new Operations\UpdateLmsCollectionRequest(
     lmsCollection: new Shared\LmsCollection(
         createdAt: Utils\Utils::parseDateTime('2019-08-19T14:40:29.227Z'),
         description: 'Defluo.',
-        id: 'a85edc71-b829-4d9a-afa1-7f39fe061bcd',
+        id: '91e4b720-36cc-4ba5-afe8-1e7d4233147f',
         isActive: true,
         media: [
             new Shared\LmsMedia(
@@ -804,7 +804,7 @@ $request = new Operations\UpdateLmsCollectionRequest(
         ],
         metadata: [],
         name: 'spargo',
-        updatedAt: Utils\Utils::parseDateTime('2026-09-21T10:36:53.886Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-22T10:50:15.465Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

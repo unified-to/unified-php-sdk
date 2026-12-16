@@ -43,14 +43,14 @@ $request = new Operations\CreateAdsConversionRequest(
         createdAt: Utils\Utils::parseDateTime('2023-01-11T01:33:27.791Z'),
         currency: 'USD',
         defaultValueAmount: 61.52031909348443,
-        id: '35913009-fa8c-45f3-bbec-e5fb7d364bde',
+        id: '95c696ca-bfd3-45f2-b183-942ba3302bed',
         metadata: [],
         name: 'Phone call',
         postClickWindowDays: 30,
         postViewWindowDays: 1,
         status: Shared\AdsConversionStatus::Active,
         type: Shared\AdsConversionType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-20T20:28:26.710Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-21T20:31:35.928Z'),
         urlRules: [
             new Shared\AdsConversionUrlRule(
                 matchType: Shared\MatchType::Contains,
@@ -190,7 +190,7 @@ if ($response->affiliateConversion !== null) {
 
 ## listAdsConversions
 
-Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -240,7 +240,7 @@ if ($response->adsConversions !== null) {
 
 ## listAffiliateConversions
 
-Returns a list of AffiliateConversions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AffiliateConversions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -318,14 +318,14 @@ $request = new Operations\PatchAdsConversionRequest(
         createdAt: Utils\Utils::parseDateTime('2023-01-11T01:33:27.791Z'),
         currency: 'USD',
         defaultValueAmount: 61.52031909348443,
-        id: 'ebf074dd-c6b5-4b4a-83b9-15bae5127c81',
+        id: '259622b2-5bdf-46b8-8df7-f23071963113',
         metadata: [],
         name: 'Phone call',
         postClickWindowDays: 30,
         postViewWindowDays: 1,
         status: Shared\AdsConversionStatus::Active,
         type: Shared\AdsConversionType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-20T20:28:26.715Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-21T20:31:35.936Z'),
         urlRules: [
             new Shared\AdsConversionUrlRule(
                 matchType: Shared\MatchType::Contains,
@@ -443,14 +443,14 @@ $request = new Operations\UpdateAdsConversionRequest(
         createdAt: Utils\Utils::parseDateTime('2023-01-11T01:33:27.791Z'),
         currency: 'USD',
         defaultValueAmount: 61.52031909348443,
-        id: 'ebf074dd-c6b5-4b4a-83b9-15bae5127c81',
+        id: '259622b2-5bdf-46b8-8df7-f23071963113',
         metadata: [],
         name: 'Phone call',
         postClickWindowDays: 30,
         postViewWindowDays: 1,
         status: Shared\AdsConversionStatus::Active,
         type: Shared\AdsConversionType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-20T20:28:26.715Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-21T20:31:35.936Z'),
         urlRules: [
             new Shared\AdsConversionUrlRule(
                 matchType: Shared\MatchType::Contains,

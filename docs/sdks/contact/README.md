@@ -72,7 +72,7 @@ $request = new Operations\CreateAccountingContactRequest(
             ),
         ],
         firstName: 'Michele',
-        id: '4927825f-c20a-4b86-b135-645c23c06284',
+        id: '9704fd12-d53c-448a-87d1-550cd94c0bb7',
         identification: '508720595',
         isActive: true,
         isCustomer: true,
@@ -83,7 +83,7 @@ $request = new Operations\CreateAccountingContactRequest(
         paymentMethods: [
             new Shared\AccountingContactPaymentMethod(
                 default: true,
-                id: '200ba473-186b-4207-8bad-278b1e951859',
+                id: '4a833223-1731-497a-ac54-38cd60d81691',
                 name: 'Visa 5318',
                 type: Shared\AccountingContactPaymentMethodType::Card,
             ),
@@ -106,7 +106,7 @@ $request = new Operations\CreateAccountingContactRequest(
                 type: Shared\AccountingTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-01-13T16:49:01.217Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-14T04:08:03.739Z'),
         website: 'https://ricellc.com',
     ),
     connectionId: '<id>',
@@ -180,7 +180,7 @@ $request = new Operations\CreateCrmContactRequest(
             ),
         ],
         firstName: 'Alexandro',
-        id: '31ce5145-333e-47a8-b14c-4f9fa65258d7',
+        id: 'dc279ad7-599a-48e6-866b-58c01d9c16d2',
         imageUrl: 'https://avatars.githubusercontent.com/u/26594214',
         lastName: 'Kuphal',
         linkUrls: [
@@ -192,7 +192,7 @@ $request = new Operations\CreateCrmContactRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'fc4ebd8d-06f8-4292-aec3-9b2ed2a6e4d2',
+                id: '1f4a7e98-dafa-4cb1-af2c-7790e47f55a8',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'amplus',
@@ -210,7 +210,7 @@ $request = new Operations\CreateCrmContactRequest(
             ),
         ],
         title: 'Direct Infrastructure Administrator',
-        updatedAt: Utils\Utils::parseDateTime('2021-02-25T14:10:58.595Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-02-25T14:48:39.674Z'),
     ),
     connectionId: '<id>',
 );
@@ -274,7 +274,7 @@ $request = new Operations\CreateUcContactRequest(
             ),
         ],
         firstName: 'Norval',
-        id: '81439f3d-cee6-452b-bc4c-2bc97661a35e',
+        id: '960ed414-089a-4c6c-8a33-dda99f6927ab',
         lastName: 'Brekke',
         metadata: [],
         name: 'Norval Brekke',
@@ -293,7 +293,7 @@ $request = new Operations\CreateUcContactRequest(
             ),
         ],
         title: 'Internal Creative Director',
-        updatedAt: Utils\Utils::parseDateTime('2024-01-09T17:01:06.482Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-10T07:45:10.870Z'),
     ),
     connectionId: '<id>',
 );
@@ -478,7 +478,7 @@ if ($response->ucContact !== null) {
 
 ## listAccountingContacts
 
-Returns a list of AccountingContacts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingContacts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -528,7 +528,7 @@ if ($response->accountingContacts !== null) {
 
 ## listCrmContacts
 
-Returns a list of CrmContacts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CrmContacts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -578,7 +578,7 @@ if ($response->crmContacts !== null) {
 
 ## listUcContacts
 
-Returns a list of UcContacts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of UcContacts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -675,7 +675,7 @@ $request = new Operations\PatchAccountingContactRequest(
             ),
         ],
         firstName: 'Michele',
-        id: '669f94a9-6c77-4253-b859-c743b18a01ba',
+        id: '130c5f64-f0a0-41bc-9dfa-a01d4396b253',
         identification: '508720595',
         isActive: true,
         isCustomer: true,
@@ -686,7 +686,7 @@ $request = new Operations\PatchAccountingContactRequest(
         paymentMethods: [
             new Shared\AccountingContactPaymentMethod(
                 default: true,
-                id: 'ed4d1068-0e3e-4921-ac41-f3ff9a8e97ab',
+                id: 'e46e75af-7549-4348-9e0d-d241ce5450a0',
                 name: 'Visa 5318',
                 type: Shared\AccountingContactPaymentMethodType::Card,
             ),
@@ -709,7 +709,7 @@ $request = new Operations\PatchAccountingContactRequest(
                 type: Shared\AccountingTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-01-13T16:49:01.226Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-14T04:08:03.746Z'),
         website: 'https://ricellc.com',
     ),
     connectionId: '<id>',
@@ -784,7 +784,7 @@ $request = new Operations\PatchCrmContactRequest(
             ),
         ],
         firstName: 'Alexandro',
-        id: '13222808-cbf4-402b-9db1-17747c9d186d',
+        id: '54ce2b59-64f4-43a2-8993-038b177697e0',
         imageUrl: 'https://avatars.githubusercontent.com/u/26594214',
         lastName: 'Kuphal',
         linkUrls: [
@@ -796,7 +796,7 @@ $request = new Operations\PatchCrmContactRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '2b1f2949-48a1-4df9-b0de-1254d72fb469',
+                id: '8bbd842f-87f9-4cfe-8778-eec55b3ecb89',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'amplus',
@@ -814,7 +814,7 @@ $request = new Operations\PatchCrmContactRequest(
             ),
         ],
         title: 'Direct Infrastructure Administrator',
-        updatedAt: Utils\Utils::parseDateTime('2021-02-25T14:10:58.595Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-02-25T14:48:39.674Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -879,7 +879,7 @@ $request = new Operations\PatchUcContactRequest(
             ),
         ],
         firstName: 'Norval',
-        id: 'e04ee34c-deec-430d-a04e-07dfbe363463',
+        id: '6bfff5d4-7fe1-46d7-874b-752af0a67978',
         lastName: 'Brekke',
         metadata: [],
         name: 'Norval Brekke',
@@ -898,7 +898,7 @@ $request = new Operations\PatchUcContactRequest(
             ),
         ],
         title: 'Internal Creative Director',
-        updatedAt: Utils\Utils::parseDateTime('2024-01-09T17:01:06.485Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-10T07:45:10.876Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1131,7 +1131,7 @@ $request = new Operations\UpdateAccountingContactRequest(
             ),
         ],
         firstName: 'Michele',
-        id: '669f94a9-6c77-4253-b859-c743b18a01ba',
+        id: '130c5f64-f0a0-41bc-9dfa-a01d4396b253',
         identification: '508720595',
         isActive: true,
         isCustomer: true,
@@ -1142,7 +1142,7 @@ $request = new Operations\UpdateAccountingContactRequest(
         paymentMethods: [
             new Shared\AccountingContactPaymentMethod(
                 default: true,
-                id: 'ed4d1068-0e3e-4921-ac41-f3ff9a8e97ab',
+                id: 'e46e75af-7549-4348-9e0d-d241ce5450a0',
                 name: 'Visa 5318',
                 type: Shared\AccountingContactPaymentMethodType::Card,
             ),
@@ -1165,7 +1165,7 @@ $request = new Operations\UpdateAccountingContactRequest(
                 type: Shared\AccountingTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-01-13T16:49:01.226Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-14T04:08:03.746Z'),
         website: 'https://ricellc.com',
     ),
     connectionId: '<id>',
@@ -1240,7 +1240,7 @@ $request = new Operations\UpdateCrmContactRequest(
             ),
         ],
         firstName: 'Alexandro',
-        id: '13222808-cbf4-402b-9db1-17747c9d186d',
+        id: '54ce2b59-64f4-43a2-8993-038b177697e0',
         imageUrl: 'https://avatars.githubusercontent.com/u/26594214',
         lastName: 'Kuphal',
         linkUrls: [
@@ -1252,7 +1252,7 @@ $request = new Operations\UpdateCrmContactRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '2b1f2949-48a1-4df9-b0de-1254d72fb469',
+                id: '8bbd842f-87f9-4cfe-8778-eec55b3ecb89',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'amplus',
@@ -1270,7 +1270,7 @@ $request = new Operations\UpdateCrmContactRequest(
             ),
         ],
         title: 'Direct Infrastructure Administrator',
-        updatedAt: Utils\Utils::parseDateTime('2021-02-25T14:10:58.595Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-02-25T14:48:39.674Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1335,7 +1335,7 @@ $request = new Operations\UpdateUcContactRequest(
             ),
         ],
         firstName: 'Norval',
-        id: 'e04ee34c-deec-430d-a04e-07dfbe363463',
+        id: '6bfff5d4-7fe1-46d7-874b-752af0a67978',
         lastName: 'Brekke',
         metadata: [],
         name: 'Norval Brekke',
@@ -1354,7 +1354,7 @@ $request = new Operations\UpdateUcContactRequest(
             ),
         ],
         title: 'Internal Creative Director',
-        updatedAt: Utils\Utils::parseDateTime('2024-01-09T17:01:06.485Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-10T07:45:10.876Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
