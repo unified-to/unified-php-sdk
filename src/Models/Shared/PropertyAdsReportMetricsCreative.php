@@ -125,6 +125,15 @@ class PropertyAdsReportMetricsCreative
     public ?string $groupId = null;
 
     /**
+     * Carousel: the platform adds a closing card after the last one (Meta multi_share_end_card)
+     *
+     * @var ?bool $hasEndCard
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('has_end_card')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $hasEndCard = null;
+
+    /**
      * Text options the platform rotates (Meta asset_feed_spec titles); same shape as AdsAd headlines
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AdsAdText> $headlines
@@ -158,6 +167,15 @@ class PropertyAdsReportMetricsCreative
     #[\Speakeasy\Serializer\Annotation\SerializedName('id')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $id = null;
+
+    /**
+     * Carousel: the platform picks and orders the cards by performance instead of the order given (Meta multi_share_optimized)
+     *
+     * @var ?bool $isCardOrderOptimized
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('is_card_order_optimized')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $isCardOrderOptimized = null;
 
     /**
      * references Commerce Item ID (reference to CommerceItem)
@@ -325,10 +343,12 @@ class PropertyAdsReportMetricsCreative
      * @param  ?string  $externalCreativeReference
      * @param  ?string  $externalPlacementReference
      * @param  ?string  $groupId
+     * @param  ?bool  $hasEndCard
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsAdText>  $headlines
      * @param  ?float  $height
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsCreativeHostingSource  $hostingSource
      * @param  ?string  $id
+     * @param  ?bool  $isCardOrderOptimized
      * @param  ?string  $itemId
      * @param  ?array<string>  $labels
      * @param  ?string  $linkUrl
@@ -348,7 +368,7 @@ class PropertyAdsReportMetricsCreative
      * @param  ?float  $width
      * @phpstan-pure
      */
-    public function __construct(?array $assetUrls = null, ?string $body = null, ?string $campaignId = null, ?array $cards = null, ?\DateTime $createdAt = null, ?PropertyAdsReportMetricsCreativeCreativeType $creativeType = null, ?string $cta = null, ?string $data = null, ?array $descriptions = null, ?string $externalAdReference = null, ?string $externalCreativeReference = null, ?string $externalPlacementReference = null, ?string $groupId = null, ?array $headlines = null, ?float $height = null, ?PropertyAdsReportMetricsCreativeHostingSource $hostingSource = null, ?string $id = null, ?string $itemId = null, ?array $labels = null, ?string $linkUrl = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?string $path1 = null, ?string $path2 = null, ?array $promoted = null, ?array $raw = null, ?PropertyAdsReportMetricsCreativeStatus $status = null, ?string $thirdPartyTag = null, ?string $title = null, ?\DateTime $updatedAt = null, ?string $urlTags = null, ?string $vastTagUrl = null, ?float $width = null)
+    public function __construct(?array $assetUrls = null, ?string $body = null, ?string $campaignId = null, ?array $cards = null, ?\DateTime $createdAt = null, ?PropertyAdsReportMetricsCreativeCreativeType $creativeType = null, ?string $cta = null, ?string $data = null, ?array $descriptions = null, ?string $externalAdReference = null, ?string $externalCreativeReference = null, ?string $externalPlacementReference = null, ?string $groupId = null, ?bool $hasEndCard = null, ?array $headlines = null, ?float $height = null, ?PropertyAdsReportMetricsCreativeHostingSource $hostingSource = null, ?string $id = null, ?bool $isCardOrderOptimized = null, ?string $itemId = null, ?array $labels = null, ?string $linkUrl = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?string $path1 = null, ?string $path2 = null, ?array $promoted = null, ?array $raw = null, ?PropertyAdsReportMetricsCreativeStatus $status = null, ?string $thirdPartyTag = null, ?string $title = null, ?\DateTime $updatedAt = null, ?string $urlTags = null, ?string $vastTagUrl = null, ?float $width = null)
     {
         $this->assetUrls = $assetUrls;
         $this->body = $body;
@@ -363,10 +383,12 @@ class PropertyAdsReportMetricsCreative
         $this->externalCreativeReference = $externalCreativeReference;
         $this->externalPlacementReference = $externalPlacementReference;
         $this->groupId = $groupId;
+        $this->hasEndCard = $hasEndCard;
         $this->headlines = $headlines;
         $this->height = $height;
         $this->hostingSource = $hostingSource;
         $this->id = $id;
+        $this->isCardOrderOptimized = $isCardOrderOptimized;
         $this->itemId = $itemId;
         $this->labels = $labels;
         $this->linkUrl = $linkUrl;

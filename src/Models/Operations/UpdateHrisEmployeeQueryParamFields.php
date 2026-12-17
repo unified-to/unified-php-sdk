@@ -67,6 +67,7 @@ enum UpdateHrisEmployeeQueryParamFields: string
     case JobLevel = 'job_level';
     case Skills = 'skills';
     case Certifications = 'certifications';
+    case Ethnicity = 'ethnicity';
     case Raw = 'raw';
     case UnifiedPersonIds = '__unified_person_ids';
 }

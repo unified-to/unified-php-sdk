@@ -48,6 +48,15 @@ class AtsCompany
     public ?string $id = null;
 
     /**
+     * The URL of the company's logo
+     *
+     * @var ?string $logoUrl
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('logo_url')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $logoUrl = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AtsMetadata> $metadata
@@ -124,6 +133,7 @@ class AtsCompany
      * @param  ?\DateTime  $createdAt
      * @param  ?array<\Unified\Unified_to\Models\Shared\AtsFee>  $fees
      * @param  ?string  $id
+     * @param  ?string  $logoUrl
      * @param  ?array<\Unified\Unified_to\Models\Shared\AtsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $parentId
@@ -134,12 +144,13 @@ class AtsCompany
      * @param  ?string  $websiteUrl
      * @phpstan-pure
      */
-    public function __construct(?PropertyAtsCompanyAddress $address = null, ?\DateTime $createdAt = null, ?array $fees = null, ?string $id = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?string $phone = null, ?array $raw = null, ?array $recruiterIds = null, ?\DateTime $updatedAt = null, ?string $websiteUrl = null)
+    public function __construct(?PropertyAtsCompanyAddress $address = null, ?\DateTime $createdAt = null, ?array $fees = null, ?string $id = null, ?string $logoUrl = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?string $phone = null, ?array $raw = null, ?array $recruiterIds = null, ?\DateTime $updatedAt = null, ?string $websiteUrl = null)
     {
         $this->address = $address;
         $this->createdAt = $createdAt;
         $this->fees = $fees;
         $this->id = $id;
+        $this->logoUrl = $logoUrl;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->parentId = $parentId;

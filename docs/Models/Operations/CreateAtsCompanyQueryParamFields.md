@@ -16,4 +16,5 @@
 | `RecruiterIds` | recruiter_ids  |
 | `Metadata`     | metadata       |
 | `Fees`         | fees           |
+| `LogoUrl`      | logo_url       |
 | `Raw`          | raw            |

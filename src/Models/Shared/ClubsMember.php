@@ -13,6 +13,16 @@ namespace Unified\Unified_to\Models\Shared;
 class ClubsMember
 {
     /**
+     * The member's home address
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\PropertyClubsMemberAddress $address
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('address')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\PropertyClubsMemberAddress|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?PropertyClubsMemberAddress $address = null;
+
+    /**
      * The date that this member was created (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      *
      * @var ?\DateTime $createdAt
@@ -22,6 +32,25 @@ class ClubsMember
     public ?\DateTime $createdAt = null;
 
     /**
+     * YYYY-MM-DD
+     *
+     * @var ?\DateTime $dateOfBirth
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('date_of_birth')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?\DateTime $dateOfBirth = null;
+
+    /**
+     * The member's email addresses
+     *
+     * @var ?array<\Unified\Unified_to\Models\Shared\ClubsEmail> $emails
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('emails')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Unified\Unified_to\Models\Shared\ClubsEmail>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $emails = null;
+
+    /**
      * The member's first name
      *
      * @var ?string $firstName
@@ -29,6 +58,16 @@ class ClubsMember
     #[\Speakeasy\Serializer\Annotation\SerializedName('first_name')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $firstName = null;
+
+    /**
+     * The member's gender
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\ClubsMemberGender $gender
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('gender')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\ClubsMemberGender|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ClubsMemberGender $gender = null;
 
     /**
      * The group this member belongs to (reference to HrisGroup)
@@ -115,6 +154,16 @@ class ClubsMember
     public ?array $raw = null;
 
     /**
+     * The member's telephone numbers
+     *
+     * @var ?array<\Unified\Unified_to\Models\Shared\ClubsTelephone> $telephones
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('telephones')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Unified\Unified_to\Models\Shared\ClubsTelephone>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $telephones = null;
+
+    /**
      * The last date that this member was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      *
      * @var ?\DateTime $updatedAt
@@ -124,8 +173,12 @@ class ClubsMember
     public ?\DateTime $updatedAt = null;
 
     /**
+     * @param  ?\Unified\Unified_to\Models\Shared\PropertyClubsMemberAddress  $address
      * @param  ?\DateTime  $createdAt
+     * @param  ?\DateTime  $dateOfBirth
+     * @param  ?array<\Unified\Unified_to\Models\Shared\ClubsEmail>  $emails
      * @param  ?string  $firstName
+     * @param  ?\Unified\Unified_to\Models\Shared\ClubsMemberGender  $gender
      * @param  ?string  $groupId
      * @param  ?string  $id
      * @param  ?bool  $isAdmin
@@ -135,13 +188,18 @@ class ClubsMember
      * @param  ?array<\Unified\Unified_to\Models\Shared\ClubsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
+     * @param  ?array<\Unified\Unified_to\Models\Shared\ClubsTelephone>  $telephones
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $firstName = null, ?string $groupId = null, ?string $id = null, ?bool $isAdmin = null, ?bool $isOwner = null, ?string $lastName = null, ?ClubsMemberMembershipStatus $membershipStatus = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?\DateTime $updatedAt = null)
+    public function __construct(?PropertyClubsMemberAddress $address = null, ?\DateTime $createdAt = null, ?\DateTime $dateOfBirth = null, ?array $emails = null, ?string $firstName = null, ?ClubsMemberGender $gender = null, ?string $groupId = null, ?string $id = null, ?bool $isAdmin = null, ?bool $isOwner = null, ?string $lastName = null, ?ClubsMemberMembershipStatus $membershipStatus = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?array $telephones = null, ?\DateTime $updatedAt = null)
     {
+        $this->address = $address;
         $this->createdAt = $createdAt;
+        $this->dateOfBirth = $dateOfBirth;
+        $this->emails = $emails;
         $this->firstName = $firstName;
+        $this->gender = $gender;
         $this->groupId = $groupId;
         $this->id = $id;
         $this->isAdmin = $isAdmin;
@@ -151,6 +209,7 @@ class ClubsMember
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;
+        $this->telephones = $telephones;
         $this->updatedAt = $updatedAt;
     }
 }

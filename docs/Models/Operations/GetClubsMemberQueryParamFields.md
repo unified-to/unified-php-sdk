@@ -17,3 +17,8 @@
 | `MembershipStatus` | membership_status  |
 | `Metadata`         | metadata           |
 | `Raw`              | raw                |
+| `Emails`           | emails             |
+| `Telephones`       | telephones         |
+| `Address`          | address            |
+| `DateOfBirth`      | date_of_birth      |
+| `Gender`           | gender             |

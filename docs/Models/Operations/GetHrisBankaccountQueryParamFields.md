@@ -24,5 +24,6 @@
 | `SplitType`          | split_type           |
 | `SplitAmount`        | split_amount         |
 | `Priority`           | priority             |
+| `HolderName`         | holder_name          |
 | `Metadata`           | metadata             |
 | `Raw`                | raw                  |

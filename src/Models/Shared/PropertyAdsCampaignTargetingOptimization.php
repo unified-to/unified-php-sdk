@@ -29,6 +29,24 @@ class PropertyAdsCampaignTargetingOptimization
     public ?bool $advantagePlacements = null;
 
     /**
+     * Platform may deliver beyond the custom audiences (Meta targeting_relaxation_types.custom_audience)
+     *
+     * @var ?bool $hasCustomAudienceExpansion
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('has_custom_audience_expansion')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $hasCustomAudienceExpansion = null;
+
+    /**
+     * Platform may deliver beyond the lookalike audiences (Meta targeting_relaxation_types.lookalike)
+     *
+     * @var ?bool $hasLookalikeExpansion
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('has_lookalike_expansion')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $hasLookalikeExpansion = null;
+
+    /**
      * Google: bid_only falsetrue
      *
      * @var ?\Unified\Unified_to\Models\Shared\PropertyAdsCampaignTargetingOptimizationMode $mode
@@ -49,14 +67,18 @@ class PropertyAdsCampaignTargetingOptimization
     /**
      * @param  ?bool  $advantageAudience
      * @param  ?bool  $advantagePlacements
+     * @param  ?bool  $hasCustomAudienceExpansion
+     * @param  ?bool  $hasLookalikeExpansion
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsCampaignTargetingOptimizationMode  $mode
      * @param  ?bool  $targetingOptimizationExpansionAll
      * @phpstan-pure
      */
-    public function __construct(?bool $advantageAudience = null, ?bool $advantagePlacements = null, ?PropertyAdsCampaignTargetingOptimizationMode $mode = null, ?bool $targetingOptimizationExpansionAll = null)
+    public function __construct(?bool $advantageAudience = null, ?bool $advantagePlacements = null, ?bool $hasCustomAudienceExpansion = null, ?bool $hasLookalikeExpansion = null, ?PropertyAdsCampaignTargetingOptimizationMode $mode = null, ?bool $targetingOptimizationExpansionAll = null)
     {
         $this->advantageAudience = $advantageAudience;
         $this->advantagePlacements = $advantagePlacements;
+        $this->hasCustomAudienceExpansion = $hasCustomAudienceExpansion;
+        $this->hasLookalikeExpansion = $hasLookalikeExpansion;
         $this->mode = $mode;
         $this->targetingOptimizationExpansionAll = $targetingOptimizationExpansionAll;
     }

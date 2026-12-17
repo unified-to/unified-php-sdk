@@ -31,5 +31,6 @@ enum ListCrmCompaniesQueryParamFields: string
     case UserId = 'user_id';
     case Metadata = 'metadata';
     case Domains = 'domains';
+    case LogoUrl = 'logo_url';
     case Raw = 'raw';
 }

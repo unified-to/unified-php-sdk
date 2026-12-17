@@ -22,5 +22,6 @@ enum ListAtsCompaniesQueryParamFields: string
     case RecruiterIds = 'recruiter_ids';
     case Metadata = 'metadata';
     case Fees = 'fees';
+    case LogoUrl = 'logo_url';
     case Raw = 'raw';
 }

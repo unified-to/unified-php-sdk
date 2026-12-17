@@ -151,6 +151,15 @@ class HrisEmployee
     public ?HrisEmployeeEmploymentType $employmentType = null;
 
     /**
+     * the employee's race or ethnicity, as the integration names it (eg. a US EEO-1 category or a South African population group)
+     *
+     * @var ?string $ethnicity
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('ethnicity')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $ethnicity = null;
+
+    /**
      * The employee's first (given) name
      *
      * @var ?string $firstName
@@ -552,6 +561,7 @@ class HrisEmployee
      * @param  ?\Unified\Unified_to\Models\Shared\EmploymentStatus  $employmentStatus
      * @param  ?\Unified\Unified_to\Models\Shared\EmploymentStatusReason  $employmentStatusReason
      * @param  ?\Unified\Unified_to\Models\Shared\HrisEmployeeEmploymentType  $employmentType
+     * @param  ?string  $ethnicity
      * @param  ?string  $firstName
      * @param  ?\Unified\Unified_to\Models\Shared\FlsaStatus  $flsaStatus
      * @param  ?\Unified\Unified_to\Models\Shared\HrisEmployeeGender  $gender
@@ -597,7 +607,7 @@ class HrisEmployee
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisVisa>  $visas
      * @phpstan-pure
      */
-    public function __construct(?array $unifiedPersonIds = null, ?PropertyHrisEmployeeAddress $address = null, ?string $bio = null, ?array $certifications = null, ?string $companyId = null, ?array $compensation = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $dateOfBirth = null, ?array $emails = null, ?string $employeeNumber = null, ?array $employeeRoles = null, ?EmploymentStatus $employmentStatus = null, ?EmploymentStatusReason $employmentStatusReason = null, ?HrisEmployeeEmploymentType $employmentType = null, ?string $firstName = null, ?FlsaStatus $flsaStatus = null, ?HrisEmployeeGender $gender = null, ?array $groups = null, ?bool $hasMfa = null, ?\DateTime $hiredAt = null, ?\DateTime $i9VerifiedAt = null, ?string $id = null, ?string $imageUrl = null, ?bool $isI9Verified = null, ?string $jobId = null, ?string $jobLevel = null, ?string $languageLocale = null, ?string $lastName = null, ?\DateTime $leaveEndAt = null, ?\DateTime $leaveStartAt = null, ?array $locations = null, ?string $managerId = null, ?HrisEmployeeMaritalStatus $maritalStatus = null, ?array $metadata = null, ?string $name = null, ?PayFrequency $payFrequency = null, ?string $pronouns = null, ?array $raw = null, ?\DateTime $rehiredAt = null, ?array $relationships = null, ?string $salutation = null, ?\DateTime $seniorityStartedAt = null, ?\DateTime $serviceStartedAt = null, ?array $skills = null, ?string $ssnSin = null, ?float $storageQuotaAllocated = null, ?float $storageQuotaAvailable = null, ?float $storageQuotaUsed = null, ?array $telephones = null, ?\DateTime $terminatedAt = null, ?string $terminationReason = null, ?float $timeoffDaysTotal = null, ?float $timeoffDaysUsed = null, ?string $timezone = null, ?string $title = null, ?\DateTime $updatedAt = null, ?array $visas = null)
+    public function __construct(?array $unifiedPersonIds = null, ?PropertyHrisEmployeeAddress $address = null, ?string $bio = null, ?array $certifications = null, ?string $companyId = null, ?array $compensation = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $dateOfBirth = null, ?array $emails = null, ?string $employeeNumber = null, ?array $employeeRoles = null, ?EmploymentStatus $employmentStatus = null, ?EmploymentStatusReason $employmentStatusReason = null, ?HrisEmployeeEmploymentType $employmentType = null, ?string $ethnicity = null, ?string $firstName = null, ?FlsaStatus $flsaStatus = null, ?HrisEmployeeGender $gender = null, ?array $groups = null, ?bool $hasMfa = null, ?\DateTime $hiredAt = null, ?\DateTime $i9VerifiedAt = null, ?string $id = null, ?string $imageUrl = null, ?bool $isI9Verified = null, ?string $jobId = null, ?string $jobLevel = null, ?string $languageLocale = null, ?string $lastName = null, ?\DateTime $leaveEndAt = null, ?\DateTime $leaveStartAt = null, ?array $locations = null, ?string $managerId = null, ?HrisEmployeeMaritalStatus $maritalStatus = null, ?array $metadata = null, ?string $name = null, ?PayFrequency $payFrequency = null, ?string $pronouns = null, ?array $raw = null, ?\DateTime $rehiredAt = null, ?array $relationships = null, ?string $salutation = null, ?\DateTime $seniorityStartedAt = null, ?\DateTime $serviceStartedAt = null, ?array $skills = null, ?string $ssnSin = null, ?float $storageQuotaAllocated = null, ?float $storageQuotaAvailable = null, ?float $storageQuotaUsed = null, ?array $telephones = null, ?\DateTime $terminatedAt = null, ?string $terminationReason = null, ?float $timeoffDaysTotal = null, ?float $timeoffDaysUsed = null, ?string $timezone = null, ?string $title = null, ?\DateTime $updatedAt = null, ?array $visas = null)
     {
         $this->unifiedPersonIds = $unifiedPersonIds;
         $this->address = $address;
@@ -614,6 +624,7 @@ class HrisEmployee
         $this->employmentStatus = $employmentStatus;
         $this->employmentStatusReason = $employmentStatusReason;
         $this->employmentType = $employmentType;
+        $this->ethnicity = $ethnicity;
         $this->firstName = $firstName;
         $this->flsaStatus = $flsaStatus;
         $this->gender = $gender;

@@ -33,7 +33,7 @@ $request = new Operations\CreateAdsAudiencememberRequest(
     adsAudiencemember: new Shared\AdsAudiencemember(
         action: Shared\Action::Add,
         createdAt: Utils\Utils::parseDateTime('2021-05-06T13:32:24.653Z'),
-        id: '1e715a0a-a073-4639-927d-4bc70755dd59',
+        id: '11f77a3d-3f0e-436f-a0ec-7bb56df05fc6',
         isHashed: false,
         memberCount: 4,
         members: [
@@ -87,7 +87,7 @@ $request = new Operations\CreateAdsAudiencememberRequest(
             ),
         ],
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2025-07-04T00:40:24.902Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-04T19:11:39.216Z'),
     ),
     connectionId: '<id>',
 );

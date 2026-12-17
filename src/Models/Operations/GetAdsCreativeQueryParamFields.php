@@ -45,4 +45,6 @@ enum GetAdsCreativeQueryParamFields: string
     case Raw = 'raw';
     case Headlines = 'headlines';
     case Descriptions = 'descriptions';
+    case HasEndCard = 'has_end_card';
+    case IsCardOrderOptimized = 'is_card_order_optimized';
 }

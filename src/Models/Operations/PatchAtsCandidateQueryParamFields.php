@@ -42,4 +42,5 @@ enum PatchAtsCandidateQueryParamFields: string
     case IsPrivate = 'is_private';
     case HasDoNotContact = 'has_do_not_contact';
     case Raw = 'raw';
+    case UnifiedPersonIds = '__unified_person_ids';
 }

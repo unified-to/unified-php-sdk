@@ -23,4 +23,9 @@ enum GetClubsMemberQueryParamFields: string
     case MembershipStatus = 'membership_status';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Emails = 'emails';
+    case Telephones = 'telephones';
+    case Address = 'address';
+    case DateOfBirth = 'date_of_birth';
+    case Gender = 'gender';
 }

@@ -90,6 +90,15 @@ class HrisBankaccount
     public ?string $currency = null;
 
     /**
+     * name of the person or entity the bank account belongs to, as registered with the bank
+     *
+     * @var ?string $holderName
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('holder_name')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $holderName = null;
+
+    /**
      * International Bank Account Number (non-US accounts)
      *
      * @var ?string $iban
@@ -209,6 +218,7 @@ class HrisBankaccount
      * @param  ?string  $countryCode
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $currency
+     * @param  ?string  $holderName
      * @param  ?string  $iban
      * @param  ?string  $id
      * @param  ?bool  $isPrimary
@@ -223,7 +233,7 @@ class HrisBankaccount
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?string $accountNumber = null, ?string $accountNumberLast4 = null, ?HrisBankaccountAccountType $accountType = null, ?string $bankName = null, ?string $bic = null, ?string $companyId = null, ?string $countryCode = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $iban = null, ?string $id = null, ?bool $isPrimary = null, ?array $metadata = null, ?string $name = null, ?float $priority = null, ?array $raw = null, ?string $routingNumber = null, ?float $splitAmount = null, ?SplitType $splitType = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?string $accountNumber = null, ?string $accountNumberLast4 = null, ?HrisBankaccountAccountType $accountType = null, ?string $bankName = null, ?string $bic = null, ?string $companyId = null, ?string $countryCode = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $holderName = null, ?string $iban = null, ?string $id = null, ?bool $isPrimary = null, ?array $metadata = null, ?string $name = null, ?float $priority = null, ?array $raw = null, ?string $routingNumber = null, ?float $splitAmount = null, ?SplitType $splitType = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->accountNumber = $accountNumber;
         $this->accountNumberLast4 = $accountNumberLast4;
@@ -234,6 +244,7 @@ class HrisBankaccount
         $this->countryCode = $countryCode;
         $this->createdAt = $createdAt;
         $this->currency = $currency;
+        $this->holderName = $holderName;
         $this->iban = $iban;
         $this->id = $id;
         $this->isPrimary = $isPrimary;

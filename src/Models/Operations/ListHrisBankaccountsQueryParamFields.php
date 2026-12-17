@@ -30,6 +30,7 @@ enum ListHrisBankaccountsQueryParamFields: string
     case SplitType = 'split_type';
     case SplitAmount = 'split_amount';
     case Priority = 'priority';
+    case HolderName = 'holder_name';
     case Metadata = 'metadata';
     case Raw = 'raw';
 }
