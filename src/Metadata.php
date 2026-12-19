@@ -47,7 +47,7 @@ class Metadata
     /**
      * Create a metadata
      *
-     * Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider's API. Returns the created MetadataMetadata.
+     * Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MetadataMetadata.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateMetadataMetadataRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateMetadataMetadataResponse
@@ -309,7 +309,7 @@ class Metadata
     /**
      * Update a metadata
      *
-     * Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body.
+     * Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchMetadataMetadataRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchMetadataMetadataResponse
@@ -441,7 +441,7 @@ class Metadata
     /**
      * Update a metadata
      *
-     * Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body.
+     * Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateMetadataMetadataRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateMetadataMetadataResponse

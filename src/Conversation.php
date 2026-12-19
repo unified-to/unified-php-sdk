@@ -47,7 +47,7 @@ class Conversation
     /**
      * Create a conversation
      *
-     * Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Returns the created PropertyConversation.
+     * Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyConversation.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePropertyConversationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePropertyConversationResponse

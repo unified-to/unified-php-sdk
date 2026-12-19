@@ -13,7 +13,7 @@
 
 ## createAccountingCreditmemo
 
-Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Returns the created AccountingCreditmemo.
+Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCreditmemo.
 
 ### Example Usage
 
@@ -43,7 +43,7 @@ $request = new Operations\CreateAccountingCreditmemoRequest(
         creditmemoNumber: 'CM-99537',
         currency: 'AUD',
         discountAmount: 0,
-        id: 'ae09d4b2-8876-481a-8c2a-91e4c1c22db6',
+        id: '10cd44c0-8904-4948-a56e-c5ce3c1da54d',
         issuedAt: Utils\Utils::parseDateTime('2023-09-20T01:47:01.571Z'),
         lineitems: [],
         metadata: [],
@@ -53,7 +53,7 @@ $request = new Operations\CreateAccountingCreditmemoRequest(
         status: Shared\AccountingCreditmemoStatus::Authorized,
         taxAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-17T20:09:24.929Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T03:05:54.306Z'),
     ),
     connectionId: '<id>',
 );
@@ -186,7 +186,7 @@ if ($response->accountingCreditmemoes !== null) {
 
 ## patchAccountingCreditmemo
 
-Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -216,7 +216,7 @@ $request = new Operations\PatchAccountingCreditmemoRequest(
         creditmemoNumber: 'CM-99537',
         currency: 'AUD',
         discountAmount: 0,
-        id: 'c116ab26-9042-4380-a4e3-a79cfdbf39af',
+        id: 'd2fa2b8c-a693-48ff-a246-a3096dd19335',
         issuedAt: Utils\Utils::parseDateTime('2023-09-20T01:47:01.571Z'),
         lineitems: [],
         metadata: [],
@@ -226,7 +226,7 @@ $request = new Operations\PatchAccountingCreditmemoRequest(
         status: Shared\AccountingCreditmemoStatus::Authorized,
         taxAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-17T20:09:24.939Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T03:05:54.316Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -310,7 +310,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingCreditmemo
 
-Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -340,7 +340,7 @@ $request = new Operations\UpdateAccountingCreditmemoRequest(
         creditmemoNumber: 'CM-99537',
         currency: 'AUD',
         discountAmount: 0,
-        id: 'c116ab26-9042-4380-a4e3-a79cfdbf39af',
+        id: 'd2fa2b8c-a693-48ff-a246-a3096dd19335',
         issuedAt: Utils\Utils::parseDateTime('2023-09-20T01:47:01.571Z'),
         lineitems: [],
         metadata: [],
@@ -350,7 +350,7 @@ $request = new Operations\UpdateAccountingCreditmemoRequest(
         status: Shared\AccountingCreditmemoStatus::Authorized,
         taxAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-17T20:09:24.939Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T03:05:54.316Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -44,7 +44,7 @@
 
 ## createCrmCompany
 
-Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Returns the created CrmCompany.
+Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmCompany.
 
 ### Example Usage
 
@@ -96,7 +96,7 @@ $request = new Operations\CreateCrmCompanyRequest(
             ),
         ],
         employees: 4177,
-        id: 'fcbe514d-ed64-47aa-891c-49bb249c93b3',
+        id: 'c0437c3f-b956-4b6f-96ec-09381beeceeb',
         industry: 'Accounts',
         isActive: true,
         linkUrls: [
@@ -109,7 +109,7 @@ $request = new Operations\CreateCrmCompanyRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '78a97f20-3294-46d7-a078-9b4396a2a9fa',
+                id: '6445804b-058b-45c5-9405-f43b40c3ea24',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'crur',
@@ -128,7 +128,7 @@ $request = new Operations\CreateCrmCompanyRequest(
             ),
         ],
         timezone: 'Australia/Hobart',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-14T16:06:57.323Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-16T04:08:55.244Z'),
         websites: [
             'https://www.muellergroup.com',
         ],
@@ -163,7 +163,7 @@ if ($response->crmCompany !== null) {
 
 ## createCrmContact
 
-Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Returns the created CrmContact.
+Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmContact.
 
 ### Example Usage
 
@@ -204,7 +204,7 @@ $request = new Operations\CreateCrmContactRequest(
             ),
         ],
         firstName: 'Alexandro',
-        id: 'eff35d60-9ccc-4f1f-a2da-1d5225901f06',
+        id: '2be10452-ea90-4ba6-925e-20d1de779190',
         imageUrl: 'https://avatars.githubusercontent.com/u/26594214',
         lastName: 'Kuphal',
         linkUrls: [
@@ -216,7 +216,7 @@ $request = new Operations\CreateCrmContactRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '1ee7f6b7-1eb1-4637-9e6d-a13259da40f3',
+                id: '49cc283f-49b5-4a95-a914-05455031c3ae',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'amplus',
@@ -234,7 +234,7 @@ $request = new Operations\CreateCrmContactRequest(
             ),
         ],
         title: 'Direct Infrastructure Administrator',
-        updatedAt: Utils\Utils::parseDateTime('2021-02-25T15:26:17.795Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-02-25T16:39:02.001Z'),
     ),
     connectionId: '<id>',
 );
@@ -266,7 +266,7 @@ if ($response->crmContact !== null) {
 
 ## createCrmDeal
 
-Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Returns the created CrmDeal.
+Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmDeal.
 
 ### Example Usage
 
@@ -290,19 +290,19 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateCrmDealRequest(
     crmDeal: new Shared\CrmDeal(
         amount: 98162,
-        closedAt: Utils\Utils::parseDateTime('2024-03-22T05:44:34.139Z'),
-        closingAt: Utils\Utils::parseDateTime('2025-10-07T20:10:18.769Z'),
+        closedAt: Utils\Utils::parseDateTime('2024-03-22T15:45:31.709Z'),
+        closingAt: Utils\Utils::parseDateTime('2025-10-09T03:47:46.667Z'),
         createdAt: Utils\Utils::parseDateTime('2023-07-04T12:48:48.470Z'),
         currency: 'USD',
         description: 'Trans tubineus adfectus cubo causa suus.',
-        id: '5710d079-6c94-4c87-bc40-01462c2428ff',
+        id: '66ad2a00-5858-462e-9dcc-919122e6b59b',
         metadata: [
             new Shared\CrmMetadata(
                 extraData: [
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'fd5c8dbc-b066-46c3-abfa-f77390905f4b',
+                id: '9b58ad5c-cf48-4489-971a-61a532fa3b53',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tandem',
@@ -315,7 +315,7 @@ $request = new Operations\CreateCrmDealRequest(
             'sol',
             'odit',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-11-02T21:24:30.990Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-11-03T16:03:38.824Z'),
         wonReason: 'Libero soleo cetera unus caterva.',
     ),
     connectionId: '<id>',
@@ -348,7 +348,7 @@ if ($response->crmDeal !== null) {
 
 ## createCrmEvent
 
-Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Returns the created CrmEvent.
+Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
 
 ### Example Usage
 
@@ -374,13 +374,13 @@ $request = new Operations\CreateCrmEventRequest(
         call: new Shared\PropertyCrmEventCall(
             description: 'Accusantium attero deludo.',
             duration: 64,
-            startAt: Utils\Utils::parseDateTime('2025-01-20T02:32:41.173Z'),
+            startAt: Utils\Utils::parseDateTime('2025-01-21T12:30:24.783Z'),
         ),
         createdAt: Utils\Utils::parseDateTime('2020-07-14T04:53:23.784Z'),
-        id: '44d6b5e4-b297-44a6-b3d1-a75abc3c0589',
+        id: '91957d92-2cdd-4d44-8b99-81737aaf43a9',
         metadata: [],
         type: Shared\CrmEventType::Call,
-        updatedAt: Utils\Utils::parseDateTime('2026-12-07T06:23:35.932Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-09T06:28:15.658Z'),
     ),
     connectionId: '<id>',
 );
@@ -412,7 +412,7 @@ if ($response->crmEvent !== null) {
 
 ## createCrmLead
 
-Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the provider's API. Returns the created CrmLead.
+Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmLead.
 
 ### Example Usage
 
@@ -452,7 +452,7 @@ $request = new Operations\CreateCrmLeadRequest(
             ),
         ],
         firstName: 'Robbie',
-        id: '66b252f1-5424-4ff7-abb4-1fed0304901b',
+        id: '6a276d57-8db7-43d5-8c4e-d9609d1dd1d5',
         isActive: true,
         lastName: 'Wiegand',
         linkUrls: [
@@ -464,7 +464,7 @@ $request = new Operations\CreateCrmLeadRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '76c9c2db-0b4a-43e5-a7bc-abf13556be05',
+                id: 'cabc2f0d-67b2-4db3-9ca6-a56f4a08928c',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tripudio',
@@ -488,7 +488,7 @@ $request = new Operations\CreateCrmLeadRequest(
             ),
         ],
         title: 'Future Response Specialist',
-        updatedAt: Utils\Utils::parseDateTime('2020-05-22T17:58:21.738Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-05-22T22:04:58.394Z'),
     ),
     connectionId: '<id>',
 );
@@ -520,7 +520,7 @@ if ($response->crmLead !== null) {
 
 ## createCrmPipeline
 
-Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Returns the created CrmPipeline.
+Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmPipeline.
 
 ### Example Usage
 
@@ -546,7 +546,7 @@ $request = new Operations\CreateCrmPipelineRequest(
         createdAt: Utils\Utils::parseDateTime('2022-12-28T13:45:38.446Z'),
         dealProbability: 99,
         displayOrder: 8,
-        id: 'fa5776cb-9008-462f-9f67-941d72d168cc',
+        id: 'ac0ce5aa-f8b7-4583-9e01-03b573fd1c2c',
         isActive: true,
         metadata: [],
         name: 'Bespoke Steel Chicken',
@@ -556,13 +556,13 @@ $request = new Operations\CreateCrmPipelineRequest(
                 createdAt: Utils\Utils::parseDateTime('2022-12-28T13:45:38.446Z'),
                 dealProbability: 84,
                 displayOrder: 72,
-                id: 'c2187776-936e-4229-9e29-702e15b03755',
+                id: 'd3bd18a2-fd61-449c-bd02-21e61bfee5b7',
                 isClosed: true,
                 name: 'Barba.',
-                updatedAt: Utils\Utils::parseDateTime('2025-11-21T02:56:18.506Z'),
+                updatedAt: Utils\Utils::parseDateTime('2025-11-22T14:11:50.720Z'),
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-12-13T17:42:32.341Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-15T05:43:16.407Z'),
     ),
     connectionId: '<id>',
 );
@@ -1250,7 +1250,7 @@ if ($response->crmTaxonomies !== null) {
 
 ## patchCrmCompany
 
-Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1302,7 +1302,7 @@ $request = new Operations\PatchCrmCompanyRequest(
             ),
         ],
         employees: 4177,
-        id: '251b1864-66be-47c7-b76d-581108a2cefb',
+        id: 'b296c3a5-e942-4d56-bd52-354fcf08f53e',
         industry: 'Accounts',
         isActive: true,
         linkUrls: [
@@ -1315,7 +1315,7 @@ $request = new Operations\PatchCrmCompanyRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '2de631d3-f8d8-4f5e-81fd-13b6d403b450',
+                id: '4d4922f5-f7c3-4214-afc6-05afd92e4ab7',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'crur',
@@ -1334,7 +1334,7 @@ $request = new Operations\PatchCrmCompanyRequest(
             ),
         ],
         timezone: 'Australia/Hobart',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-14T16:06:57.330Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-16T04:08:55.251Z'),
         websites: [
             'https://www.muellergroup.com',
         ],
@@ -1370,7 +1370,7 @@ if ($response->crmCompany !== null) {
 
 ## patchCrmContact
 
-Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1411,7 +1411,7 @@ $request = new Operations\PatchCrmContactRequest(
             ),
         ],
         firstName: 'Alexandro',
-        id: 'ca7deb88-3ab2-4a88-961f-7348cbd49049',
+        id: 'bf3e4a71-2016-436d-9942-59e1c6f10d68',
         imageUrl: 'https://avatars.githubusercontent.com/u/26594214',
         lastName: 'Kuphal',
         linkUrls: [
@@ -1423,7 +1423,7 @@ $request = new Operations\PatchCrmContactRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'c3da1e1d-c0ad-4504-95b5-d0b58d08f8a9',
+                id: '33ebf844-0044-42bb-b25c-6aef805e110f',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'amplus',
@@ -1441,7 +1441,7 @@ $request = new Operations\PatchCrmContactRequest(
             ),
         ],
         title: 'Direct Infrastructure Administrator',
-        updatedAt: Utils\Utils::parseDateTime('2021-02-25T15:26:17.796Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-02-25T16:39:02.001Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1474,7 +1474,7 @@ if ($response->crmContact !== null) {
 
 ## patchCrmDeal
 
-Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1498,19 +1498,19 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchCrmDealRequest(
     crmDeal: new Shared\CrmDeal(
         amount: 98162,
-        closedAt: Utils\Utils::parseDateTime('2024-03-22T05:44:34.140Z'),
-        closingAt: Utils\Utils::parseDateTime('2025-10-07T20:10:18.774Z'),
+        closedAt: Utils\Utils::parseDateTime('2024-03-22T15:45:31.711Z'),
+        closingAt: Utils\Utils::parseDateTime('2025-10-09T03:47:46.673Z'),
         createdAt: Utils\Utils::parseDateTime('2023-07-04T12:48:48.470Z'),
         currency: 'USD',
         description: 'Trans tubineus adfectus cubo causa suus.',
-        id: '7b00e164-d545-4f73-b0b5-8e792796e4b4',
+        id: 'a4cc1a0d-d828-44a7-972d-b4b88efa43a8',
         metadata: [
             new Shared\CrmMetadata(
                 extraData: [
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '1912edcb-dea2-41f6-b110-d3bd2ba2541d',
+                id: '524b2f4f-57b3-4dc2-9d28-cfd317d8d4af',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tandem',
@@ -1523,7 +1523,7 @@ $request = new Operations\PatchCrmDealRequest(
             'sol',
             'odit',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-11-02T21:24:30.993Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-11-03T16:03:38.828Z'),
         wonReason: 'Libero soleo cetera unus caterva.',
     ),
     connectionId: '<id>',
@@ -1557,7 +1557,7 @@ if ($response->crmDeal !== null) {
 
 ## patchCrmEvent
 
-Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1583,13 +1583,13 @@ $request = new Operations\PatchCrmEventRequest(
         call: new Shared\PropertyCrmEventCall(
             description: 'Accusantium attero deludo.',
             duration: 64,
-            startAt: Utils\Utils::parseDateTime('2025-01-20T02:32:41.185Z'),
+            startAt: Utils\Utils::parseDateTime('2025-01-21T12:30:24.795Z'),
         ),
         createdAt: Utils\Utils::parseDateTime('2020-07-14T04:53:23.784Z'),
-        id: 'd5551666-f0b3-46fa-9f10-ed0a4111bc38',
+        id: '95f8240b-cc16-4b5a-9157-3f15b1c62ef6',
         metadata: [],
         type: Shared\CrmEventType::Call,
-        updatedAt: Utils\Utils::parseDateTime('2026-12-07T06:23:35.949Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-09T06:28:15.675Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1622,7 +1622,7 @@ if ($response->crmEvent !== null) {
 
 ## patchCrmLead
 
-Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body.
+Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1662,7 +1662,7 @@ $request = new Operations\PatchCrmLeadRequest(
             ),
         ],
         firstName: 'Robbie',
-        id: '7bda39fc-dec6-4821-b0f6-c5a5f9b136c8',
+        id: '87b88812-26dc-4117-a2be-3c75bf4cea2c',
         isActive: true,
         lastName: 'Wiegand',
         linkUrls: [
@@ -1674,7 +1674,7 @@ $request = new Operations\PatchCrmLeadRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'b9cb9786-4e3e-48a7-b163-d8fe59cc9f63',
+                id: '5758ab07-3362-4899-8806-3c6038a1da63',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tripudio',
@@ -1698,7 +1698,7 @@ $request = new Operations\PatchCrmLeadRequest(
             ),
         ],
         title: 'Future Response Specialist',
-        updatedAt: Utils\Utils::parseDateTime('2020-05-22T17:58:21.739Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-05-22T22:04:58.395Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1731,7 +1731,7 @@ if ($response->crmLead !== null) {
 
 ## patchCrmPipeline
 
-Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1757,7 +1757,7 @@ $request = new Operations\PatchCrmPipelineRequest(
         createdAt: Utils\Utils::parseDateTime('2022-12-28T13:45:38.446Z'),
         dealProbability: 99,
         displayOrder: 8,
-        id: 'e48bcbff-10ed-4a2d-9d83-89fcdb45e520',
+        id: '0227136a-ed01-4a15-ba0d-fb8721ad89ea',
         isActive: true,
         metadata: [],
         name: 'Bespoke Steel Chicken',
@@ -1767,13 +1767,13 @@ $request = new Operations\PatchCrmPipelineRequest(
                 createdAt: Utils\Utils::parseDateTime('2022-12-28T13:45:38.446Z'),
                 dealProbability: 84,
                 displayOrder: 72,
-                id: '87b6ada6-67f9-4335-931f-658b1e854c0e',
+                id: '1ac4a6e3-2017-4599-96ab-b7387294d53a',
                 isClosed: true,
                 name: 'Barba.',
-                updatedAt: Utils\Utils::parseDateTime('2025-11-21T02:56:18.510Z'),
+                updatedAt: Utils\Utils::parseDateTime('2025-11-22T14:11:50.725Z'),
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-12-13T17:42:32.345Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-15T05:43:16.412Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2112,7 +2112,7 @@ if ($response->statusCode === 200) {
 
 ## updateCrmCompany
 
-Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2164,7 +2164,7 @@ $request = new Operations\UpdateCrmCompanyRequest(
             ),
         ],
         employees: 4177,
-        id: '251b1864-66be-47c7-b76d-581108a2cefb',
+        id: 'b296c3a5-e942-4d56-bd52-354fcf08f53e',
         industry: 'Accounts',
         isActive: true,
         linkUrls: [
@@ -2177,7 +2177,7 @@ $request = new Operations\UpdateCrmCompanyRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '2de631d3-f8d8-4f5e-81fd-13b6d403b450',
+                id: '4d4922f5-f7c3-4214-afc6-05afd92e4ab7',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'crur',
@@ -2196,7 +2196,7 @@ $request = new Operations\UpdateCrmCompanyRequest(
             ),
         ],
         timezone: 'Australia/Hobart',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-14T16:06:57.330Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-16T04:08:55.251Z'),
         websites: [
             'https://www.muellergroup.com',
         ],
@@ -2232,7 +2232,7 @@ if ($response->crmCompany !== null) {
 
 ## updateCrmContact
 
-Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2273,7 +2273,7 @@ $request = new Operations\UpdateCrmContactRequest(
             ),
         ],
         firstName: 'Alexandro',
-        id: 'ca7deb88-3ab2-4a88-961f-7348cbd49049',
+        id: 'bf3e4a71-2016-436d-9942-59e1c6f10d68',
         imageUrl: 'https://avatars.githubusercontent.com/u/26594214',
         lastName: 'Kuphal',
         linkUrls: [
@@ -2285,7 +2285,7 @@ $request = new Operations\UpdateCrmContactRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'c3da1e1d-c0ad-4504-95b5-d0b58d08f8a9',
+                id: '33ebf844-0044-42bb-b25c-6aef805e110f',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'amplus',
@@ -2303,7 +2303,7 @@ $request = new Operations\UpdateCrmContactRequest(
             ),
         ],
         title: 'Direct Infrastructure Administrator',
-        updatedAt: Utils\Utils::parseDateTime('2021-02-25T15:26:17.796Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-02-25T16:39:02.001Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2336,7 +2336,7 @@ if ($response->crmContact !== null) {
 
 ## updateCrmDeal
 
-Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2360,19 +2360,19 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateCrmDealRequest(
     crmDeal: new Shared\CrmDeal(
         amount: 98162,
-        closedAt: Utils\Utils::parseDateTime('2024-03-22T05:44:34.140Z'),
-        closingAt: Utils\Utils::parseDateTime('2025-10-07T20:10:18.774Z'),
+        closedAt: Utils\Utils::parseDateTime('2024-03-22T15:45:31.711Z'),
+        closingAt: Utils\Utils::parseDateTime('2025-10-09T03:47:46.673Z'),
         createdAt: Utils\Utils::parseDateTime('2023-07-04T12:48:48.470Z'),
         currency: 'USD',
         description: 'Trans tubineus adfectus cubo causa suus.',
-        id: '7b00e164-d545-4f73-b0b5-8e792796e4b4',
+        id: 'a4cc1a0d-d828-44a7-972d-b4b88efa43a8',
         metadata: [
             new Shared\CrmMetadata(
                 extraData: [
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '1912edcb-dea2-41f6-b110-d3bd2ba2541d',
+                id: '524b2f4f-57b3-4dc2-9d28-cfd317d8d4af',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tandem',
@@ -2385,7 +2385,7 @@ $request = new Operations\UpdateCrmDealRequest(
             'sol',
             'odit',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-11-02T21:24:30.993Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-11-03T16:03:38.828Z'),
         wonReason: 'Libero soleo cetera unus caterva.',
     ),
     connectionId: '<id>',
@@ -2419,7 +2419,7 @@ if ($response->crmDeal !== null) {
 
 ## updateCrmEvent
 
-Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2445,13 +2445,13 @@ $request = new Operations\UpdateCrmEventRequest(
         call: new Shared\PropertyCrmEventCall(
             description: 'Accusantium attero deludo.',
             duration: 64,
-            startAt: Utils\Utils::parseDateTime('2025-01-20T02:32:41.185Z'),
+            startAt: Utils\Utils::parseDateTime('2025-01-21T12:30:24.795Z'),
         ),
         createdAt: Utils\Utils::parseDateTime('2020-07-14T04:53:23.784Z'),
-        id: 'd5551666-f0b3-46fa-9f10-ed0a4111bc38',
+        id: '95f8240b-cc16-4b5a-9157-3f15b1c62ef6',
         metadata: [],
         type: Shared\CrmEventType::Call,
-        updatedAt: Utils\Utils::parseDateTime('2026-12-07T06:23:35.949Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-09T06:28:15.675Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2484,7 +2484,7 @@ if ($response->crmEvent !== null) {
 
 ## updateCrmLead
 
-Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body.
+Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2524,7 +2524,7 @@ $request = new Operations\UpdateCrmLeadRequest(
             ),
         ],
         firstName: 'Robbie',
-        id: '7bda39fc-dec6-4821-b0f6-c5a5f9b136c8',
+        id: '87b88812-26dc-4117-a2be-3c75bf4cea2c',
         isActive: true,
         lastName: 'Wiegand',
         linkUrls: [
@@ -2536,7 +2536,7 @@ $request = new Operations\UpdateCrmLeadRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'b9cb9786-4e3e-48a7-b163-d8fe59cc9f63',
+                id: '5758ab07-3362-4899-8806-3c6038a1da63',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tripudio',
@@ -2560,7 +2560,7 @@ $request = new Operations\UpdateCrmLeadRequest(
             ),
         ],
         title: 'Future Response Specialist',
-        updatedAt: Utils\Utils::parseDateTime('2020-05-22T17:58:21.739Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-05-22T22:04:58.395Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2593,7 +2593,7 @@ if ($response->crmLead !== null) {
 
 ## updateCrmPipeline
 
-Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2619,7 +2619,7 @@ $request = new Operations\UpdateCrmPipelineRequest(
         createdAt: Utils\Utils::parseDateTime('2022-12-28T13:45:38.446Z'),
         dealProbability: 99,
         displayOrder: 8,
-        id: 'e48bcbff-10ed-4a2d-9d83-89fcdb45e520',
+        id: '0227136a-ed01-4a15-ba0d-fb8721ad89ea',
         isActive: true,
         metadata: [],
         name: 'Bespoke Steel Chicken',
@@ -2629,13 +2629,13 @@ $request = new Operations\UpdateCrmPipelineRequest(
                 createdAt: Utils\Utils::parseDateTime('2022-12-28T13:45:38.446Z'),
                 dealProbability: 84,
                 displayOrder: 72,
-                id: '87b6ada6-67f9-4335-931f-658b1e854c0e',
+                id: '1ac4a6e3-2017-4599-96ab-b7387294d53a',
                 isClosed: true,
                 name: 'Barba.',
-                updatedAt: Utils\Utils::parseDateTime('2025-11-21T02:56:18.510Z'),
+                updatedAt: Utils\Utils::parseDateTime('2025-11-22T14:11:50.725Z'),
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-12-13T17:42:32.345Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-15T05:43:16.412Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -13,7 +13,7 @@
 
 ## createRepoCommit
 
-Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Returns the created RepoCommit.
+Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoCommit.
 
 ### Example Usage
 
@@ -37,14 +37,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateRepoCommitRequest(
     repoCommit: new Shared\RepoCommit(
         createdAt: Utils\Utils::parseDateTime('2020-07-12T16:20:42.520Z'),
-        id: '28fcb0e1-f6b5-4a5c-9b25-d098843c626f',
+        id: '305441c4-9273-4bcd-b371-27fb54043e90',
         linesAdded: 313,
         linesChanged: 659,
         linesDeleted: 482,
         message: 'input bluetooth circuit',
         metadata: [],
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2023-06-26T10:53:33.728Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-27T09:04:14.470Z'),
     ),
     connectionId: '<id>',
 );
@@ -177,7 +177,7 @@ if ($response->repoCommits !== null) {
 
 ## patchRepoCommit
 
-Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -201,14 +201,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchRepoCommitRequest(
     repoCommit: new Shared\RepoCommit(
         createdAt: Utils\Utils::parseDateTime('2020-07-12T16:20:42.520Z'),
-        id: '6aed9521-5dfc-4cc1-aab1-cdf4390eda44',
+        id: 'af51b83b-0ab8-4320-ac79-5d5129213cb5',
         linesAdded: 313,
         linesChanged: 659,
         linesDeleted: 482,
         message: 'input bluetooth circuit',
         metadata: [],
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2023-06-26T10:53:33.729Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-27T09:04:14.472Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -292,7 +292,7 @@ if ($response->statusCode === 200) {
 
 ## updateRepoCommit
 
-Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -316,14 +316,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateRepoCommitRequest(
     repoCommit: new Shared\RepoCommit(
         createdAt: Utils\Utils::parseDateTime('2020-07-12T16:20:42.520Z'),
-        id: '6aed9521-5dfc-4cc1-aab1-cdf4390eda44',
+        id: 'af51b83b-0ab8-4320-ac79-5d5129213cb5',
         linesAdded: 313,
         linesChanged: 659,
         linesDeleted: 482,
         message: 'input bluetooth circuit',
         metadata: [],
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2023-06-26T10:53:33.729Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-27T09:04:14.472Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

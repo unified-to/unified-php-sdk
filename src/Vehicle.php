@@ -47,7 +47,7 @@ class Vehicle
     /**
      * Create a vehicle
      *
-     * Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to the provider's API. Returns the created DmsVehicle.
+     * Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehicle.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDmsVehicleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDmsVehicleResponse
@@ -247,7 +247,7 @@ class Vehicle
     /**
      * Update a vehicle
      *
-     * Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+     * Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchDmsVehicleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchDmsVehicleResponse
@@ -317,7 +317,7 @@ class Vehicle
     /**
      * Update a vehicle
      *
-     * Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+     * Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateDmsVehicleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateDmsVehicleResponse

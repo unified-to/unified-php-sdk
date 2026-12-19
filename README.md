@@ -43,7 +43,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: 'da0e21ad-8aad-4d11-bbe0-914c084e848d',
+        id: '2aa6723a-d41e-40fd-a7f6-ddd19bd53417',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -56,7 +56,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-21T09:12:01.217Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-21T21:28:20.465Z'),
     ),
     connectionId: '<id>',
 );
@@ -106,7 +106,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: 'da0e21ad-8aad-4d11-bbe0-914c084e848d',
+        id: '2aa6723a-d41e-40fd-a7f6-ddd19bd53417',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -119,7 +119,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-21T09:12:01.217Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-21T21:28:20.465Z'),
     ),
     connectionId: '<id>',
 );
@@ -1297,6 +1297,10 @@ if ($response->accountingAccount !== null) {
 * [removeCrmDeal](docs/sdks/deal/README.md#removecrmdeal) - Remove a deal
 * [updateCrmDeal](docs/sdks/deal/README.md#updatecrmdeal) - Update a deal
 
+### [Decision](docs/sdks/decision/README.md)
+
+* [createGenaiDecision](docs/sdks/decision/README.md#creategenaidecision) - Create a decision
+
 ### [Deduction](docs/sdks/deduction/README.md)
 
 * [createHrisDeduction](docs/sdks/deduction/README.md#createhrisdeduction) - Create a deduction
@@ -1452,6 +1456,7 @@ if ($response->accountingAccount !== null) {
 ### [Enrich](docs/sdks/enrich/README.md)
 
 * [listEnrichCompanies](docs/sdks/enrich/README.md#listenrichcompanies) - Retrieve enrichment information for a company
+* [listEnrichLocations](docs/sdks/enrich/README.md#listenrichlocations) - Retrieve geocoding information for a location
 * [listEnrichPeople](docs/sdks/enrich/README.md#listenrichpeople) - Retrieve enrichment information for a person
 * [searchEnrichCompanies](docs/sdks/enrich/README.md#searchenrichcompanies) - Search for companies
 * [searchEnrichPeople](docs/sdks/enrich/README.md#searchenrichpeople) - Search for people
@@ -1608,6 +1613,7 @@ if ($response->accountingAccount !== null) {
 ### [Genai](docs/sdks/genai/README.md)
 
 * [createGenaiAgent](docs/sdks/genai/README.md#creategenaiagent) - Create an agent
+* [createGenaiDecision](docs/sdks/genai/README.md#creategenaidecision) - Create a decision
 * [createGenaiEmbedding](docs/sdks/genai/README.md#creategenaiembedding) - Create an embedding
 * [createGenaiMemory](docs/sdks/genai/README.md#creategenaimemory) - Create a memory
 * [createGenaiOrganization](docs/sdks/genai/README.md#creategenaiorganization) - Create an organization
@@ -2159,6 +2165,7 @@ if ($response->accountingAccount !== null) {
 * [listCalendarLocations](docs/sdks/location/README.md#listcalendarlocations) - List all locations
 * [listClubsLocations](docs/sdks/location/README.md#listclubslocations) - List all locations
 * [listCommerceLocations](docs/sdks/location/README.md#listcommercelocations) - List all locations
+* [listEnrichLocations](docs/sdks/location/README.md#listenrichlocations) - Retrieve geocoding information for a location
 * [listFhirLocations](docs/sdks/location/README.md#listfhirlocations) - Search Location resources
 * [listHealthcareLocations](docs/sdks/location/README.md#listhealthcarelocations) - List all locations
 * [listHrisLocations](docs/sdks/location/README.md#listhrislocations) - List all locations
@@ -3624,7 +3631,7 @@ try {
             currency: 'CAD',
             customerDefinedCode: '6170',
             description: 'Comedo vilitas harum cupiditate animus quo iste.',
-            id: 'da0e21ad-8aad-4d11-bbe0-914c084e848d',
+            id: '2aa6723a-d41e-40fd-a7f6-ddd19bd53417',
             isPayable: false,
             metadata: [],
             name: 'Savings Account',
@@ -3637,7 +3644,7 @@ try {
                 ),
             ],
             type: Shared\Type::AccountsReceivable,
-            updatedAt: Utils\Utils::parseDateTime('2023-08-21T09:12:01.217Z'),
+            updatedAt: Utils\Utils::parseDateTime('2023-08-21T21:28:20.465Z'),
         ),
         connectionId: '<id>',
     );
@@ -3695,7 +3702,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: 'da0e21ad-8aad-4d11-bbe0-914c084e848d',
+        id: '2aa6723a-d41e-40fd-a7f6-ddd19bd53417',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -3708,7 +3715,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-21T09:12:01.217Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-21T21:28:20.465Z'),
     ),
     connectionId: '<id>',
 );
@@ -3749,7 +3756,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: 'da0e21ad-8aad-4d11-bbe0-914c084e848d',
+        id: '2aa6723a-d41e-40fd-a7f6-ddd19bd53417',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -3762,7 +3769,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-21T09:12:01.217Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-21T21:28:20.465Z'),
     ),
     connectionId: '<id>',
 );

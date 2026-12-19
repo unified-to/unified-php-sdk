@@ -47,7 +47,7 @@ class Martech
     /**
      * Create a campaign
      *
-     * Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Returns the created MarketingCampaign.
+     * Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingCampaign.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateMartechCampaignRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateMartechCampaignResponse
@@ -117,7 +117,7 @@ class Martech
     /**
      * Create a list
      *
-     * Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are mapped to the provider's API. Returns the created MarketingList.
+     * Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingList.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateMartechListRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateMartechListResponse
@@ -187,7 +187,7 @@ class Martech
     /**
      * Create a member
      *
-     * Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Returns the created MarketingMember.
+     * Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingMember.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateMartechMemberRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateMartechMemberResponse
@@ -712,7 +712,7 @@ class Martech
     /**
      * Update a campaign
      *
-     * Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+     * Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchMartechCampaignRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchMartechCampaignResponse
@@ -782,7 +782,7 @@ class Martech
     /**
      * Update a list
      *
-     * Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body.
+     * Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchMartechListRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchMartechListResponse
@@ -852,7 +852,7 @@ class Martech
     /**
      * Update a member
      *
-     * Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+     * Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchMartechMemberRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchMartechMemberResponse
@@ -1108,7 +1108,7 @@ class Martech
     /**
      * Update a campaign
      *
-     * Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+     * Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateMartechCampaignRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateMartechCampaignResponse
@@ -1178,7 +1178,7 @@ class Martech
     /**
      * Update a list
      *
-     * Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body.
+     * Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateMartechListRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateMartechListResponse
@@ -1248,7 +1248,7 @@ class Martech
     /**
      * Update a member
      *
-     * Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+     * Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateMartechMemberRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateMartechMemberResponse

@@ -47,7 +47,7 @@ class Deal
     /**
      * Create a deal
      *
-     * Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Returns the created CrmDeal.
+     * Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmDeal.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCrmDealRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCrmDealResponse
@@ -247,7 +247,7 @@ class Deal
     /**
      * Update a deal
      *
-     * Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+     * Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCrmDealRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCrmDealResponse
@@ -379,7 +379,7 @@ class Deal
     /**
      * Update a deal
      *
-     * Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+     * Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCrmDealRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCrmDealResponse

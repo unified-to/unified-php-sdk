@@ -47,7 +47,7 @@ class Journal
     /**
      * Create a journal
      *
-     * Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Returns the created AccountingJournal.
+     * Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingJournal.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingJournalRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingJournalResponse
@@ -247,7 +247,7 @@ class Journal
     /**
      * Update a journal
      *
-     * Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+     * Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingJournalRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingJournalResponse
@@ -379,7 +379,7 @@ class Journal
     /**
      * Update a journal
      *
-     * Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+     * Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingJournalRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingJournalResponse

@@ -13,7 +13,7 @@
 
 ## createAccountingBill
 
-Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Returns the created AccountingBill.
+Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBill.
 
 ### Example Usage
 
@@ -39,13 +39,13 @@ $request = new Operations\CreateAccountingBillRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://mixed-flame.biz',
-                id: 'b994126a-d66c-4d22-9d6b-be1dfb63c3cf',
+                id: '69273fc0-1a91-4712-bfdd-627b9df6436e',
                 mimeType: 'application/pdf',
                 name: 'BILL-2466.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://minor-testimonial.biz',
-                id: '51b7446a-fb92-4d50-9040-c809ab9e2bd3',
+                id: '91455165-e509-432c-a067-9ef06a4e25af',
                 mimeType: 'application/pdf',
                 name: 'BILL-2466-1.pdf',
             ),
@@ -58,7 +58,7 @@ $request = new Operations\CreateAccountingBillRequest(
         discountAmount: 0,
         dueAt: Utils\Utils::parseDateTime('2019-09-07T23:03:14.104Z'),
         extendedNotes: [],
-        id: '27ab034f-3424-492c-9c8d-5afc627b8750',
+        id: '10e08911-26b2-42a8-acdc-0d9fca43f86d',
         issuedAt: Utils\Utils::parseDateTime('2019-08-08T23:03:14.104Z'),
         lineitems: [],
         metadata: [],
@@ -75,7 +75,7 @@ $request = new Operations\CreateAccountingBillRequest(
         taxAmount: 0,
         term: Shared\Term::Net90,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2020-06-07T13:12:16.898Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-06-07T18:33:04.255Z'),
         url: 'https://utilized-partridge.info/bills/BILL-2466',
     ),
     connectionId: '<id>',
@@ -209,7 +209,7 @@ if ($response->accountingBills !== null) {
 
 ## patchAccountingBill
 
-Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -235,13 +235,13 @@ $request = new Operations\PatchAccountingBillRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://mixed-flame.biz',
-                id: 'b9a8ea4d-cd6b-4738-875f-f26ccc878038',
+                id: '09f4807c-8bdd-4a65-aaed-5f00e4f18ad5',
                 mimeType: 'application/pdf',
                 name: 'BILL-2466.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://minor-testimonial.biz',
-                id: '3a61a6fa-c6dd-41c7-aa68-e13705b4d123',
+                id: 'c461c8c1-2388-4817-9a71-e9675ede4cf0',
                 mimeType: 'application/pdf',
                 name: 'BILL-2466-1.pdf',
             ),
@@ -254,7 +254,7 @@ $request = new Operations\PatchAccountingBillRequest(
         discountAmount: 0,
         dueAt: Utils\Utils::parseDateTime('2019-09-07T23:03:14.104Z'),
         extendedNotes: [],
-        id: '719069ac-2441-4dcf-868b-cae292b95603',
+        id: '16cb08e1-4eb3-412f-9ac7-25b3403f95c2',
         issuedAt: Utils\Utils::parseDateTime('2019-08-08T23:03:14.104Z'),
         lineitems: [],
         metadata: [],
@@ -271,7 +271,7 @@ $request = new Operations\PatchAccountingBillRequest(
         taxAmount: 0,
         term: Shared\Term::Net90,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2020-06-07T13:12:16.900Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-06-07T18:33:04.257Z'),
         url: 'https://utilized-partridge.info/bills/BILL-2466',
     ),
     connectionId: '<id>',
@@ -356,7 +356,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingBill
 
-Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -382,13 +382,13 @@ $request = new Operations\UpdateAccountingBillRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://mixed-flame.biz',
-                id: 'b9a8ea4d-cd6b-4738-875f-f26ccc878038',
+                id: '09f4807c-8bdd-4a65-aaed-5f00e4f18ad5',
                 mimeType: 'application/pdf',
                 name: 'BILL-2466.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://minor-testimonial.biz',
-                id: '3a61a6fa-c6dd-41c7-aa68-e13705b4d123',
+                id: 'c461c8c1-2388-4817-9a71-e9675ede4cf0',
                 mimeType: 'application/pdf',
                 name: 'BILL-2466-1.pdf',
             ),
@@ -401,7 +401,7 @@ $request = new Operations\UpdateAccountingBillRequest(
         discountAmount: 0,
         dueAt: Utils\Utils::parseDateTime('2019-09-07T23:03:14.104Z'),
         extendedNotes: [],
-        id: '719069ac-2441-4dcf-868b-cae292b95603',
+        id: '16cb08e1-4eb3-412f-9ac7-25b3403f95c2',
         issuedAt: Utils\Utils::parseDateTime('2019-08-08T23:03:14.104Z'),
         lineitems: [],
         metadata: [],
@@ -418,7 +418,7 @@ $request = new Operations\UpdateAccountingBillRequest(
         taxAmount: 0,
         term: Shared\Term::Net90,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2020-06-07T13:12:16.900Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-06-07T18:33:04.257Z'),
         url: 'https://utilized-partridge.info/bills/BILL-2466',
     ),
     connectionId: '<id>',

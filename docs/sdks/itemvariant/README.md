@@ -13,7 +13,7 @@
 
 ## createCommerceItemvariant
 
-Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body; they are mapped to the provider's API. Returns the created CommerceItemvariant.
+Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItemvariant.
 
 ### Example Usage
 
@@ -40,7 +40,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
         createdAt: Utils\Utils::parseDateTime('2022-01-20T13:49:12.968Z'),
         description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
         height: 54,
-        id: '4f8aae9f-d589-4ade-a732-56687fbeeab1',
+        id: 'ca1ef382-1b27-4217-9110-940dc86d9c8b',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -49,10 +49,10 @@ $request = new Operations\CreateCommerceItemvariantRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Calcar delibero cursim summisse.',
                 height: 961,
-                id: 'a1bba876-55ac-4f14-941f-1808b9fbf5ab',
+                id: 'c3147dfe-aed9-4400-959d-cce76cd7c3d7',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'f82fba62-404f-4881-a2d8-4da8afc1f128',
+                        id: 'a29ba2d1-66fa-4233-a575-7aeb598ab411',
                         slug: 'illo',
                         value: 'quia',
                     ),
@@ -69,7 +69,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: '3597cb60-7106-49b2-9669-e3e76f7cfb73',
+                id: 'a4297cff-460e-43f0-909c-b6a80a0da83a',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'colligo',
@@ -78,7 +78,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
         name: 'Table',
         options: [
             new Shared\CommerceItemOption(
-                id: 'd9c6cb7e-342d-429c-a9b5-f886a6071f6b',
+                id: '2ccd8b15-f78a-4c9d-8073-be5695f78970',
                 name: 'Color',
                 position: 1,
                 values: [
@@ -86,7 +86,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
                 ],
             ),
             new Shared\CommerceItemOption(
-                id: '6bbd3e80-98bb-4d62-b29c-db6c8e81e1c4',
+                id: 'c1598e4f-2fd7-45de-aec9-f391c946d191',
                 name: 'Size',
                 position: 2,
                 values: [
@@ -109,7 +109,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
             'labore',
         ],
         totalStock: 436,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-28T05:51:30.869Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-29T23:51:50.986Z'),
         weight: 46,
         weightUnit: Shared\CommerceItemvariantWeightUnit::Oz,
         width: 40,
@@ -245,7 +245,7 @@ if ($response->commerceItemvariants !== null) {
 
 ## patchCommerceItemvariant
 
-Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body.
+Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -272,7 +272,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
         createdAt: Utils\Utils::parseDateTime('2022-01-20T13:49:12.968Z'),
         description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
         height: 54,
-        id: '6c3229b6-caef-428a-9772-8cdd6b12ad05',
+        id: '55f1d99e-ceb0-4ac7-b974-70d24234a918',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -281,10 +281,10 @@ $request = new Operations\PatchCommerceItemvariantRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Calcar delibero cursim summisse.',
                 height: 961,
-                id: '5e04ac7b-5e0c-446e-9ab6-d6dc2ac17fa4',
+                id: '5307797d-1f08-4ae3-a048-f15acee7238d',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '727bdca9-0ea1-4501-b661-e83a8d61ccd4',
+                        id: '3a701aac-d2b9-4e64-a3cf-e3ec95be9297',
                         slug: 'illo',
                         value: 'quia',
                     ),
@@ -301,7 +301,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: '98dc62d6-2235-4f4d-b188-a4d6f05ab24e',
+                id: '0978f611-20e7-49bd-aad9-7c60dbea11c4',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'colligo',
@@ -310,7 +310,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
         name: 'Table',
         options: [
             new Shared\CommerceItemOption(
-                id: '061aa105-c37f-40fe-ae23-c8ea32d89a22',
+                id: '3cabd1df-ce6b-4417-84f4-65fa304a2073',
                 name: 'Color',
                 position: 1,
                 values: [
@@ -318,7 +318,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
                 ],
             ),
             new Shared\CommerceItemOption(
-                id: '8ab5c8d9-9a52-4c96-8617-950dbd96ff45',
+                id: '91892e5f-e247-49c3-bec5-b34bf58774a3',
                 name: 'Size',
                 position: 2,
                 values: [
@@ -341,7 +341,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
             'labore',
         ],
         totalStock: 436,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-28T05:51:30.881Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-29T23:51:50.999Z'),
         weight: 46,
         weightUnit: Shared\CommerceItemvariantWeightUnit::Oz,
         width: 40,
@@ -428,7 +428,7 @@ if ($response->statusCode === 200) {
 
 ## updateCommerceItemvariant
 
-Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body.
+Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -455,7 +455,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
         createdAt: Utils\Utils::parseDateTime('2022-01-20T13:49:12.968Z'),
         description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
         height: 54,
-        id: '6c3229b6-caef-428a-9772-8cdd6b12ad05',
+        id: '55f1d99e-ceb0-4ac7-b974-70d24234a918',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -464,10 +464,10 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Calcar delibero cursim summisse.',
                 height: 961,
-                id: '5e04ac7b-5e0c-446e-9ab6-d6dc2ac17fa4',
+                id: '5307797d-1f08-4ae3-a048-f15acee7238d',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '727bdca9-0ea1-4501-b661-e83a8d61ccd4',
+                        id: '3a701aac-d2b9-4e64-a3cf-e3ec95be9297',
                         slug: 'illo',
                         value: 'quia',
                     ),
@@ -484,7 +484,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: '98dc62d6-2235-4f4d-b188-a4d6f05ab24e',
+                id: '0978f611-20e7-49bd-aad9-7c60dbea11c4',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'colligo',
@@ -493,7 +493,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
         name: 'Table',
         options: [
             new Shared\CommerceItemOption(
-                id: '061aa105-c37f-40fe-ae23-c8ea32d89a22',
+                id: '3cabd1df-ce6b-4417-84f4-65fa304a2073',
                 name: 'Color',
                 position: 1,
                 values: [
@@ -501,7 +501,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
                 ],
             ),
             new Shared\CommerceItemOption(
-                id: '8ab5c8d9-9a52-4c96-8617-950dbd96ff45',
+                id: '91892e5f-e247-49c3-bec5-b34bf58774a3',
                 name: 'Size',
                 position: 2,
                 values: [
@@ -524,7 +524,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
             'labore',
         ],
         totalStock: 436,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-28T05:51:30.881Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-29T23:51:50.999Z'),
         weight: 46,
         weightUnit: Shared\CommerceItemvariantWeightUnit::Oz,
         width: 40,

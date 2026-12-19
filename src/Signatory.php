@@ -47,7 +47,7 @@ class Signatory
     /**
      * Create a signatory
      *
-     * Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Returns the created SigningSignatory.
+     * Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningSignatory.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateSigningSignatoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateSigningSignatoryResponse
@@ -247,7 +247,7 @@ class Signatory
     /**
      * Update a signatory
      *
-     * Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+     * Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchSigningSignatoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchSigningSignatoryResponse
@@ -379,7 +379,7 @@ class Signatory
     /**
      * Update a signatory
      *
-     * Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+     * Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateSigningSignatoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateSigningSignatoryResponse

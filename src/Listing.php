@@ -47,7 +47,7 @@ class Listing
     /**
      * Create a listing
      *
-     * Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Returns the created PropertyListing.
+     * Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyListing.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePropertyListingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePropertyListingResponse
@@ -247,7 +247,7 @@ class Listing
     /**
      * Update a listing
      *
-     * Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+     * Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPropertyListingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPropertyListingResponse
@@ -379,7 +379,7 @@ class Listing
     /**
      * Update a listing
      *
-     * Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+     * Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePropertyListingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePropertyListingResponse

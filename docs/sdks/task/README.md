@@ -33,7 +33,7 @@
 
 ## createGenaiTask
 
-Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Returns the created GenaiTask.
+Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiTask.
 
 ### Example Usage
 
@@ -56,10 +56,10 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateGenaiTaskRequest(
     genaiTask: new Shared\GenaiTask(
-        completedAt: Utils\Utils::parseDateTime('2025-11-17T05:11:56.289Z'),
+        completedAt: Utils\Utils::parseDateTime('2025-11-18T20:58:49.067Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-25T20:19:33.247Z'),
         filesChanged: 19,
-        id: '30d4f260-b460-46f7-a8d8-9a80f8a03ee9',
+        id: '38efeb32-5869-424c-8b34-e1a083350b90',
         instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
         linesAdded: 244,
         linesDeleted: 118,
@@ -74,12 +74,12 @@ $request = new Operations\CreateGenaiTaskRequest(
         pullrequestUrl: 'https://github.com/felicity.rowe61/eek-save/pull/383',
         repoUrl: 'https://github.com/felicity.rowe61/eek-save',
         sourceBranchIdentifier: 'main',
-        startedAt: Utils\Utils::parseDateTime('2024-06-24T09:42:00.066Z'),
+        startedAt: Utils\Utils::parseDateTime('2024-06-25T14:29:14.792Z'),
         status: Shared\GenaiTaskStatus::Blocked,
         summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
         targetBranchIdentifier: 'agent/eek-save',
         tokensUsed: 2165,
-        updatedAt: Utils\Utils::parseDateTime('2023-03-20T12:57:43.722Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-21T07:48:32.947Z'),
         webUrl: 'https://monstrous-honesty.net',
     ),
     connectionId: '<id>',
@@ -112,7 +112,7 @@ if ($response->genaiTask !== null) {
 
 ## createTaskComment
 
-Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Returns the created TaskComment.
+Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskComment.
 
 ### Example Usage
 
@@ -137,10 +137,10 @@ $request = new Operations\CreateTaskCommentRequest(
     taskComment: new Shared\TaskComment(
         createdAt: Utils\Utils::parseDateTime('2019-10-12T20:33:37.879Z'),
         hasChildren: false,
-        id: '58da8398-93bc-4583-acf3-f32efa6dd999',
+        id: '890d184e-45c6-4e9e-b802-6a4b49f9b4dc',
         metadata: [],
         text: 'Tabernus circumvenio demens placeat.',
-        updatedAt: Utils\Utils::parseDateTime('2021-10-19T08:30:32.852Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-10-19T22:05:15.505Z'),
     ),
     connectionId: '<id>',
 );
@@ -172,7 +172,7 @@ if ($response->taskComment !== null) {
 
 ## createTaskProject
 
-Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Returns the created TaskProject.
+Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskProject.
 
 ### Example Usage
 
@@ -199,14 +199,14 @@ $request = new Operations\CreateTaskProjectRequest(
         description: 'Curiositas.',
         hasChildren: false,
         hasTasks: false,
-        id: '766de60a-84aa-4c4a-bb76-10a14d5e9312',
+        id: '84a98265-4dad-4bcc-abcc-c9902bf5eafc',
         metadata: [
             new Shared\TaskMetadata(
                 extraData: [
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: 'b978adac-ca0c-4e52-86bc-03b5ddc890c3',
+                id: 'f42ffa3b-5501-4c21-a323-060c7df6089b',
                 namespace: 'custom',
                 slug: 'vox',
                 value: 'decens',
@@ -216,14 +216,14 @@ $request = new Operations\CreateTaskProjectRequest(
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: 'f7f20b7c-998c-470c-b7ff-a87c68d85f22',
+                id: '0eb81916-8b05-41b4-b568-bdfc9eb8b4f1',
                 namespace: 'custom',
                 slug: 'uterque',
                 value: 'benevolentia',
             ),
         ],
         name: 'Baby',
-        updatedAt: Utils\Utils::parseDateTime('2023-10-16T18:08:57.576Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-16T22:30:55.669Z'),
     ),
     connectionId: '<id>',
 );
@@ -255,7 +255,7 @@ if ($response->taskProject !== null) {
 
 ## createTaskTask
 
-Creates a TaskTask. Provide the unified TaskTask fields in the request body; they are mapped to the provider's API. Returns the created TaskTask.
+Creates a TaskTask. Provide the unified TaskTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskTask.
 
 ### Example Usage
 
@@ -280,16 +280,16 @@ $request = new Operations\CreateTaskTaskRequest(
     taskTask: new Shared\TaskTask(
         attachmentIds: [],
         createdAt: Utils\Utils::parseDateTime('2019-01-31T08:34:55.626Z'),
-        dueAt: Utils\Utils::parseDateTime('2025-10-29T23:28:00.209Z'),
+        dueAt: Utils\Utils::parseDateTime('2025-10-31T16:20:09.835Z'),
         hasChildren: true,
-        id: 'd504f98f-bbd9-47be-824e-6fa431752942',
+        id: '1e8ff570-d796-412e-bd1c-dc89e9e99583',
         metadata: [],
         name: 'We need to connect the bluetooth IP sensor!',
         notes: 'Neque thymbra titulus absconditus peccatus crustulum tollo cometes. Vacuus eos cedo spero somnus utpote coadunatio denuncio adopto autus. Atrocitas vulnero concido rerum cura aveho torqueo tempore. Vomer tempore suscipit tutis clibanus valetudo vulnero pauper caput.',
         originalStatus: 'To Do',
         priority: 'MEDIUM',
         progress: 33,
-        startAt: Utils\Utils::parseDateTime('2025-10-01T13:36:31.247Z'),
+        startAt: Utils\Utils::parseDateTime('2025-10-03T06:28:40.873Z'),
         status: Shared\TaskTaskStatus::Opened,
         storyPoints: 0,
         tags: [
@@ -299,7 +299,7 @@ $request = new Operations\CreateTaskTaskRequest(
         timeSpent: 5359,
         timeSpentUnit: 'SECONDS',
         type: 'antiquus',
-        updatedAt: Utils\Utils::parseDateTime('2022-04-30T13:28:09.234Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-01T09:21:36.449Z'),
         url: 'https://knotty-heroine.info',
     ),
     connectionId: '<id>',
@@ -837,7 +837,7 @@ if ($response->taskTasks !== null) {
 
 ## patchGenaiTask
 
-Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -860,10 +860,10 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchGenaiTaskRequest(
     genaiTask: new Shared\GenaiTask(
-        completedAt: Utils\Utils::parseDateTime('2025-11-17T05:11:56.296Z'),
+        completedAt: Utils\Utils::parseDateTime('2025-11-18T20:58:49.072Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-25T20:19:33.247Z'),
         filesChanged: 19,
-        id: '8a4c185a-c72b-46d7-b162-3dae24b88ab1',
+        id: 'b3123ea0-95cf-423b-953c-89149129124e',
         instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
         linesAdded: 244,
         linesDeleted: 118,
@@ -878,12 +878,12 @@ $request = new Operations\PatchGenaiTaskRequest(
         pullrequestUrl: 'https://github.com/felicity.rowe61/eek-save/pull/383',
         repoUrl: 'https://github.com/felicity.rowe61/eek-save',
         sourceBranchIdentifier: 'main',
-        startedAt: Utils\Utils::parseDateTime('2024-06-24T09:42:00.071Z'),
+        startedAt: Utils\Utils::parseDateTime('2024-06-25T14:29:14.796Z'),
         status: Shared\GenaiTaskStatus::Blocked,
         summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
         targetBranchIdentifier: 'agent/eek-save',
         tokensUsed: 2165,
-        updatedAt: Utils\Utils::parseDateTime('2023-03-20T12:57:43.725Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-21T07:48:32.949Z'),
         webUrl: 'https://monstrous-honesty.net',
     ),
     connectionId: '<id>',
@@ -917,7 +917,7 @@ if ($response->genaiTask !== null) {
 
 ## patchTaskComment
 
-Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -942,10 +942,10 @@ $request = new Operations\PatchTaskCommentRequest(
     taskComment: new Shared\TaskComment(
         createdAt: Utils\Utils::parseDateTime('2019-10-12T20:33:37.879Z'),
         hasChildren: false,
-        id: 'b5a148a4-ab52-487e-9b57-9fd8c0e9e8a3',
+        id: '84b12dd4-1484-4ba9-bc56-b453f960d8d5',
         metadata: [],
         text: 'Tabernus circumvenio demens placeat.',
-        updatedAt: Utils\Utils::parseDateTime('2021-10-19T08:30:32.854Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-10-19T22:05:15.506Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -978,7 +978,7 @@ if ($response->taskComment !== null) {
 
 ## patchTaskProject
 
-Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1005,14 +1005,14 @@ $request = new Operations\PatchTaskProjectRequest(
         description: 'Curiositas.',
         hasChildren: false,
         hasTasks: false,
-        id: 'd527d2fb-bc8f-443a-b34c-228930ee7147',
+        id: '4c105604-7e20-4e8f-a6ea-2497b13a4f61',
         metadata: [
             new Shared\TaskMetadata(
                 extraData: [
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: '707ba53c-44a5-4c4c-b38f-97cbf38d36f2',
+                id: 'f690d1f4-f4e3-4fea-ac1a-6274cf327cea',
                 namespace: 'custom',
                 slug: 'vox',
                 value: 'decens',
@@ -1022,14 +1022,14 @@ $request = new Operations\PatchTaskProjectRequest(
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: '2de4708b-5165-4b02-b495-89cea1aa1c30',
+                id: '81f9c9c8-3786-4cd5-8815-199504575d25',
                 namespace: 'custom',
                 slug: 'uterque',
                 value: 'benevolentia',
             ),
         ],
         name: 'Baby',
-        updatedAt: Utils\Utils::parseDateTime('2023-10-16T18:08:57.577Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-16T22:30:55.672Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1062,7 +1062,7 @@ if ($response->taskProject !== null) {
 
 ## patchTaskTask
 
-Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body.
+Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1087,16 +1087,16 @@ $request = new Operations\PatchTaskTaskRequest(
     taskTask: new Shared\TaskTask(
         attachmentIds: [],
         createdAt: Utils\Utils::parseDateTime('2019-01-31T08:34:55.626Z'),
-        dueAt: Utils\Utils::parseDateTime('2025-10-29T23:28:00.218Z'),
+        dueAt: Utils\Utils::parseDateTime('2025-10-31T16:20:09.841Z'),
         hasChildren: true,
-        id: '0ef461bb-ea35-4503-bca1-1985533aa1ef',
+        id: '6cff3813-c610-4b91-b1fc-e9f394897bfc',
         metadata: [],
         name: 'We need to connect the bluetooth IP sensor!',
         notes: 'Neque thymbra titulus absconditus peccatus crustulum tollo cometes. Vacuus eos cedo spero somnus utpote coadunatio denuncio adopto autus. Atrocitas vulnero concido rerum cura aveho torqueo tempore. Vomer tempore suscipit tutis clibanus valetudo vulnero pauper caput.',
         originalStatus: 'To Do',
         priority: 'MEDIUM',
         progress: 33,
-        startAt: Utils\Utils::parseDateTime('2025-10-01T13:36:31.256Z'),
+        startAt: Utils\Utils::parseDateTime('2025-10-03T06:28:40.879Z'),
         status: Shared\TaskTaskStatus::Opened,
         storyPoints: 0,
         tags: [
@@ -1106,7 +1106,7 @@ $request = new Operations\PatchTaskTaskRequest(
         timeSpent: 5359,
         timeSpentUnit: 'SECONDS',
         type: 'antiquus',
-        updatedAt: Utils\Utils::parseDateTime('2022-04-30T13:28:09.238Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-01T09:21:36.452Z'),
         url: 'https://knotty-heroine.info',
     ),
     connectionId: '<id>',
@@ -1344,7 +1344,7 @@ if ($response->statusCode === 200) {
 
 ## updateGenaiTask
 
-Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1367,10 +1367,10 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateGenaiTaskRequest(
     genaiTask: new Shared\GenaiTask(
-        completedAt: Utils\Utils::parseDateTime('2025-11-17T05:11:56.296Z'),
+        completedAt: Utils\Utils::parseDateTime('2025-11-18T20:58:49.072Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-25T20:19:33.247Z'),
         filesChanged: 19,
-        id: '8a4c185a-c72b-46d7-b162-3dae24b88ab1',
+        id: 'b3123ea0-95cf-423b-953c-89149129124e',
         instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
         linesAdded: 244,
         linesDeleted: 118,
@@ -1385,12 +1385,12 @@ $request = new Operations\UpdateGenaiTaskRequest(
         pullrequestUrl: 'https://github.com/felicity.rowe61/eek-save/pull/383',
         repoUrl: 'https://github.com/felicity.rowe61/eek-save',
         sourceBranchIdentifier: 'main',
-        startedAt: Utils\Utils::parseDateTime('2024-06-24T09:42:00.071Z'),
+        startedAt: Utils\Utils::parseDateTime('2024-06-25T14:29:14.796Z'),
         status: Shared\GenaiTaskStatus::Blocked,
         summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
         targetBranchIdentifier: 'agent/eek-save',
         tokensUsed: 2165,
-        updatedAt: Utils\Utils::parseDateTime('2023-03-20T12:57:43.725Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-21T07:48:32.949Z'),
         webUrl: 'https://monstrous-honesty.net',
     ),
     connectionId: '<id>',
@@ -1424,7 +1424,7 @@ if ($response->genaiTask !== null) {
 
 ## updateTaskComment
 
-Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1449,10 +1449,10 @@ $request = new Operations\UpdateTaskCommentRequest(
     taskComment: new Shared\TaskComment(
         createdAt: Utils\Utils::parseDateTime('2019-10-12T20:33:37.879Z'),
         hasChildren: false,
-        id: 'b5a148a4-ab52-487e-9b57-9fd8c0e9e8a3',
+        id: '84b12dd4-1484-4ba9-bc56-b453f960d8d5',
         metadata: [],
         text: 'Tabernus circumvenio demens placeat.',
-        updatedAt: Utils\Utils::parseDateTime('2021-10-19T08:30:32.854Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-10-19T22:05:15.506Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1485,7 +1485,7 @@ if ($response->taskComment !== null) {
 
 ## updateTaskProject
 
-Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1512,14 +1512,14 @@ $request = new Operations\UpdateTaskProjectRequest(
         description: 'Curiositas.',
         hasChildren: false,
         hasTasks: false,
-        id: 'd527d2fb-bc8f-443a-b34c-228930ee7147',
+        id: '4c105604-7e20-4e8f-a6ea-2497b13a4f61',
         metadata: [
             new Shared\TaskMetadata(
                 extraData: [
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: '707ba53c-44a5-4c4c-b38f-97cbf38d36f2',
+                id: 'f690d1f4-f4e3-4fea-ac1a-6274cf327cea',
                 namespace: 'custom',
                 slug: 'vox',
                 value: 'decens',
@@ -1529,14 +1529,14 @@ $request = new Operations\UpdateTaskProjectRequest(
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: '2de4708b-5165-4b02-b495-89cea1aa1c30',
+                id: '81f9c9c8-3786-4cd5-8815-199504575d25',
                 namespace: 'custom',
                 slug: 'uterque',
                 value: 'benevolentia',
             ),
         ],
         name: 'Baby',
-        updatedAt: Utils\Utils::parseDateTime('2023-10-16T18:08:57.577Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-16T22:30:55.672Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1569,7 +1569,7 @@ if ($response->taskProject !== null) {
 
 ## updateTaskTask
 
-Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body.
+Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1594,16 +1594,16 @@ $request = new Operations\UpdateTaskTaskRequest(
     taskTask: new Shared\TaskTask(
         attachmentIds: [],
         createdAt: Utils\Utils::parseDateTime('2019-01-31T08:34:55.626Z'),
-        dueAt: Utils\Utils::parseDateTime('2025-10-29T23:28:00.218Z'),
+        dueAt: Utils\Utils::parseDateTime('2025-10-31T16:20:09.841Z'),
         hasChildren: true,
-        id: '0ef461bb-ea35-4503-bca1-1985533aa1ef',
+        id: '6cff3813-c610-4b91-b1fc-e9f394897bfc',
         metadata: [],
         name: 'We need to connect the bluetooth IP sensor!',
         notes: 'Neque thymbra titulus absconditus peccatus crustulum tollo cometes. Vacuus eos cedo spero somnus utpote coadunatio denuncio adopto autus. Atrocitas vulnero concido rerum cura aveho torqueo tempore. Vomer tempore suscipit tutis clibanus valetudo vulnero pauper caput.',
         originalStatus: 'To Do',
         priority: 'MEDIUM',
         progress: 33,
-        startAt: Utils\Utils::parseDateTime('2025-10-01T13:36:31.256Z'),
+        startAt: Utils\Utils::parseDateTime('2025-10-03T06:28:40.879Z'),
         status: Shared\TaskTaskStatus::Opened,
         storyPoints: 0,
         tags: [
@@ -1613,7 +1613,7 @@ $request = new Operations\UpdateTaskTaskRequest(
         timeSpent: 5359,
         timeSpentUnit: 'SECONDS',
         type: 'antiquus',
-        updatedAt: Utils\Utils::parseDateTime('2022-04-30T13:28:09.238Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-01T09:21:36.452Z'),
         url: 'https://knotty-heroine.info',
     ),
     connectionId: '<id>',

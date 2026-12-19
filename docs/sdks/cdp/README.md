@@ -43,7 +43,7 @@
 
 ## createCdpActivation
 
-Creates a CdpActivation. Provide the unified CdpActivation fields in the request body; they are mapped to the provider's API. Returns the created CdpActivation.
+Creates a CdpActivation. Provide the unified CdpActivation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpActivation.
 
 ### Example Usage
 
@@ -95,7 +95,7 @@ if ($response->cdpActivation !== null) {
 
 ## createCdpDestination
 
-Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are mapped to the provider's API. Returns the created CdpDestination.
+Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpDestination.
 
 ### Example Usage
 
@@ -147,7 +147,7 @@ if ($response->cdpDestination !== null) {
 
 ## createCdpEvent
 
-Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Returns the created CdpEvent.
+Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpEvent.
 
 ### Example Usage
 
@@ -199,7 +199,7 @@ if ($response->cdpEvent !== null) {
 
 ## createCdpProfile
 
-Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to the provider's API. Returns the created CdpProfile.
+Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpProfile.
 
 ### Example Usage
 
@@ -251,7 +251,7 @@ if ($response->cdpProfile !== null) {
 
 ## createCdpSegment
 
-Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Returns the created CdpSegment.
+Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSegment.
 
 ### Example Usage
 
@@ -303,7 +303,7 @@ if ($response->cdpSegment !== null) {
 
 ## createCdpSource
 
-Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider's API. Returns the created CdpSource.
+Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSource.
 
 ### Example Usage
 
@@ -961,7 +961,7 @@ if ($response->cdpSources !== null) {
 
 ## patchCdpActivation
 
-Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body.
+Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1014,7 +1014,7 @@ if ($response->cdpActivation !== null) {
 
 ## patchCdpDestination
 
-Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body.
+Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1067,7 +1067,7 @@ if ($response->cdpDestination !== null) {
 
 ## patchCdpEvent
 
-Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1120,7 +1120,7 @@ if ($response->cdpEvent !== null) {
 
 ## patchCdpProfile
 
-Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body.
+Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1173,7 +1173,7 @@ if ($response->cdpProfile !== null) {
 
 ## patchCdpSegment
 
-Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1226,7 +1226,7 @@ if ($response->cdpSegment !== null) {
 
 ## patchCdpSource
 
-Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body.
+Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1585,7 +1585,7 @@ if ($response->statusCode === 200) {
 
 ## updateCdpActivation
 
-Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body.
+Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1638,7 +1638,7 @@ if ($response->cdpActivation !== null) {
 
 ## updateCdpDestination
 
-Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body.
+Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1691,7 +1691,7 @@ if ($response->cdpDestination !== null) {
 
 ## updateCdpEvent
 
-Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1744,7 +1744,7 @@ if ($response->cdpEvent !== null) {
 
 ## updateCdpProfile
 
-Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body.
+Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1797,7 +1797,7 @@ if ($response->cdpProfile !== null) {
 
 ## updateCdpSegment
 
-Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1850,7 +1850,7 @@ if ($response->cdpSegment !== null) {
 
 ## updateCdpSource
 
-Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body.
+Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 

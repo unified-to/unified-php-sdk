@@ -47,7 +47,7 @@ class Query
     /**
      * Create a query
      *
-     * Creates a DatastoreQuery. Provide the unified DatastoreQuery fields in the request body; they are mapped to the provider's API. Returns the created DatastoreQuery.
+     * Creates a DatastoreQuery. Provide the unified DatastoreQuery fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreQuery.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDatastoreQueryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDatastoreQueryResponse

@@ -47,7 +47,7 @@ class Bankfeedaccount
     /**
      * Create a bankfeedaccount
      *
-     * Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedaccount.
+     * Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedaccount.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingBankfeedaccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingBankfeedaccountResponse
@@ -247,7 +247,7 @@ class Bankfeedaccount
     /**
      * Update a bankfeedaccount
      *
-     * Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+     * Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingBankfeedaccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingBankfeedaccountResponse
@@ -379,7 +379,7 @@ class Bankfeedaccount
     /**
      * Update a bankfeedaccount
      *
-     * Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+     * Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingBankfeedaccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingBankfeedaccountResponse

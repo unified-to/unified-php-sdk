@@ -23,7 +23,7 @@
 
 ## ~~createAccountingOrder~~
 
-Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Returns the created AccountingOrder.
+Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -58,7 +58,7 @@ $request = new Operations\CreateAccountingOrderRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
         currency: 'GBP',
-        id: '59444fff-3ad8-47b1-bec8-15df5e8ecac0',
+        id: '453471f3-815b-468c-b9c1-cee5ac3279e1',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
@@ -73,7 +73,7 @@ $request = new Operations\CreateAccountingOrderRequest(
         status: Shared\AccountingOrderStatus::Authorized,
         totalAmount: 0,
         type: Shared\AccountingOrderType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2022-02-20T00:56:54.886Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-20T10:53:38.365Z'),
     ),
     connectionId: '<id>',
 );
@@ -105,7 +105,7 @@ if ($response->accountingOrder !== null) {
 
 ## createAssessmentOrder
 
-Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Returns the created AssessmentOrder.
+Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AssessmentOrder.
 
 ### Example Usage
 
@@ -130,7 +130,7 @@ $request = new Operations\CreateAssessmentOrderRequest(
     assessmentOrder: new Shared\AssessmentOrder(
         connectionId: '',
         createdAt: Utils\Utils::parseDateTime('2021-09-18T10:33:57.803Z'),
-        id: '5bbc9b0e-4c3c-42be-8240-6c5aa543520b',
+        id: 'c82740e8-d138-445f-9ded-a0f410b7dc6c',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -157,7 +157,7 @@ $request = new Operations\CreateAssessmentOrderRequest(
         responseUrl: 'https://nervous-daughter.info/',
         status: Shared\AssessmentOrderStatus::Rejected,
         targetUrl: 'https://idolized-suv.info',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-10T00:15:41.955Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-10T13:06:16.012Z'),
         workspaceId: '<id>',
     ),
     connectionId: '<id>',
@@ -190,7 +190,7 @@ if ($response->assessmentOrder !== null) {
 
 ## createPrintingOrder
 
-Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Returns the created PrintingOrder.
+Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingOrder.
 
 ### Example Usage
 
@@ -216,7 +216,7 @@ $request = new Operations\CreatePrintingOrderRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-14T11:16:15.147Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '51d97d04-1aec-48df-a906-b16737af9573',
+        id: '79574080-a8b4-43df-809e-a3375cc12541',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -266,7 +266,7 @@ $request = new Operations\CreatePrintingOrderRequest(
         subtotalAmount: 62.78,
         taxAmount: 5.02,
         totalAmount: 72.49,
-        updatedAt: Utils\Utils::parseDateTime('2025-02-04T19:23:35.246Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-02-06T00:46:58.103Z'),
     ),
     connectionId: '<id>',
 );
@@ -555,7 +555,7 @@ if ($response->printingOrders !== null) {
 
 ## ~~patchAccountingOrder~~
 
-Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -590,7 +590,7 @@ $request = new Operations\PatchAccountingOrderRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
         currency: 'GBP',
-        id: '0bcfe566-4aa7-4da3-9480-14dff0d00dd6',
+        id: 'd4d060dc-0084-4625-a7b7-4601f9721788',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
@@ -605,7 +605,7 @@ $request = new Operations\PatchAccountingOrderRequest(
         status: Shared\AccountingOrderStatus::Authorized,
         totalAmount: 0,
         type: Shared\AccountingOrderType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2022-02-20T00:56:54.890Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-20T10:53:38.368Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -638,7 +638,7 @@ if ($response->accountingOrder !== null) {
 
 ## patchAssessmentOrder
 
-Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -663,7 +663,7 @@ $request = new Operations\PatchAssessmentOrderRequest(
     assessmentOrder: new Shared\AssessmentOrder(
         connectionId: '',
         createdAt: Utils\Utils::parseDateTime('2021-09-18T10:33:57.803Z'),
-        id: 'd6ad123a-c374-4190-b6bf-f30484065ad2',
+        id: 'e47c15e7-c3bf-4611-aefb-c46c5763102d',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -690,7 +690,7 @@ $request = new Operations\PatchAssessmentOrderRequest(
         responseUrl: 'https://nervous-daughter.info/',
         status: Shared\AssessmentOrderStatus::Rejected,
         targetUrl: 'https://idolized-suv.info',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-10T00:15:41.959Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-10T13:06:16.019Z'),
         workspaceId: '<id>',
     ),
     connectionId: '<id>',
@@ -724,7 +724,7 @@ if ($response->assessmentOrder !== null) {
 
 ## patchPrintingOrder
 
-Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -750,7 +750,7 @@ $request = new Operations\PatchPrintingOrderRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-14T11:16:15.147Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '7f920ebd-c2f1-487a-a058-f810a4cbf9b6',
+        id: '11f33510-031f-48d5-8cf9-1117f6fd2cb9',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -800,7 +800,7 @@ $request = new Operations\PatchPrintingOrderRequest(
         subtotalAmount: 62.78,
         taxAmount: 5.02,
         totalAmount: 72.49,
-        updatedAt: Utils\Utils::parseDateTime('2025-02-04T19:23:35.254Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-02-06T00:46:58.111Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -937,7 +937,7 @@ if ($response->statusCode === 200) {
 
 ## ~~updateAccountingOrder~~
 
-Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -972,7 +972,7 @@ $request = new Operations\UpdateAccountingOrderRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
         currency: 'GBP',
-        id: '0bcfe566-4aa7-4da3-9480-14dff0d00dd6',
+        id: 'd4d060dc-0084-4625-a7b7-4601f9721788',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
@@ -987,7 +987,7 @@ $request = new Operations\UpdateAccountingOrderRequest(
         status: Shared\AccountingOrderStatus::Authorized,
         totalAmount: 0,
         type: Shared\AccountingOrderType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2022-02-20T00:56:54.890Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-20T10:53:38.368Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1020,7 +1020,7 @@ if ($response->accountingOrder !== null) {
 
 ## updateAssessmentOrder
 
-Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1045,7 +1045,7 @@ $request = new Operations\UpdateAssessmentOrderRequest(
     assessmentOrder: new Shared\AssessmentOrder(
         connectionId: '',
         createdAt: Utils\Utils::parseDateTime('2021-09-18T10:33:57.803Z'),
-        id: 'd6ad123a-c374-4190-b6bf-f30484065ad2',
+        id: 'e47c15e7-c3bf-4611-aefb-c46c5763102d',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -1072,7 +1072,7 @@ $request = new Operations\UpdateAssessmentOrderRequest(
         responseUrl: 'https://nervous-daughter.info/',
         status: Shared\AssessmentOrderStatus::Rejected,
         targetUrl: 'https://idolized-suv.info',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-10T00:15:41.959Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-10T13:06:16.019Z'),
         workspaceId: '<id>',
     ),
     connectionId: '<id>',
@@ -1106,7 +1106,7 @@ if ($response->assessmentOrder !== null) {
 
 ## updatePrintingOrder
 
-Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1132,7 +1132,7 @@ $request = new Operations\UpdatePrintingOrderRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-14T11:16:15.147Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '7f920ebd-c2f1-487a-a058-f810a4cbf9b6',
+        id: '11f33510-031f-48d5-8cf9-1117f6fd2cb9',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -1182,7 +1182,7 @@ $request = new Operations\UpdatePrintingOrderRequest(
         subtotalAmount: 62.78,
         taxAmount: 5.02,
         totalAmount: 72.49,
-        updatedAt: Utils\Utils::parseDateTime('2025-02-04T19:23:35.254Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-02-06T00:46:58.111Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

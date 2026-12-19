@@ -113,9 +113,11 @@ The object to return (eg. CRM "contact")
 | `UcScorecardtemplate`           | uc_scorecardtemplate            |
 | `EnrichPerson`                  | enrich_person                   |
 | `EnrichCompany`                 | enrich_company                  |
+| `EnrichLocation`                | enrich_location                 |
 | `StorageFile`                   | storage_file                    |
 | `GenaiModel`                    | genai_model                     |
 | `GenaiPrompt`                   | genai_prompt                    |
+| `GenaiDecision`                 | genai_decision                  |
 | `GenaiEmbedding`                | genai_embedding                 |
 | `GenaiTask`                     | genai_task                      |
 | `GenaiAgent`                    | genai_agent                     |

@@ -47,7 +47,7 @@ class Ticket
     /**
      * Create a ticket
      *
-     * Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider's API. Returns the created TicketingTicket.
+     * Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingTicket.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateTicketingTicketRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateTicketingTicketResponse
@@ -247,7 +247,7 @@ class Ticket
     /**
      * Update a ticket
      *
-     * Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body.
+     * Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchTicketingTicketRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchTicketingTicketResponse
@@ -379,7 +379,7 @@ class Ticket
     /**
      * Update a ticket
      *
-     * Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body.
+     * Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateTicketingTicketRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateTicketingTicketResponse

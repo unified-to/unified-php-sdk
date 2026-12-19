@@ -47,7 +47,7 @@ class Campaign
     /**
      * Create a campaign
      *
-     * Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Returns the created AdsCampaign.
+     * Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCampaign.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsCampaignRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsCampaignResponse
@@ -117,7 +117,7 @@ class Campaign
     /**
      * Create a campaign
      *
-     * Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Returns the created MarketingCampaign.
+     * Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingCampaign.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateMartechCampaignRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateMartechCampaignResponse
@@ -447,7 +447,7 @@ class Campaign
     /**
      * Update a campaign
      *
-     * Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+     * Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsCampaignRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsCampaignResponse
@@ -517,7 +517,7 @@ class Campaign
     /**
      * Update a campaign
      *
-     * Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+     * Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchMartechCampaignRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchMartechCampaignResponse
@@ -711,7 +711,7 @@ class Campaign
     /**
      * Update a campaign
      *
-     * Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+     * Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsCampaignRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsCampaignResponse
@@ -781,7 +781,7 @@ class Campaign
     /**
      * Update a campaign
      *
-     * Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+     * Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateMartechCampaignRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateMartechCampaignResponse

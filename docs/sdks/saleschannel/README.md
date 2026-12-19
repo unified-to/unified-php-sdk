@@ -13,7 +13,7 @@
 
 ## createCommerceSaleschannel
 
-Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Returns the created CommerceSaleschannel.
+Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceSaleschannel.
 
 ### Example Usage
 
@@ -39,11 +39,11 @@ $request = new Operations\CreateCommerceSaleschannelRequest(
         collections: [],
         createdAt: Utils\Utils::parseDateTime('2021-12-12T06:19:55.421Z'),
         description: 'Solus speciosus caveo aegrus.',
-        id: '20e1d6cc-9df0-4255-a4f0-12e801fbf866',
+        id: '1369bc0c-3127-40d4-8333-65ed744bbfe3',
         isActive: false,
         metadata: [],
         slug: 'dapifer-utroque-denuncio',
-        updatedAt: Utils\Utils::parseDateTime('2025-03-05T16:48:05.416Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-06T23:54:15.689Z'),
     ),
     connectionId: '<id>',
 );
@@ -176,7 +176,7 @@ if ($response->commerceSaleschannels !== null) {
 
 ## patchCommerceSaleschannel
 
-Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -202,11 +202,11 @@ $request = new Operations\PatchCommerceSaleschannelRequest(
         collections: [],
         createdAt: Utils\Utils::parseDateTime('2021-12-12T06:19:55.421Z'),
         description: 'Solus speciosus caveo aegrus.',
-        id: '7d5e0f74-3683-4736-9f70-d1c450a3c616',
+        id: '814f6007-1d60-4c7b-a176-0359a30fbd1e',
         isActive: false,
         metadata: [],
         slug: 'dapifer-utroque-denuncio',
-        updatedAt: Utils\Utils::parseDateTime('2025-03-05T16:48:05.418Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-06T23:54:15.692Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -290,7 +290,7 @@ if ($response->statusCode === 200) {
 
 ## updateCommerceSaleschannel
 
-Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -316,11 +316,11 @@ $request = new Operations\UpdateCommerceSaleschannelRequest(
         collections: [],
         createdAt: Utils\Utils::parseDateTime('2021-12-12T06:19:55.421Z'),
         description: 'Solus speciosus caveo aegrus.',
-        id: '7d5e0f74-3683-4736-9f70-d1c450a3c616',
+        id: '814f6007-1d60-4c7b-a176-0359a30fbd1e',
         isActive: false,
         metadata: [],
         slug: 'dapifer-utroque-denuncio',
-        updatedAt: Utils\Utils::parseDateTime('2025-03-05T16:48:05.418Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-06T23:54:15.692Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

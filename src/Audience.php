@@ -47,7 +47,7 @@ class Audience
     /**
      * Create an audience
      *
-     * Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Returns the created AdsAudience.
+     * Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudience.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsAudienceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsAudienceResponse
@@ -247,7 +247,7 @@ class Audience
     /**
      * Update an audience
      *
-     * Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+     * Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsAudienceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsAudienceResponse
@@ -379,7 +379,7 @@ class Audience
     /**
      * Update an audience
      *
-     * Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+     * Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsAudienceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsAudienceResponse

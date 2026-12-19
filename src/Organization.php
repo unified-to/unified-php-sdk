@@ -47,7 +47,7 @@ class Organization
     /**
      * Create an organization
      *
-     * Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Returns the created AdsOrganization.
+     * Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsOrganization.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsOrganizationResponse
@@ -117,7 +117,7 @@ class Organization
     /**
      * Create an organization
      *
-     * Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Returns the created GenaiOrganization.
+     * Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiOrganization.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateGenaiOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateGenaiOrganizationResponse
@@ -187,7 +187,7 @@ class Organization
     /**
      * Create an organization
      *
-     * Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Returns the created RepoOrganization.
+     * Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoOrganization.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateRepoOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateRepoOrganizationResponse
@@ -777,7 +777,7 @@ class Organization
     /**
      * Update an organization
      *
-     * Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+     * Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsOrganizationResponse
@@ -847,7 +847,7 @@ class Organization
     /**
      * Update an organization
      *
-     * Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+     * Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchGenaiOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchGenaiOrganizationResponse
@@ -917,7 +917,7 @@ class Organization
     /**
      * Update an organization
      *
-     * Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+     * Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchRepoOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchRepoOrganizationResponse
@@ -1173,7 +1173,7 @@ class Organization
     /**
      * Update an organization
      *
-     * Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+     * Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsOrganizationResponse
@@ -1243,7 +1243,7 @@ class Organization
     /**
      * Update an organization
      *
-     * Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+     * Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateGenaiOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateGenaiOrganizationResponse
@@ -1313,7 +1313,7 @@ class Organization
     /**
      * Update an organization
      *
-     * Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+     * Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateRepoOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateRepoOrganizationResponse

@@ -13,7 +13,7 @@
 
 ## createAccountingVendorcredit
 
-Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Returns the created AccountingVendorcredit.
+Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingVendorcredit.
 
 ### Example Usage
 
@@ -40,7 +40,7 @@ $request = new Operations\CreateAccountingVendorcreditRequest(
         balanceAmount: 0,
         createdAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         currency: 'USD',
-        id: '025051cf-af2a-4191-8821-7e06bdd14ca0',
+        id: 'b5de45f5-ca0c-4889-a69f-0d0c47a639d4',
         issuedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         lineitems: [],
         metadata: [],
@@ -48,7 +48,7 @@ $request = new Operations\CreateAccountingVendorcreditRequest(
         postedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         status: Shared\AccountingVendorcreditStatus::Authorized,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-10T14:53:24.851Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-10T21:17:18.714Z'),
     ),
     connectionId: '<id>',
 );
@@ -181,7 +181,7 @@ if ($response->accountingVendorcredits !== null) {
 
 ## patchAccountingVendorcredit
 
-Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -208,7 +208,7 @@ $request = new Operations\PatchAccountingVendorcreditRequest(
         balanceAmount: 0,
         createdAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         currency: 'USD',
-        id: '892b07ab-d8ad-481d-85e0-baf17ab7c95e',
+        id: '719b2c4f-3ee2-41bf-bd99-d20d8fe1a13d',
         issuedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         lineitems: [],
         metadata: [],
@@ -216,7 +216,7 @@ $request = new Operations\PatchAccountingVendorcreditRequest(
         postedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         status: Shared\AccountingVendorcreditStatus::Authorized,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-10T14:53:24.852Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-10T21:17:18.716Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -300,7 +300,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingVendorcredit
 
-Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -327,7 +327,7 @@ $request = new Operations\UpdateAccountingVendorcreditRequest(
         balanceAmount: 0,
         createdAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         currency: 'USD',
-        id: '892b07ab-d8ad-481d-85e0-baf17ab7c95e',
+        id: '719b2c4f-3ee2-41bf-bd99-d20d8fe1a13d',
         issuedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         lineitems: [],
         metadata: [],
@@ -335,7 +335,7 @@ $request = new Operations\UpdateAccountingVendorcreditRequest(
         postedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         status: Shared\AccountingVendorcreditStatus::Authorized,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-10T14:53:24.852Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-10T21:17:18.716Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -15,7 +15,7 @@
 
 ## createDatastoreTable
 
-Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are mapped to the provider's API. Returns the created DatastoreTable.
+Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreTable.
 
 ### Example Usage
 
@@ -43,7 +43,7 @@ $request = new Operations\CreateDatastoreTableRequest(
         fields: [
             new Shared\DatastoreField(
                 description: 'Basium accendo conservo curto thesis amet supellex.',
-                id: '5d76bb89-f4d9-46bb-a7c4-e4e6af0b752e',
+                id: 'df97578d-3a11-4888-ad9b-6822568bfad9',
                 isIndexed: true,
                 isUnique: true,
                 name: 'Cassin - Greenfelder',
@@ -53,7 +53,7 @@ $request = new Operations\CreateDatastoreTableRequest(
             ),
             new Shared\DatastoreField(
                 description: 'Alo admiratio vallum decet tamquam utilis callide adhuc verumtamen.',
-                id: 'aa09917f-4c09-4e51-ae2c-4145ae6bdb41',
+                id: '78109d3b-5455-4952-898d-c6749985ff97',
                 isNullable: true,
                 isUnique: true,
                 name: 'Gerhold, Hermiston and Schmidt',
@@ -63,7 +63,7 @@ $request = new Operations\CreateDatastoreTableRequest(
             ),
             new Shared\DatastoreField(
                 description: 'Celer charisma coniuratio usus audax articulus triumphus tametsi cura.',
-                id: '6c46fec5-11c3-4956-b6f0-fbaca0966499',
+                id: '9857bb0e-8041-4d20-ad97-4ef940f31348',
                 isIndexed: true,
                 isNullable: true,
                 isUnique: true,
@@ -75,7 +75,7 @@ $request = new Operations\CreateDatastoreTableRequest(
             ),
             new Shared\DatastoreField(
                 description: 'Adficio voluptatibus ciminatio.',
-                id: 'af89ab24-ee64-4453-a406-9d3dc909689f',
+                id: '9c75cf26-8dfd-4693-baa5-26906bc7564d',
                 name: 'Koch - Krajcik',
                 originalType: 'umbra',
                 precision: 94,
@@ -84,7 +84,7 @@ $request = new Operations\CreateDatastoreTableRequest(
             ),
             new Shared\DatastoreField(
                 description: 'Demitto ullam solium bellicus urbs concedo.',
-                id: '8633037a-04e0-498f-9c63-84f59f4868cc',
+                id: 'b806206a-948b-4414-a590-24141f1b290e',
                 isIndexed: true,
                 isPrimaryKey: true,
                 isRequired: true,
@@ -94,18 +94,18 @@ $request = new Operations\CreateDatastoreTableRequest(
                 type: Shared\DatastoreFieldType::Email,
             ),
         ],
-        id: 'a47d5a3e-a570-43be-8c81-b4f8bc65bafe',
+        id: 'f00ff173-7d2f-4cd2-9078-9afc30987661',
         metadata: [],
         name: 'Bauch LLC',
         relationships: [
             new Shared\DatastoreRelationship(
                 field: 'Nikolaus - Kub',
                 name: 'Brakus and Sons',
-                tableId: 'a47d5a3e-a570-43be-8c81-b4f8bc65bafe',
+                tableId: 'f00ff173-7d2f-4cd2-9078-9afc30987661',
                 type: Shared\DatastoreRelationshipType::Many,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-08-15T18:29:26.222Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-08-15T20:57:52.809Z'),
         webUrl: 'https://torn-bench.biz/',
     ),
     connectionId: '<id>',
@@ -340,7 +340,7 @@ if ($response->datastoreTables !== null) {
 
 ## patchDatastoreTable
 
-Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body.
+Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -368,7 +368,7 @@ $request = new Operations\PatchDatastoreTableRequest(
         fields: [
             new Shared\DatastoreField(
                 description: 'Basium accendo conservo curto thesis amet supellex.',
-                id: '83a344b0-e409-41af-9d13-5ba5b9bb545c',
+                id: '146da425-d0ce-481b-8bf6-b4425ec73044',
                 isIndexed: true,
                 isUnique: true,
                 name: 'Cassin - Greenfelder',
@@ -378,7 +378,7 @@ $request = new Operations\PatchDatastoreTableRequest(
             ),
             new Shared\DatastoreField(
                 description: 'Alo admiratio vallum decet tamquam utilis callide adhuc verumtamen.',
-                id: 'df79d20a-d157-41d5-ab98-3e8dcb18d078',
+                id: '006a3502-d78c-4a34-b85f-9001c5593332',
                 isNullable: true,
                 isUnique: true,
                 name: 'Gerhold, Hermiston and Schmidt',
@@ -388,7 +388,7 @@ $request = new Operations\PatchDatastoreTableRequest(
             ),
             new Shared\DatastoreField(
                 description: 'Celer charisma coniuratio usus audax articulus triumphus tametsi cura.',
-                id: 'a66e04e1-33c8-4fb7-b976-f415dce2b5ef',
+                id: 'fcd12dba-4d40-4e55-a66d-da5ae479b89e',
                 isIndexed: true,
                 isNullable: true,
                 isUnique: true,
@@ -400,7 +400,7 @@ $request = new Operations\PatchDatastoreTableRequest(
             ),
             new Shared\DatastoreField(
                 description: 'Adficio voluptatibus ciminatio.',
-                id: '3de54e4e-49b0-4736-8484-c83b6f40256b',
+                id: '338f79b8-8bc7-4165-b1f3-96dd62b858fd',
                 name: 'Koch - Krajcik',
                 originalType: 'umbra',
                 precision: 94,
@@ -409,7 +409,7 @@ $request = new Operations\PatchDatastoreTableRequest(
             ),
             new Shared\DatastoreField(
                 description: 'Demitto ullam solium bellicus urbs concedo.',
-                id: '4676cb72-a673-47fc-9429-cfd88929bb44',
+                id: 'afb0e57f-1d3e-45f0-9ab9-d11c6c558096',
                 isIndexed: true,
                 isPrimaryKey: true,
                 isRequired: true,
@@ -419,18 +419,18 @@ $request = new Operations\PatchDatastoreTableRequest(
                 type: Shared\DatastoreFieldType::Email,
             ),
         ],
-        id: '878ba6fb-33d8-40c9-bfd9-1818fc71515d',
+        id: 'd419c003-7f15-4c0f-a5a4-93b95fff68c2',
         metadata: [],
         name: 'Bauch LLC',
         relationships: [
             new Shared\DatastoreRelationship(
                 field: 'Nikolaus - Kub',
                 name: 'Brakus and Sons',
-                tableId: '878ba6fb-33d8-40c9-bfd9-1818fc71515d',
+                tableId: 'd419c003-7f15-4c0f-a5a4-93b95fff68c2',
                 type: Shared\DatastoreRelationshipType::Many,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-08-15T18:29:26.223Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-08-15T20:57:52.810Z'),
         webUrl: 'https://torn-bench.biz/',
     ),
     connectionId: '<id>',
@@ -515,7 +515,7 @@ if ($response->statusCode === 200) {
 
 ## updateDatastoreTable
 
-Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body.
+Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -543,7 +543,7 @@ $request = new Operations\UpdateDatastoreTableRequest(
         fields: [
             new Shared\DatastoreField(
                 description: 'Basium accendo conservo curto thesis amet supellex.',
-                id: '83a344b0-e409-41af-9d13-5ba5b9bb545c',
+                id: '146da425-d0ce-481b-8bf6-b4425ec73044',
                 isIndexed: true,
                 isUnique: true,
                 name: 'Cassin - Greenfelder',
@@ -553,7 +553,7 @@ $request = new Operations\UpdateDatastoreTableRequest(
             ),
             new Shared\DatastoreField(
                 description: 'Alo admiratio vallum decet tamquam utilis callide adhuc verumtamen.',
-                id: 'df79d20a-d157-41d5-ab98-3e8dcb18d078',
+                id: '006a3502-d78c-4a34-b85f-9001c5593332',
                 isNullable: true,
                 isUnique: true,
                 name: 'Gerhold, Hermiston and Schmidt',
@@ -563,7 +563,7 @@ $request = new Operations\UpdateDatastoreTableRequest(
             ),
             new Shared\DatastoreField(
                 description: 'Celer charisma coniuratio usus audax articulus triumphus tametsi cura.',
-                id: 'a66e04e1-33c8-4fb7-b976-f415dce2b5ef',
+                id: 'fcd12dba-4d40-4e55-a66d-da5ae479b89e',
                 isIndexed: true,
                 isNullable: true,
                 isUnique: true,
@@ -575,7 +575,7 @@ $request = new Operations\UpdateDatastoreTableRequest(
             ),
             new Shared\DatastoreField(
                 description: 'Adficio voluptatibus ciminatio.',
-                id: '3de54e4e-49b0-4736-8484-c83b6f40256b',
+                id: '338f79b8-8bc7-4165-b1f3-96dd62b858fd',
                 name: 'Koch - Krajcik',
                 originalType: 'umbra',
                 precision: 94,
@@ -584,7 +584,7 @@ $request = new Operations\UpdateDatastoreTableRequest(
             ),
             new Shared\DatastoreField(
                 description: 'Demitto ullam solium bellicus urbs concedo.',
-                id: '4676cb72-a673-47fc-9429-cfd88929bb44',
+                id: 'afb0e57f-1d3e-45f0-9ab9-d11c6c558096',
                 isIndexed: true,
                 isPrimaryKey: true,
                 isRequired: true,
@@ -594,18 +594,18 @@ $request = new Operations\UpdateDatastoreTableRequest(
                 type: Shared\DatastoreFieldType::Email,
             ),
         ],
-        id: '878ba6fb-33d8-40c9-bfd9-1818fc71515d',
+        id: 'd419c003-7f15-4c0f-a5a4-93b95fff68c2',
         metadata: [],
         name: 'Bauch LLC',
         relationships: [
             new Shared\DatastoreRelationship(
                 field: 'Nikolaus - Kub',
                 name: 'Brakus and Sons',
-                tableId: '878ba6fb-33d8-40c9-bfd9-1818fc71515d',
+                tableId: 'd419c003-7f15-4c0f-a5a4-93b95fff68c2',
                 type: Shared\DatastoreRelationshipType::Many,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-08-15T18:29:26.223Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-08-15T20:57:52.810Z'),
         webUrl: 'https://torn-bench.biz/',
     ),
     connectionId: '<id>',

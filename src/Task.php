@@ -47,7 +47,7 @@ class Task
     /**
      * Create a task
      *
-     * Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Returns the created GenaiTask.
+     * Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiTask.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateGenaiTaskRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateGenaiTaskResponse
@@ -117,7 +117,7 @@ class Task
     /**
      * Create a comment
      *
-     * Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Returns the created TaskComment.
+     * Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskComment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateTaskCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateTaskCommentResponse
@@ -187,7 +187,7 @@ class Task
     /**
      * Create a project
      *
-     * Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Returns the created TaskProject.
+     * Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskProject.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateTaskProjectRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateTaskProjectResponse
@@ -257,7 +257,7 @@ class Task
     /**
      * Create a task
      *
-     * Creates a TaskTask. Provide the unified TaskTask fields in the request body; they are mapped to the provider's API. Returns the created TaskTask.
+     * Creates a TaskTask. Provide the unified TaskTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskTask.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateTaskTaskRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateTaskTaskResponse
@@ -977,7 +977,7 @@ class Task
     /**
      * Update a task
      *
-     * Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+     * Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchGenaiTaskRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchGenaiTaskResponse
@@ -1047,7 +1047,7 @@ class Task
     /**
      * Update a comment
      *
-     * Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+     * Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchTaskCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchTaskCommentResponse
@@ -1117,7 +1117,7 @@ class Task
     /**
      * Update a project
      *
-     * Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+     * Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchTaskProjectRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchTaskProjectResponse
@@ -1187,7 +1187,7 @@ class Task
     /**
      * Update a task
      *
-     * Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body.
+     * Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchTaskTaskRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchTaskTaskResponse
@@ -1505,7 +1505,7 @@ class Task
     /**
      * Update a task
      *
-     * Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+     * Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateGenaiTaskRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateGenaiTaskResponse
@@ -1575,7 +1575,7 @@ class Task
     /**
      * Update a comment
      *
-     * Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+     * Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateTaskCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateTaskCommentResponse
@@ -1645,7 +1645,7 @@ class Task
     /**
      * Update a project
      *
-     * Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+     * Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateTaskProjectRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateTaskProjectResponse
@@ -1715,7 +1715,7 @@ class Task
     /**
      * Update a task
      *
-     * Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body.
+     * Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateTaskTaskRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateTaskTaskResponse

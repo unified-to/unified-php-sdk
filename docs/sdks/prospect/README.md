@@ -13,7 +13,7 @@
 
 ## createPropertyProspect
 
-Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Returns the created PropertyProspect.
+Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyProspect.
 
 ### Example Usage
 
@@ -46,7 +46,7 @@ $request = new Operations\CreatePropertyProspectRequest(
             ),
         ],
         firstName: 'Kristian',
-        id: 'df0a6b65-a1b3-4207-b0e8-7fc501c87004',
+        id: '049b34bd-27cb-4346-b4e9-643ea2ca6b70',
         lastName: 'Howe',
         maxRentAmount: 1113,
         metadata: [],
@@ -59,7 +59,7 @@ $request = new Operations\CreatePropertyProspectRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-11-11T19:25:33.606Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-13T18:56:40.574Z'),
     ),
     connectionId: '<id>',
 );
@@ -192,7 +192,7 @@ if ($response->propertyProspects !== null) {
 
 ## patchPropertyProspect
 
-Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -225,7 +225,7 @@ $request = new Operations\PatchPropertyProspectRequest(
             ),
         ],
         firstName: 'Kristian',
-        id: '80c67c0a-3cd2-487d-8a54-305d7b2117e0',
+        id: '9e7033d7-de99-4f19-9fde-242dcfcc55b0',
         lastName: 'Howe',
         maxRentAmount: 1113,
         metadata: [],
@@ -238,7 +238,7 @@ $request = new Operations\PatchPropertyProspectRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-11-11T19:25:33.613Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-13T18:56:40.581Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -322,7 +322,7 @@ if ($response->statusCode === 200) {
 
 ## updatePropertyProspect
 
-Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -355,7 +355,7 @@ $request = new Operations\UpdatePropertyProspectRequest(
             ),
         ],
         firstName: 'Kristian',
-        id: '80c67c0a-3cd2-487d-8a54-305d7b2117e0',
+        id: '9e7033d7-de99-4f19-9fde-242dcfcc55b0',
         lastName: 'Howe',
         maxRentAmount: 1113,
         metadata: [],
@@ -368,7 +368,7 @@ $request = new Operations\UpdatePropertyProspectRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-11-11T19:25:33.613Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-13T18:56:40.581Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -47,7 +47,7 @@ class Taxrate
     /**
      * Create a taxrate
      *
-     * Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Returns the created AccountingTaxrate.
+     * Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTaxrate.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingTaxrateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingTaxrateResponse
@@ -247,7 +247,7 @@ class Taxrate
     /**
      * Update a taxrate
      *
-     * Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+     * Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingTaxrateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingTaxrateResponse
@@ -379,7 +379,7 @@ class Taxrate
     /**
      * Update a taxrate
      *
-     * Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+     * Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingTaxrateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingTaxrateResponse

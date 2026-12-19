@@ -47,7 +47,7 @@ class Prospect
     /**
      * Create a prospect
      *
-     * Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Returns the created PropertyProspect.
+     * Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyProspect.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePropertyProspectRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePropertyProspectResponse
@@ -247,7 +247,7 @@ class Prospect
     /**
      * Update a prospect
      *
-     * Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+     * Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPropertyProspectRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPropertyProspectResponse
@@ -379,7 +379,7 @@ class Prospect
     /**
      * Update a prospect
      *
-     * Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+     * Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePropertyProspectRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePropertyProspectResponse

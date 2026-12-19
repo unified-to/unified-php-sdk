@@ -17,7 +17,7 @@
 
 ## createAssessmentOrder
 
-Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Returns the created AssessmentOrder.
+Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AssessmentOrder.
 
 ### Example Usage
 
@@ -42,7 +42,7 @@ $request = new Operations\CreateAssessmentOrderRequest(
     assessmentOrder: new Shared\AssessmentOrder(
         connectionId: '',
         createdAt: Utils\Utils::parseDateTime('2021-09-18T10:33:57.803Z'),
-        id: '5bbc9b0e-4c3c-42be-8240-6c5aa543520b',
+        id: 'c82740e8-d138-445f-9ded-a0f410b7dc6c',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -69,7 +69,7 @@ $request = new Operations\CreateAssessmentOrderRequest(
         responseUrl: 'https://nervous-daughter.info/',
         status: Shared\AssessmentOrderStatus::Rejected,
         targetUrl: 'https://idolized-suv.info',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-10T00:15:41.955Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-10T13:06:16.012Z'),
         workspaceId: '<id>',
     ),
     connectionId: '<id>',
@@ -132,7 +132,7 @@ $request = new Operations\CreateAssessmentPackageRequest(
         description: 'Urbs tergiversatio admitto summa accusator.',
         hasRedirectUrl: true,
         hasTargetUrl: false,
-        id: '718b9e94-fd42-4930-b819-18d37f92f4bd',
+        id: '61910f10-a5dc-4786-848a-ba2d145a852a',
         infoUrl: 'https://unkempt-habit.net',
         integrationTypes: [
             'tabesco',
@@ -147,7 +147,7 @@ $request = new Operations\CreateAssessmentPackageRequest(
             'eos',
         ],
         type: Shared\AssessmentPackageType::VideoInterview,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-07T17:41:42.635Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-08T04:09:49.930Z'),
     ),
     connectionId: '<id>',
 );
@@ -331,7 +331,7 @@ if ($response->assessmentPackages !== null) {
 
 ## patchAssessmentOrder
 
-Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -356,7 +356,7 @@ $request = new Operations\PatchAssessmentOrderRequest(
     assessmentOrder: new Shared\AssessmentOrder(
         connectionId: '',
         createdAt: Utils\Utils::parseDateTime('2021-09-18T10:33:57.803Z'),
-        id: 'd6ad123a-c374-4190-b6bf-f30484065ad2',
+        id: 'e47c15e7-c3bf-4611-aefb-c46c5763102d',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -383,7 +383,7 @@ $request = new Operations\PatchAssessmentOrderRequest(
         responseUrl: 'https://nervous-daughter.info/',
         status: Shared\AssessmentOrderStatus::Rejected,
         targetUrl: 'https://idolized-suv.info',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-10T00:15:41.959Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-10T13:06:16.019Z'),
         workspaceId: '<id>',
     ),
     connectionId: '<id>',
@@ -447,7 +447,7 @@ $request = new Operations\PatchAssessmentPackageRequest(
         description: 'Urbs tergiversatio admitto summa accusator.',
         hasRedirectUrl: true,
         hasTargetUrl: false,
-        id: 'a636a426-18b7-4dce-afa6-95d2110a035a',
+        id: '4c14e5d8-f1a0-42f5-bf41-1ee753d360d1',
         infoUrl: 'https://unkempt-habit.net',
         integrationTypes: [
             'tabesco',
@@ -462,7 +462,7 @@ $request = new Operations\PatchAssessmentPackageRequest(
             'eos',
         ],
         type: Shared\AssessmentPackageType::VideoInterview,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-07T17:41:42.637Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-08T04:09:49.933Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -546,7 +546,7 @@ if ($response->statusCode === 200) {
 
 ## updateAssessmentOrder
 
-Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -571,7 +571,7 @@ $request = new Operations\UpdateAssessmentOrderRequest(
     assessmentOrder: new Shared\AssessmentOrder(
         connectionId: '',
         createdAt: Utils\Utils::parseDateTime('2021-09-18T10:33:57.803Z'),
-        id: 'd6ad123a-c374-4190-b6bf-f30484065ad2',
+        id: 'e47c15e7-c3bf-4611-aefb-c46c5763102d',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -598,7 +598,7 @@ $request = new Operations\UpdateAssessmentOrderRequest(
         responseUrl: 'https://nervous-daughter.info/',
         status: Shared\AssessmentOrderStatus::Rejected,
         targetUrl: 'https://idolized-suv.info',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-10T00:15:41.959Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-10T13:06:16.019Z'),
         workspaceId: '<id>',
     ),
     connectionId: '<id>',
@@ -662,7 +662,7 @@ $request = new Operations\UpdateAssessmentPackageRequest(
         description: 'Urbs tergiversatio admitto summa accusator.',
         hasRedirectUrl: true,
         hasTargetUrl: false,
-        id: 'a636a426-18b7-4dce-afa6-95d2110a035a',
+        id: '4c14e5d8-f1a0-42f5-bf41-1ee753d360d1',
         infoUrl: 'https://unkempt-habit.net',
         integrationTypes: [
             'tabesco',
@@ -677,7 +677,7 @@ $request = new Operations\UpdateAssessmentPackageRequest(
             'eos',
         ],
         type: Shared\AssessmentPackageType::VideoInterview,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-07T17:41:42.637Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-08T04:09:49.933Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

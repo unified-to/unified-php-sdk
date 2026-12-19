@@ -47,7 +47,7 @@ class Ads
     /**
      * Create an ad
      *
-     * Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Returns the created AdsAd.
+     * Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAd.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsAdRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsAdResponse
@@ -117,7 +117,7 @@ class Ads
     /**
      * Create an asset
      *
-     * Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Returns the created AdsAsset.
+     * Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAsset.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsAssetRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsAssetResponse
@@ -187,7 +187,7 @@ class Ads
     /**
      * Create an audience
      *
-     * Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Returns the created AdsAudience.
+     * Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudience.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsAudienceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsAudienceResponse
@@ -257,7 +257,7 @@ class Ads
     /**
      * Create an audiencemember
      *
-     * Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Returns the created AdsAudiencemember.
+     * Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudiencemember.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsAudiencememberRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsAudiencememberResponse
@@ -327,7 +327,7 @@ class Ads
     /**
      * Create a campaign
      *
-     * Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Returns the created AdsCampaign.
+     * Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCampaign.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsCampaignRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsCampaignResponse
@@ -397,7 +397,7 @@ class Ads
     /**
      * Create a conversion
      *
-     * Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Returns the created AdsConversion.
+     * Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversion.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsConversionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsConversionResponse
@@ -467,7 +467,7 @@ class Ads
     /**
      * Create a conversionevent
      *
-     * Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Returns the created AdsConversionevent.
+     * Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversionevent.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsConversioneventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsConversioneventResponse
@@ -537,7 +537,7 @@ class Ads
     /**
      * Create a creative
      *
-     * Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Returns the created AdsCreative.
+     * Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCreative.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsCreativeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsCreativeResponse
@@ -607,7 +607,7 @@ class Ads
     /**
      * Create a group
      *
-     * Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Returns the created AdsGroup.
+     * Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsGroup.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsGroupRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsGroupResponse
@@ -677,7 +677,7 @@ class Ads
     /**
      * Create an insertionorder
      *
-     * Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they are mapped to the provider's API. Returns the created AdsInsertionorder.
+     * Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsInsertionorder.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsInsertionorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsInsertionorderResponse
@@ -747,7 +747,7 @@ class Ads
     /**
      * Create a keyword
      *
-     * Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Returns the created AdsKeyword.
+     * Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsKeyword.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsKeywordRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsKeywordResponse
@@ -817,7 +817,7 @@ class Ads
     /**
      * Create an organization
      *
-     * Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Returns the created AdsOrganization.
+     * Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsOrganization.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsOrganizationResponse
@@ -2642,7 +2642,7 @@ class Ads
     /**
      * Update an ad
      *
-     * Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+     * Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsAdRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsAdResponse
@@ -2712,7 +2712,7 @@ class Ads
     /**
      * Update an asset
      *
-     * Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+     * Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsAssetRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsAssetResponse
@@ -2782,7 +2782,7 @@ class Ads
     /**
      * Update an audience
      *
-     * Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+     * Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsAudienceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsAudienceResponse
@@ -2852,7 +2852,7 @@ class Ads
     /**
      * Update a campaign
      *
-     * Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+     * Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsCampaignRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsCampaignResponse
@@ -2922,7 +2922,7 @@ class Ads
     /**
      * Update a conversion
      *
-     * Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+     * Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsConversionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsConversionResponse
@@ -2992,7 +2992,7 @@ class Ads
     /**
      * Update a creative
      *
-     * Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
+     * Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsCreativeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsCreativeResponse
@@ -3062,7 +3062,7 @@ class Ads
     /**
      * Update a group
      *
-     * Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+     * Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsGroupRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsGroupResponse
@@ -3132,7 +3132,7 @@ class Ads
     /**
      * Update an insertionorder
      *
-     * Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body.
+     * Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsInsertionorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsInsertionorderResponse
@@ -3202,7 +3202,7 @@ class Ads
     /**
      * Update a keyword
      *
-     * Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+     * Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsKeywordRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsKeywordResponse
@@ -3272,7 +3272,7 @@ class Ads
     /**
      * Update an organization
      *
-     * Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+     * Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsOrganizationResponse
@@ -3900,7 +3900,7 @@ class Ads
     /**
      * Update an ad
      *
-     * Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+     * Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsAdRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsAdResponse
@@ -3970,7 +3970,7 @@ class Ads
     /**
      * Update an asset
      *
-     * Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+     * Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsAssetRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsAssetResponse
@@ -4040,7 +4040,7 @@ class Ads
     /**
      * Update an audience
      *
-     * Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+     * Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsAudienceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsAudienceResponse
@@ -4110,7 +4110,7 @@ class Ads
     /**
      * Update a campaign
      *
-     * Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+     * Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsCampaignRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsCampaignResponse
@@ -4180,7 +4180,7 @@ class Ads
     /**
      * Update a conversion
      *
-     * Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+     * Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsConversionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsConversionResponse
@@ -4250,7 +4250,7 @@ class Ads
     /**
      * Update a creative
      *
-     * Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
+     * Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsCreativeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsCreativeResponse
@@ -4320,7 +4320,7 @@ class Ads
     /**
      * Update a group
      *
-     * Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+     * Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsGroupRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsGroupResponse
@@ -4390,7 +4390,7 @@ class Ads
     /**
      * Update an insertionorder
      *
-     * Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body.
+     * Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsInsertionorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsInsertionorderResponse
@@ -4460,7 +4460,7 @@ class Ads
     /**
      * Update a keyword
      *
-     * Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+     * Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsKeywordRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsKeywordResponse
@@ -4530,7 +4530,7 @@ class Ads
     /**
      * Update an organization
      *
-     * Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+     * Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsOrganizationResponse

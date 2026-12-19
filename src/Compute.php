@@ -47,7 +47,7 @@ class Compute
     /**
      * Create a deployment
      *
-     * Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Returns the created ComputeDeployment.
+     * Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDeployment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateComputeDeploymentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateComputeDeploymentResponse
@@ -117,7 +117,7 @@ class Compute
     /**
      * Create a domain
      *
-     * Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Returns the created ComputeDomain.
+     * Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDomain.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateComputeDomainRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateComputeDomainResponse
@@ -187,7 +187,7 @@ class Compute
     /**
      * Create an envvar
      *
-     * Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Returns the created ComputeEnvvar.
+     * Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeEnvvar.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateComputeEnvvarRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateComputeEnvvarResponse
@@ -257,7 +257,7 @@ class Compute
     /**
      * Create an instance
      *
-     * Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Returns the created ComputeInstance.
+     * Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeInstance.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateComputeInstanceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateComputeInstanceResponse
@@ -327,7 +327,7 @@ class Compute
     /**
      * Create a key
      *
-     * Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Returns the created ComputeKey.
+     * Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeKey.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateComputeKeyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateComputeKeyResponse
@@ -397,7 +397,7 @@ class Compute
     /**
      * Create a service
      *
-     * Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Returns the created ComputeService.
+     * Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeService.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateComputeServiceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateComputeServiceResponse
@@ -467,7 +467,7 @@ class Compute
     /**
      * Create a snapshot
      *
-     * Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Returns the created ComputeSnapshot.
+     * Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeSnapshot.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateComputeSnapshotRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateComputeSnapshotResponse
@@ -537,7 +537,7 @@ class Compute
     /**
      * Create a template
      *
-     * Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Returns the created ComputeTemplate.
+     * Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeTemplate.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateComputeTemplateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateComputeTemplateResponse
@@ -607,7 +607,7 @@ class Compute
     /**
      * Create a volume
      *
-     * Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Returns the created ComputeVolume.
+     * Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeVolume.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateComputeVolumeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateComputeVolumeResponse
@@ -2172,7 +2172,7 @@ class Compute
     /**
      * Update a deployment
      *
-     * Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+     * Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchComputeDeploymentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchComputeDeploymentResponse
@@ -2242,7 +2242,7 @@ class Compute
     /**
      * Update a domain
      *
-     * Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+     * Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchComputeDomainRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchComputeDomainResponse
@@ -2312,7 +2312,7 @@ class Compute
     /**
      * Update an envvar
      *
-     * Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+     * Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchComputeEnvvarRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchComputeEnvvarResponse
@@ -2382,7 +2382,7 @@ class Compute
     /**
      * Update an instance
      *
-     * Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+     * Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchComputeInstanceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchComputeInstanceResponse
@@ -2452,7 +2452,7 @@ class Compute
     /**
      * Update a key
      *
-     * Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+     * Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchComputeKeyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchComputeKeyResponse
@@ -2522,7 +2522,7 @@ class Compute
     /**
      * Update a service
      *
-     * Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+     * Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchComputeServiceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchComputeServiceResponse
@@ -2592,7 +2592,7 @@ class Compute
     /**
      * Update a snapshot
      *
-     * Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+     * Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchComputeSnapshotRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchComputeSnapshotResponse
@@ -2662,7 +2662,7 @@ class Compute
     /**
      * Update a template
      *
-     * Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+     * Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchComputeTemplateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchComputeTemplateResponse
@@ -2732,7 +2732,7 @@ class Compute
     /**
      * Update a volume
      *
-     * Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+     * Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchComputeVolumeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchComputeVolumeResponse
@@ -3360,7 +3360,7 @@ class Compute
     /**
      * Update a deployment
      *
-     * Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+     * Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateComputeDeploymentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateComputeDeploymentResponse
@@ -3430,7 +3430,7 @@ class Compute
     /**
      * Update a domain
      *
-     * Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+     * Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateComputeDomainRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateComputeDomainResponse
@@ -3500,7 +3500,7 @@ class Compute
     /**
      * Update an envvar
      *
-     * Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+     * Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateComputeEnvvarRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateComputeEnvvarResponse
@@ -3570,7 +3570,7 @@ class Compute
     /**
      * Update an instance
      *
-     * Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+     * Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateComputeInstanceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateComputeInstanceResponse
@@ -3640,7 +3640,7 @@ class Compute
     /**
      * Update a key
      *
-     * Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+     * Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateComputeKeyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateComputeKeyResponse
@@ -3710,7 +3710,7 @@ class Compute
     /**
      * Update a service
      *
-     * Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+     * Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateComputeServiceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateComputeServiceResponse
@@ -3780,7 +3780,7 @@ class Compute
     /**
      * Update a snapshot
      *
-     * Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+     * Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateComputeSnapshotRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateComputeSnapshotResponse
@@ -3850,7 +3850,7 @@ class Compute
     /**
      * Update a template
      *
-     * Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+     * Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateComputeTemplateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateComputeTemplateResponse
@@ -3920,7 +3920,7 @@ class Compute
     /**
      * Update a volume
      *
-     * Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+     * Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateComputeVolumeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateComputeVolumeResponse

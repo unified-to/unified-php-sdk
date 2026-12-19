@@ -32,7 +32,7 @@
 
 ## createAnalyticsEvent
 
-Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsEvent.
+Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsEvent.
 
 ### Example Usage
 
@@ -57,13 +57,13 @@ $request = new Operations\CreateAnalyticsEventRequest(
     analyticsEvent: new Shared\AnalyticsEvent(
         createdAt: Utils\Utils::parseDateTime('2023-06-21T03:13:22.954Z'),
         eventType: Shared\EventType::ScreenView,
-        id: '4841a727-a887-4588-92a7-ea50a8a6d0fe',
+        id: '705e72a9-01fb-4143-a8ec-1eea886ef849',
         metadata: [
             'key' => new Shared\PropertyAnalyticsEventMetadata(),
         ],
         name: 'page_view',
         pageUrl: 'https://colossal-intellect.info/',
-        updatedAt: Utils\Utils::parseDateTime('2023-09-29T03:38:33.064Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-09-29T07:25:48.563Z'),
     ),
     connectionId: '<id>',
 );
@@ -95,7 +95,7 @@ if ($response->analyticsEvent !== null) {
 
 ## createCalendarEvent
 
-Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Returns the created CalendarEvent.
+Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarEvent.
 
 ### Example Usage
 
@@ -121,9 +121,9 @@ $request = new Operations\CreateCalendarEventRequest(
         attachments: [],
         conference: [],
         createdAt: '2019-08-04T14:33:51.814Z',
-        endAt: '2020-05-30T15:25:35.636Z',
+        endAt: '2020-05-30T20:48:30.842Z',
         hasConference: false,
-        id: '4886849f-98a1-4d08-94cc-56b4fa15585f',
+        id: '80577976-5790-48cf-8753-4c2945c756b9',
         isAllDay: false,
         isFree: false,
         isPrivate: false,
@@ -133,15 +133,15 @@ $request = new Operations\CreateCalendarEventRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 4,
-                endAt: Utils\Utils::parseDateTime('2025-05-08T04:13:16.622Z'),
+                endAt: Utils\Utils::parseDateTime('2025-05-09T17:57:17.294Z'),
                 excludedDates: [
-                    '2024-03-09T07:28:52.855Z',
+                    '2024-03-10T13:35:37.378Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Yearly,
                 includedDates: [
-                    '2023-08-07T00:50:15.456Z',
-                    '2025-03-08T03:12:10.960Z',
-                    '2024-05-08T19:07:56.543Z',
+                    '2023-08-08T03:05:18.202Z',
+                    '2025-03-09T15:50:29.740Z',
+                    '2024-05-10T02:19:46.992Z',
                 ],
                 interval: 7,
                 onDays: [
@@ -478,11 +478,11 @@ $request = new Operations\CreateCalendarEventRequest(
                 weekStart: Shared\WeekStart::Tu,
             ),
         ],
-        startAt: '2020-05-30T06:00:00.159Z',
+        startAt: '2020-05-30T11:22:30.001Z',
         status: Shared\CalendarEventStatus::Confirmed,
         subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
         timezone: 'Europe/Moscow',
-        updatedAt: '2020-07-07T08:58:09.556Z',
+        updatedAt: '2020-07-07T15:01:41.286Z',
         webUrl: 'https://good-natured-numeracy.net',
     ),
     connectionId: '<id>',
@@ -515,7 +515,7 @@ if ($response->calendarEvent !== null) {
 
 ## createCdpEvent
 
-Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Returns the created CdpEvent.
+Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpEvent.
 
 ### Example Usage
 
@@ -567,7 +567,7 @@ if ($response->cdpEvent !== null) {
 
 ## createCrmEvent
 
-Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Returns the created CrmEvent.
+Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
 
 ### Example Usage
 
@@ -593,13 +593,13 @@ $request = new Operations\CreateCrmEventRequest(
         call: new Shared\PropertyCrmEventCall(
             description: 'Accusantium attero deludo.',
             duration: 64,
-            startAt: Utils\Utils::parseDateTime('2025-01-20T02:32:41.173Z'),
+            startAt: Utils\Utils::parseDateTime('2025-01-21T12:30:24.783Z'),
         ),
         createdAt: Utils\Utils::parseDateTime('2020-07-14T04:53:23.784Z'),
-        id: '44d6b5e4-b297-44a6-b3d1-a75abc3c0589',
+        id: '91957d92-2cdd-4d44-8b99-81737aaf43a9',
         metadata: [],
         type: Shared\CrmEventType::Call,
-        updatedAt: Utils\Utils::parseDateTime('2026-12-07T06:23:35.932Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-09T06:28:15.658Z'),
     ),
     connectionId: '<id>',
 );
@@ -1136,7 +1136,7 @@ if ($response->crmEvents !== null) {
 
 ## patchCalendarEvent
 
-Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1162,9 +1162,9 @@ $request = new Operations\PatchCalendarEventRequest(
         attachments: [],
         conference: [],
         createdAt: '2019-08-04T14:33:51.814Z',
-        endAt: '2020-05-30T15:25:35.638Z',
+        endAt: '2020-05-30T20:48:30.844Z',
         hasConference: false,
-        id: 'ea04ba0c-a4fe-419f-b20a-b7f97876d06f',
+        id: '2928ed59-115b-4e04-8ef4-402bf2b6f929',
         isAllDay: false,
         isFree: false,
         isPrivate: false,
@@ -1174,15 +1174,15 @@ $request = new Operations\PatchCalendarEventRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 4,
-                endAt: Utils\Utils::parseDateTime('2025-05-08T04:13:16.634Z'),
+                endAt: Utils\Utils::parseDateTime('2025-05-09T17:57:17.309Z'),
                 excludedDates: [
-                    '2024-03-09T07:28:52.864Z',
+                    '2024-03-10T13:35:37.390Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Yearly,
                 includedDates: [
-                    '2023-08-07T00:50:15.464Z',
-                    '2025-03-08T03:12:10.972Z',
-                    '2024-05-08T19:07:56.553Z',
+                    '2023-08-08T03:05:18.212Z',
+                    '2025-03-09T15:50:29.754Z',
+                    '2024-05-10T02:19:47.005Z',
                 ],
                 interval: 7,
                 onDays: [
@@ -1519,11 +1519,11 @@ $request = new Operations\PatchCalendarEventRequest(
                 weekStart: Shared\WeekStart::Tu,
             ),
         ],
-        startAt: '2020-05-30T06:00:00.161Z',
+        startAt: '2020-05-30T11:22:30.003Z',
         status: Shared\CalendarEventStatus::Confirmed,
         subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
         timezone: 'Europe/Moscow',
-        updatedAt: '2020-07-07T08:58:09.558Z',
+        updatedAt: '2020-07-07T15:01:41.288Z',
         webUrl: 'https://good-natured-numeracy.net',
     ),
     connectionId: '<id>',
@@ -1557,7 +1557,7 @@ if ($response->calendarEvent !== null) {
 
 ## patchCdpEvent
 
-Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1610,7 +1610,7 @@ if ($response->cdpEvent !== null) {
 
 ## patchCrmEvent
 
-Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1636,13 +1636,13 @@ $request = new Operations\PatchCrmEventRequest(
         call: new Shared\PropertyCrmEventCall(
             description: 'Accusantium attero deludo.',
             duration: 64,
-            startAt: Utils\Utils::parseDateTime('2025-01-20T02:32:41.185Z'),
+            startAt: Utils\Utils::parseDateTime('2025-01-21T12:30:24.795Z'),
         ),
         createdAt: Utils\Utils::parseDateTime('2020-07-14T04:53:23.784Z'),
-        id: 'd5551666-f0b3-46fa-9f10-ed0a4111bc38',
+        id: '95f8240b-cc16-4b5a-9157-3f15b1c62ef6',
         metadata: [],
         type: Shared\CrmEventType::Call,
-        updatedAt: Utils\Utils::parseDateTime('2026-12-07T06:23:35.949Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-09T06:28:15.675Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1675,7 +1675,7 @@ if ($response->crmEvent !== null) {
 
 ## patchMessagingEvent
 
-Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1703,7 +1703,7 @@ $request = new Operations\PatchMessagingEventRequest(
             name: '',
         ),
         createdAt: Utils\Utils::parseDateTime('2019-05-30T19:44:46.461Z'),
-        id: 'af78431e-5c5e-4b29-a9ed-9ea276dc9f3f',
+        id: '5785c6b1-b95d-4c2d-a8b6-f7fbd3eaebf0',
         isReplacingOriginal: false,
         metadata: [],
         type: Shared\MessagingEventType::ButtonClick,
@@ -1892,7 +1892,7 @@ if ($response->statusCode === 200) {
 
 ## updateCalendarEvent
 
-Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1918,9 +1918,9 @@ $request = new Operations\UpdateCalendarEventRequest(
         attachments: [],
         conference: [],
         createdAt: '2019-08-04T14:33:51.814Z',
-        endAt: '2020-05-30T15:25:35.638Z',
+        endAt: '2020-05-30T20:48:30.844Z',
         hasConference: false,
-        id: 'ea04ba0c-a4fe-419f-b20a-b7f97876d06f',
+        id: '2928ed59-115b-4e04-8ef4-402bf2b6f929',
         isAllDay: false,
         isFree: false,
         isPrivate: false,
@@ -1930,15 +1930,15 @@ $request = new Operations\UpdateCalendarEventRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 4,
-                endAt: Utils\Utils::parseDateTime('2025-05-08T04:13:16.634Z'),
+                endAt: Utils\Utils::parseDateTime('2025-05-09T17:57:17.309Z'),
                 excludedDates: [
-                    '2024-03-09T07:28:52.864Z',
+                    '2024-03-10T13:35:37.390Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Yearly,
                 includedDates: [
-                    '2023-08-07T00:50:15.464Z',
-                    '2025-03-08T03:12:10.972Z',
-                    '2024-05-08T19:07:56.553Z',
+                    '2023-08-08T03:05:18.212Z',
+                    '2025-03-09T15:50:29.754Z',
+                    '2024-05-10T02:19:47.005Z',
                 ],
                 interval: 7,
                 onDays: [
@@ -2275,11 +2275,11 @@ $request = new Operations\UpdateCalendarEventRequest(
                 weekStart: Shared\WeekStart::Tu,
             ),
         ],
-        startAt: '2020-05-30T06:00:00.161Z',
+        startAt: '2020-05-30T11:22:30.003Z',
         status: Shared\CalendarEventStatus::Confirmed,
         subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
         timezone: 'Europe/Moscow',
-        updatedAt: '2020-07-07T08:58:09.558Z',
+        updatedAt: '2020-07-07T15:01:41.288Z',
         webUrl: 'https://good-natured-numeracy.net',
     ),
     connectionId: '<id>',
@@ -2313,7 +2313,7 @@ if ($response->calendarEvent !== null) {
 
 ## updateCdpEvent
 
-Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2366,7 +2366,7 @@ if ($response->cdpEvent !== null) {
 
 ## updateCrmEvent
 
-Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2392,13 +2392,13 @@ $request = new Operations\UpdateCrmEventRequest(
         call: new Shared\PropertyCrmEventCall(
             description: 'Accusantium attero deludo.',
             duration: 64,
-            startAt: Utils\Utils::parseDateTime('2025-01-20T02:32:41.185Z'),
+            startAt: Utils\Utils::parseDateTime('2025-01-21T12:30:24.795Z'),
         ),
         createdAt: Utils\Utils::parseDateTime('2020-07-14T04:53:23.784Z'),
-        id: 'd5551666-f0b3-46fa-9f10-ed0a4111bc38',
+        id: '95f8240b-cc16-4b5a-9157-3f15b1c62ef6',
         metadata: [],
         type: Shared\CrmEventType::Call,
-        updatedAt: Utils\Utils::parseDateTime('2026-12-07T06:23:35.949Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-09T06:28:15.675Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2431,7 +2431,7 @@ if ($response->crmEvent !== null) {
 
 ## updateMessagingEvent
 
-Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2459,7 +2459,7 @@ $request = new Operations\UpdateMessagingEventRequest(
             name: '',
         ),
         createdAt: Utils\Utils::parseDateTime('2019-05-30T19:44:46.461Z'),
-        id: 'af78431e-5c5e-4b29-a9ed-9ea276dc9f3f',
+        id: '5785c6b1-b95d-4c2d-a8b6-f7fbd3eaebf0',
         isReplacingOriginal: false,
         metadata: [],
         type: Shared\MessagingEventType::ButtonClick,

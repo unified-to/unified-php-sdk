@@ -47,7 +47,7 @@ class Branch
     /**
      * Create a branch
      *
-     * Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Returns the created RepoBranch.
+     * Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoBranch.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateRepoBranchRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateRepoBranchResponse
@@ -247,7 +247,7 @@ class Branch
     /**
      * Update a branch
      *
-     * Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+     * Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchRepoBranchRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchRepoBranchResponse
@@ -379,7 +379,7 @@ class Branch
     /**
      * Update a branch
      *
-     * Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+     * Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateRepoBranchRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateRepoBranchResponse

@@ -13,7 +13,7 @@
 
 ## createTicketingCustomer
 
-Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Returns the created TicketingCustomer.
+Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCustomer.
 
 ### Example Usage
 
@@ -43,7 +43,7 @@ $request = new Operations\CreateTicketingCustomerRequest(
                 type: Shared\TicketingEmailType::Home,
             ),
         ],
-        id: 'a2728056-8dff-402a-b9ef-660249122924',
+        id: 'e62939c5-e177-42e5-94b4-d498c430a3fd',
         metadata: [],
         name: 'Veronica Waters',
         tags: [
@@ -64,7 +64,7 @@ $request = new Operations\CreateTicketingCustomerRequest(
                 type: Shared\TicketingTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-07-27T04:12:14.520Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-29T01:12:08.952Z'),
     ),
     connectionId: '<id>',
 );
@@ -197,7 +197,7 @@ if ($response->ticketingCustomers !== null) {
 
 ## patchTicketingCustomer
 
-Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -227,7 +227,7 @@ $request = new Operations\PatchTicketingCustomerRequest(
                 type: Shared\TicketingEmailType::Home,
             ),
         ],
-        id: 'db962e0c-98a6-4057-94db-0760c20c2c16',
+        id: '36ca2195-e5f4-4997-a787-85817fa27a34',
         metadata: [],
         name: 'Veronica Waters',
         tags: [
@@ -248,7 +248,7 @@ $request = new Operations\PatchTicketingCustomerRequest(
                 type: Shared\TicketingTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-07-27T04:12:14.531Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-29T01:12:08.962Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -332,7 +332,7 @@ if ($response->statusCode === 200) {
 
 ## updateTicketingCustomer
 
-Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -362,7 +362,7 @@ $request = new Operations\UpdateTicketingCustomerRequest(
                 type: Shared\TicketingEmailType::Home,
             ),
         ],
-        id: 'db962e0c-98a6-4057-94db-0760c20c2c16',
+        id: '36ca2195-e5f4-4997-a787-85817fa27a34',
         metadata: [],
         name: 'Veronica Waters',
         tags: [
@@ -383,7 +383,7 @@ $request = new Operations\UpdateTicketingCustomerRequest(
                 type: Shared\TicketingTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-07-27T04:12:14.531Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-29T01:12:08.962Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

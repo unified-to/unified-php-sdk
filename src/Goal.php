@@ -47,7 +47,7 @@ class Goal
     /**
      * Create a goal
      *
-     * Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider's API. Returns the created PerformanceGoal.
+     * Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PerformanceGoal.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePerformanceGoalRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePerformanceGoalResponse
@@ -504,7 +504,7 @@ class Goal
     /**
      * Update a goal
      *
-     * Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body.
+     * Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPerformanceGoalRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPerformanceGoalResponse
@@ -636,7 +636,7 @@ class Goal
     /**
      * Update a goal
      *
-     * Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body.
+     * Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePerformanceGoalRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePerformanceGoalResponse

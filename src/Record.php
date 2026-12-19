@@ -47,7 +47,7 @@ class Record
     /**
      * Create a record
      *
-     * Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are mapped to the provider's API. Returns the created DatastoreRecord.
+     * Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreRecord.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDatastoreRecordRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDatastoreRecordResponse
@@ -247,7 +247,7 @@ class Record
     /**
      * Update a record
      *
-     * Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body.
+     * Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchDatastoreRecordRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchDatastoreRecordResponse
@@ -379,7 +379,7 @@ class Record
     /**
      * Update a record
      *
-     * Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body.
+     * Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateDatastoreRecordRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateDatastoreRecordResponse

@@ -14,7 +14,7 @@
 
 ## createMetadataMetadata
 
-Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider's API. Returns the created MetadataMetadata.
+Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MetadataMetadata.
 
 ### Example Usage
 
@@ -39,7 +39,7 @@ $request = new Operations\CreateMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: '9298a106-9907-4534-843c-8ab630da635f',
+        id: '98b1abc8-43c6-41b2-a01e-ee0a057bdd67',
         isRequired: false,
         name: 'tollo',
         objectType: 'property_listing',
@@ -49,7 +49,7 @@ $request = new Operations\CreateMetadataMetadataRequest(
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-05-01T18:09:01.426Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T04:43:14.083Z'),
     ),
     connectionId: '<id>',
 );
@@ -232,7 +232,7 @@ if ($response->metadataMetadatas !== null) {
 
 ## patchMetadataMetadata
 
-Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body.
+Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -257,7 +257,7 @@ $request = new Operations\PatchMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: 'cc527d49-6de3-4432-b886-276b3d014f1d',
+        id: 'c7e16697-93f1-4952-b62d-b1d793d19a33',
         isRequired: false,
         name: 'tollo',
         objectType: 'property_listing',
@@ -267,7 +267,7 @@ $request = new Operations\PatchMetadataMetadataRequest(
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-05-01T18:09:01.429Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T04:43:14.086Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -351,7 +351,7 @@ if ($response->statusCode === 200) {
 
 ## updateMetadataMetadata
 
-Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body.
+Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -376,7 +376,7 @@ $request = new Operations\UpdateMetadataMetadataRequest(
     metadataMetadata: new Shared\MetadataMetadata(
         createdAt: Utils\Utils::parseDateTime('2021-03-25T03:02:17.656Z'),
         format: Shared\MetadataMetadataFormat::Price,
-        id: 'cc527d49-6de3-4432-b886-276b3d014f1d',
+        id: 'c7e16697-93f1-4952-b62d-b1d793d19a33',
         isRequired: false,
         name: 'tollo',
         objectType: 'property_listing',
@@ -386,7 +386,7 @@ $request = new Operations\UpdateMetadataMetadataRequest(
         options: [],
         originalFormat: 'deputo',
         slug: 'acidus',
-        updatedAt: Utils\Utils::parseDateTime('2025-05-01T18:09:01.429Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T04:43:14.086Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

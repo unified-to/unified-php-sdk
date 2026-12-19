@@ -13,7 +13,7 @@
 
 ## createHrisEmployee
 
-Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Returns the created HrisEmployee.
+Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEmployee.
 
 ### Example Usage
 
@@ -74,7 +74,7 @@ $request = new Operations\CreateHrisEmployeeRequest(
         gender: Shared\HrisEmployeeGender::Trans,
         hasMfa: false,
         hiredAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        id: '59aea28f-c439-4c11-8039-6df28e44c52c',
+        id: '0cf3d9e3-96a6-408e-a471-882d5d0afd9c',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
         isI9Verified: false,
         jobLevel: 'Intermediate',
@@ -88,7 +88,7 @@ $request = new Operations\CreateHrisEmployeeRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\HrisMetadataFormat::Text,
-                id: 'b8e0e38d-06b8-4328-a4c9-e76d8b0cbaab',
+                id: '2e6e1127-f39b-42bb-a01e-b9a81d619d7e',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'abundans',
@@ -125,7 +125,7 @@ $request = new Operations\CreateHrisEmployeeRequest(
         timeoffDaysUsed: 11,
         timezone: 'America/Nome',
         title: 'Corporate Functionality Executive',
-        updatedAt: Utils\Utils::parseDateTime('2023-11-30T15:08:12.628Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-01T19:08:13.166Z'),
     ),
     connectionId: '<id>',
 );
@@ -258,7 +258,7 @@ if ($response->hrisEmployees !== null) {
 
 ## patchHrisEmployee
 
-Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -319,7 +319,7 @@ $request = new Operations\PatchHrisEmployeeRequest(
         gender: Shared\HrisEmployeeGender::Trans,
         hasMfa: false,
         hiredAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        id: 'a63a5985-8cfe-4c87-9624-d105dced1c9d',
+        id: 'ab52ad38-a8a3-4161-a630-37fb347e86f1',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
         isI9Verified: false,
         jobLevel: 'Intermediate',
@@ -333,7 +333,7 @@ $request = new Operations\PatchHrisEmployeeRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\HrisMetadataFormat::Text,
-                id: '4965b8fe-bd93-4999-884d-b52ff78fe343',
+                id: 'ea93c0c2-1bc0-4282-a354-b00e9778b461',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'abundans',
@@ -370,7 +370,7 @@ $request = new Operations\PatchHrisEmployeeRequest(
         timeoffDaysUsed: 11,
         timezone: 'America/Nome',
         title: 'Corporate Functionality Executive',
-        updatedAt: Utils\Utils::parseDateTime('2023-11-30T15:08:12.663Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-01T19:08:13.191Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -454,7 +454,7 @@ if ($response->statusCode === 200) {
 
 ## updateHrisEmployee
 
-Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -515,7 +515,7 @@ $request = new Operations\UpdateHrisEmployeeRequest(
         gender: Shared\HrisEmployeeGender::Trans,
         hasMfa: false,
         hiredAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        id: 'a63a5985-8cfe-4c87-9624-d105dced1c9d',
+        id: 'ab52ad38-a8a3-4161-a630-37fb347e86f1',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
         isI9Verified: false,
         jobLevel: 'Intermediate',
@@ -529,7 +529,7 @@ $request = new Operations\UpdateHrisEmployeeRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\HrisMetadataFormat::Text,
-                id: '4965b8fe-bd93-4999-884d-b52ff78fe343',
+                id: 'ea93c0c2-1bc0-4282-a354-b00e9778b461',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'abundans',
@@ -566,7 +566,7 @@ $request = new Operations\UpdateHrisEmployeeRequest(
         timeoffDaysUsed: 11,
         timezone: 'America/Nome',
         title: 'Corporate Functionality Executive',
-        updatedAt: Utils\Utils::parseDateTime('2023-11-30T15:08:12.663Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-01T19:08:13.191Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

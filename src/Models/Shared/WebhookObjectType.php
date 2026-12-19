@@ -118,9 +118,11 @@ enum WebhookObjectType: string
     case UcScorecardtemplate = 'uc_scorecardtemplate';
     case EnrichPerson = 'enrich_person';
     case EnrichCompany = 'enrich_company';
+    case EnrichLocation = 'enrich_location';
     case StorageFile = 'storage_file';
     case GenaiModel = 'genai_model';
     case GenaiPrompt = 'genai_prompt';
+    case GenaiDecision = 'genai_decision';
     case GenaiEmbedding = 'genai_embedding';
     case GenaiTask = 'genai_task';
     case GenaiAgent = 'genai_agent';

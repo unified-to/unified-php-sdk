@@ -47,7 +47,7 @@ class Conversion
     /**
      * Create a conversion
      *
-     * Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Returns the created AdsConversion.
+     * Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversion.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsConversionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsConversionResponse
@@ -377,7 +377,7 @@ class Conversion
     /**
      * Update a conversion
      *
-     * Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+     * Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsConversionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsConversionResponse
@@ -509,7 +509,7 @@ class Conversion
     /**
      * Update a conversion
      *
-     * Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+     * Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsConversionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsConversionResponse

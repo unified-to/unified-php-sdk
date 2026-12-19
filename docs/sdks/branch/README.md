@@ -13,7 +13,7 @@
 
 ## createRepoBranch
 
-Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Returns the created RepoBranch.
+Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoBranch.
 
 ### Example Usage
 
@@ -37,11 +37,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateRepoBranchRequest(
     repoBranch: new Shared\RepoBranch(
         createdAt: Utils\Utils::parseDateTime('2019-02-24T09:33:48.540Z'),
-        id: 'ffe2e272-542f-4ed7-85f2-ffbc1bb60fac',
+        id: '90d831c1-471d-4214-9b9a-bb82bead210f',
         metadata: [],
         name: 'feed-generate',
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2020-01-13T19:02:16.702Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-01-14T00:30:40.133Z'),
     ),
     connectionId: '<id>',
 );
@@ -174,7 +174,7 @@ if ($response->repoBranches !== null) {
 
 ## patchRepoBranch
 
-Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -198,11 +198,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchRepoBranchRequest(
     repoBranch: new Shared\RepoBranch(
         createdAt: Utils\Utils::parseDateTime('2019-02-24T09:33:48.540Z'),
-        id: '8e194ffe-a0df-45e3-b0af-faf99fc5a261',
+        id: '5626a9a0-4056-49a9-9158-77644cba25b8',
         metadata: [],
         name: 'feed-generate',
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2020-01-13T19:02:16.702Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-01-14T00:30:40.133Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -286,7 +286,7 @@ if ($response->statusCode === 200) {
 
 ## updateRepoBranch
 
-Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -310,11 +310,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateRepoBranchRequest(
     repoBranch: new Shared\RepoBranch(
         createdAt: Utils\Utils::parseDateTime('2019-02-24T09:33:48.540Z'),
-        id: '8e194ffe-a0df-45e3-b0af-faf99fc5a261',
+        id: '5626a9a0-4056-49a9-9158-77644cba25b8',
         metadata: [],
         name: 'feed-generate',
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2020-01-13T19:02:16.702Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-01-14T00:30:40.133Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

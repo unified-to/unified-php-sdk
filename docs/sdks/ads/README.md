@@ -75,7 +75,7 @@
 
 ## createAdsAd
 
-Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Returns the created AdsAd.
+Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAd.
 
 ### Example Usage
 
@@ -106,11 +106,11 @@ $request = new Operations\CreateAdsAdRequest(
         description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
         effectiveStatus: Shared\EffectiveStatus::Removed,
         finalUrl: 'https://tight-horde.biz',
-        id: 'e129e188-c817-434e-8516-eb137e247883',
+        id: '468ebf4f-6890-4d1e-b580-c3cd152494e2',
         metadata: [],
         name: 'Rau, Runolfsson and Leannon',
         status: Shared\AdsAdStatus::Archived,
-        updatedAt: Utils\Utils::parseDateTime('2024-07-11T19:11:36.149Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-07-12T14:52:54.098Z'),
     ),
     connectionId: '<id>',
 );
@@ -142,7 +142,7 @@ if ($response->adsAd !== null) {
 
 ## createAdsAsset
 
-Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Returns the created AdsAsset.
+Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAsset.
 
 ### Example Usage
 
@@ -171,13 +171,13 @@ $request = new Operations\CreateAdsAssetRequest(
             'talus coma alienus',
         ],
         finalUrl: 'https://distant-rosemary.org/',
-        id: 'b49dc4ba-a2eb-4bb6-b7e4-047e9fb12a5c',
+        id: 'd8d21e64-8dbe-489e-a6ed-fd77217a1c08',
         isOrganizationLevel: false,
         metadata: [],
         name: 'Gibson and Sons',
         text: 'Shop now',
         type: Shared\AdsAssetType::Sitelink,
-        updatedAt: Utils\Utils::parseDateTime('2020-07-11T10:58:40.899Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-07-11T13:03:17.307Z'),
     ),
     connectionId: '<id>',
 );
@@ -209,7 +209,7 @@ if ($response->adsAsset !== null) {
 
 ## createAdsAudience
 
-Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Returns the created AdsAudience.
+Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudience.
 
 ### Example Usage
 
@@ -233,7 +233,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAdsAudienceRequest(
     adsAudience: new Shared\AdsAudience(
         createdAt: Utils\Utils::parseDateTime('2023-11-10T10:18:59.315Z'),
-        id: 'c69d8747-2e84-4e96-ba0c-6b0e23705329',
+        id: '25f1f7f4-a7f9-4a2f-99fc-7de2f82d1819',
         isReadOnly: false,
         matchRatePercent: 32,
         membershipDurationDays: 30,
@@ -242,7 +242,7 @@ $request = new Operations\CreateAdsAudienceRequest(
         size: 352652,
         status: Shared\AdsAudienceStatus::Active,
         type: Shared\AdsAudienceType::Lookalike,
-        updatedAt: Utils\Utils::parseDateTime('2024-09-20T08:07:44.291Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-20T21:33:10.351Z'),
     ),
     connectionId: '<id>',
 );
@@ -274,7 +274,7 @@ if ($response->adsAudience !== null) {
 
 ## createAdsAudiencemember
 
-Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Returns the created AdsAudiencemember.
+Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudiencemember.
 
 ### Example Usage
 
@@ -299,7 +299,7 @@ $request = new Operations\CreateAdsAudiencememberRequest(
     adsAudiencemember: new Shared\AdsAudiencemember(
         action: Shared\Action::Add,
         createdAt: Utils\Utils::parseDateTime('2021-05-06T13:32:24.653Z'),
-        id: '11f77a3d-3f0e-436f-a0ec-7bb56df05fc6',
+        id: '18bcc98d-42d0-4db0-9f41-79cff24fa4ff',
         isHashed: false,
         memberCount: 4,
         members: [
@@ -353,7 +353,7 @@ $request = new Operations\CreateAdsAudiencememberRequest(
             ),
         ],
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2025-07-04T19:11:39.216Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-06T06:59:19.052Z'),
     ),
     connectionId: '<id>',
 );
@@ -385,7 +385,7 @@ if ($response->adsAudiencemember !== null) {
 
 ## createAdsCampaign
 
-Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Returns the created AdsCampaign.
+Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCampaign.
 
 ### Example Usage
 
@@ -414,18 +414,18 @@ $request = new Operations\CreateAdsCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2022-05-21T08:51:41.868Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsCampaignEffectiveStatus::NotEligible,
-        endAt: Utils\Utils::parseDateTime('2025-07-10T01:03:33.586Z'),
-        id: 'ca6a4709-153c-49af-be9d-f18311b89e2e',
+        endAt: Utils\Utils::parseDateTime('2025-07-11T10:10:02.593Z'),
+        id: '3d43eba4-8394-43e4-9d29-5e40fdf7ff95',
         labels: [
             'adsuesco',
         ],
         metadata: [],
         name: 'Davis-Ziemann - Gerhold',
-        startAt: Utils\Utils::parseDateTime('2022-07-23T14:35:24.251Z'),
+        startAt: Utils\Utils::parseDateTime('2022-07-23T16:25:03.217Z'),
         status: Shared\AdsCampaignStatus::ProcessingFailed,
         targeting: new Shared\PropertyAdsCampaignTargeting(),
         totalSpendAmount: 2349.8642875347286,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-17T05:30:23.889Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-18T21:02:07.696Z'),
     ),
     connectionId: '<id>',
 );
@@ -457,7 +457,7 @@ if ($response->adsCampaign !== null) {
 
 ## createAdsConversion
 
-Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Returns the created AdsConversion.
+Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversion.
 
 ### Example Usage
 
@@ -485,14 +485,14 @@ $request = new Operations\CreateAdsConversionRequest(
         createdAt: Utils\Utils::parseDateTime('2023-01-11T01:33:27.791Z'),
         currency: 'USD',
         defaultValueAmount: 61.52031909348443,
-        id: '9d20272d-f2da-4495-9786-6c2a73874163',
+        id: 'de577b20-f333-4b4e-93d7-bcfb2f955063',
         metadata: [],
         name: 'Phone call',
         postClickWindowDays: 30,
         postViewWindowDays: 1,
         status: Shared\AdsConversionStatus::Active,
         type: Shared\AdsConversionType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-22T20:32:51.157Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-24T18:58:19.723Z'),
         urlRules: [
             new Shared\AdsConversionUrlRule(
                 matchType: Shared\MatchType::Contains,
@@ -530,7 +530,7 @@ if ($response->adsConversion !== null) {
 
 ## createAdsConversionevent
 
-Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Returns the created AdsConversionevent.
+Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversionevent.
 
 ### Example Usage
 
@@ -563,7 +563,7 @@ $request = new Operations\CreateAdsConversioneventRequest(
             'Giuseppe71@gmail.com',
         ],
         eventIdentifier: '43af85e4-db0e-4351-968f-8df92f480f7e',
-        id: '5d9599ac-b00d-4699-b0b8-321e0152e7f3',
+        id: '48bf6b0f-9ee1-4d95-8f53-7f702044719e',
         items: [
             new Shared\AdsConversioneventItem(
                 identifier: 'uVc1e9Ay',
@@ -577,7 +577,7 @@ $request = new Operations\CreateAdsConversioneventRequest(
         source: Shared\Source::Website,
         sourceUrl: 'https://circular-mixture.name/',
         type: Shared\AdsConversioneventType::Conversion,
-        updatedAt: Utils\Utils::parseDateTime('2024-10-15T15:26:49.141Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-16T14:26:33.867Z'),
         userAgent: 'Mozilla/5.0 (compatible; MSIE 8.0; Windows NT 5.1; Trident/4.0)',
         valueAmount: 23.588218060322106,
     ),
@@ -611,7 +611,7 @@ if ($response->adsConversionevent !== null) {
 
 ## createAdsCreative
 
-Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Returns the created AdsCreative.
+Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCreative.
 
 ### Example Usage
 
@@ -635,7 +635,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAdsCreativeRequest(
     adsCreative: new Shared\AdsCreative(
         createdAt: Utils\Utils::parseDateTime('2020-02-17T11:24:51.093Z'),
-        id: '118e67fa-ccf3-475f-8cc9-241893c9e642',
+        id: '3cd15c42-4a15-438f-90c8-33591fe87e99',
         labels: [
             'ventosus',
             'in',
@@ -644,7 +644,7 @@ $request = new Operations\CreateAdsCreativeRequest(
         metadata: [],
         name: 'Sauer, Stiedemann and Bauch',
         status: Shared\AdsCreativeStatus::Paused,
-        updatedAt: Utils\Utils::parseDateTime('2021-07-09T08:38:23.899Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-09T18:28:09.618Z'),
     ),
     connectionId: '<id>',
 );
@@ -676,7 +676,7 @@ if ($response->adsCreative !== null) {
 
 ## createAdsGroup
 
-Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Returns the created AdsGroup.
+Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsGroup.
 
 ### Example Usage
 
@@ -706,16 +706,16 @@ $request = new Operations\CreateAdsGroupRequest(
         createdAt: Utils\Utils::parseDateTime('2019-08-29T17:59:41.045Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsGroupEffectiveStatus::Paused,
-        endAt: Utils\Utils::parseDateTime('2026-08-18T10:54:03.011Z'),
+        endAt: Utils\Utils::parseDateTime('2026-08-20T08:59:45.441Z'),
         finalUrl: 'https://extra-large-fort.info',
-        id: '6f3908f5-3937-4b01-8ac5-cf19c680e9fc',
+        id: 'a946ccf9-85c8-42e1-9499-9a2b33b3fa95',
         languageLocale: 'fr-FR',
         metadata: [],
         name: 'Shanahan, Schumm and Emard',
-        startAt: Utils\Utils::parseDateTime('2026-03-01T00:45:16.643Z'),
+        startAt: Utils\Utils::parseDateTime('2026-03-02T19:45:50.019Z'),
         status: Shared\AdsGroupStatus::Processing,
         targeting: new Shared\PropertyAdsGroupTargeting(),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-01T14:58:54.959Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-02T07:02:26.111Z'),
     ),
     connectionId: '<id>',
 );
@@ -747,7 +747,7 @@ if ($response->adsGroup !== null) {
 
 ## createAdsInsertionorder
 
-Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they are mapped to the provider's API. Returns the created AdsInsertionorder.
+Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsInsertionorder.
 
 ### Example Usage
 
@@ -771,11 +771,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAdsInsertionorderRequest(
     adsInsertionorder: new Shared\AdsInsertionorder(
         createdAt: Utils\Utils::parseDateTime('2021-04-10T06:57:36.611Z'),
-        id: '656d30b9-1b6f-46b1-a010-bf651150e5cd',
+        id: '37b7bbb9-0a7a-4d78-882b-069dc8b5e59d',
         metadata: [],
         name: 'Barton, Gorczany and Marks',
         status: Shared\AdsInsertionorderStatus::Unspecified,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-29T08:20:14.643Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-29T08:46:49.568Z'),
     ),
     connectionId: '<id>',
 );
@@ -807,7 +807,7 @@ if ($response->adsInsertionorder !== null) {
 
 ## createAdsKeyword
 
-Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Returns the created AdsKeyword.
+Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsKeyword.
 
 ### Example Usage
 
@@ -834,14 +834,14 @@ $request = new Operations\CreateAdsKeywordRequest(
         bidAmount: 1.4326869390904902,
         createdAt: Utils\Utils::parseDateTime('2019-02-09T06:31:13.682Z'),
         finalUrl: 'https://focused-utilization.info/',
-        id: 'fdb03b30-87a1-4a98-bf16-07f25c9fa0bf',
+        id: '7045976e-2bad-4b22-9748-5b0148d1bc81',
         isNegative: false,
         matchType: Shared\AdsKeywordMatchType::Phrase,
         metadata: [],
         qualityScore: 10,
         status: Shared\AdsKeywordStatus::Paused,
         text: 'trail running shoes',
-        updatedAt: Utils\Utils::parseDateTime('2020-12-16T15:34:08.479Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-12-17T02:57:20.621Z'),
     ),
     connectionId: '<id>',
 );
@@ -873,7 +873,7 @@ if ($response->adsKeyword !== null) {
 
 ## createAdsOrganization
 
-Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Returns the created AdsOrganization.
+Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsOrganization.
 
 ### Example Usage
 
@@ -899,13 +899,13 @@ $request = new Operations\CreateAdsOrganizationRequest(
         accountNumber: 'TgWQyrQXzW',
         createdAt: Utils\Utils::parseDateTime('2020-07-23T21:47:11.440Z'),
         currency: 'USD',
-        id: '88e3d128-39b4-48a4-86b1-b6dd257d3bb8',
+        id: 'e979767a-1735-46f8-95f9-c5d0d01f637d',
         managers: [],
         metadata: [],
         name: 'Ullrich, Collier and Metz',
         status: Shared\AdsOrganizationStatus::Processing,
         timezone: 'Pacific/Kanton',
-        updatedAt: Utils\Utils::parseDateTime('2026-05-19T22:45:14.443Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-21T18:40:19.994Z'),
     ),
     connectionId: '<id>',
 );
@@ -2300,7 +2300,7 @@ if ($response->adsTargets !== null) {
 
 ## patchAdsAd
 
-Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2331,11 +2331,11 @@ $request = new Operations\PatchAdsAdRequest(
         description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
         effectiveStatus: Shared\EffectiveStatus::Removed,
         finalUrl: 'https://tight-horde.biz',
-        id: '830c900d-da1c-45a3-8a94-c67928bd1924',
+        id: '781fcda0-0ac8-4cf6-9b15-145e5f4546ca',
         metadata: [],
         name: 'Rau, Runolfsson and Leannon',
         status: Shared\AdsAdStatus::Archived,
-        updatedAt: Utils\Utils::parseDateTime('2024-07-11T19:11:36.154Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-07-12T14:52:54.105Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2368,7 +2368,7 @@ if ($response->adsAd !== null) {
 
 ## patchAdsAsset
 
-Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2397,13 +2397,13 @@ $request = new Operations\PatchAdsAssetRequest(
             'talus coma alienus',
         ],
         finalUrl: 'https://distant-rosemary.org/',
-        id: 'af1f0db6-7cb6-4b40-8dd0-5cf75bd086e1',
+        id: '1a2c5bb3-09b8-4f18-bc7a-5d7df29209dd',
         isOrganizationLevel: false,
         metadata: [],
         name: 'Gibson and Sons',
         text: 'Shop now',
         type: Shared\AdsAssetType::Sitelink,
-        updatedAt: Utils\Utils::parseDateTime('2020-07-11T10:58:40.900Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-07-11T13:03:17.308Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2436,7 +2436,7 @@ if ($response->adsAsset !== null) {
 
 ## patchAdsAudience
 
-Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2460,7 +2460,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAdsAudienceRequest(
     adsAudience: new Shared\AdsAudience(
         createdAt: Utils\Utils::parseDateTime('2023-11-10T10:18:59.315Z'),
-        id: 'bdd933fe-6cd2-4449-a9e8-1dd9a475c3b7',
+        id: '8656bfc3-d904-48a8-9dcd-f9ad552cd391',
         isReadOnly: false,
         matchRatePercent: 32,
         membershipDurationDays: 30,
@@ -2469,7 +2469,7 @@ $request = new Operations\PatchAdsAudienceRequest(
         size: 352652,
         status: Shared\AdsAudienceStatus::Active,
         type: Shared\AdsAudienceType::Lookalike,
-        updatedAt: Utils\Utils::parseDateTime('2024-09-20T08:07:44.308Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-20T21:33:10.369Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2502,7 +2502,7 @@ if ($response->adsAudience !== null) {
 
 ## patchAdsCampaign
 
-Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2531,18 +2531,18 @@ $request = new Operations\PatchAdsCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2022-05-21T08:51:41.868Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsCampaignEffectiveStatus::NotEligible,
-        endAt: Utils\Utils::parseDateTime('2025-07-10T01:03:33.634Z'),
-        id: 'ba21c0fa-a779-4b61-aebf-d39b846a14e8',
+        endAt: Utils\Utils::parseDateTime('2025-07-11T10:10:02.646Z'),
+        id: '07c6c9d0-60da-47d1-8790-bbfe8dd76e43',
         labels: [
             'adsuesco',
         ],
         metadata: [],
         name: 'Davis-Ziemann - Gerhold',
-        startAt: Utils\Utils::parseDateTime('2022-07-23T14:35:24.254Z'),
+        startAt: Utils\Utils::parseDateTime('2022-07-23T16:25:03.220Z'),
         status: Shared\AdsCampaignStatus::ProcessingFailed,
         targeting: new Shared\PropertyAdsCampaignTargeting(),
         totalSpendAmount: 2349.8642875347286,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-17T05:30:23.946Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-18T21:02:07.758Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2575,7 +2575,7 @@ if ($response->adsCampaign !== null) {
 
 ## patchAdsConversion
 
-Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2603,14 +2603,14 @@ $request = new Operations\PatchAdsConversionRequest(
         createdAt: Utils\Utils::parseDateTime('2023-01-11T01:33:27.791Z'),
         currency: 'USD',
         defaultValueAmount: 61.52031909348443,
-        id: 'd5e192aa-1e2a-4359-9234-34e3917456ed',
+        id: '1987e28c-b784-4328-aba8-433a3baf01e8',
         metadata: [],
         name: 'Phone call',
         postClickWindowDays: 30,
         postViewWindowDays: 1,
         status: Shared\AdsConversionStatus::Active,
         type: Shared\AdsConversionType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-22T20:32:51.163Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-24T18:58:19.730Z'),
         urlRules: [
             new Shared\AdsConversionUrlRule(
                 matchType: Shared\MatchType::Contains,
@@ -2649,7 +2649,7 @@ if ($response->adsConversion !== null) {
 
 ## patchAdsCreative
 
-Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
+Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2673,7 +2673,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAdsCreativeRequest(
     adsCreative: new Shared\AdsCreative(
         createdAt: Utils\Utils::parseDateTime('2020-02-17T11:24:51.093Z'),
-        id: '5e0205c0-2ccd-4fce-9f46-19c0328cb91f',
+        id: '59d9ca90-2912-47ad-9f09-8b208a78b301',
         labels: [
             'ventosus',
             'in',
@@ -2682,7 +2682,7 @@ $request = new Operations\PatchAdsCreativeRequest(
         metadata: [],
         name: 'Sauer, Stiedemann and Bauch',
         status: Shared\AdsCreativeStatus::Paused,
-        updatedAt: Utils\Utils::parseDateTime('2021-07-09T08:38:23.903Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-09T18:28:09.621Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2715,7 +2715,7 @@ if ($response->adsCreative !== null) {
 
 ## patchAdsGroup
 
-Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2745,16 +2745,16 @@ $request = new Operations\PatchAdsGroupRequest(
         createdAt: Utils\Utils::parseDateTime('2019-08-29T17:59:41.045Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsGroupEffectiveStatus::Paused,
-        endAt: Utils\Utils::parseDateTime('2026-08-18T10:54:03.085Z'),
+        endAt: Utils\Utils::parseDateTime('2026-08-20T08:59:45.519Z'),
         finalUrl: 'https://extra-large-fort.info',
-        id: 'c0bbc820-bd46-40ee-9b1d-75690bc3d0d8',
+        id: '518ff0b0-e9b7-4164-9390-de93cfc7ada0',
         languageLocale: 'fr-FR',
         metadata: [],
         name: 'Shanahan, Schumm and Emard',
-        startAt: Utils\Utils::parseDateTime('2026-03-01T00:45:16.711Z'),
+        startAt: Utils\Utils::parseDateTime('2026-03-02T19:45:50.092Z'),
         status: Shared\AdsGroupStatus::Processing,
         targeting: new Shared\PropertyAdsGroupTargeting(),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-01T14:58:54.985Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-02T07:02:26.138Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2787,7 +2787,7 @@ if ($response->adsGroup !== null) {
 
 ## patchAdsInsertionorder
 
-Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body.
+Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2811,11 +2811,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAdsInsertionorderRequest(
     adsInsertionorder: new Shared\AdsInsertionorder(
         createdAt: Utils\Utils::parseDateTime('2021-04-10T06:57:36.611Z'),
-        id: '46c28f8d-9b50-45e4-805e-d49b4847e373',
+        id: 'c5b7b66f-32a4-4799-8ee1-f89d24a09f9a',
         metadata: [],
         name: 'Barton, Gorczany and Marks',
         status: Shared\AdsInsertionorderStatus::Unspecified,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-29T08:20:14.644Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-29T08:46:49.568Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2848,7 +2848,7 @@ if ($response->adsInsertionorder !== null) {
 
 ## patchAdsKeyword
 
-Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2875,14 +2875,14 @@ $request = new Operations\PatchAdsKeywordRequest(
         bidAmount: 1.4326869390904902,
         createdAt: Utils\Utils::parseDateTime('2019-02-09T06:31:13.682Z'),
         finalUrl: 'https://focused-utilization.info/',
-        id: '4f2a6dd5-41f0-4071-b27b-5365ef31cd61',
+        id: 'e0086070-ae6e-4993-95e7-b823574ef5e7',
         isNegative: false,
         matchType: Shared\AdsKeywordPatchMatchType::Phrase,
         metadata: [],
         qualityScore: 10,
         status: Shared\AdsKeywordPatchStatus::Paused,
         text: 'trail running shoes',
-        updatedAt: Utils\Utils::parseDateTime('2020-12-16T15:34:08.482Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-12-17T02:57:20.624Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2915,7 +2915,7 @@ if ($response->adsKeyword !== null) {
 
 ## patchAdsOrganization
 
-Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2941,13 +2941,13 @@ $request = new Operations\PatchAdsOrganizationRequest(
         accountNumber: 'TgWQyrQXzW',
         createdAt: Utils\Utils::parseDateTime('2020-07-23T21:47:11.440Z'),
         currency: 'USD',
-        id: '53c81d8e-fd90-48e5-98a2-7f854b576867',
+        id: '091e2ba7-0aa0-4e2c-8bbd-6214eaa4a9aa',
         managers: [],
         metadata: [],
         name: 'Ullrich, Collier and Metz',
         status: Shared\AdsOrganizationStatus::Processing,
         timezone: 'Pacific/Kanton',
-        updatedAt: Utils\Utils::parseDateTime('2026-05-19T22:45:14.448Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-21T18:40:19.999Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3439,7 +3439,7 @@ if ($response->statusCode === 200) {
 
 ## updateAdsAd
 
-Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3470,11 +3470,11 @@ $request = new Operations\UpdateAdsAdRequest(
         description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
         effectiveStatus: Shared\EffectiveStatus::Removed,
         finalUrl: 'https://tight-horde.biz',
-        id: '830c900d-da1c-45a3-8a94-c67928bd1924',
+        id: '781fcda0-0ac8-4cf6-9b15-145e5f4546ca',
         metadata: [],
         name: 'Rau, Runolfsson and Leannon',
         status: Shared\AdsAdStatus::Archived,
-        updatedAt: Utils\Utils::parseDateTime('2024-07-11T19:11:36.154Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-07-12T14:52:54.105Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3507,7 +3507,7 @@ if ($response->adsAd !== null) {
 
 ## updateAdsAsset
 
-Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3536,13 +3536,13 @@ $request = new Operations\UpdateAdsAssetRequest(
             'talus coma alienus',
         ],
         finalUrl: 'https://distant-rosemary.org/',
-        id: 'af1f0db6-7cb6-4b40-8dd0-5cf75bd086e1',
+        id: '1a2c5bb3-09b8-4f18-bc7a-5d7df29209dd',
         isOrganizationLevel: false,
         metadata: [],
         name: 'Gibson and Sons',
         text: 'Shop now',
         type: Shared\AdsAssetType::Sitelink,
-        updatedAt: Utils\Utils::parseDateTime('2020-07-11T10:58:40.900Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-07-11T13:03:17.308Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3575,7 +3575,7 @@ if ($response->adsAsset !== null) {
 
 ## updateAdsAudience
 
-Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3599,7 +3599,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAdsAudienceRequest(
     adsAudience: new Shared\AdsAudience(
         createdAt: Utils\Utils::parseDateTime('2023-11-10T10:18:59.315Z'),
-        id: 'bdd933fe-6cd2-4449-a9e8-1dd9a475c3b7',
+        id: '8656bfc3-d904-48a8-9dcd-f9ad552cd391',
         isReadOnly: false,
         matchRatePercent: 32,
         membershipDurationDays: 30,
@@ -3608,7 +3608,7 @@ $request = new Operations\UpdateAdsAudienceRequest(
         size: 352652,
         status: Shared\AdsAudienceStatus::Active,
         type: Shared\AdsAudienceType::Lookalike,
-        updatedAt: Utils\Utils::parseDateTime('2024-09-20T08:07:44.308Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-20T21:33:10.369Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3641,7 +3641,7 @@ if ($response->adsAudience !== null) {
 
 ## updateAdsCampaign
 
-Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3670,18 +3670,18 @@ $request = new Operations\UpdateAdsCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2022-05-21T08:51:41.868Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsCampaignEffectiveStatus::NotEligible,
-        endAt: Utils\Utils::parseDateTime('2025-07-10T01:03:33.634Z'),
-        id: 'ba21c0fa-a779-4b61-aebf-d39b846a14e8',
+        endAt: Utils\Utils::parseDateTime('2025-07-11T10:10:02.646Z'),
+        id: '07c6c9d0-60da-47d1-8790-bbfe8dd76e43',
         labels: [
             'adsuesco',
         ],
         metadata: [],
         name: 'Davis-Ziemann - Gerhold',
-        startAt: Utils\Utils::parseDateTime('2022-07-23T14:35:24.254Z'),
+        startAt: Utils\Utils::parseDateTime('2022-07-23T16:25:03.220Z'),
         status: Shared\AdsCampaignStatus::ProcessingFailed,
         targeting: new Shared\PropertyAdsCampaignTargeting(),
         totalSpendAmount: 2349.8642875347286,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-17T05:30:23.946Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-18T21:02:07.758Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3714,7 +3714,7 @@ if ($response->adsCampaign !== null) {
 
 ## updateAdsConversion
 
-Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3742,14 +3742,14 @@ $request = new Operations\UpdateAdsConversionRequest(
         createdAt: Utils\Utils::parseDateTime('2023-01-11T01:33:27.791Z'),
         currency: 'USD',
         defaultValueAmount: 61.52031909348443,
-        id: 'd5e192aa-1e2a-4359-9234-34e3917456ed',
+        id: '1987e28c-b784-4328-aba8-433a3baf01e8',
         metadata: [],
         name: 'Phone call',
         postClickWindowDays: 30,
         postViewWindowDays: 1,
         status: Shared\AdsConversionStatus::Active,
         type: Shared\AdsConversionType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-22T20:32:51.163Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-24T18:58:19.730Z'),
         urlRules: [
             new Shared\AdsConversionUrlRule(
                 matchType: Shared\MatchType::Contains,
@@ -3788,7 +3788,7 @@ if ($response->adsConversion !== null) {
 
 ## updateAdsCreative
 
-Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
+Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3812,7 +3812,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAdsCreativeRequest(
     adsCreative: new Shared\AdsCreative(
         createdAt: Utils\Utils::parseDateTime('2020-02-17T11:24:51.093Z'),
-        id: '5e0205c0-2ccd-4fce-9f46-19c0328cb91f',
+        id: '59d9ca90-2912-47ad-9f09-8b208a78b301',
         labels: [
             'ventosus',
             'in',
@@ -3821,7 +3821,7 @@ $request = new Operations\UpdateAdsCreativeRequest(
         metadata: [],
         name: 'Sauer, Stiedemann and Bauch',
         status: Shared\AdsCreativeStatus::Paused,
-        updatedAt: Utils\Utils::parseDateTime('2021-07-09T08:38:23.903Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-09T18:28:09.621Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3854,7 +3854,7 @@ if ($response->adsCreative !== null) {
 
 ## updateAdsGroup
 
-Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3884,16 +3884,16 @@ $request = new Operations\UpdateAdsGroupRequest(
         createdAt: Utils\Utils::parseDateTime('2019-08-29T17:59:41.045Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsGroupEffectiveStatus::Paused,
-        endAt: Utils\Utils::parseDateTime('2026-08-18T10:54:03.085Z'),
+        endAt: Utils\Utils::parseDateTime('2026-08-20T08:59:45.519Z'),
         finalUrl: 'https://extra-large-fort.info',
-        id: 'c0bbc820-bd46-40ee-9b1d-75690bc3d0d8',
+        id: '518ff0b0-e9b7-4164-9390-de93cfc7ada0',
         languageLocale: 'fr-FR',
         metadata: [],
         name: 'Shanahan, Schumm and Emard',
-        startAt: Utils\Utils::parseDateTime('2026-03-01T00:45:16.711Z'),
+        startAt: Utils\Utils::parseDateTime('2026-03-02T19:45:50.092Z'),
         status: Shared\AdsGroupStatus::Processing,
         targeting: new Shared\PropertyAdsGroupTargeting(),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-01T14:58:54.985Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-02T07:02:26.138Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3926,7 +3926,7 @@ if ($response->adsGroup !== null) {
 
 ## updateAdsInsertionorder
 
-Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body.
+Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3950,11 +3950,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAdsInsertionorderRequest(
     adsInsertionorder: new Shared\AdsInsertionorder(
         createdAt: Utils\Utils::parseDateTime('2021-04-10T06:57:36.611Z'),
-        id: '46c28f8d-9b50-45e4-805e-d49b4847e373',
+        id: 'c5b7b66f-32a4-4799-8ee1-f89d24a09f9a',
         metadata: [],
         name: 'Barton, Gorczany and Marks',
         status: Shared\AdsInsertionorderStatus::Unspecified,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-29T08:20:14.644Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-29T08:46:49.568Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3987,7 +3987,7 @@ if ($response->adsInsertionorder !== null) {
 
 ## updateAdsKeyword
 
-Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4014,14 +4014,14 @@ $request = new Operations\UpdateAdsKeywordRequest(
         bidAmount: 1.4326869390904902,
         createdAt: Utils\Utils::parseDateTime('2019-02-09T06:31:13.682Z'),
         finalUrl: 'https://focused-utilization.info/',
-        id: 'd2090d9b-2011-4cbf-af15-53e4b44ccb67',
+        id: '552980ec-9e60-490b-b945-29282b975985',
         isNegative: false,
         matchType: Shared\AdsKeywordMatchType::Phrase,
         metadata: [],
         qualityScore: 10,
         status: Shared\AdsKeywordStatus::Paused,
         text: 'trail running shoes',
-        updatedAt: Utils\Utils::parseDateTime('2020-12-16T15:34:08.481Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-12-17T02:57:20.623Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4054,7 +4054,7 @@ if ($response->adsKeyword !== null) {
 
 ## updateAdsOrganization
 
-Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4080,13 +4080,13 @@ $request = new Operations\UpdateAdsOrganizationRequest(
         accountNumber: 'TgWQyrQXzW',
         createdAt: Utils\Utils::parseDateTime('2020-07-23T21:47:11.440Z'),
         currency: 'USD',
-        id: '53c81d8e-fd90-48e5-98a2-7f854b576867',
+        id: '091e2ba7-0aa0-4e2c-8bbd-6214eaa4a9aa',
         managers: [],
         metadata: [],
         name: 'Ullrich, Collier and Metz',
         status: Shared\AdsOrganizationStatus::Processing,
         timezone: 'Pacific/Kanton',
-        updatedAt: Utils\Utils::parseDateTime('2026-05-19T22:45:14.448Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-21T18:40:19.999Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -13,7 +13,7 @@
 
 ## createLegalMatter
 
-Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Returns the created LegalMatter.
+Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalMatter.
 
 ### Example Usage
 
@@ -43,11 +43,11 @@ $request = new Operations\CreateLegalMatterRequest(
         createdAt: Utils\Utils::parseDateTime('2023-05-28T04:10:42.375Z'),
         currency: 'CRC',
         description: 'Arma currus curiositas utilis decor color summa peior occaecati.',
-        id: '0a1413b9-7682-424d-9ecc-3bdab929f1a8',
+        id: '12f54cc2-55c1-4fe8-9f47-908da9b98b76',
         metadata: [],
         name: 'Spinka v. Dickinson Inc',
         number: '2023-3062',
-        openedAt: Utils\Utils::parseDateTime('2023-07-07T00:14:38.246Z'),
+        openedAt: Utils\Utils::parseDateTime('2023-07-07T01:43:28.953Z'),
         parties: [
             new Shared\LegalParty(
                 description: 'Tremayne Spinka',
@@ -56,8 +56,8 @@ $request = new Operations\CreateLegalMatterRequest(
         ],
         stage: 'recusandae',
         status: Shared\LegalMatterStatus::Open,
-        statuteOfLimitationsAt: Utils\Utils::parseDateTime('2029-10-06T06:33:32.615Z'),
-        updatedAt: Utils\Utils::parseDateTime('2023-07-19T17:24:21.398Z'),
+        statuteOfLimitationsAt: Utils\Utils::parseDateTime('2029-10-08T06:50:09.582Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-19T19:21:33.588Z'),
     ),
     connectionId: '<id>',
 );
@@ -190,7 +190,7 @@ if ($response->legalMatters !== null) {
 
 ## patchLegalMatter
 
-Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -220,11 +220,11 @@ $request = new Operations\PatchLegalMatterRequest(
         createdAt: Utils\Utils::parseDateTime('2023-05-28T04:10:42.375Z'),
         currency: 'CRC',
         description: 'Arma currus curiositas utilis decor color summa peior occaecati.',
-        id: '4b7f7afe-1295-4a5e-ad20-f48e2a026baf',
+        id: 'fc43c911-bd64-4d4d-bbde-60271ecce28a',
         metadata: [],
         name: 'Spinka v. Dickinson Inc',
         number: '2023-3062',
-        openedAt: Utils\Utils::parseDateTime('2023-07-07T00:14:38.247Z'),
+        openedAt: Utils\Utils::parseDateTime('2023-07-07T01:43:28.953Z'),
         parties: [
             new Shared\LegalParty(
                 description: 'Tremayne Spinka',
@@ -233,8 +233,8 @@ $request = new Operations\PatchLegalMatterRequest(
         ],
         stage: 'recusandae',
         status: Shared\LegalMatterStatus::Open,
-        statuteOfLimitationsAt: Utils\Utils::parseDateTime('2029-10-06T06:33:32.630Z'),
-        updatedAt: Utils\Utils::parseDateTime('2023-07-19T17:24:21.399Z'),
+        statuteOfLimitationsAt: Utils\Utils::parseDateTime('2029-10-08T06:50:09.597Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-19T19:21:33.588Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -318,7 +318,7 @@ if ($response->statusCode === 200) {
 
 ## updateLegalMatter
 
-Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -348,11 +348,11 @@ $request = new Operations\UpdateLegalMatterRequest(
         createdAt: Utils\Utils::parseDateTime('2023-05-28T04:10:42.375Z'),
         currency: 'CRC',
         description: 'Arma currus curiositas utilis decor color summa peior occaecati.',
-        id: '4b7f7afe-1295-4a5e-ad20-f48e2a026baf',
+        id: 'fc43c911-bd64-4d4d-bbde-60271ecce28a',
         metadata: [],
         name: 'Spinka v. Dickinson Inc',
         number: '2023-3062',
-        openedAt: Utils\Utils::parseDateTime('2023-07-07T00:14:38.247Z'),
+        openedAt: Utils\Utils::parseDateTime('2023-07-07T01:43:28.953Z'),
         parties: [
             new Shared\LegalParty(
                 description: 'Tremayne Spinka',
@@ -361,8 +361,8 @@ $request = new Operations\UpdateLegalMatterRequest(
         ],
         stage: 'recusandae',
         status: Shared\LegalMatterStatus::Open,
-        statuteOfLimitationsAt: Utils\Utils::parseDateTime('2029-10-06T06:33:32.630Z'),
-        updatedAt: Utils\Utils::parseDateTime('2023-07-19T17:24:21.399Z'),
+        statuteOfLimitationsAt: Utils\Utils::parseDateTime('2029-10-08T06:50:09.597Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-19T19:21:33.588Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

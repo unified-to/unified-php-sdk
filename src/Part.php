@@ -47,7 +47,7 @@ class Part
     /**
      * Create a part
      *
-     * Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Returns the created DmsPart.
+     * Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPart.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDmsPartRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDmsPartResponse
@@ -117,7 +117,7 @@ class Part
     /**
      * Create a part
      *
-     * Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Returns the created PlmPart.
+     * Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmPart.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePlmPartRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePlmPartResponse
@@ -447,7 +447,7 @@ class Part
     /**
      * Update a part
      *
-     * Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+     * Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchDmsPartRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchDmsPartResponse
@@ -517,7 +517,7 @@ class Part
     /**
      * Update a part
      *
-     * Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+     * Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPlmPartRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPlmPartResponse
@@ -649,7 +649,7 @@ class Part
     /**
      * Update a part
      *
-     * Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+     * Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateDmsPartRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateDmsPartResponse
@@ -719,7 +719,7 @@ class Part
     /**
      * Update a part
      *
-     * Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+     * Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePlmPartRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePlmPartResponse

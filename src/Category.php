@@ -47,7 +47,7 @@ class Category
     /**
      * Create a category
      *
-     * Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Returns the created AccountingCategory.
+     * Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCategory.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingCategoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingCategoryResponse
@@ -117,7 +117,7 @@ class Category
     /**
      * Create a category
      *
-     * Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Returns the created TicketingCategory.
+     * Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCategory.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateTicketingCategoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateTicketingCategoryResponse
@@ -577,7 +577,7 @@ class Category
     /**
      * Update a category
      *
-     * Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+     * Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingCategoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingCategoryResponse
@@ -647,7 +647,7 @@ class Category
     /**
      * Update a category
      *
-     * Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+     * Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchTicketingCategoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchTicketingCategoryResponse
@@ -841,7 +841,7 @@ class Category
     /**
      * Update a category
      *
-     * Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+     * Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingCategoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingCategoryResponse
@@ -911,7 +911,7 @@ class Category
     /**
      * Update a category
      *
-     * Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+     * Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateTicketingCategoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateTicketingCategoryResponse

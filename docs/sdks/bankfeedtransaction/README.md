@@ -13,7 +13,7 @@
 
 ## createAccountingBankfeedtransaction
 
-Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedtransaction.
+Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedtransaction.
 
 ### Example Usage
 
@@ -42,15 +42,15 @@ $request = new Operations\CreateAccountingBankfeedtransactionRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-24T23:41:08.374Z'),
         currency: 'CAD',
         description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-        id: '909b9a6f-bc80-4618-a39b-a699e3be68c5',
+        id: '0ea28d20-0eec-48a9-9b7d-9fb61931639b',
         isPending: true,
         merchantName: 'McKenzie Inc',
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2025-05-22T21:41:50.500Z'),
+        postedAt: Utils\Utils::parseDateTime('2025-05-24T05:57:51.023Z'),
         reference: '09339705',
-        transactionAt: Utils\Utils::parseDateTime('2022-08-03T16:21:44.926Z'),
+        transactionAt: Utils\Utils::parseDateTime('2022-08-03T20:02:30.676Z'),
         type: Shared\AccountingBankfeedtransactionType::Credit,
-        updatedAt: Utils\Utils::parseDateTime('2022-05-27T03:43:14.207Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-27T05:29:07.600Z'),
     ),
     connectionId: '<id>',
 );
@@ -183,7 +183,7 @@ if ($response->accountingBankfeedtransactions !== null) {
 
 ## patchAccountingBankfeedtransaction
 
-Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -212,15 +212,15 @@ $request = new Operations\PatchAccountingBankfeedtransactionRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-24T23:41:08.374Z'),
         currency: 'CAD',
         description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-        id: '3f765486-aca4-4c49-bf26-1e1526d3446f',
+        id: '49536c37-fba1-45e3-bef1-cf1bb9df036d',
         isPending: true,
         merchantName: 'McKenzie Inc',
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2025-05-22T21:41:50.504Z'),
+        postedAt: Utils\Utils::parseDateTime('2025-05-24T05:57:51.028Z'),
         reference: '09339705',
-        transactionAt: Utils\Utils::parseDateTime('2022-08-03T16:21:44.926Z'),
+        transactionAt: Utils\Utils::parseDateTime('2022-08-03T20:02:30.677Z'),
         type: Shared\AccountingBankfeedtransactionType::Credit,
-        updatedAt: Utils\Utils::parseDateTime('2022-05-27T03:43:14.207Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-27T05:29:07.600Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -304,7 +304,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingBankfeedtransaction
 
-Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -333,15 +333,15 @@ $request = new Operations\UpdateAccountingBankfeedtransactionRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-24T23:41:08.374Z'),
         currency: 'CAD',
         description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-        id: '3f765486-aca4-4c49-bf26-1e1526d3446f',
+        id: '49536c37-fba1-45e3-bef1-cf1bb9df036d',
         isPending: true,
         merchantName: 'McKenzie Inc',
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2025-05-22T21:41:50.504Z'),
+        postedAt: Utils\Utils::parseDateTime('2025-05-24T05:57:51.028Z'),
         reference: '09339705',
-        transactionAt: Utils\Utils::parseDateTime('2022-08-03T16:21:44.926Z'),
+        transactionAt: Utils\Utils::parseDateTime('2022-08-03T20:02:30.677Z'),
         type: Shared\AccountingBankfeedtransactionType::Credit,
-        updatedAt: Utils\Utils::parseDateTime('2022-05-27T03:43:14.207Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-27T05:29:07.600Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

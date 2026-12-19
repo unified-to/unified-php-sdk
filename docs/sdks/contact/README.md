@@ -25,7 +25,7 @@
 
 ## createAccountingContact
 
-Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Returns the created AccountingContact.
+Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingContact.
 
 ### Example Usage
 
@@ -72,7 +72,7 @@ $request = new Operations\CreateAccountingContactRequest(
             ),
         ],
         firstName: 'Michele',
-        id: '03814095-0bf8-4872-8d9e-fbbc33c11300',
+        id: '48172bd4-bad8-4512-9520-52bd0d4f357d',
         identification: '508720595',
         isActive: true,
         isCustomer: true,
@@ -83,7 +83,7 @@ $request = new Operations\CreateAccountingContactRequest(
         paymentMethods: [
             new Shared\AccountingContactPaymentMethod(
                 default: true,
-                id: '8736e168-d8e1-4661-a304-ab43a26ef231',
+                id: 'a51d5aea-1e43-4bdc-b780-e27b059d4488',
                 name: 'Visa 5318',
                 type: Shared\AccountingContactPaymentMethodType::Card,
             ),
@@ -106,7 +106,7 @@ $request = new Operations\CreateAccountingContactRequest(
                 type: Shared\AccountingTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-01-14T15:26:12.800Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-15T13:16:51.437Z'),
         website: 'https://ricellc.com',
     ),
     connectionId: '<id>',
@@ -139,7 +139,7 @@ if ($response->accountingContact !== null) {
 
 ## createCrmContact
 
-Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Returns the created CrmContact.
+Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmContact.
 
 ### Example Usage
 
@@ -180,7 +180,7 @@ $request = new Operations\CreateCrmContactRequest(
             ),
         ],
         firstName: 'Alexandro',
-        id: 'eff35d60-9ccc-4f1f-a2da-1d5225901f06',
+        id: '2be10452-ea90-4ba6-925e-20d1de779190',
         imageUrl: 'https://avatars.githubusercontent.com/u/26594214',
         lastName: 'Kuphal',
         linkUrls: [
@@ -192,7 +192,7 @@ $request = new Operations\CreateCrmContactRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '1ee7f6b7-1eb1-4637-9e6d-a13259da40f3',
+                id: '49cc283f-49b5-4a95-a914-05455031c3ae',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'amplus',
@@ -210,7 +210,7 @@ $request = new Operations\CreateCrmContactRequest(
             ),
         ],
         title: 'Direct Infrastructure Administrator',
-        updatedAt: Utils\Utils::parseDateTime('2021-02-25T15:26:17.795Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-02-25T16:39:02.001Z'),
     ),
     connectionId: '<id>',
 );
@@ -242,7 +242,7 @@ if ($response->crmContact !== null) {
 
 ## createUcContact
 
-Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Returns the created UcContact.
+Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcContact.
 
 ### Example Usage
 
@@ -274,7 +274,7 @@ $request = new Operations\CreateUcContactRequest(
             ),
         ],
         firstName: 'Norval',
-        id: 'ac9d8b4b-0ea1-4bc3-a2f6-7d1ae702ba3a',
+        id: '5194410c-01af-45f7-9ade-2602483440c3',
         lastName: 'Brekke',
         metadata: [],
         name: 'Norval Brekke',
@@ -293,7 +293,7 @@ $request = new Operations\CreateUcContactRequest(
             ),
         ],
         title: 'Internal Creative Director',
-        updatedAt: Utils\Utils::parseDateTime('2024-01-10T22:28:05.837Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-12T02:54:29.022Z'),
     ),
     connectionId: '<id>',
 );
@@ -628,7 +628,7 @@ if ($response->ucContacts !== null) {
 
 ## patchAccountingContact
 
-Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -675,7 +675,7 @@ $request = new Operations\PatchAccountingContactRequest(
             ),
         ],
         firstName: 'Michele',
-        id: '3b09fb52-ff84-4c90-b705-cd9020c006c2',
+        id: '987900b7-3a66-4d98-8b04-3d21ee949e4e',
         identification: '508720595',
         isActive: true,
         isCustomer: true,
@@ -686,7 +686,7 @@ $request = new Operations\PatchAccountingContactRequest(
         paymentMethods: [
             new Shared\AccountingContactPaymentMethod(
                 default: true,
-                id: '6ce0236c-d2e2-44eb-91e4-3964fbc0310e',
+                id: '1b8c19f9-5320-4b25-852b-b402ed889a25',
                 name: 'Visa 5318',
                 type: Shared\AccountingContactPaymentMethodType::Card,
             ),
@@ -709,7 +709,7 @@ $request = new Operations\PatchAccountingContactRequest(
                 type: Shared\AccountingTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-01-14T15:26:12.808Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-15T13:16:51.444Z'),
         website: 'https://ricellc.com',
     ),
     connectionId: '<id>',
@@ -743,7 +743,7 @@ if ($response->accountingContact !== null) {
 
 ## patchCrmContact
 
-Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -784,7 +784,7 @@ $request = new Operations\PatchCrmContactRequest(
             ),
         ],
         firstName: 'Alexandro',
-        id: 'ca7deb88-3ab2-4a88-961f-7348cbd49049',
+        id: 'bf3e4a71-2016-436d-9942-59e1c6f10d68',
         imageUrl: 'https://avatars.githubusercontent.com/u/26594214',
         lastName: 'Kuphal',
         linkUrls: [
@@ -796,7 +796,7 @@ $request = new Operations\PatchCrmContactRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'c3da1e1d-c0ad-4504-95b5-d0b58d08f8a9',
+                id: '33ebf844-0044-42bb-b25c-6aef805e110f',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'amplus',
@@ -814,7 +814,7 @@ $request = new Operations\PatchCrmContactRequest(
             ),
         ],
         title: 'Direct Infrastructure Administrator',
-        updatedAt: Utils\Utils::parseDateTime('2021-02-25T15:26:17.796Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-02-25T16:39:02.001Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -847,7 +847,7 @@ if ($response->crmContact !== null) {
 
 ## patchUcContact
 
-Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -879,7 +879,7 @@ $request = new Operations\PatchUcContactRequest(
             ),
         ],
         firstName: 'Norval',
-        id: '69ec1c03-12f2-4033-8cd0-4302808b66e7',
+        id: 'e2db485d-0694-4f5e-b1ad-491dcd236eba',
         lastName: 'Brekke',
         metadata: [],
         name: 'Norval Brekke',
@@ -898,7 +898,7 @@ $request = new Operations\PatchUcContactRequest(
             ),
         ],
         title: 'Internal Creative Director',
-        updatedAt: Utils\Utils::parseDateTime('2024-01-10T22:28:05.840Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-12T02:54:29.026Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1084,7 +1084,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingContact
 
-Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1131,7 +1131,7 @@ $request = new Operations\UpdateAccountingContactRequest(
             ),
         ],
         firstName: 'Michele',
-        id: '3b09fb52-ff84-4c90-b705-cd9020c006c2',
+        id: '987900b7-3a66-4d98-8b04-3d21ee949e4e',
         identification: '508720595',
         isActive: true,
         isCustomer: true,
@@ -1142,7 +1142,7 @@ $request = new Operations\UpdateAccountingContactRequest(
         paymentMethods: [
             new Shared\AccountingContactPaymentMethod(
                 default: true,
-                id: '6ce0236c-d2e2-44eb-91e4-3964fbc0310e',
+                id: '1b8c19f9-5320-4b25-852b-b402ed889a25',
                 name: 'Visa 5318',
                 type: Shared\AccountingContactPaymentMethodType::Card,
             ),
@@ -1165,7 +1165,7 @@ $request = new Operations\UpdateAccountingContactRequest(
                 type: Shared\AccountingTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-01-14T15:26:12.808Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-15T13:16:51.444Z'),
         website: 'https://ricellc.com',
     ),
     connectionId: '<id>',
@@ -1199,7 +1199,7 @@ if ($response->accountingContact !== null) {
 
 ## updateCrmContact
 
-Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1240,7 +1240,7 @@ $request = new Operations\UpdateCrmContactRequest(
             ),
         ],
         firstName: 'Alexandro',
-        id: 'ca7deb88-3ab2-4a88-961f-7348cbd49049',
+        id: 'bf3e4a71-2016-436d-9942-59e1c6f10d68',
         imageUrl: 'https://avatars.githubusercontent.com/u/26594214',
         lastName: 'Kuphal',
         linkUrls: [
@@ -1252,7 +1252,7 @@ $request = new Operations\UpdateCrmContactRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'c3da1e1d-c0ad-4504-95b5-d0b58d08f8a9',
+                id: '33ebf844-0044-42bb-b25c-6aef805e110f',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'amplus',
@@ -1270,7 +1270,7 @@ $request = new Operations\UpdateCrmContactRequest(
             ),
         ],
         title: 'Direct Infrastructure Administrator',
-        updatedAt: Utils\Utils::parseDateTime('2021-02-25T15:26:17.796Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-02-25T16:39:02.001Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1303,7 +1303,7 @@ if ($response->crmContact !== null) {
 
 ## updateUcContact
 
-Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1335,7 +1335,7 @@ $request = new Operations\UpdateUcContactRequest(
             ),
         ],
         firstName: 'Norval',
-        id: '69ec1c03-12f2-4033-8cd0-4302808b66e7',
+        id: 'e2db485d-0694-4f5e-b1ad-491dcd236eba',
         lastName: 'Brekke',
         metadata: [],
         name: 'Norval Brekke',
@@ -1354,7 +1354,7 @@ $request = new Operations\UpdateUcContactRequest(
             ),
         ],
         title: 'Internal Creative Director',
-        updatedAt: Utils\Utils::parseDateTime('2024-01-10T22:28:05.840Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-12T02:54:29.026Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

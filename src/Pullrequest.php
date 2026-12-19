@@ -47,7 +47,7 @@ class Pullrequest
     /**
      * Create a pullrequest
      *
-     * Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Returns the created RepoPullrequest.
+     * Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoPullrequest.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateRepoPullrequestRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateRepoPullrequestResponse
@@ -247,7 +247,7 @@ class Pullrequest
     /**
      * Update a pullrequest
      *
-     * Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+     * Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchRepoPullrequestRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchRepoPullrequestResponse
@@ -379,7 +379,7 @@ class Pullrequest
     /**
      * Update a pullrequest
      *
-     * Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+     * Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateRepoPullrequestRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateRepoPullrequestResponse

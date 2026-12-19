@@ -24,7 +24,7 @@
 
 ## createShippingLabel
 
-Creates a ShippingLabel. Provide the unified ShippingLabel fields in the request body; they are mapped to the provider's API. Returns the created ShippingLabel.
+Creates a ShippingLabel. Provide the unified ShippingLabel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingLabel.
 
 ### Example Usage
 
@@ -48,17 +48,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateShippingLabelRequest(
     shippingLabel: new Shared\ShippingLabel(
         createdAt: Utils\Utils::parseDateTime('2022-11-18T16:45:38.067Z'),
-        id: 'e86ac1d3-d8fd-4ef1-983c-3a9a721486e0',
+        id: 'b89312ae-394c-43dc-ac39-e742dab6df7a',
         isVoided: false,
         labelCost: 40.83653403213248,
         labelCostCurrency: 'USD',
         labelFormat: Shared\LabelFormat::Png,
-        labelUrl: 'https://labels.example.com/e86ac1d3-d8fd-4ef1-983c-3a9a721486e0.pdf',
+        labelUrl: 'https://labels.example.com/b89312ae-394c-43dc-ac39-e742dab6df7a.pdf',
         metadata: [],
         serviceCode: 'GIz',
         status: Shared\ShippingLabelStatus::Exception,
         trackingNumber: '0FOIBUJ6DZYJ',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-19T21:07:03.527Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-20T14:53:16.832Z'),
     ),
     connectionId: '<id>',
 );
@@ -90,7 +90,7 @@ if ($response->shippingLabel !== null) {
 
 ## createShippingRate
 
-Creates a ShippingRate. Provide the unified ShippingRate fields in the request body; they are mapped to the provider's API. Returns the created ShippingRate.
+Creates a ShippingRate. Provide the unified ShippingRate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingRate.
 
 ### Example Usage
 
@@ -114,7 +114,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateShippingRateRequest(
     shippingRate: new Shared\ShippingRate(
         currency: 'USD',
-        id: 'd5277499-edea-4817-af61-bc8452b16d7e',
+        id: '0661cb10-c625-4a1c-96f9-d2edfdca2c40',
         metadata: [],
         rates: [
             new Shared\ShippingRateRate(
@@ -162,7 +162,7 @@ if ($response->shippingRate !== null) {
 
 ## createShippingShipment
 
-Creates a ShippingShipment. Provide the unified ShippingShipment fields in the request body; they are mapped to the provider's API. Returns the created ShippingShipment.
+Creates a ShippingShipment. Provide the unified ShippingShipment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingShipment.
 
 ### Example Usage
 
@@ -186,7 +186,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateShippingShipmentRequest(
     shippingShipment: new Shared\ShippingShipment(
         createdAt: Utils\Utils::parseDateTime('2022-09-12T03:11:28.960Z'),
-        id: 'd2499358-a9ae-4b8c-9b4f-00b048018684',
+        id: '7e8ea5c8-0dc2-4d61-8703-bbbb54226751',
         isReturn: false,
         lineitems: [],
         metadata: [],
@@ -196,7 +196,7 @@ $request = new Operations\CreateShippingShipmentRequest(
         serviceCode: 'OVERNIGHT',
         shippedAt: Utils\Utils::parseDateTime('2022-09-12T07:26:48.479Z'),
         status: Shared\ShippingShipmentStatus::Delivered,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-17T17:14:38.154Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-17T19:18:31.505Z'),
     ),
     connectionId: '<id>',
 );
@@ -632,7 +632,7 @@ if ($response->shippingTrackings !== null) {
 
 ## patchShippingLabel
 
-Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body.
+Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -656,17 +656,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchShippingLabelRequest(
     shippingLabel: new Shared\ShippingLabel(
         createdAt: Utils\Utils::parseDateTime('2022-11-18T16:45:38.067Z'),
-        id: 'f8ed702e-2ec6-4948-aebe-3af8c751714b',
+        id: 'efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10',
         isVoided: false,
         labelCost: 40.83653403213248,
         labelCostCurrency: 'USD',
         labelFormat: Shared\LabelFormat::Png,
-        labelUrl: 'https://labels.example.com/f8ed702e-2ec6-4948-aebe-3af8c751714b.pdf',
+        labelUrl: 'https://labels.example.com/efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10.pdf',
         metadata: [],
         serviceCode: 'GIz',
         status: Shared\ShippingLabelStatus::Exception,
         trackingNumber: '0FOIBUJ6DZYJ',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-19T21:07:03.529Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-20T14:53:16.834Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -699,7 +699,7 @@ if ($response->shippingLabel !== null) {
 
 ## patchShippingShipment
 
-Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body.
+Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -723,7 +723,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchShippingShipmentRequest(
     shippingShipment: new Shared\ShippingShipment(
         createdAt: Utils\Utils::parseDateTime('2022-09-12T03:11:28.960Z'),
-        id: 'dd0092e0-1d3b-43d5-8997-b052bcf0227c',
+        id: '7dfe10ad-2c68-4f85-bf96-6d6236bc8bfc',
         isReturn: false,
         lineitems: [],
         metadata: [],
@@ -733,7 +733,7 @@ $request = new Operations\PatchShippingShipmentRequest(
         serviceCode: 'OVERNIGHT',
         shippedAt: Utils\Utils::parseDateTime('2022-09-12T07:26:48.479Z'),
         status: Shared\ShippingShipmentStatus::Delivered,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-17T17:14:38.155Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-17T19:18:31.507Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -868,7 +868,7 @@ if ($response->statusCode === 200) {
 
 ## updateShippingLabel
 
-Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body.
+Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -892,17 +892,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateShippingLabelRequest(
     shippingLabel: new Shared\ShippingLabel(
         createdAt: Utils\Utils::parseDateTime('2022-11-18T16:45:38.067Z'),
-        id: 'f8ed702e-2ec6-4948-aebe-3af8c751714b',
+        id: 'efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10',
         isVoided: false,
         labelCost: 40.83653403213248,
         labelCostCurrency: 'USD',
         labelFormat: Shared\LabelFormat::Png,
-        labelUrl: 'https://labels.example.com/f8ed702e-2ec6-4948-aebe-3af8c751714b.pdf',
+        labelUrl: 'https://labels.example.com/efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10.pdf',
         metadata: [],
         serviceCode: 'GIz',
         status: Shared\ShippingLabelStatus::Exception,
         trackingNumber: '0FOIBUJ6DZYJ',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-19T21:07:03.529Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-20T14:53:16.834Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -935,7 +935,7 @@ if ($response->shippingLabel !== null) {
 
 ## updateShippingShipment
 
-Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body.
+Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -959,7 +959,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateShippingShipmentRequest(
     shippingShipment: new Shared\ShippingShipment(
         createdAt: Utils\Utils::parseDateTime('2022-09-12T03:11:28.960Z'),
-        id: 'dd0092e0-1d3b-43d5-8997-b052bcf0227c',
+        id: '7dfe10ad-2c68-4f85-bf96-6d6236bc8bfc',
         isReturn: false,
         lineitems: [],
         metadata: [],
@@ -969,7 +969,7 @@ $request = new Operations\UpdateShippingShipmentRequest(
         serviceCode: 'OVERNIGHT',
         shippedAt: Utils\Utils::parseDateTime('2022-09-12T07:26:48.479Z'),
         status: Shared\ShippingShipmentStatus::Delivered,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-17T17:14:38.155Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-17T19:18:31.507Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

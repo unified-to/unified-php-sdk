@@ -21,7 +21,7 @@
 
 ## createAccountingCategory
 
-Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Returns the created AccountingCategory.
+Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCategory.
 
 ### Example Usage
 
@@ -46,11 +46,11 @@ $request = new Operations\CreateAccountingCategoryRequest(
     accountingCategory: new Shared\AccountingCategory(
         createdAt: Utils\Utils::parseDateTime('2023-05-30T12:29:04.257Z'),
         description: 'Labore basium corrumpo crinis ars subito pecto.',
-        id: '84d06750-add4-4d61-8dae-7589e75dd0e3',
+        id: 'cb1fbbdb-2aa9-4fe1-b476-2a64287771a5',
         isActive: false,
         metadata: [],
         name: 'Automotive',
-        updatedAt: Utils\Utils::parseDateTime('2025-10-19T21:09:25.556Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-21T05:40:46.773Z'),
     ),
     connectionId: '<id>',
 );
@@ -82,7 +82,7 @@ if ($response->accountingCategory !== null) {
 
 ## createTicketingCategory
 
-Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Returns the created TicketingCategory.
+Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCategory.
 
 ### Example Usage
 
@@ -107,11 +107,11 @@ $request = new Operations\CreateTicketingCategoryRequest(
     ticketingCategory: new Shared\TicketingCategory(
         createdAt: Utils\Utils::parseDateTime('2019-10-19T22:02:51.067Z'),
         description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-        id: '33220602-d8b5-442f-9de2-2779a97b8519',
+        id: 'f37be81a-b9f3-4261-b8c5-15ee623b3239',
         isActive: true,
         metadata: [],
         name: 'tempus',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-05T18:03:07.081Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-07T13:02:43.045Z'),
     ),
     connectionId: '<id>',
 );
@@ -446,7 +446,7 @@ if ($response->ticketingCategories !== null) {
 
 ## patchAccountingCategory
 
-Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -471,11 +471,11 @@ $request = new Operations\PatchAccountingCategoryRequest(
     accountingCategory: new Shared\AccountingCategory(
         createdAt: Utils\Utils::parseDateTime('2023-05-30T12:29:04.257Z'),
         description: 'Labore basium corrumpo crinis ars subito pecto.',
-        id: '890c80bf-edae-4a72-b1bc-37623eeca869',
+        id: '18fbd069-17c3-4aeb-8ef4-ca8338c0cafe',
         isActive: false,
         metadata: [],
         name: 'Automotive',
-        updatedAt: Utils\Utils::parseDateTime('2025-10-19T21:09:25.559Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-21T05:40:46.777Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -508,7 +508,7 @@ if ($response->accountingCategory !== null) {
 
 ## patchTicketingCategory
 
-Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -533,11 +533,11 @@ $request = new Operations\PatchTicketingCategoryRequest(
     ticketingCategory: new Shared\TicketingCategory(
         createdAt: Utils\Utils::parseDateTime('2019-10-19T22:02:51.067Z'),
         description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-        id: '89136a38-e6b6-4ebf-922f-60a3e5ca36d4',
+        id: 'ebbef4e9-f50f-429b-a161-1c8ed2b14d02',
         isActive: true,
         metadata: [],
         name: 'tempus',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-05T18:03:07.084Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-07T13:02:43.048Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -672,7 +672,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingCategory
 
-Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -697,11 +697,11 @@ $request = new Operations\UpdateAccountingCategoryRequest(
     accountingCategory: new Shared\AccountingCategory(
         createdAt: Utils\Utils::parseDateTime('2023-05-30T12:29:04.257Z'),
         description: 'Labore basium corrumpo crinis ars subito pecto.',
-        id: '890c80bf-edae-4a72-b1bc-37623eeca869',
+        id: '18fbd069-17c3-4aeb-8ef4-ca8338c0cafe',
         isActive: false,
         metadata: [],
         name: 'Automotive',
-        updatedAt: Utils\Utils::parseDateTime('2025-10-19T21:09:25.559Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-21T05:40:46.777Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -734,7 +734,7 @@ if ($response->accountingCategory !== null) {
 
 ## updateTicketingCategory
 
-Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -759,11 +759,11 @@ $request = new Operations\UpdateTicketingCategoryRequest(
     ticketingCategory: new Shared\TicketingCategory(
         createdAt: Utils\Utils::parseDateTime('2019-10-19T22:02:51.067Z'),
         description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-        id: '89136a38-e6b6-4ebf-922f-60a3e5ca36d4',
+        id: 'ebbef4e9-f50f-429b-a161-1c8ed2b14d02',
         isActive: true,
         metadata: [],
         name: 'tempus',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-05T18:03:07.084Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-07T13:02:43.048Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -47,7 +47,7 @@ class Uc
     /**
      * Create a call
      *
-     * Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Returns the created UcCall.
+     * Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcCall.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateUcCallRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateUcCallResponse
@@ -117,7 +117,7 @@ class Uc
     /**
      * Create a comment
      *
-     * Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Returns the created UcComment.
+     * Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcComment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateUcCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateUcCommentResponse
@@ -187,7 +187,7 @@ class Uc
     /**
      * Create a contact
      *
-     * Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Returns the created UcContact.
+     * Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcContact.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateUcContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateUcContactResponse
@@ -257,7 +257,7 @@ class Uc
     /**
      * Create a fax
      *
-     * Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Returns the created UcFax.
+     * Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcFax.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateUcFaxRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateUcFaxResponse
@@ -327,7 +327,7 @@ class Uc
     /**
      * Create a recording
      *
-     * Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Returns the created UcRecording.
+     * Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcRecording.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateUcRecordingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateUcRecordingResponse
@@ -1307,7 +1307,7 @@ class Uc
     /**
      * Update a call
      *
-     * Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+     * Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchUcCallRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchUcCallResponse
@@ -1377,7 +1377,7 @@ class Uc
     /**
      * Update a comment
      *
-     * Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+     * Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchUcCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchUcCommentResponse
@@ -1447,7 +1447,7 @@ class Uc
     /**
      * Update a contact
      *
-     * Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+     * Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchUcContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchUcContactResponse
@@ -1517,7 +1517,7 @@ class Uc
     /**
      * Update a recording
      *
-     * Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+     * Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchUcRecordingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchUcRecordingResponse
@@ -1835,7 +1835,7 @@ class Uc
     /**
      * Update a call
      *
-     * Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+     * Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateUcCallRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateUcCallResponse
@@ -1905,7 +1905,7 @@ class Uc
     /**
      * Update a comment
      *
-     * Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+     * Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateUcCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateUcCommentResponse
@@ -1975,7 +1975,7 @@ class Uc
     /**
      * Update a contact
      *
-     * Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+     * Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateUcContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateUcContactResponse
@@ -2045,7 +2045,7 @@ class Uc
     /**
      * Update a recording
      *
-     * Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+     * Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateUcRecordingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateUcRecordingResponse

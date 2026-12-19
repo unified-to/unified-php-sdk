@@ -47,7 +47,7 @@ class Commerce
     /**
      * Create a collection
      *
-     * Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Returns the created CommerceCollection.
+     * Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCommerceCollectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCommerceCollectionResponse
@@ -117,7 +117,7 @@ class Commerce
     /**
      * Create an inventory
      *
-     * Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Returns the created CommerceInventory.
+     * Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceInventory.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCommerceInventoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCommerceInventoryResponse
@@ -187,7 +187,7 @@ class Commerce
     /**
      * Create an item
      *
-     * Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Returns the created CommerceItem.
+     * Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItem.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCommerceItemRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCommerceItemResponse
@@ -257,7 +257,7 @@ class Commerce
     /**
      * Create an itemvariant
      *
-     * Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body; they are mapped to the provider's API. Returns the created CommerceItemvariant.
+     * Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItemvariant.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCommerceItemvariantRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCommerceItemvariantResponse
@@ -327,7 +327,7 @@ class Commerce
     /**
      * Create a location
      *
-     * Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Returns the created CommerceLocation.
+     * Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceLocation.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCommerceLocationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCommerceLocationResponse
@@ -397,7 +397,7 @@ class Commerce
     /**
      * Create a reservation
      *
-     * Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Returns the created CommerceReservation.
+     * Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReservation.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCommerceReservationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCommerceReservationResponse
@@ -467,7 +467,7 @@ class Commerce
     /**
      * Create a review
      *
-     * Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Returns the created CommerceReview.
+     * Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReview.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCommerceReviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCommerceReviewResponse
@@ -537,7 +537,7 @@ class Commerce
     /**
      * Create a saleschannel
      *
-     * Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Returns the created CommerceSaleschannel.
+     * Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceSaleschannel.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCommerceSaleschannelRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCommerceSaleschannelResponse
@@ -1972,7 +1972,7 @@ class Commerce
     /**
      * Update a collection
      *
-     * Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+     * Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCommerceCollectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCommerceCollectionResponse
@@ -2042,7 +2042,7 @@ class Commerce
     /**
      * Update an inventory
      *
-     * Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+     * Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCommerceInventoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCommerceInventoryResponse
@@ -2112,7 +2112,7 @@ class Commerce
     /**
      * Update an item
      *
-     * Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+     * Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCommerceItemRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCommerceItemResponse
@@ -2182,7 +2182,7 @@ class Commerce
     /**
      * Update an itemvariant
      *
-     * Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body.
+     * Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCommerceItemvariantRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCommerceItemvariantResponse
@@ -2252,7 +2252,7 @@ class Commerce
     /**
      * Update a location
      *
-     * Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+     * Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCommerceLocationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCommerceLocationResponse
@@ -2322,7 +2322,7 @@ class Commerce
     /**
      * Update a reservation
      *
-     * Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+     * Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCommerceReservationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCommerceReservationResponse
@@ -2392,7 +2392,7 @@ class Commerce
     /**
      * Update a review
      *
-     * Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+     * Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCommerceReviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCommerceReviewResponse
@@ -2462,7 +2462,7 @@ class Commerce
     /**
      * Update a saleschannel
      *
-     * Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+     * Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCommerceSaleschannelRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCommerceSaleschannelResponse
@@ -3028,7 +3028,7 @@ class Commerce
     /**
      * Update a collection
      *
-     * Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+     * Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCommerceCollectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCommerceCollectionResponse
@@ -3098,7 +3098,7 @@ class Commerce
     /**
      * Update an inventory
      *
-     * Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+     * Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCommerceInventoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCommerceInventoryResponse
@@ -3168,7 +3168,7 @@ class Commerce
     /**
      * Update an item
      *
-     * Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+     * Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCommerceItemRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCommerceItemResponse
@@ -3238,7 +3238,7 @@ class Commerce
     /**
      * Update an itemvariant
      *
-     * Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body.
+     * Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCommerceItemvariantRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCommerceItemvariantResponse
@@ -3308,7 +3308,7 @@ class Commerce
     /**
      * Update a location
      *
-     * Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+     * Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCommerceLocationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCommerceLocationResponse
@@ -3378,7 +3378,7 @@ class Commerce
     /**
      * Update a reservation
      *
-     * Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+     * Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCommerceReservationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCommerceReservationResponse
@@ -3448,7 +3448,7 @@ class Commerce
     /**
      * Update a review
      *
-     * Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+     * Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCommerceReviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCommerceReviewResponse
@@ -3518,7 +3518,7 @@ class Commerce
     /**
      * Update a saleschannel
      *
-     * Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+     * Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCommerceSaleschannelRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCommerceSaleschannelResponse

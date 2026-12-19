@@ -44,7 +44,7 @@
 
 ## createCalendarBot
 
-Creates a CalendarBot. Provide the unified CalendarBot fields in the request body; they are mapped to the provider's API. Returns the created CalendarBot.
+Creates a CalendarBot. Provide the unified CalendarBot fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarBot.
 
 ### Example Usage
 
@@ -96,7 +96,7 @@ if ($response->calendarBot !== null) {
 
 ## createCalendarCalendar
 
-Creates a CalendarCalendar. Provide the unified CalendarCalendar fields in the request body; they are mapped to the provider's API. Returns the created CalendarCalendar.
+Creates a CalendarCalendar. Provide the unified CalendarCalendar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarCalendar.
 
 ### Example Usage
 
@@ -121,12 +121,12 @@ $request = new Operations\CreateCalendarCalendarRequest(
     calendarCalendar: new Shared\CalendarCalendar(
         createdAt: Utils\Utils::parseDateTime('2020-01-09T23:11:34.147Z'),
         description: 'Suasoria thesaurus omnis condico cognomen.',
-        id: '46e52144-5d42-4661-a194-890b91e55a4c',
+        id: '6657933f-dbce-4f76-b628-4fd742f8271b',
         isPrimary: false,
         metadata: [],
         name: 'Interviews',
         timezone: 'Africa/Bangui',
-        updatedAt: Utils\Utils::parseDateTime('2023-04-24T03:12:06.097Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-25T02:04:33.794Z'),
     ),
     connectionId: '<id>',
 );
@@ -158,7 +158,7 @@ if ($response->calendarCalendar !== null) {
 
 ## createCalendarEvent
 
-Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Returns the created CalendarEvent.
+Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarEvent.
 
 ### Example Usage
 
@@ -184,9 +184,9 @@ $request = new Operations\CreateCalendarEventRequest(
         attachments: [],
         conference: [],
         createdAt: '2019-08-04T14:33:51.814Z',
-        endAt: '2020-05-30T15:25:35.636Z',
+        endAt: '2020-05-30T20:48:30.842Z',
         hasConference: false,
-        id: '4886849f-98a1-4d08-94cc-56b4fa15585f',
+        id: '80577976-5790-48cf-8753-4c2945c756b9',
         isAllDay: false,
         isFree: false,
         isPrivate: false,
@@ -196,15 +196,15 @@ $request = new Operations\CreateCalendarEventRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 4,
-                endAt: Utils\Utils::parseDateTime('2025-05-08T04:13:16.622Z'),
+                endAt: Utils\Utils::parseDateTime('2025-05-09T17:57:17.294Z'),
                 excludedDates: [
-                    '2024-03-09T07:28:52.855Z',
+                    '2024-03-10T13:35:37.378Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Yearly,
                 includedDates: [
-                    '2023-08-07T00:50:15.456Z',
-                    '2025-03-08T03:12:10.960Z',
-                    '2024-05-08T19:07:56.543Z',
+                    '2023-08-08T03:05:18.202Z',
+                    '2025-03-09T15:50:29.740Z',
+                    '2024-05-10T02:19:46.992Z',
                 ],
                 interval: 7,
                 onDays: [
@@ -541,11 +541,11 @@ $request = new Operations\CreateCalendarEventRequest(
                 weekStart: Shared\WeekStart::Tu,
             ),
         ],
-        startAt: '2020-05-30T06:00:00.159Z',
+        startAt: '2020-05-30T11:22:30.001Z',
         status: Shared\CalendarEventStatus::Confirmed,
         subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
         timezone: 'Europe/Moscow',
-        updatedAt: '2020-07-07T08:58:09.556Z',
+        updatedAt: '2020-07-07T15:01:41.286Z',
         webUrl: 'https://good-natured-numeracy.net',
     ),
     connectionId: '<id>',
@@ -578,7 +578,7 @@ if ($response->calendarEvent !== null) {
 
 ## createCalendarLink
 
-Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Returns the created CalendarLink.
+Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarLink.
 
 ### Example Usage
 
@@ -603,13 +603,13 @@ $request = new Operations\CreateCalendarLinkRequest(
         createdAt: '2023-03-07T13:34:11.959Z',
         description: 'Vito confero utilis.',
         duration: 74,
-        id: '3d11e0dd-0b93-41b3-b58d-4023f6bca369',
+        id: '2c20769c-ab90-47bf-88dc-75f11a556c5d',
         isActive: true,
         metadata: [],
         name: 'Animus anser.',
         priceAmount: 44,
         priceCurrency: 'USD',
-        updatedAt: '2024-03-31T15:21:15.942Z',
+        updatedAt: '2024-04-01T04:59:48.166Z',
         url: 'https://whirlwind-entry.name',
     ),
     connectionId: '<id>',
@@ -642,7 +642,7 @@ if ($response->calendarLink !== null) {
 
 ## createCalendarWebinar
 
-Creates a CalendarWebinar. Provide the unified CalendarWebinar fields in the request body; they are mapped to the provider's API. Returns the created CalendarWebinar.
+Creates a CalendarWebinar. Provide the unified CalendarWebinar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarWebinar.
 
 ### Example Usage
 
@@ -667,10 +667,10 @@ $request = new Operations\CreateCalendarWebinarRequest(
     calendarWebinar: new Shared\CalendarWebinar(
         conference: [],
         createdAt: Utils\Utils::parseDateTime('2022-07-06T11:45:14.631Z'),
-        endAt: Utils\Utils::parseDateTime('2025-12-11T16:52:37.887Z'),
+        endAt: Utils\Utils::parseDateTime('2025-12-13T06:09:03.090Z'),
         hasPolls: false,
         hasRecording: false,
-        id: '8b3442b4-a68d-4abb-ae69-21e085ce74fa',
+        id: '7debd8fd-62a5-41cb-bf1d-2793361b3153',
         isAutoApprove: false,
         isEnabled: true,
         isWebcast: false,
@@ -680,13 +680,13 @@ $request = new Operations\CreateCalendarWebinarRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 10,
-                endAt: Utils\Utils::parseDateTime('2023-09-15T22:05:50.344Z'),
+                endAt: Utils\Utils::parseDateTime('2023-09-16T11:04:03.017Z'),
                 excludedDates: [
-                    '2025-03-19T15:21:40.971Z',
+                    '2025-03-20T20:41:53.746Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Monthly,
                 includedDates: [
-                    '2024-05-22T07:58:40.321Z',
+                    '2024-05-23T04:21:36.935Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -1077,16 +1077,16 @@ $request = new Operations\CreateCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 3,
-                endAt: Utils\Utils::parseDateTime('2022-10-03T19:23:44.804Z'),
+                endAt: Utils\Utils::parseDateTime('2022-10-03T22:03:00.759Z'),
                 excludedDates: [
-                    '2024-09-30T09:35:48.029Z',
-                    '2024-09-14T07:04:32.839Z',
+                    '2024-10-01T09:52:27.226Z',
+                    '2024-09-15T06:52:28.997Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Daily,
                 includedDates: [
-                    '2024-04-16T23:38:43.532Z',
-                    '2026-03-01T04:04:29.403Z',
-                    '2023-08-28T22:31:42.109Z',
+                    '2024-04-17T18:58:38.437Z',
+                    '2026-03-02T19:42:36.538Z',
+                    '2023-08-29T10:57:50.927Z',
                 ],
                 interval: 1,
                 onDays: [
@@ -1230,16 +1230,16 @@ $request = new Operations\CreateCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 8,
-                endAt: Utils\Utils::parseDateTime('2026-09-18T08:31:42.187Z'),
+                endAt: Utils\Utils::parseDateTime('2026-09-20T06:08:33.669Z'),
                 excludedDates: [
-                    '2023-07-01T05:13:47.552Z',
-                    '2023-06-19T20:30:29.181Z',
+                    '2023-07-01T15:55:13.981Z',
+                    '2023-06-20T06:51:39.866Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Weekly,
                 includedDates: [
-                    '2024-04-25T07:31:34.649Z',
-                    '2023-09-03T23:01:20.173Z',
-                    '2024-10-26T12:21:23.916Z',
+                    '2024-04-26T03:06:20.587Z',
+                    '2023-09-04T11:38:13.119Z',
+                    '2024-10-27T13:24:37.092Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -1392,11 +1392,11 @@ $request = new Operations\CreateCalendarWebinarRequest(
         registrantPassword: '0W7J6Dhk',
         requireAddress: false,
         requireJobTitle: false,
-        startAt: Utils\Utils::parseDateTime('2025-06-06T23:20:23.412Z'),
+        startAt: Utils\Utils::parseDateTime('2025-06-08T07:02:03.768Z'),
         status: Shared\CalendarWebinarStatus::Tentative,
         subject: 'Ex cubo ancilla cresco textor.',
         timezone: 'Pacific/Pohnpei',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-25T17:20:02.186Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-27T16:58:48.074Z'),
         webUrl: 'https://nervous-perp.name/',
     ),
     connectionId: '<id>',
@@ -2287,7 +2287,7 @@ if ($response->calendarWebinars !== null) {
 
 ## patchCalendarBot
 
-Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body.
+Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2340,7 +2340,7 @@ if ($response->calendarBot !== null) {
 
 ## patchCalendarCalendar
 
-Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body.
+Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2365,12 +2365,12 @@ $request = new Operations\PatchCalendarCalendarRequest(
     calendarCalendar: new Shared\CalendarCalendar(
         createdAt: Utils\Utils::parseDateTime('2020-01-09T23:11:34.147Z'),
         description: 'Suasoria thesaurus omnis condico cognomen.',
-        id: '287468cd-3075-4706-bd68-3304683c972a',
+        id: '457ad3d1-d395-4776-8688-d13d8ea17525',
         isPrimary: false,
         metadata: [],
         name: 'Interviews',
         timezone: 'Africa/Bangui',
-        updatedAt: Utils\Utils::parseDateTime('2023-04-24T03:12:06.100Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-25T02:04:33.796Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2403,7 +2403,7 @@ if ($response->calendarCalendar !== null) {
 
 ## patchCalendarEvent
 
-Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2429,9 +2429,9 @@ $request = new Operations\PatchCalendarEventRequest(
         attachments: [],
         conference: [],
         createdAt: '2019-08-04T14:33:51.814Z',
-        endAt: '2020-05-30T15:25:35.638Z',
+        endAt: '2020-05-30T20:48:30.844Z',
         hasConference: false,
-        id: 'ea04ba0c-a4fe-419f-b20a-b7f97876d06f',
+        id: '2928ed59-115b-4e04-8ef4-402bf2b6f929',
         isAllDay: false,
         isFree: false,
         isPrivate: false,
@@ -2441,15 +2441,15 @@ $request = new Operations\PatchCalendarEventRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 4,
-                endAt: Utils\Utils::parseDateTime('2025-05-08T04:13:16.634Z'),
+                endAt: Utils\Utils::parseDateTime('2025-05-09T17:57:17.309Z'),
                 excludedDates: [
-                    '2024-03-09T07:28:52.864Z',
+                    '2024-03-10T13:35:37.390Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Yearly,
                 includedDates: [
-                    '2023-08-07T00:50:15.464Z',
-                    '2025-03-08T03:12:10.972Z',
-                    '2024-05-08T19:07:56.553Z',
+                    '2023-08-08T03:05:18.212Z',
+                    '2025-03-09T15:50:29.754Z',
+                    '2024-05-10T02:19:47.005Z',
                 ],
                 interval: 7,
                 onDays: [
@@ -2786,11 +2786,11 @@ $request = new Operations\PatchCalendarEventRequest(
                 weekStart: Shared\WeekStart::Tu,
             ),
         ],
-        startAt: '2020-05-30T06:00:00.161Z',
+        startAt: '2020-05-30T11:22:30.003Z',
         status: Shared\CalendarEventStatus::Confirmed,
         subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
         timezone: 'Europe/Moscow',
-        updatedAt: '2020-07-07T08:58:09.558Z',
+        updatedAt: '2020-07-07T15:01:41.288Z',
         webUrl: 'https://good-natured-numeracy.net',
     ),
     connectionId: '<id>',
@@ -2824,7 +2824,7 @@ if ($response->calendarEvent !== null) {
 
 ## patchCalendarLink
 
-Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2849,13 +2849,13 @@ $request = new Operations\PatchCalendarLinkRequest(
         createdAt: '2023-03-07T13:34:11.959Z',
         description: 'Vito confero utilis.',
         duration: 74,
-        id: 'a9e6783b-6706-4634-81be-618c7f2a7a0d',
+        id: '44a42f97-0bbd-4f26-a769-a4c4612d5380',
         isActive: true,
         metadata: [],
         name: 'Animus anser.',
         priceAmount: 44,
         priceCurrency: 'USD',
-        updatedAt: '2024-03-31T15:21:15.943Z',
+        updatedAt: '2024-04-01T04:59:48.168Z',
         url: 'https://whirlwind-entry.name',
     ),
     connectionId: '<id>',
@@ -2889,7 +2889,7 @@ if ($response->calendarLink !== null) {
 
 ## patchCalendarWebinar
 
-Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body.
+Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2914,10 +2914,10 @@ $request = new Operations\PatchCalendarWebinarRequest(
     calendarWebinar: new Shared\CalendarWebinar(
         conference: [],
         createdAt: Utils\Utils::parseDateTime('2022-07-06T11:45:14.631Z'),
-        endAt: Utils\Utils::parseDateTime('2025-12-11T16:52:37.899Z'),
+        endAt: Utils\Utils::parseDateTime('2025-12-13T06:09:03.104Z'),
         hasPolls: false,
         hasRecording: false,
-        id: '6ffbfc5a-25b2-435c-9597-7eea61f4b08d',
+        id: '20cf3e78-c9f0-47f0-8876-7b28f1009430',
         isAutoApprove: false,
         isEnabled: true,
         isWebcast: false,
@@ -2927,13 +2927,13 @@ $request = new Operations\PatchCalendarWebinarRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 10,
-                endAt: Utils\Utils::parseDateTime('2023-09-15T22:05:50.349Z'),
+                endAt: Utils\Utils::parseDateTime('2023-09-16T11:04:03.021Z'),
                 excludedDates: [
-                    '2025-03-19T15:21:40.981Z',
+                    '2025-03-20T20:41:53.757Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Monthly,
                 includedDates: [
-                    '2024-05-22T07:58:40.328Z',
+                    '2024-05-23T04:21:36.942Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -3324,16 +3324,16 @@ $request = new Operations\PatchCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 3,
-                endAt: Utils\Utils::parseDateTime('2022-10-03T19:23:44.805Z'),
+                endAt: Utils\Utils::parseDateTime('2022-10-03T22:03:00.760Z'),
                 excludedDates: [
-                    '2024-09-30T09:35:48.037Z',
-                    '2024-09-14T07:04:32.847Z',
+                    '2024-10-01T09:52:27.235Z',
+                    '2024-09-15T06:52:29.007Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Daily,
                 includedDates: [
-                    '2024-04-16T23:38:43.539Z',
-                    '2026-03-01T04:04:29.416Z',
-                    '2023-08-28T22:31:42.113Z',
+                    '2024-04-17T18:58:38.445Z',
+                    '2026-03-02T19:42:36.553Z',
+                    '2023-08-29T10:57:50.932Z',
                 ],
                 interval: 1,
                 onDays: [
@@ -3477,16 +3477,16 @@ $request = new Operations\PatchCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 8,
-                endAt: Utils\Utils::parseDateTime('2026-09-18T08:31:42.202Z'),
+                endAt: Utils\Utils::parseDateTime('2026-09-20T06:08:33.687Z'),
                 excludedDates: [
-                    '2023-07-01T05:13:47.556Z',
-                    '2023-06-19T20:30:29.184Z',
+                    '2023-07-01T15:55:13.985Z',
+                    '2023-06-20T06:51:39.870Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Weekly,
                 includedDates: [
-                    '2024-04-25T07:31:34.656Z',
-                    '2023-09-03T23:01:20.177Z',
-                    '2024-10-26T12:21:23.924Z',
+                    '2024-04-26T03:06:20.594Z',
+                    '2023-09-04T11:38:13.123Z',
+                    '2024-10-27T13:24:37.101Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -3639,11 +3639,11 @@ $request = new Operations\PatchCalendarWebinarRequest(
         registrantPassword: '0W7J6Dhk',
         requireAddress: false,
         requireJobTitle: false,
-        startAt: Utils\Utils::parseDateTime('2025-06-06T23:20:23.422Z'),
+        startAt: Utils\Utils::parseDateTime('2025-06-08T07:02:03.780Z'),
         status: Shared\CalendarWebinarStatus::Tentative,
         subject: 'Ex cubo ancilla cresco textor.',
         timezone: 'Pacific/Pohnpei',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-25T17:20:02.202Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-27T16:58:48.091Z'),
         webUrl: 'https://nervous-perp.name/',
     ),
     connectionId: '<id>',
@@ -3932,7 +3932,7 @@ if ($response->statusCode === 200) {
 
 ## updateCalendarBot
 
-Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body.
+Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3985,7 +3985,7 @@ if ($response->calendarBot !== null) {
 
 ## updateCalendarCalendar
 
-Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body.
+Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4010,12 +4010,12 @@ $request = new Operations\UpdateCalendarCalendarRequest(
     calendarCalendar: new Shared\CalendarCalendar(
         createdAt: Utils\Utils::parseDateTime('2020-01-09T23:11:34.147Z'),
         description: 'Suasoria thesaurus omnis condico cognomen.',
-        id: '287468cd-3075-4706-bd68-3304683c972a',
+        id: '457ad3d1-d395-4776-8688-d13d8ea17525',
         isPrimary: false,
         metadata: [],
         name: 'Interviews',
         timezone: 'Africa/Bangui',
-        updatedAt: Utils\Utils::parseDateTime('2023-04-24T03:12:06.100Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-25T02:04:33.796Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4048,7 +4048,7 @@ if ($response->calendarCalendar !== null) {
 
 ## updateCalendarEvent
 
-Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4074,9 +4074,9 @@ $request = new Operations\UpdateCalendarEventRequest(
         attachments: [],
         conference: [],
         createdAt: '2019-08-04T14:33:51.814Z',
-        endAt: '2020-05-30T15:25:35.638Z',
+        endAt: '2020-05-30T20:48:30.844Z',
         hasConference: false,
-        id: 'ea04ba0c-a4fe-419f-b20a-b7f97876d06f',
+        id: '2928ed59-115b-4e04-8ef4-402bf2b6f929',
         isAllDay: false,
         isFree: false,
         isPrivate: false,
@@ -4086,15 +4086,15 @@ $request = new Operations\UpdateCalendarEventRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 4,
-                endAt: Utils\Utils::parseDateTime('2025-05-08T04:13:16.634Z'),
+                endAt: Utils\Utils::parseDateTime('2025-05-09T17:57:17.309Z'),
                 excludedDates: [
-                    '2024-03-09T07:28:52.864Z',
+                    '2024-03-10T13:35:37.390Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Yearly,
                 includedDates: [
-                    '2023-08-07T00:50:15.464Z',
-                    '2025-03-08T03:12:10.972Z',
-                    '2024-05-08T19:07:56.553Z',
+                    '2023-08-08T03:05:18.212Z',
+                    '2025-03-09T15:50:29.754Z',
+                    '2024-05-10T02:19:47.005Z',
                 ],
                 interval: 7,
                 onDays: [
@@ -4431,11 +4431,11 @@ $request = new Operations\UpdateCalendarEventRequest(
                 weekStart: Shared\WeekStart::Tu,
             ),
         ],
-        startAt: '2020-05-30T06:00:00.161Z',
+        startAt: '2020-05-30T11:22:30.003Z',
         status: Shared\CalendarEventStatus::Confirmed,
         subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
         timezone: 'Europe/Moscow',
-        updatedAt: '2020-07-07T08:58:09.558Z',
+        updatedAt: '2020-07-07T15:01:41.288Z',
         webUrl: 'https://good-natured-numeracy.net',
     ),
     connectionId: '<id>',
@@ -4469,7 +4469,7 @@ if ($response->calendarEvent !== null) {
 
 ## updateCalendarLink
 
-Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4494,13 +4494,13 @@ $request = new Operations\UpdateCalendarLinkRequest(
         createdAt: '2023-03-07T13:34:11.959Z',
         description: 'Vito confero utilis.',
         duration: 74,
-        id: 'a9e6783b-6706-4634-81be-618c7f2a7a0d',
+        id: '44a42f97-0bbd-4f26-a769-a4c4612d5380',
         isActive: true,
         metadata: [],
         name: 'Animus anser.',
         priceAmount: 44,
         priceCurrency: 'USD',
-        updatedAt: '2024-03-31T15:21:15.943Z',
+        updatedAt: '2024-04-01T04:59:48.168Z',
         url: 'https://whirlwind-entry.name',
     ),
     connectionId: '<id>',
@@ -4534,7 +4534,7 @@ if ($response->calendarLink !== null) {
 
 ## updateCalendarWebinar
 
-Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body.
+Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4559,10 +4559,10 @@ $request = new Operations\UpdateCalendarWebinarRequest(
     calendarWebinar: new Shared\CalendarWebinar(
         conference: [],
         createdAt: Utils\Utils::parseDateTime('2022-07-06T11:45:14.631Z'),
-        endAt: Utils\Utils::parseDateTime('2025-12-11T16:52:37.899Z'),
+        endAt: Utils\Utils::parseDateTime('2025-12-13T06:09:03.104Z'),
         hasPolls: false,
         hasRecording: false,
-        id: '6ffbfc5a-25b2-435c-9597-7eea61f4b08d',
+        id: '20cf3e78-c9f0-47f0-8876-7b28f1009430',
         isAutoApprove: false,
         isEnabled: true,
         isWebcast: false,
@@ -4572,13 +4572,13 @@ $request = new Operations\UpdateCalendarWebinarRequest(
         recurrence: [
             new Shared\CalendarEventRecurrence(
                 count: 10,
-                endAt: Utils\Utils::parseDateTime('2023-09-15T22:05:50.349Z'),
+                endAt: Utils\Utils::parseDateTime('2023-09-16T11:04:03.021Z'),
                 excludedDates: [
-                    '2025-03-19T15:21:40.981Z',
+                    '2025-03-20T20:41:53.757Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Monthly,
                 includedDates: [
-                    '2024-05-22T07:58:40.328Z',
+                    '2024-05-23T04:21:36.942Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -4969,16 +4969,16 @@ $request = new Operations\UpdateCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 3,
-                endAt: Utils\Utils::parseDateTime('2022-10-03T19:23:44.805Z'),
+                endAt: Utils\Utils::parseDateTime('2022-10-03T22:03:00.760Z'),
                 excludedDates: [
-                    '2024-09-30T09:35:48.037Z',
-                    '2024-09-14T07:04:32.847Z',
+                    '2024-10-01T09:52:27.235Z',
+                    '2024-09-15T06:52:29.007Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Daily,
                 includedDates: [
-                    '2024-04-16T23:38:43.539Z',
-                    '2026-03-01T04:04:29.416Z',
-                    '2023-08-28T22:31:42.113Z',
+                    '2024-04-17T18:58:38.445Z',
+                    '2026-03-02T19:42:36.553Z',
+                    '2023-08-29T10:57:50.932Z',
                 ],
                 interval: 1,
                 onDays: [
@@ -5122,16 +5122,16 @@ $request = new Operations\UpdateCalendarWebinarRequest(
             ),
             new Shared\CalendarEventRecurrence(
                 count: 8,
-                endAt: Utils\Utils::parseDateTime('2026-09-18T08:31:42.202Z'),
+                endAt: Utils\Utils::parseDateTime('2026-09-20T06:08:33.687Z'),
                 excludedDates: [
-                    '2023-07-01T05:13:47.556Z',
-                    '2023-06-19T20:30:29.184Z',
+                    '2023-07-01T15:55:13.985Z',
+                    '2023-06-20T06:51:39.870Z',
                 ],
                 frequency: Shared\CalendarEventRecurrenceFrequency::Weekly,
                 includedDates: [
-                    '2024-04-25T07:31:34.656Z',
-                    '2023-09-03T23:01:20.177Z',
-                    '2024-10-26T12:21:23.924Z',
+                    '2024-04-26T03:06:20.594Z',
+                    '2023-09-04T11:38:13.123Z',
+                    '2024-10-27T13:24:37.101Z',
                 ],
                 interval: 8,
                 onDays: [
@@ -5284,11 +5284,11 @@ $request = new Operations\UpdateCalendarWebinarRequest(
         registrantPassword: '0W7J6Dhk',
         requireAddress: false,
         requireJobTitle: false,
-        startAt: Utils\Utils::parseDateTime('2025-06-06T23:20:23.422Z'),
+        startAt: Utils\Utils::parseDateTime('2025-06-08T07:02:03.780Z'),
         status: Shared\CalendarWebinarStatus::Tentative,
         subject: 'Ex cubo ancilla cresco textor.',
         timezone: 'Pacific/Pohnpei',
-        updatedAt: Utils\Utils::parseDateTime('2026-11-25T17:20:02.202Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-27T16:58:48.091Z'),
         webUrl: 'https://nervous-perp.name/',
     ),
     connectionId: '<id>',

@@ -13,7 +13,7 @@
 
 ## createRepoRepository
 
-Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Returns the created RepoRepository.
+Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoRepository.
 
 ### Example Usage
 
@@ -38,11 +38,11 @@ $request = new Operations\CreateRepoRepositoryRequest(
     repoRepository: new Shared\RepoRepository(
         createdAt: Utils\Utils::parseDateTime('2023-06-12T09:42:00.080Z'),
         description: 'Armarium suus depono apostolus.',
-        id: '2d08f838-7cd4-43f2-9220-6507e2928d26',
+        id: '360e674a-9677-4ded-bb8c-bfcbec96996b',
         isPrivate: false,
         metadata: [],
         name: 'intently-book',
-        updatedAt: Utils\Utils::parseDateTime('2024-03-13T06:51:41.541Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-03-13T17:12:01.601Z'),
         webUrl: 'https://evil-pantyhose.name',
     ),
     connectionId: '<id>',
@@ -176,7 +176,7 @@ if ($response->repoRepositories !== null) {
 
 ## patchRepoRepository
 
-Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -201,11 +201,11 @@ $request = new Operations\PatchRepoRepositoryRequest(
     repoRepository: new Shared\RepoRepository(
         createdAt: Utils\Utils::parseDateTime('2023-06-12T09:42:00.080Z'),
         description: 'Armarium suus depono apostolus.',
-        id: '4841593e-2f3a-4042-873e-52ac74355ec1',
+        id: '4e0b7bcb-01d2-4912-8324-17047c57ccca',
         isPrivate: false,
         metadata: [],
         name: 'intently-book',
-        updatedAt: Utils\Utils::parseDateTime('2024-03-13T06:51:41.542Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-03-13T17:12:01.602Z'),
         webUrl: 'https://evil-pantyhose.name',
     ),
     connectionId: '<id>',
@@ -290,7 +290,7 @@ if ($response->statusCode === 200) {
 
 ## updateRepoRepository
 
-Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -315,11 +315,11 @@ $request = new Operations\UpdateRepoRepositoryRequest(
     repoRepository: new Shared\RepoRepository(
         createdAt: Utils\Utils::parseDateTime('2023-06-12T09:42:00.080Z'),
         description: 'Armarium suus depono apostolus.',
-        id: '4841593e-2f3a-4042-873e-52ac74355ec1',
+        id: '4e0b7bcb-01d2-4912-8324-17047c57ccca',
         isPrivate: false,
         metadata: [],
         name: 'intently-book',
-        updatedAt: Utils\Utils::parseDateTime('2024-03-13T06:51:41.542Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-03-13T17:12:01.602Z'),
         webUrl: 'https://evil-pantyhose.name',
     ),
     connectionId: '<id>',

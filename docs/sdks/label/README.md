@@ -13,7 +13,7 @@
 
 ## createShippingLabel
 
-Creates a ShippingLabel. Provide the unified ShippingLabel fields in the request body; they are mapped to the provider's API. Returns the created ShippingLabel.
+Creates a ShippingLabel. Provide the unified ShippingLabel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingLabel.
 
 ### Example Usage
 
@@ -37,17 +37,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateShippingLabelRequest(
     shippingLabel: new Shared\ShippingLabel(
         createdAt: Utils\Utils::parseDateTime('2022-11-18T16:45:38.067Z'),
-        id: 'e86ac1d3-d8fd-4ef1-983c-3a9a721486e0',
+        id: 'b89312ae-394c-43dc-ac39-e742dab6df7a',
         isVoided: false,
         labelCost: 40.83653403213248,
         labelCostCurrency: 'USD',
         labelFormat: Shared\LabelFormat::Png,
-        labelUrl: 'https://labels.example.com/e86ac1d3-d8fd-4ef1-983c-3a9a721486e0.pdf',
+        labelUrl: 'https://labels.example.com/b89312ae-394c-43dc-ac39-e742dab6df7a.pdf',
         metadata: [],
         serviceCode: 'GIz',
         status: Shared\ShippingLabelStatus::Exception,
         trackingNumber: '0FOIBUJ6DZYJ',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-19T21:07:03.527Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-20T14:53:16.832Z'),
     ),
     connectionId: '<id>',
 );
@@ -180,7 +180,7 @@ if ($response->shippingLabels !== null) {
 
 ## patchShippingLabel
 
-Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body.
+Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -204,17 +204,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchShippingLabelRequest(
     shippingLabel: new Shared\ShippingLabel(
         createdAt: Utils\Utils::parseDateTime('2022-11-18T16:45:38.067Z'),
-        id: 'f8ed702e-2ec6-4948-aebe-3af8c751714b',
+        id: 'efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10',
         isVoided: false,
         labelCost: 40.83653403213248,
         labelCostCurrency: 'USD',
         labelFormat: Shared\LabelFormat::Png,
-        labelUrl: 'https://labels.example.com/f8ed702e-2ec6-4948-aebe-3af8c751714b.pdf',
+        labelUrl: 'https://labels.example.com/efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10.pdf',
         metadata: [],
         serviceCode: 'GIz',
         status: Shared\ShippingLabelStatus::Exception,
         trackingNumber: '0FOIBUJ6DZYJ',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-19T21:07:03.529Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-20T14:53:16.834Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -298,7 +298,7 @@ if ($response->statusCode === 200) {
 
 ## updateShippingLabel
 
-Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body.
+Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -322,17 +322,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateShippingLabelRequest(
     shippingLabel: new Shared\ShippingLabel(
         createdAt: Utils\Utils::parseDateTime('2022-11-18T16:45:38.067Z'),
-        id: 'f8ed702e-2ec6-4948-aebe-3af8c751714b',
+        id: 'efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10',
         isVoided: false,
         labelCost: 40.83653403213248,
         labelCostCurrency: 'USD',
         labelFormat: Shared\LabelFormat::Png,
-        labelUrl: 'https://labels.example.com/f8ed702e-2ec6-4948-aebe-3af8c751714b.pdf',
+        labelUrl: 'https://labels.example.com/efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10.pdf',
         metadata: [],
         serviceCode: 'GIz',
         status: Shared\ShippingLabelStatus::Exception,
         trackingNumber: '0FOIBUJ6DZYJ',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-19T21:07:03.529Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-20T14:53:16.834Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

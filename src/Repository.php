@@ -47,7 +47,7 @@ class Repository
     /**
      * Create a repository
      *
-     * Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Returns the created RepoRepository.
+     * Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoRepository.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateRepoRepositoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateRepoRepositoryResponse
@@ -247,7 +247,7 @@ class Repository
     /**
      * Update a repository
      *
-     * Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+     * Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchRepoRepositoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchRepoRepositoryResponse
@@ -379,7 +379,7 @@ class Repository
     /**
      * Update a repository
      *
-     * Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+     * Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateRepoRepositoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateRepoRepositoryResponse

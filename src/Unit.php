@@ -47,7 +47,7 @@ class Unit
     /**
      * Create an unit
      *
-     * Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Returns the created PropertyUnit.
+     * Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyUnit.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePropertyUnitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePropertyUnitResponse
@@ -247,7 +247,7 @@ class Unit
     /**
      * Update an unit
      *
-     * Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+     * Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPropertyUnitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPropertyUnitResponse
@@ -379,7 +379,7 @@ class Unit
     /**
      * Update an unit
      *
-     * Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+     * Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePropertyUnitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePropertyUnitResponse

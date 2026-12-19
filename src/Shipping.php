@@ -47,7 +47,7 @@ class Shipping
     /**
      * Create a label
      *
-     * Creates a ShippingLabel. Provide the unified ShippingLabel fields in the request body; they are mapped to the provider's API. Returns the created ShippingLabel.
+     * Creates a ShippingLabel. Provide the unified ShippingLabel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingLabel.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateShippingLabelRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateShippingLabelResponse
@@ -117,7 +117,7 @@ class Shipping
     /**
      * Create a rate
      *
-     * Creates a ShippingRate. Provide the unified ShippingRate fields in the request body; they are mapped to the provider's API. Returns the created ShippingRate.
+     * Creates a ShippingRate. Provide the unified ShippingRate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingRate.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateShippingRateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateShippingRateResponse
@@ -187,7 +187,7 @@ class Shipping
     /**
      * Create a shipment
      *
-     * Creates a ShippingShipment. Provide the unified ShippingShipment fields in the request body; they are mapped to the provider's API. Returns the created ShippingShipment.
+     * Creates a ShippingShipment. Provide the unified ShippingShipment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingShipment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateShippingShipmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateShippingShipmentResponse
@@ -777,7 +777,7 @@ class Shipping
     /**
      * Update a label
      *
-     * Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body.
+     * Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchShippingLabelRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchShippingLabelResponse
@@ -847,7 +847,7 @@ class Shipping
     /**
      * Update a shipment
      *
-     * Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body.
+     * Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchShippingShipmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchShippingShipmentResponse
@@ -1041,7 +1041,7 @@ class Shipping
     /**
      * Update a label
      *
-     * Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body.
+     * Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateShippingLabelRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateShippingLabelResponse
@@ -1111,7 +1111,7 @@ class Shipping
     /**
      * Update a shipment
      *
-     * Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body.
+     * Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateShippingShipmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateShippingShipmentResponse

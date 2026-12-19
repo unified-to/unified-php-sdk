@@ -13,7 +13,7 @@
 
 ## createComputeSnapshot
 
-Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Returns the created ComputeSnapshot.
+Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeSnapshot.
 
 ### Example Usage
 
@@ -37,13 +37,13 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateComputeSnapshotRequest(
     computeSnapshot: new Shared\ComputeSnapshot(
         createdAt: Utils\Utils::parseDateTime('2021-09-24T14:40:06.110Z'),
-        id: '13e3b0e6-c690-437e-baf6-52532b20388a',
+        id: '8c0da5b9-e072-43dd-a504-104d13b1e402',
         metadata: [],
         name: 'snap-cito',
         sizeMb: 169984,
         status: Shared\ComputeSnapshotStatus::Deleting,
         type: Shared\ComputeSnapshotType::Disk,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-20T13:53:00.556Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-22T08:50:28.625Z'),
     ),
     connectionId: '<id>',
 );
@@ -176,7 +176,7 @@ if ($response->computeSnapshots !== null) {
 
 ## patchComputeSnapshot
 
-Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -200,13 +200,13 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchComputeSnapshotRequest(
     computeSnapshot: new Shared\ComputeSnapshot(
         createdAt: Utils\Utils::parseDateTime('2021-09-24T14:40:06.110Z'),
-        id: 'b0333737-b12a-4e0a-9a60-ffd487f65036',
+        id: '0e300904-c586-4894-be5a-dd6b351886d0',
         metadata: [],
         name: 'snap-cito',
         sizeMb: 169984,
         status: Shared\ComputeSnapshotStatus::Deleting,
         type: Shared\ComputeSnapshotType::Disk,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-20T13:53:00.560Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-22T08:50:28.629Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -290,7 +290,7 @@ if ($response->statusCode === 200) {
 
 ## updateComputeSnapshot
 
-Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -314,13 +314,13 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateComputeSnapshotRequest(
     computeSnapshot: new Shared\ComputeSnapshot(
         createdAt: Utils\Utils::parseDateTime('2021-09-24T14:40:06.110Z'),
-        id: 'b0333737-b12a-4e0a-9a60-ffd487f65036',
+        id: '0e300904-c586-4894-be5a-dd6b351886d0',
         metadata: [],
         name: 'snap-cito',
         sizeMb: 169984,
         status: Shared\ComputeSnapshotStatus::Deleting,
         type: Shared\ComputeSnapshotType::Disk,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-20T13:53:00.560Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-22T08:50:28.629Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

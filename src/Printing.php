@@ -47,7 +47,7 @@ class Printing
     /**
      * Create a file
      *
-     * Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider's API. Returns the created PrintingFile.
+     * Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingFile.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePrintingFileRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePrintingFileResponse
@@ -117,7 +117,7 @@ class Printing
     /**
      * Create an order
      *
-     * Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Returns the created PrintingOrder.
+     * Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingOrder.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePrintingOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePrintingOrderResponse
@@ -187,7 +187,7 @@ class Printing
     /**
      * Create a quote
      *
-     * Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Returns the created PrintingQuote.
+     * Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingQuote.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePrintingQuoteRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePrintingQuoteResponse
@@ -777,7 +777,7 @@ class Printing
     /**
      * Update an order
      *
-     * Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+     * Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPrintingOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPrintingOrderResponse
@@ -909,7 +909,7 @@ class Printing
     /**
      * Update an order
      *
-     * Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+     * Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePrintingOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePrintingOrderResponse

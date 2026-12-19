@@ -47,7 +47,7 @@ class Source
     /**
      * Create a source
      *
-     * Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider's API. Returns the created CdpSource.
+     * Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSource.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCdpSourceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCdpSourceResponse
@@ -247,7 +247,7 @@ class Source
     /**
      * Update a source
      *
-     * Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body.
+     * Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCdpSourceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCdpSourceResponse
@@ -379,7 +379,7 @@ class Source
     /**
      * Update a source
      *
-     * Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body.
+     * Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCdpSourceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCdpSourceResponse

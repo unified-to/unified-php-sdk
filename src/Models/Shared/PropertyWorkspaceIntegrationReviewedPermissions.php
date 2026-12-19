@@ -211,6 +211,8 @@ enum PropertyWorkspaceIntegrationReviewedPermissions: string
     case GenaiModelRead = 'genai_model_read';
     case GenaiPromptRead = 'genai_prompt_read';
     case GenaiPromptWrite = 'genai_prompt_write';
+    case GenaiDecisionRead = 'genai_decision_read';
+    case GenaiDecisionWrite = 'genai_decision_write';
     case GenaiEmbeddingRead = 'genai_embedding_read';
     case GenaiEmbeddingWrite = 'genai_embedding_write';
     case GenaiTaskRead = 'genai_task_read';
@@ -290,6 +292,7 @@ enum PropertyWorkspaceIntegrationReviewedPermissions: string
     case CalendarLocationRead = 'calendar_location_read';
     case EnrichPersonRead = 'enrich_person_read';
     case EnrichCompanyRead = 'enrich_company_read';
+    case EnrichLocationRead = 'enrich_location_read';
     case AdsAdRead = 'ads_ad_read';
     case AdsAdWrite = 'ads_ad_write';
     case AdsCampaignRead = 'ads_campaign_read';

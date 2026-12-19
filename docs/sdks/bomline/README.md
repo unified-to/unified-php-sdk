@@ -13,7 +13,7 @@
 
 ## createPlmBomline
 
-Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Returns the created PlmBomline.
+Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmBomline.
 
 ### Example Usage
 
@@ -38,11 +38,11 @@ $request = new Operations\CreatePlmBomlineRequest(
     plmBomline: new Shared\PlmBomline(
         createdAt: Utils\Utils::parseDateTime('2022-04-02T07:09:29.598Z'),
         effectiveAt: Utils\Utils::parseDateTime('2022-04-02T07:09:29.598Z'),
-        id: '153bf046-16bb-4c4e-af82-a9b0538b6b41',
+        id: '9c16be40-584e-4e64-a01b-e09274bcbab8',
         quantity: 7,
         referenceDesignators: [],
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2023-04-27T10:48:16.473Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-27T21:45:27.296Z'),
     ),
     connectionId: '<id>',
 );
@@ -175,7 +175,7 @@ if ($response->plmBomlines !== null) {
 
 ## patchPlmBomline
 
-Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -200,11 +200,11 @@ $request = new Operations\PatchPlmBomlineRequest(
     plmBomline: new Shared\PlmBomline(
         createdAt: Utils\Utils::parseDateTime('2022-04-02T07:09:29.598Z'),
         effectiveAt: Utils\Utils::parseDateTime('2022-04-02T07:09:29.598Z'),
-        id: '484daebb-e923-457d-a876-93720448a10b',
+        id: '6d4531d0-1508-476b-911d-eeac1c311119',
         quantity: 7,
         referenceDesignators: [],
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2023-04-27T10:48:16.474Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-27T21:45:27.297Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -288,7 +288,7 @@ if ($response->statusCode === 200) {
 
 ## updatePlmBomline
 
-Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -313,11 +313,11 @@ $request = new Operations\UpdatePlmBomlineRequest(
     plmBomline: new Shared\PlmBomline(
         createdAt: Utils\Utils::parseDateTime('2022-04-02T07:09:29.598Z'),
         effectiveAt: Utils\Utils::parseDateTime('2022-04-02T07:09:29.598Z'),
-        id: '484daebb-e923-457d-a876-93720448a10b',
+        id: '6d4531d0-1508-476b-911d-eeac1c311119',
         quantity: 7,
         referenceDesignators: [],
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2023-04-27T10:48:16.474Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-27T21:45:27.297Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

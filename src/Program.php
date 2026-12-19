@@ -47,7 +47,7 @@ class Program
     /**
      * Create a program
      *
-     * Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider's API. Returns the created AffiliateProgram.
+     * Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliateProgram.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAffiliateProgramRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAffiliateProgramResponse
@@ -247,7 +247,7 @@ class Program
     /**
      * Update a program
      *
-     * Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body.
+     * Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAffiliateProgramRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAffiliateProgramResponse
@@ -379,7 +379,7 @@ class Program
     /**
      * Update a program
      *
-     * Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body.
+     * Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAffiliateProgramRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAffiliateProgramResponse

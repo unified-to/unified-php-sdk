@@ -13,7 +13,7 @@
 
 ## createAdsCreative
 
-Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Returns the created AdsCreative.
+Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCreative.
 
 ### Example Usage
 
@@ -37,7 +37,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAdsCreativeRequest(
     adsCreative: new Shared\AdsCreative(
         createdAt: Utils\Utils::parseDateTime('2020-02-17T11:24:51.093Z'),
-        id: '118e67fa-ccf3-475f-8cc9-241893c9e642',
+        id: '3cd15c42-4a15-438f-90c8-33591fe87e99',
         labels: [
             'ventosus',
             'in',
@@ -46,7 +46,7 @@ $request = new Operations\CreateAdsCreativeRequest(
         metadata: [],
         name: 'Sauer, Stiedemann and Bauch',
         status: Shared\AdsCreativeStatus::Paused,
-        updatedAt: Utils\Utils::parseDateTime('2021-07-09T08:38:23.899Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-09T18:28:09.618Z'),
     ),
     connectionId: '<id>',
 );
@@ -179,7 +179,7 @@ if ($response->adsCreatives !== null) {
 
 ## patchAdsCreative
 
-Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
+Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -203,7 +203,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAdsCreativeRequest(
     adsCreative: new Shared\AdsCreative(
         createdAt: Utils\Utils::parseDateTime('2020-02-17T11:24:51.093Z'),
-        id: '5e0205c0-2ccd-4fce-9f46-19c0328cb91f',
+        id: '59d9ca90-2912-47ad-9f09-8b208a78b301',
         labels: [
             'ventosus',
             'in',
@@ -212,7 +212,7 @@ $request = new Operations\PatchAdsCreativeRequest(
         metadata: [],
         name: 'Sauer, Stiedemann and Bauch',
         status: Shared\AdsCreativeStatus::Paused,
-        updatedAt: Utils\Utils::parseDateTime('2021-07-09T08:38:23.903Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-09T18:28:09.621Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -296,7 +296,7 @@ if ($response->statusCode === 200) {
 
 ## updateAdsCreative
 
-Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
+Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -320,7 +320,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAdsCreativeRequest(
     adsCreative: new Shared\AdsCreative(
         createdAt: Utils\Utils::parseDateTime('2020-02-17T11:24:51.093Z'),
-        id: '5e0205c0-2ccd-4fce-9f46-19c0328cb91f',
+        id: '59d9ca90-2912-47ad-9f09-8b208a78b301',
         labels: [
             'ventosus',
             'in',
@@ -329,7 +329,7 @@ $request = new Operations\UpdateAdsCreativeRequest(
         metadata: [],
         name: 'Sauer, Stiedemann and Bauch',
         status: Shared\AdsCreativeStatus::Paused,
-        updatedAt: Utils\Utils::parseDateTime('2021-07-09T08:38:23.903Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-09T18:28:09.621Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

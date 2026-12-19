@@ -47,7 +47,7 @@ class Recording
     /**
      * Create a recording
      *
-     * Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Returns the created UcRecording.
+     * Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcRecording.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateUcRecordingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateUcRecordingResponse
@@ -377,7 +377,7 @@ class Recording
     /**
      * Update a recording
      *
-     * Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+     * Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchUcRecordingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchUcRecordingResponse
@@ -509,7 +509,7 @@ class Recording
     /**
      * Update a recording
      *
-     * Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+     * Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateUcRecordingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateUcRecordingResponse

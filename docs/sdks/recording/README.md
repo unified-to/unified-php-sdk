@@ -15,7 +15,7 @@
 
 ## createUcRecording
 
-Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Returns the created UcRecording.
+Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcRecording.
 
 ### Example Usage
 
@@ -39,36 +39,36 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateUcRecordingRequest(
     ucRecording: new Shared\UcRecording(
         contacts: [],
-        conversationIdentifier: 'e0e1880a-68b1-4bef-b057-db3f9a2e950f',
+        conversationIdentifier: 'c94d7af6-ceea-4db8-9aff-92bafa70d49a',
         createdAt: Utils\Utils::parseDateTime('2022-09-17T19:41:46.956Z'),
-        endAt: Utils\Utils::parseDateTime('2024-05-27T16:29:36.549Z'),
-        expiresAt: Utils\Utils::parseDateTime('2026-06-15T23:26:21.604Z'),
-        id: 'e0e1880a-68b1-4bef-b057-db3f9a2e950f',
+        endAt: Utils\Utils::parseDateTime('2024-05-28T11:43:25.667Z'),
+        expiresAt: Utils\Utils::parseDateTime('2026-06-17T17:59:25.170Z'),
+        id: 'c94d7af6-ceea-4db8-9aff-92bafa70d49a',
         media: [
             new Shared\UcRecordingMedia(
-                endAt: Utils\Utils::parseDateTime('2024-04-23T05:48:10.400Z'),
+                endAt: Utils\Utils::parseDateTime('2024-04-23T23:57:40.064Z'),
                 language: 'en',
                 recordingDownloadUrl: 'https://parched-wasabi.com/',
-                startAt: Utils\Utils::parseDateTime('2026-07-05T08:35:10.240Z'),
+                startAt: Utils\Utils::parseDateTime('2026-07-07T03:44:25.372Z'),
                 transcriptDownloadUrl: 'https://colossal-cuckoo.name',
                 transcripts: [
                     new Shared\UcRecordingTranscript(
-                        endAt: Utils\Utils::parseDateTime('2026-04-13T09:12:48.421Z'),
-                        startAt: Utils\Utils::parseDateTime('2024-06-26T00:29:20.995Z'),
+                        endAt: Utils\Utils::parseDateTime('2026-04-15T01:47:06.712Z'),
+                        startAt: Utils\Utils::parseDateTime('2024-06-26T20:37:56.759Z'),
                         text: 'Turpis maiores ducimus tero speculum.',
                     ),
                     new Shared\UcRecordingTranscript(
-                        endAt: Utils\Utils::parseDateTime('2024-11-10T08:40:24.151Z'),
-                        startAt: Utils\Utils::parseDateTime('2026-09-25T19:51:02.474Z'),
+                        endAt: Utils\Utils::parseDateTime('2024-11-11T09:05:28.347Z'),
+                        startAt: Utils\Utils::parseDateTime('2026-09-27T17:34:17.920Z'),
                         text: 'Magnam consuasor uxor tergiversatio subseco.',
                     ),
                 ],
             ),
         ],
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-05-06T05:07:52.852Z'),
+        startAt: Utils\Utils::parseDateTime('2023-05-06T12:18:07.347Z'),
         type: Shared\UcRecordingType::Outbound,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-20T04:20:34.542Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-21T09:45:57.833Z'),
         userPhone: '(327) 242-9509',
         webUrl: 'https://ignorant-tuba.biz',
     ),
@@ -304,7 +304,7 @@ if ($response->ucRecordings !== null) {
 
 ## patchUcRecording
 
-Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -328,36 +328,36 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchUcRecordingRequest(
     ucRecording: new Shared\UcRecording(
         contacts: [],
-        conversationIdentifier: 'ad904a11-341a-42c2-a2bc-e7fa3ab4c65f',
+        conversationIdentifier: '2de59c9b-f30e-4a8e-ba9b-a09717876af3',
         createdAt: Utils\Utils::parseDateTime('2022-09-17T19:41:46.956Z'),
-        endAt: Utils\Utils::parseDateTime('2024-05-27T16:29:36.555Z'),
-        expiresAt: Utils\Utils::parseDateTime('2026-06-15T23:26:21.616Z'),
-        id: 'ad904a11-341a-42c2-a2bc-e7fa3ab4c65f',
+        endAt: Utils\Utils::parseDateTime('2024-05-28T11:43:25.673Z'),
+        expiresAt: Utils\Utils::parseDateTime('2026-06-17T17:59:25.183Z'),
+        id: '2de59c9b-f30e-4a8e-ba9b-a09717876af3',
         media: [
             new Shared\UcRecordingMedia(
-                endAt: Utils\Utils::parseDateTime('2024-04-23T05:48:10.405Z'),
+                endAt: Utils\Utils::parseDateTime('2024-04-23T23:57:40.070Z'),
                 language: 'en',
                 recordingDownloadUrl: 'https://parched-wasabi.com/',
-                startAt: Utils\Utils::parseDateTime('2026-07-05T08:35:10.252Z'),
+                startAt: Utils\Utils::parseDateTime('2026-07-07T03:44:25.385Z'),
                 transcriptDownloadUrl: 'https://colossal-cuckoo.name',
                 transcripts: [
                     new Shared\UcRecordingTranscript(
-                        endAt: Utils\Utils::parseDateTime('2026-04-13T09:12:48.433Z'),
-                        startAt: Utils\Utils::parseDateTime('2024-06-26T00:29:21.001Z'),
+                        endAt: Utils\Utils::parseDateTime('2026-04-15T01:47:06.724Z'),
+                        startAt: Utils\Utils::parseDateTime('2024-06-26T20:37:56.766Z'),
                         text: 'Turpis maiores ducimus tero speculum.',
                     ),
                     new Shared\UcRecordingTranscript(
-                        endAt: Utils\Utils::parseDateTime('2024-11-10T08:40:24.159Z'),
-                        startAt: Utils\Utils::parseDateTime('2026-09-25T19:51:02.487Z'),
+                        endAt: Utils\Utils::parseDateTime('2024-11-11T09:05:28.354Z'),
+                        startAt: Utils\Utils::parseDateTime('2026-09-27T17:34:17.934Z'),
                         text: 'Magnam consuasor uxor tergiversatio subseco.',
                     ),
                 ],
             ),
         ],
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-05-06T05:07:52.854Z'),
+        startAt: Utils\Utils::parseDateTime('2023-05-06T12:18:07.349Z'),
         type: Shared\UcRecordingType::Outbound,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-20T04:20:34.551Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-21T09:45:57.842Z'),
         userPhone: '(327) 242-9509',
         webUrl: 'https://ignorant-tuba.biz',
     ),
@@ -443,7 +443,7 @@ if ($response->statusCode === 200) {
 
 ## updateUcRecording
 
-Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -467,36 +467,36 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateUcRecordingRequest(
     ucRecording: new Shared\UcRecording(
         contacts: [],
-        conversationIdentifier: 'ad904a11-341a-42c2-a2bc-e7fa3ab4c65f',
+        conversationIdentifier: '2de59c9b-f30e-4a8e-ba9b-a09717876af3',
         createdAt: Utils\Utils::parseDateTime('2022-09-17T19:41:46.956Z'),
-        endAt: Utils\Utils::parseDateTime('2024-05-27T16:29:36.555Z'),
-        expiresAt: Utils\Utils::parseDateTime('2026-06-15T23:26:21.616Z'),
-        id: 'ad904a11-341a-42c2-a2bc-e7fa3ab4c65f',
+        endAt: Utils\Utils::parseDateTime('2024-05-28T11:43:25.673Z'),
+        expiresAt: Utils\Utils::parseDateTime('2026-06-17T17:59:25.183Z'),
+        id: '2de59c9b-f30e-4a8e-ba9b-a09717876af3',
         media: [
             new Shared\UcRecordingMedia(
-                endAt: Utils\Utils::parseDateTime('2024-04-23T05:48:10.405Z'),
+                endAt: Utils\Utils::parseDateTime('2024-04-23T23:57:40.070Z'),
                 language: 'en',
                 recordingDownloadUrl: 'https://parched-wasabi.com/',
-                startAt: Utils\Utils::parseDateTime('2026-07-05T08:35:10.252Z'),
+                startAt: Utils\Utils::parseDateTime('2026-07-07T03:44:25.385Z'),
                 transcriptDownloadUrl: 'https://colossal-cuckoo.name',
                 transcripts: [
                     new Shared\UcRecordingTranscript(
-                        endAt: Utils\Utils::parseDateTime('2026-04-13T09:12:48.433Z'),
-                        startAt: Utils\Utils::parseDateTime('2024-06-26T00:29:21.001Z'),
+                        endAt: Utils\Utils::parseDateTime('2026-04-15T01:47:06.724Z'),
+                        startAt: Utils\Utils::parseDateTime('2024-06-26T20:37:56.766Z'),
                         text: 'Turpis maiores ducimus tero speculum.',
                     ),
                     new Shared\UcRecordingTranscript(
-                        endAt: Utils\Utils::parseDateTime('2024-11-10T08:40:24.159Z'),
-                        startAt: Utils\Utils::parseDateTime('2026-09-25T19:51:02.487Z'),
+                        endAt: Utils\Utils::parseDateTime('2024-11-11T09:05:28.354Z'),
+                        startAt: Utils\Utils::parseDateTime('2026-09-27T17:34:17.934Z'),
                         text: 'Magnam consuasor uxor tergiversatio subseco.',
                     ),
                 ],
             ),
         ],
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-05-06T05:07:52.854Z'),
+        startAt: Utils\Utils::parseDateTime('2023-05-06T12:18:07.349Z'),
         type: Shared\UcRecordingType::Outbound,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-20T04:20:34.551Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-21T09:45:57.842Z'),
         userPhone: '(327) 242-9509',
         webUrl: 'https://ignorant-tuba.biz',
     ),

@@ -47,7 +47,7 @@ class Comment
     /**
      * Create a comment
      *
-     * Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Returns the created KmsComment.
+     * Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsComment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateKmsCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateKmsCommentResponse
@@ -117,7 +117,7 @@ class Comment
     /**
      * Create a comment
      *
-     * Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Returns the created SocialComment.
+     * Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialComment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateSocialCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateSocialCommentResponse
@@ -187,7 +187,7 @@ class Comment
     /**
      * Create a comment
      *
-     * Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Returns the created TaskComment.
+     * Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskComment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateTaskCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateTaskCommentResponse
@@ -257,7 +257,7 @@ class Comment
     /**
      * Create a comment
      *
-     * Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Returns the created UcComment.
+     * Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcComment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateUcCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateUcCommentResponse
@@ -847,7 +847,7 @@ class Comment
     /**
      * Update a comment
      *
-     * Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+     * Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchKmsCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchKmsCommentResponse
@@ -917,7 +917,7 @@ class Comment
     /**
      * Update a comment
      *
-     * Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+     * Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchSocialCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchSocialCommentResponse
@@ -987,7 +987,7 @@ class Comment
     /**
      * Update a comment
      *
-     * Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+     * Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchTaskCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchTaskCommentResponse
@@ -1057,7 +1057,7 @@ class Comment
     /**
      * Update a comment
      *
-     * Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+     * Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchUcCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchUcCommentResponse
@@ -1375,7 +1375,7 @@ class Comment
     /**
      * Update a comment
      *
-     * Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+     * Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateKmsCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateKmsCommentResponse
@@ -1445,7 +1445,7 @@ class Comment
     /**
      * Update a comment
      *
-     * Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+     * Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateSocialCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateSocialCommentResponse
@@ -1515,7 +1515,7 @@ class Comment
     /**
      * Update a comment
      *
-     * Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+     * Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateTaskCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateTaskCommentResponse
@@ -1585,7 +1585,7 @@ class Comment
     /**
      * Update a comment
      *
-     * Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+     * Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateUcCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateUcCommentResponse

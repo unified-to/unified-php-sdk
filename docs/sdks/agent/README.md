@@ -13,7 +13,7 @@
 
 ## createGenaiAgent
 
-Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Returns the created GenaiAgent.
+Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiAgent.
 
 ### Example Usage
 
@@ -38,11 +38,11 @@ $request = new Operations\CreateGenaiAgentRequest(
     genaiAgent: new Shared\GenaiAgent(
         createdAt: Utils\Utils::parseDateTime('2020-12-18T02:23:33.723Z'),
         description: 'Sperno despecto.',
-        id: 'ea4a17a4-1e6e-43ab-acba-b19e37c3fd86',
+        id: '2d3165d2-9a50-4bba-9afb-79a4e2522d0f',
         instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
         isActive: false,
         name: 'testimonial suddenly',
-        updatedAt: Utils\Utils::parseDateTime('2025-12-01T12:24:01.012Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-03T04:17:24.965Z'),
     ),
     connectionId: '<id>',
 );
@@ -175,7 +175,7 @@ if ($response->genaiAgents !== null) {
 
 ## patchGenaiAgent
 
-Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -200,11 +200,11 @@ $request = new Operations\PatchGenaiAgentRequest(
     genaiAgent: new Shared\GenaiAgent(
         createdAt: Utils\Utils::parseDateTime('2020-12-18T02:23:33.723Z'),
         description: 'Sperno despecto.',
-        id: '1cf03614-8c50-4d0d-825e-baa2f7511be0',
+        id: 'ac9002b7-7100-4e1c-8321-c8e1d45a20f9',
         instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
         isActive: false,
         name: 'testimonial suddenly',
-        updatedAt: Utils\Utils::parseDateTime('2025-12-01T12:24:01.014Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-03T04:17:24.967Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -288,7 +288,7 @@ if ($response->statusCode === 200) {
 
 ## updateGenaiAgent
 
-Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -313,11 +313,11 @@ $request = new Operations\UpdateGenaiAgentRequest(
     genaiAgent: new Shared\GenaiAgent(
         createdAt: Utils\Utils::parseDateTime('2020-12-18T02:23:33.723Z'),
         description: 'Sperno despecto.',
-        id: '1cf03614-8c50-4d0d-825e-baa2f7511be0',
+        id: 'ac9002b7-7100-4e1c-8321-c8e1d45a20f9',
         instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
         isActive: false,
         name: 'testimonial suddenly',
-        updatedAt: Utils\Utils::parseDateTime('2025-12-01T12:24:01.014Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-03T04:17:24.967Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -13,7 +13,7 @@
 
 ## createShippingShipment
 
-Creates a ShippingShipment. Provide the unified ShippingShipment fields in the request body; they are mapped to the provider's API. Returns the created ShippingShipment.
+Creates a ShippingShipment. Provide the unified ShippingShipment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingShipment.
 
 ### Example Usage
 
@@ -37,7 +37,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateShippingShipmentRequest(
     shippingShipment: new Shared\ShippingShipment(
         createdAt: Utils\Utils::parseDateTime('2022-09-12T03:11:28.960Z'),
-        id: 'd2499358-a9ae-4b8c-9b4f-00b048018684',
+        id: '7e8ea5c8-0dc2-4d61-8703-bbbb54226751',
         isReturn: false,
         lineitems: [],
         metadata: [],
@@ -47,7 +47,7 @@ $request = new Operations\CreateShippingShipmentRequest(
         serviceCode: 'OVERNIGHT',
         shippedAt: Utils\Utils::parseDateTime('2022-09-12T07:26:48.479Z'),
         status: Shared\ShippingShipmentStatus::Delivered,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-17T17:14:38.154Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-17T19:18:31.505Z'),
     ),
     connectionId: '<id>',
 );
@@ -180,7 +180,7 @@ if ($response->shippingShipments !== null) {
 
 ## patchShippingShipment
 
-Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body.
+Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -204,7 +204,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchShippingShipmentRequest(
     shippingShipment: new Shared\ShippingShipment(
         createdAt: Utils\Utils::parseDateTime('2022-09-12T03:11:28.960Z'),
-        id: 'dd0092e0-1d3b-43d5-8997-b052bcf0227c',
+        id: '7dfe10ad-2c68-4f85-bf96-6d6236bc8bfc',
         isReturn: false,
         lineitems: [],
         metadata: [],
@@ -214,7 +214,7 @@ $request = new Operations\PatchShippingShipmentRequest(
         serviceCode: 'OVERNIGHT',
         shippedAt: Utils\Utils::parseDateTime('2022-09-12T07:26:48.479Z'),
         status: Shared\ShippingShipmentStatus::Delivered,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-17T17:14:38.155Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-17T19:18:31.507Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -298,7 +298,7 @@ if ($response->statusCode === 200) {
 
 ## updateShippingShipment
 
-Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body.
+Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -322,7 +322,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateShippingShipmentRequest(
     shippingShipment: new Shared\ShippingShipment(
         createdAt: Utils\Utils::parseDateTime('2022-09-12T03:11:28.960Z'),
-        id: 'dd0092e0-1d3b-43d5-8997-b052bcf0227c',
+        id: '7dfe10ad-2c68-4f85-bf96-6d6236bc8bfc',
         isReturn: false,
         lineitems: [],
         metadata: [],
@@ -332,7 +332,7 @@ $request = new Operations\UpdateShippingShipmentRequest(
         serviceCode: 'OVERNIGHT',
         shippedAt: Utils\Utils::parseDateTime('2022-09-12T07:26:48.479Z'),
         status: Shared\ShippingShipmentStatus::Delivered,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-17T17:14:38.155Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-17T19:18:31.507Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

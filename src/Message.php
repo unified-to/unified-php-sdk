@@ -47,7 +47,7 @@ class Message
     /**
      * Create a message
      *
-     * Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they are mapped to the provider's API. Returns the created MessagingMessage.
+     * Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MessagingMessage.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateMessagingMessageRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateMessagingMessageResponse
@@ -247,7 +247,7 @@ class Message
     /**
      * Update a message
      *
-     * Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body.
+     * Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchMessagingMessageRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchMessagingMessageResponse
@@ -379,7 +379,7 @@ class Message
     /**
      * Update a message
      *
-     * Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body.
+     * Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateMessagingMessageRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateMessagingMessageResponse

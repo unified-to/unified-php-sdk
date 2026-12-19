@@ -19,7 +19,7 @@
 
 ## createAtsJob
 
-Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Returns the created AtsJob.
+Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsJob.
 
 ### Example Usage
 
@@ -79,7 +79,7 @@ $request = new Operations\CreateAtsJobRequest(
             ),
         ],
         hiringManagers: [],
-        id: '7b67d054-44eb-40dd-837c-e96a3b68b9e9',
+        id: '52a5ed31-b308-4f0c-8d9e-1c8448240ba6',
         industry: 'Refined Ceramic Keyboard',
         languageLocale: 'en',
         metadata: [
@@ -88,7 +88,7 @@ $request = new Operations\CreateAtsJobRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: 'c9b946bd-dce3-44cc-be4d-3719e997ec49',
+                id: '6e808829-687a-4021-94d3-3c28fcfdfede',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'cursus',
@@ -101,7 +101,7 @@ $request = new Operations\CreateAtsJobRequest(
         openings: [
             new Shared\AtsJobOpening(
                 closeReason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-                openedAt: Utils\Utils::parseDateTime('2026-07-28T13:29:46.104Z'),
+                openedAt: Utils\Utils::parseDateTime('2026-07-30T08:26:16.830Z'),
                 status: Shared\AtsJobOpeningStatus::Open,
             ),
         ],
@@ -115,14 +115,14 @@ $request = new Operations\CreateAtsJobRequest(
                     region: 'Utah',
                     regionCode: 'NE',
                 ),
-                createdAt: Utils\Utils::parseDateTime('2026-09-24T06:10:00.939Z'),
+                createdAt: Utils\Utils::parseDateTime('2026-09-26T03:17:08.965Z'),
                 description: 'Sublime.',
-                id: '2529668b-a22a-4d9b-8a10-19c0548bb181',
+                id: '4f16654c-20fa-40c8-ab6b-731983de6ed3',
                 isActive: false,
                 location: '5699 Purdy Motorway',
                 name: 'Legacy Implementation Orchestrator',
                 postingUrl: 'https://elementary-privilege.com/',
-                updatedAt: Utils\Utils::parseDateTime('2026-10-21T18:58:14.807Z'),
+                updatedAt: Utils\Utils::parseDateTime('2026-10-23T17:07:43.012Z'),
             ),
         ],
         publicJobUrls: [
@@ -132,7 +132,7 @@ $request = new Operations\CreateAtsJobRequest(
         questions: [
             new Shared\AtsJobQuestion(
                 description: 'Capitulus.',
-                id: '10d35e4a-0689-4c73-85a5-d56668bcd6aa',
+                id: 'c84bf65f-26fc-4bac-85bf-43b88a2c718b',
                 maxLength: 214,
                 minLength: 1,
                 options: [
@@ -145,7 +145,7 @@ $request = new Operations\CreateAtsJobRequest(
                 type: Shared\AtsJobQuestionType::Text,
             ),
             new Shared\AtsJobQuestion(
-                id: 'aff9ca86-b2ef-43f1-ba46-3ccacf768550',
+                id: '99904416-7fc8-45e9-9081-dbeff756de2a',
                 maxLength: 309,
                 minLength: 1,
                 options: [
@@ -158,7 +158,7 @@ $request = new Operations\CreateAtsJobRequest(
             ),
             new Shared\AtsJobQuestion(
                 description: 'Confero trepide.',
-                id: '493ea228-1264-4777-8998-5edbebdd328c',
+                id: 'b5f47e8d-ac02-4220-bba8-c21f2cdcbe0f',
                 maxLength: 428,
                 minLength: 1,
                 options: [
@@ -176,7 +176,7 @@ $request = new Operations\CreateAtsJobRequest(
         ],
         status: Shared\AtsJobStatus::Archived,
         summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-        updatedAt: Utils\Utils::parseDateTime('2026-04-14T09:26:17.632Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-16T00:24:42.078Z'),
     ),
     connectionId: '<id>',
 );
@@ -208,7 +208,7 @@ if ($response->atsJob !== null) {
 
 ## createHrisJob
 
-Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Returns the created HrisJob.
+Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisJob.
 
 ### Example Usage
 
@@ -235,11 +235,11 @@ $request = new Operations\CreateHrisJobRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-28T01:13:19.491Z'),
         description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
         employmentType: Shared\HrisJobEmploymentType::Freelance,
-        id: '3c882125-3d5f-4a68-83c8-032e4078551e',
+        id: '40b0fb32-2cd9-4f96-ad04-8baf6191cbf9',
         isActive: false,
         metadata: [],
         name: 'Customer Security Assistant',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-20T17:13:37.986Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-21T11:26:45.182Z'),
     ),
     connectionId: '<id>',
 );
@@ -473,7 +473,7 @@ if ($response->hrisJobs !== null) {
 
 ## patchAtsJob
 
-Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -533,7 +533,7 @@ $request = new Operations\PatchAtsJobRequest(
             ),
         ],
         hiringManagers: [],
-        id: 'f82c0e0a-bc58-486e-ad9c-bb07afd6ab41',
+        id: 'e1cf31b2-ad34-482d-a3ea-c87c72095c80',
         industry: 'Refined Ceramic Keyboard',
         languageLocale: 'en',
         metadata: [
@@ -542,7 +542,7 @@ $request = new Operations\PatchAtsJobRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '28ad4b99-104e-430c-acc9-72f623836920',
+                id: '2e471ab5-0a02-4a6a-9d9a-383bd8ed8b5d',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'cursus',
@@ -555,7 +555,7 @@ $request = new Operations\PatchAtsJobRequest(
         openings: [
             new Shared\AtsJobOpening(
                 closeReason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-                openedAt: Utils\Utils::parseDateTime('2026-07-28T13:29:46.123Z'),
+                openedAt: Utils\Utils::parseDateTime('2026-07-30T08:26:16.852Z'),
                 status: Shared\AtsJobOpeningStatus::Open,
             ),
         ],
@@ -569,14 +569,14 @@ $request = new Operations\PatchAtsJobRequest(
                     region: 'Utah',
                     regionCode: 'NE',
                 ),
-                createdAt: Utils\Utils::parseDateTime('2026-09-24T06:10:00.961Z'),
+                createdAt: Utils\Utils::parseDateTime('2026-09-26T03:17:08.987Z'),
                 description: 'Sublime.',
-                id: 'b7a8b963-e28d-4f4b-bd37-69abd8a42177',
+                id: '3c8c0079-f24b-4301-b188-3f07aa508018',
                 isActive: false,
                 location: '5699 Purdy Motorway',
                 name: 'Legacy Implementation Orchestrator',
                 postingUrl: 'https://elementary-privilege.com/',
-                updatedAt: Utils\Utils::parseDateTime('2026-10-21T18:58:14.829Z'),
+                updatedAt: Utils\Utils::parseDateTime('2026-10-23T17:07:43.035Z'),
             ),
         ],
         publicJobUrls: [
@@ -586,7 +586,7 @@ $request = new Operations\PatchAtsJobRequest(
         questions: [
             new Shared\AtsJobQuestion(
                 description: 'Capitulus.',
-                id: '6cbdfa37-e6b4-43f7-964f-19517704a615',
+                id: 'ec8a25ee-9e63-4b28-98ed-6afd66a9441f',
                 maxLength: 214,
                 minLength: 1,
                 options: [
@@ -599,7 +599,7 @@ $request = new Operations\PatchAtsJobRequest(
                 type: Shared\AtsJobQuestionType::Text,
             ),
             new Shared\AtsJobQuestion(
-                id: 'f074d8b7-8f2c-4ae4-9ec9-d0e3a93c368a',
+                id: '7e6c9f78-8b6f-4b77-9b19-c200421ee848',
                 maxLength: 309,
                 minLength: 1,
                 options: [
@@ -612,7 +612,7 @@ $request = new Operations\PatchAtsJobRequest(
             ),
             new Shared\AtsJobQuestion(
                 description: 'Confero trepide.',
-                id: 'daefe531-5c1b-4f3c-8c35-f484ce9d2ad1',
+                id: '16547e42-e938-4b75-9ecb-fa34876f197c',
                 maxLength: 428,
                 minLength: 1,
                 options: [
@@ -630,7 +630,7 @@ $request = new Operations\PatchAtsJobRequest(
         ],
         status: Shared\AtsJobStatus::Archived,
         summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-        updatedAt: Utils\Utils::parseDateTime('2026-04-14T09:26:17.650Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-16T00:24:42.097Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -663,7 +663,7 @@ if ($response->atsJob !== null) {
 
 ## patchHrisJob
 
-Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -690,11 +690,11 @@ $request = new Operations\PatchHrisJobRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-28T01:13:19.491Z'),
         description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
         employmentType: Shared\HrisJobEmploymentType::Freelance,
-        id: '59c463e8-ed90-4505-9af4-c98ed225dee9',
+        id: '83c73224-148f-41e9-b20b-86c06db8bc3e',
         isActive: false,
         metadata: [],
         name: 'Customer Security Assistant',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-20T17:13:38.008Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-21T11:26:45.205Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -829,7 +829,7 @@ if ($response->statusCode === 200) {
 
 ## updateAtsJob
 
-Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -889,7 +889,7 @@ $request = new Operations\UpdateAtsJobRequest(
             ),
         ],
         hiringManagers: [],
-        id: 'f82c0e0a-bc58-486e-ad9c-bb07afd6ab41',
+        id: 'e1cf31b2-ad34-482d-a3ea-c87c72095c80',
         industry: 'Refined Ceramic Keyboard',
         languageLocale: 'en',
         metadata: [
@@ -898,7 +898,7 @@ $request = new Operations\UpdateAtsJobRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '28ad4b99-104e-430c-acc9-72f623836920',
+                id: '2e471ab5-0a02-4a6a-9d9a-383bd8ed8b5d',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'cursus',
@@ -911,7 +911,7 @@ $request = new Operations\UpdateAtsJobRequest(
         openings: [
             new Shared\AtsJobOpening(
                 closeReason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-                openedAt: Utils\Utils::parseDateTime('2026-07-28T13:29:46.123Z'),
+                openedAt: Utils\Utils::parseDateTime('2026-07-30T08:26:16.852Z'),
                 status: Shared\AtsJobOpeningStatus::Open,
             ),
         ],
@@ -925,14 +925,14 @@ $request = new Operations\UpdateAtsJobRequest(
                     region: 'Utah',
                     regionCode: 'NE',
                 ),
-                createdAt: Utils\Utils::parseDateTime('2026-09-24T06:10:00.961Z'),
+                createdAt: Utils\Utils::parseDateTime('2026-09-26T03:17:08.987Z'),
                 description: 'Sublime.',
-                id: 'b7a8b963-e28d-4f4b-bd37-69abd8a42177',
+                id: '3c8c0079-f24b-4301-b188-3f07aa508018',
                 isActive: false,
                 location: '5699 Purdy Motorway',
                 name: 'Legacy Implementation Orchestrator',
                 postingUrl: 'https://elementary-privilege.com/',
-                updatedAt: Utils\Utils::parseDateTime('2026-10-21T18:58:14.829Z'),
+                updatedAt: Utils\Utils::parseDateTime('2026-10-23T17:07:43.035Z'),
             ),
         ],
         publicJobUrls: [
@@ -942,7 +942,7 @@ $request = new Operations\UpdateAtsJobRequest(
         questions: [
             new Shared\AtsJobQuestion(
                 description: 'Capitulus.',
-                id: '6cbdfa37-e6b4-43f7-964f-19517704a615',
+                id: 'ec8a25ee-9e63-4b28-98ed-6afd66a9441f',
                 maxLength: 214,
                 minLength: 1,
                 options: [
@@ -955,7 +955,7 @@ $request = new Operations\UpdateAtsJobRequest(
                 type: Shared\AtsJobQuestionType::Text,
             ),
             new Shared\AtsJobQuestion(
-                id: 'f074d8b7-8f2c-4ae4-9ec9-d0e3a93c368a',
+                id: '7e6c9f78-8b6f-4b77-9b19-c200421ee848',
                 maxLength: 309,
                 minLength: 1,
                 options: [
@@ -968,7 +968,7 @@ $request = new Operations\UpdateAtsJobRequest(
             ),
             new Shared\AtsJobQuestion(
                 description: 'Confero trepide.',
-                id: 'daefe531-5c1b-4f3c-8c35-f484ce9d2ad1',
+                id: '16547e42-e938-4b75-9ecb-fa34876f197c',
                 maxLength: 428,
                 minLength: 1,
                 options: [
@@ -986,7 +986,7 @@ $request = new Operations\UpdateAtsJobRequest(
         ],
         status: Shared\AtsJobStatus::Archived,
         summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-        updatedAt: Utils\Utils::parseDateTime('2026-04-14T09:26:17.650Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-16T00:24:42.097Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1019,7 +1019,7 @@ if ($response->atsJob !== null) {
 
 ## updateHrisJob
 
-Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1046,11 +1046,11 @@ $request = new Operations\UpdateHrisJobRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-28T01:13:19.491Z'),
         description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
         employmentType: Shared\HrisJobEmploymentType::Freelance,
-        id: '59c463e8-ed90-4505-9af4-c98ed225dee9',
+        id: '83c73224-148f-41e9-b20b-86c06db8bc3e',
         isActive: false,
         metadata: [],
         name: 'Customer Security Assistant',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-20T17:13:38.008Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-21T11:26:45.205Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

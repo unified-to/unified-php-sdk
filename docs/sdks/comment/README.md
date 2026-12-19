@@ -31,7 +31,7 @@
 
 ## createKmsComment
 
-Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Returns the created KmsComment.
+Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsComment.
 
 ### Example Usage
 
@@ -57,10 +57,10 @@ $request = new Operations\CreateKmsCommentRequest(
         content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
         contentType: Shared\KmsCommentContentType::Html,
         createdAt: Utils\Utils::parseDateTime('2022-08-26T14:40:49.732Z'),
-        id: '3d87fcf7-9a6d-491a-8f19-32c401d99c54',
+        id: '7c30f828-adcf-4c02-8441-ba93beb1f914',
         metadata: [],
         type: Shared\KmsCommentType::Page,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-13T10:30:41.305Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-14T01:03:01.981Z'),
     ),
     connectionId: '<id>',
 );
@@ -92,7 +92,7 @@ if ($response->kmsComment !== null) {
 
 ## createSocialComment
 
-Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Returns the created SocialComment.
+Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialComment.
 
 ### Example Usage
 
@@ -144,7 +144,7 @@ if ($response->socialComment !== null) {
 
 ## createTaskComment
 
-Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Returns the created TaskComment.
+Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskComment.
 
 ### Example Usage
 
@@ -169,10 +169,10 @@ $request = new Operations\CreateTaskCommentRequest(
     taskComment: new Shared\TaskComment(
         createdAt: Utils\Utils::parseDateTime('2019-10-12T20:33:37.879Z'),
         hasChildren: false,
-        id: '58da8398-93bc-4583-acf3-f32efa6dd999',
+        id: '890d184e-45c6-4e9e-b802-6a4b49f9b4dc',
         metadata: [],
         text: 'Tabernus circumvenio demens placeat.',
-        updatedAt: Utils\Utils::parseDateTime('2021-10-19T08:30:32.852Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-10-19T22:05:15.505Z'),
     ),
     connectionId: '<id>',
 );
@@ -204,7 +204,7 @@ if ($response->taskComment !== null) {
 
 ## createUcComment
 
-Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Returns the created UcComment.
+Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcComment.
 
 ### Example Usage
 
@@ -228,9 +228,9 @@ $request = new Operations\CreateUcCommentRequest(
     ucComment: new Shared\UcComment(
         content: 'Aestivus odit ducimus nulla talis.',
         createdAt: '2023-04-02T23:42:31.571Z',
-        id: 'c9f8af31-9a2f-4099-83bf-df9b8ac7ee44',
+        id: 'e85d8790-35a1-4b46-a891-0793fcf09631',
         metadata: [],
-        updatedAt: '2024-02-23T12:11:27.000Z',
+        updatedAt: '2024-02-23T23:49:59.692Z',
     ),
     connectionId: '<id>',
 );
@@ -666,7 +666,7 @@ if ($response->ucComments !== null) {
 
 ## patchKmsComment
 
-Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -692,10 +692,10 @@ $request = new Operations\PatchKmsCommentRequest(
         content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
         contentType: Shared\KmsCommentContentType::Html,
         createdAt: Utils\Utils::parseDateTime('2022-08-26T14:40:49.732Z'),
-        id: '6e8dd6df-a0c1-4f90-bbf0-6b6758bd1141',
+        id: '35f2d10a-e22b-49bf-8fc2-6d7822e7a1a1',
         metadata: [],
         type: Shared\KmsCommentType::Page,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-13T10:30:41.306Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-14T01:03:01.983Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -728,7 +728,7 @@ if ($response->kmsComment !== null) {
 
 ## patchSocialComment
 
-Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -781,7 +781,7 @@ if ($response->socialComment !== null) {
 
 ## patchTaskComment
 
-Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -806,10 +806,10 @@ $request = new Operations\PatchTaskCommentRequest(
     taskComment: new Shared\TaskComment(
         createdAt: Utils\Utils::parseDateTime('2019-10-12T20:33:37.879Z'),
         hasChildren: false,
-        id: 'b5a148a4-ab52-487e-9b57-9fd8c0e9e8a3',
+        id: '84b12dd4-1484-4ba9-bc56-b453f960d8d5',
         metadata: [],
         text: 'Tabernus circumvenio demens placeat.',
-        updatedAt: Utils\Utils::parseDateTime('2021-10-19T08:30:32.854Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-10-19T22:05:15.506Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -842,7 +842,7 @@ if ($response->taskComment !== null) {
 
 ## patchUcComment
 
-Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -866,9 +866,9 @@ $request = new Operations\PatchUcCommentRequest(
     ucComment: new Shared\UcComment(
         content: 'Aestivus odit ducimus nulla talis.',
         createdAt: '2023-04-02T23:42:31.571Z',
-        id: 'f2a8caf2-cab5-4595-9ae6-9f71b4c08529',
+        id: '13269627-0e04-46ce-9528-479903a7aeb3',
         metadata: [],
-        updatedAt: '2024-02-23T12:11:27.001Z',
+        updatedAt: '2024-02-23T23:49:59.693Z',
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1105,7 +1105,7 @@ if ($response->statusCode === 200) {
 
 ## updateKmsComment
 
-Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1131,10 +1131,10 @@ $request = new Operations\UpdateKmsCommentRequest(
         content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
         contentType: Shared\KmsCommentContentType::Html,
         createdAt: Utils\Utils::parseDateTime('2022-08-26T14:40:49.732Z'),
-        id: '6e8dd6df-a0c1-4f90-bbf0-6b6758bd1141',
+        id: '35f2d10a-e22b-49bf-8fc2-6d7822e7a1a1',
         metadata: [],
         type: Shared\KmsCommentType::Page,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-13T10:30:41.306Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-14T01:03:01.983Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1167,7 +1167,7 @@ if ($response->kmsComment !== null) {
 
 ## updateSocialComment
 
-Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1220,7 +1220,7 @@ if ($response->socialComment !== null) {
 
 ## updateTaskComment
 
-Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1245,10 +1245,10 @@ $request = new Operations\UpdateTaskCommentRequest(
     taskComment: new Shared\TaskComment(
         createdAt: Utils\Utils::parseDateTime('2019-10-12T20:33:37.879Z'),
         hasChildren: false,
-        id: 'b5a148a4-ab52-487e-9b57-9fd8c0e9e8a3',
+        id: '84b12dd4-1484-4ba9-bc56-b453f960d8d5',
         metadata: [],
         text: 'Tabernus circumvenio demens placeat.',
-        updatedAt: Utils\Utils::parseDateTime('2021-10-19T08:30:32.854Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-10-19T22:05:15.506Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1281,7 +1281,7 @@ if ($response->taskComment !== null) {
 
 ## updateUcComment
 
-Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1305,9 +1305,9 @@ $request = new Operations\UpdateUcCommentRequest(
     ucComment: new Shared\UcComment(
         content: 'Aestivus odit ducimus nulla talis.',
         createdAt: '2023-04-02T23:42:31.571Z',
-        id: 'f2a8caf2-cab5-4595-9ae6-9f71b4c08529',
+        id: '13269627-0e04-46ce-9528-479903a7aeb3',
         metadata: [],
-        updatedAt: '2024-02-23T12:11:27.001Z',
+        updatedAt: '2024-02-23T23:49:59.693Z',
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -47,7 +47,7 @@ class Guest
     /**
      * Create a guest
      *
-     * Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Returns the created PropertyGuest.
+     * Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyGuest.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePropertyGuestRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePropertyGuestResponse
@@ -247,7 +247,7 @@ class Guest
     /**
      * Update a guest
      *
-     * Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+     * Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPropertyGuestRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPropertyGuestResponse
@@ -379,7 +379,7 @@ class Guest
     /**
      * Update a guest
      *
-     * Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+     * Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePropertyGuestRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePropertyGuestResponse

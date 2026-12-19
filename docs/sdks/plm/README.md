@@ -31,7 +31,7 @@
 
 ## createPlmBomline
 
-Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Returns the created PlmBomline.
+Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmBomline.
 
 ### Example Usage
 
@@ -56,11 +56,11 @@ $request = new Operations\CreatePlmBomlineRequest(
     plmBomline: new Shared\PlmBomline(
         createdAt: Utils\Utils::parseDateTime('2022-04-02T07:09:29.598Z'),
         effectiveAt: Utils\Utils::parseDateTime('2022-04-02T07:09:29.598Z'),
-        id: '153bf046-16bb-4c4e-af82-a9b0538b6b41',
+        id: '9c16be40-584e-4e64-a01b-e09274bcbab8',
         quantity: 7,
         referenceDesignators: [],
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2023-04-27T10:48:16.473Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-27T21:45:27.296Z'),
     ),
     connectionId: '<id>',
 );
@@ -92,7 +92,7 @@ if ($response->plmBomline !== null) {
 
 ## createPlmChange
 
-Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Returns the created PlmChange.
+Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmChange.
 
 ### Example Usage
 
@@ -118,14 +118,14 @@ $request = new Operations\CreatePlmChangeRequest(
         affectedItems: [],
         createdAt: Utils\Utils::parseDateTime('2021-08-02T05:58:32.287Z'),
         description: 'Adipiscor callide caelestis vigilo.',
-        id: '67924ae0-f930-4416-9555-711ff235bf9a',
+        id: '052265f3-56a9-4aed-821a-3c73749872c4',
         metadata: [],
         name: 'Update planula',
         number: 'ECO-6591',
         priority: 'Medium',
         status: Shared\PlmChangeStatus::InReview,
         type: Shared\PlmChangeType::Order,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-29T13:35:47.832Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-31T12:41:00.589Z'),
         url: 'https://candid-integer.org/',
     ),
     connectionId: '<id>',
@@ -158,7 +158,7 @@ if ($response->plmChange !== null) {
 
 ## createPlmDocument
 
-Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Returns the created PlmDocument.
+Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmDocument.
 
 ### Example Usage
 
@@ -183,9 +183,9 @@ $request = new Operations\CreatePlmDocumentRequest(
     plmDocument: new Shared\PlmDocument(
         createdAt: Utils\Utils::parseDateTime('2020-10-16T01:44:30.293Z'),
         fileIds: [],
-        id: '65e5d1c1-809a-48fb-a240-64aebe001a5d',
+        id: '1dfb08f6-4743-47d3-8733-39de1f92db9a',
         lifecycleState: 'Under Review',
-        masterIdentifier: '631e759d-861d-4525-9196-15ae772e3460',
+        masterIdentifier: '1bac6a4d-22a2-4875-9339-2a07aba92849',
         metadata: [],
         name: 'Procedure going',
         number: 'DOC-086886',
@@ -193,7 +193,7 @@ $request = new Operations\CreatePlmDocumentRequest(
         revision: 'C',
         status: Shared\PlmDocumentStatus::InReview,
         type: Shared\PlmDocumentType::Procedure,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-10T02:42:48.499Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-12T01:32:12.350Z'),
         url: 'https://young-corporation.name',
     ),
     connectionId: '<id>',
@@ -226,7 +226,7 @@ if ($response->plmDocument !== null) {
 
 ## createPlmPart
 
-Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Returns the created PlmPart.
+Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmPart.
 
 ### Example Usage
 
@@ -253,10 +253,10 @@ $request = new Operations\CreatePlmPartRequest(
         description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
         documentIds: [],
         fileIds: [],
-        id: 'e7424bbd-1a61-47b8-a246-4865b7d88bad',
+        id: '5141d268-3ba2-4b6b-ac22-bf6b2b5fcd0d',
         isAssembly: false,
         lifecycleState: 'Design',
-        masterIdentifier: '0cc43e9d-6e0e-4261-84a5-c9c237bdd1d4',
+        masterIdentifier: '1bb3b705-2626-4515-ba4c-4619152f7723',
         metadata: [],
         name: 'speedy PCB',
         number: 'PRT-009154',
@@ -266,7 +266,7 @@ $request = new Operations\CreatePlmPartRequest(
         status: Shared\PlmPartStatus::InWork,
         type: Shared\PlmPartType::Software,
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2021-04-21T02:39:00.765Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-21T15:22:04.453Z'),
         url: 'https://digital-pop.com',
     ),
     connectionId: '<id>',
@@ -804,7 +804,7 @@ if ($response->plmParts !== null) {
 
 ## patchPlmBomline
 
-Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -829,11 +829,11 @@ $request = new Operations\PatchPlmBomlineRequest(
     plmBomline: new Shared\PlmBomline(
         createdAt: Utils\Utils::parseDateTime('2022-04-02T07:09:29.598Z'),
         effectiveAt: Utils\Utils::parseDateTime('2022-04-02T07:09:29.598Z'),
-        id: '484daebb-e923-457d-a876-93720448a10b',
+        id: '6d4531d0-1508-476b-911d-eeac1c311119',
         quantity: 7,
         referenceDesignators: [],
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2023-04-27T10:48:16.474Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-27T21:45:27.297Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -866,7 +866,7 @@ if ($response->plmBomline !== null) {
 
 ## patchPlmChange
 
-Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -892,14 +892,14 @@ $request = new Operations\PatchPlmChangeRequest(
         affectedItems: [],
         createdAt: Utils\Utils::parseDateTime('2021-08-02T05:58:32.287Z'),
         description: 'Adipiscor callide caelestis vigilo.',
-        id: '16fcf754-39a5-4ee1-9669-0c660a24b7b8',
+        id: '2261195d-3d18-48b7-bc8a-a1db356a2e53',
         metadata: [],
         name: 'Update planula',
         number: 'ECO-6591',
         priority: 'Medium',
         status: Shared\PlmChangeStatus::InReview,
         type: Shared\PlmChangeType::Order,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-29T13:35:47.841Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-31T12:41:00.596Z'),
         url: 'https://candid-integer.org/',
     ),
     connectionId: '<id>',
@@ -933,7 +933,7 @@ if ($response->plmChange !== null) {
 
 ## patchPlmDocument
 
-Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -958,9 +958,9 @@ $request = new Operations\PatchPlmDocumentRequest(
     plmDocument: new Shared\PlmDocument(
         createdAt: Utils\Utils::parseDateTime('2020-10-16T01:44:30.293Z'),
         fileIds: [],
-        id: '55d8206b-dd17-4194-8a15-ddd4953f3e52',
+        id: 'e508e294-9bda-4ce6-8064-2552937efdc3',
         lifecycleState: 'Under Review',
-        masterIdentifier: 'bda67ce3-7a0c-45f6-8a6b-40351548a09c',
+        masterIdentifier: '87069310-ced3-4175-a735-221c6b2d9cb8',
         metadata: [],
         name: 'Procedure going',
         number: 'DOC-086886',
@@ -968,7 +968,7 @@ $request = new Operations\PatchPlmDocumentRequest(
         revision: 'C',
         status: Shared\PlmDocumentStatus::InReview,
         type: Shared\PlmDocumentType::Procedure,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-10T02:42:48.505Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-12T01:32:12.356Z'),
         url: 'https://young-corporation.name',
     ),
     connectionId: '<id>',
@@ -1002,7 +1002,7 @@ if ($response->plmDocument !== null) {
 
 ## patchPlmPart
 
-Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1029,10 +1029,10 @@ $request = new Operations\PatchPlmPartRequest(
         description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
         documentIds: [],
         fileIds: [],
-        id: '5e4102a7-22e1-4faf-a5ab-eecccbca2c9d',
+        id: '51697e1a-65c6-4775-a9cb-27f7aa093cee',
         isAssembly: false,
         lifecycleState: 'Design',
-        masterIdentifier: '1f7dffcd-4bd2-438b-b31e-9d2758a78532',
+        masterIdentifier: '35148e90-b084-4699-8b34-c31d4f76cf73',
         metadata: [],
         name: 'speedy PCB',
         number: 'PRT-009154',
@@ -1042,7 +1042,7 @@ $request = new Operations\PatchPlmPartRequest(
         status: Shared\PlmPartStatus::InWork,
         type: Shared\PlmPartType::Software,
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2021-04-21T02:39:00.766Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-21T15:22:04.455Z'),
         url: 'https://digital-pop.com',
     ),
     connectionId: '<id>',
@@ -1178,7 +1178,7 @@ if ($response->statusCode === 200) {
 
 ## updatePlmBomline
 
-Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1203,11 +1203,11 @@ $request = new Operations\UpdatePlmBomlineRequest(
     plmBomline: new Shared\PlmBomline(
         createdAt: Utils\Utils::parseDateTime('2022-04-02T07:09:29.598Z'),
         effectiveAt: Utils\Utils::parseDateTime('2022-04-02T07:09:29.598Z'),
-        id: '484daebb-e923-457d-a876-93720448a10b',
+        id: '6d4531d0-1508-476b-911d-eeac1c311119',
         quantity: 7,
         referenceDesignators: [],
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2023-04-27T10:48:16.474Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-27T21:45:27.297Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1240,7 +1240,7 @@ if ($response->plmBomline !== null) {
 
 ## updatePlmChange
 
-Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1266,14 +1266,14 @@ $request = new Operations\UpdatePlmChangeRequest(
         affectedItems: [],
         createdAt: Utils\Utils::parseDateTime('2021-08-02T05:58:32.287Z'),
         description: 'Adipiscor callide caelestis vigilo.',
-        id: '16fcf754-39a5-4ee1-9669-0c660a24b7b8',
+        id: '2261195d-3d18-48b7-bc8a-a1db356a2e53',
         metadata: [],
         name: 'Update planula',
         number: 'ECO-6591',
         priority: 'Medium',
         status: Shared\PlmChangeStatus::InReview,
         type: Shared\PlmChangeType::Order,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-29T13:35:47.841Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-31T12:41:00.596Z'),
         url: 'https://candid-integer.org/',
     ),
     connectionId: '<id>',
@@ -1307,7 +1307,7 @@ if ($response->plmChange !== null) {
 
 ## updatePlmDocument
 
-Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1332,9 +1332,9 @@ $request = new Operations\UpdatePlmDocumentRequest(
     plmDocument: new Shared\PlmDocument(
         createdAt: Utils\Utils::parseDateTime('2020-10-16T01:44:30.293Z'),
         fileIds: [],
-        id: '55d8206b-dd17-4194-8a15-ddd4953f3e52',
+        id: 'e508e294-9bda-4ce6-8064-2552937efdc3',
         lifecycleState: 'Under Review',
-        masterIdentifier: 'bda67ce3-7a0c-45f6-8a6b-40351548a09c',
+        masterIdentifier: '87069310-ced3-4175-a735-221c6b2d9cb8',
         metadata: [],
         name: 'Procedure going',
         number: 'DOC-086886',
@@ -1342,7 +1342,7 @@ $request = new Operations\UpdatePlmDocumentRequest(
         revision: 'C',
         status: Shared\PlmDocumentStatus::InReview,
         type: Shared\PlmDocumentType::Procedure,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-10T02:42:48.505Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-12T01:32:12.356Z'),
         url: 'https://young-corporation.name',
     ),
     connectionId: '<id>',
@@ -1376,7 +1376,7 @@ if ($response->plmDocument !== null) {
 
 ## updatePlmPart
 
-Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1403,10 +1403,10 @@ $request = new Operations\UpdatePlmPartRequest(
         description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
         documentIds: [],
         fileIds: [],
-        id: '5e4102a7-22e1-4faf-a5ab-eecccbca2c9d',
+        id: '51697e1a-65c6-4775-a9cb-27f7aa093cee',
         isAssembly: false,
         lifecycleState: 'Design',
-        masterIdentifier: '1f7dffcd-4bd2-438b-b31e-9d2758a78532',
+        masterIdentifier: '35148e90-b084-4699-8b34-c31d4f76cf73',
         metadata: [],
         name: 'speedy PCB',
         number: 'PRT-009154',
@@ -1416,7 +1416,7 @@ $request = new Operations\UpdatePlmPartRequest(
         status: Shared\PlmPartStatus::InWork,
         type: Shared\PlmPartType::Software,
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2021-04-21T02:39:00.766Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-21T15:22:04.455Z'),
         url: 'https://digital-pop.com',
     ),
     connectionId: '<id>',

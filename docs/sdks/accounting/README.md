@@ -145,7 +145,7 @@
 
 ## createAccountingAccount
 
-Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingAccount.
+Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingAccount.
 
 ### Example Usage
 
@@ -173,7 +173,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: 'da0e21ad-8aad-4d11-bbe0-914c084e848d',
+        id: '2aa6723a-d41e-40fd-a7f6-ddd19bd53417',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -186,7 +186,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-21T09:12:01.217Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-21T21:28:20.465Z'),
     ),
     connectionId: '<id>',
 );
@@ -218,7 +218,7 @@ if ($response->accountingAccount !== null) {
 
 ## createAccountingBankfeedaccount
 
-Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedaccount.
+Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedaccount.
 
 ### Example Usage
 
@@ -249,12 +249,12 @@ $request = new Operations\CreateAccountingBankfeedaccountRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-31T16:42:19.277Z'),
         currency: 'AUD',
         feedStartAt: Utils\Utils::parseDateTime('2022-10-31T16:42:19.277Z'),
-        id: '04438af8-aed9-43ac-96c9-553a51e5fd6c',
+        id: '3752c9ec-9bd9-4b84-9de9-849b6574e83a',
         metadata: [],
         name: 'Kirlin - Rowe Checking',
         routingNumber: '104153154',
         status: Shared\AccountingBankfeedaccountStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-05-15T01:05:35.101Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-15T19:04:22.645Z'),
     ),
     connectionId: '<id>',
 );
@@ -286,7 +286,7 @@ if ($response->accountingBankfeedaccount !== null) {
 
 ## createAccountingBankfeedtransaction
 
-Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedtransaction.
+Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedtransaction.
 
 ### Example Usage
 
@@ -315,15 +315,15 @@ $request = new Operations\CreateAccountingBankfeedtransactionRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-24T23:41:08.374Z'),
         currency: 'CAD',
         description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-        id: '909b9a6f-bc80-4618-a39b-a699e3be68c5',
+        id: '0ea28d20-0eec-48a9-9b7d-9fb61931639b',
         isPending: true,
         merchantName: 'McKenzie Inc',
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2025-05-22T21:41:50.500Z'),
+        postedAt: Utils\Utils::parseDateTime('2025-05-24T05:57:51.023Z'),
         reference: '09339705',
-        transactionAt: Utils\Utils::parseDateTime('2022-08-03T16:21:44.926Z'),
+        transactionAt: Utils\Utils::parseDateTime('2022-08-03T20:02:30.676Z'),
         type: Shared\AccountingBankfeedtransactionType::Credit,
-        updatedAt: Utils\Utils::parseDateTime('2022-05-27T03:43:14.207Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-27T05:29:07.600Z'),
     ),
     connectionId: '<id>',
 );
@@ -355,7 +355,7 @@ if ($response->accountingBankfeedtransaction !== null) {
 
 ## createAccountingBill
 
-Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Returns the created AccountingBill.
+Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBill.
 
 ### Example Usage
 
@@ -381,13 +381,13 @@ $request = new Operations\CreateAccountingBillRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://mixed-flame.biz',
-                id: 'b994126a-d66c-4d22-9d6b-be1dfb63c3cf',
+                id: '69273fc0-1a91-4712-bfdd-627b9df6436e',
                 mimeType: 'application/pdf',
                 name: 'BILL-2466.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://minor-testimonial.biz',
-                id: '51b7446a-fb92-4d50-9040-c809ab9e2bd3',
+                id: '91455165-e509-432c-a067-9ef06a4e25af',
                 mimeType: 'application/pdf',
                 name: 'BILL-2466-1.pdf',
             ),
@@ -400,7 +400,7 @@ $request = new Operations\CreateAccountingBillRequest(
         discountAmount: 0,
         dueAt: Utils\Utils::parseDateTime('2019-09-07T23:03:14.104Z'),
         extendedNotes: [],
-        id: '27ab034f-3424-492c-9c8d-5afc627b8750',
+        id: '10e08911-26b2-42a8-acdc-0d9fca43f86d',
         issuedAt: Utils\Utils::parseDateTime('2019-08-08T23:03:14.104Z'),
         lineitems: [],
         metadata: [],
@@ -417,7 +417,7 @@ $request = new Operations\CreateAccountingBillRequest(
         taxAmount: 0,
         term: Shared\Term::Net90,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2020-06-07T13:12:16.898Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-06-07T18:33:04.255Z'),
         url: 'https://utilized-partridge.info/bills/BILL-2466',
     ),
     connectionId: '<id>',
@@ -450,7 +450,7 @@ if ($response->accountingBill !== null) {
 
 ## createAccountingCategory
 
-Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Returns the created AccountingCategory.
+Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCategory.
 
 ### Example Usage
 
@@ -475,11 +475,11 @@ $request = new Operations\CreateAccountingCategoryRequest(
     accountingCategory: new Shared\AccountingCategory(
         createdAt: Utils\Utils::parseDateTime('2023-05-30T12:29:04.257Z'),
         description: 'Labore basium corrumpo crinis ars subito pecto.',
-        id: '84d06750-add4-4d61-8dae-7589e75dd0e3',
+        id: 'cb1fbbdb-2aa9-4fe1-b476-2a64287771a5',
         isActive: false,
         metadata: [],
         name: 'Automotive',
-        updatedAt: Utils\Utils::parseDateTime('2025-10-19T21:09:25.556Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-21T05:40:46.773Z'),
     ),
     connectionId: '<id>',
 );
@@ -511,7 +511,7 @@ if ($response->accountingCategory !== null) {
 
 ## createAccountingContact
 
-Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Returns the created AccountingContact.
+Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingContact.
 
 ### Example Usage
 
@@ -558,7 +558,7 @@ $request = new Operations\CreateAccountingContactRequest(
             ),
         ],
         firstName: 'Michele',
-        id: '03814095-0bf8-4872-8d9e-fbbc33c11300',
+        id: '48172bd4-bad8-4512-9520-52bd0d4f357d',
         identification: '508720595',
         isActive: true,
         isCustomer: true,
@@ -569,7 +569,7 @@ $request = new Operations\CreateAccountingContactRequest(
         paymentMethods: [
             new Shared\AccountingContactPaymentMethod(
                 default: true,
-                id: '8736e168-d8e1-4661-a304-ab43a26ef231',
+                id: 'a51d5aea-1e43-4bdc-b780-e27b059d4488',
                 name: 'Visa 5318',
                 type: Shared\AccountingContactPaymentMethodType::Card,
             ),
@@ -592,7 +592,7 @@ $request = new Operations\CreateAccountingContactRequest(
                 type: Shared\AccountingTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-01-14T15:26:12.800Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-15T13:16:51.437Z'),
         website: 'https://ricellc.com',
     ),
     connectionId: '<id>',
@@ -625,7 +625,7 @@ if ($response->accountingContact !== null) {
 
 ## createAccountingCreditmemo
 
-Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Returns the created AccountingCreditmemo.
+Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCreditmemo.
 
 ### Example Usage
 
@@ -655,7 +655,7 @@ $request = new Operations\CreateAccountingCreditmemoRequest(
         creditmemoNumber: 'CM-99537',
         currency: 'AUD',
         discountAmount: 0,
-        id: 'ae09d4b2-8876-481a-8c2a-91e4c1c22db6',
+        id: '10cd44c0-8904-4948-a56e-c5ce3c1da54d',
         issuedAt: Utils\Utils::parseDateTime('2023-09-20T01:47:01.571Z'),
         lineitems: [],
         metadata: [],
@@ -665,7 +665,7 @@ $request = new Operations\CreateAccountingCreditmemoRequest(
         status: Shared\AccountingCreditmemoStatus::Authorized,
         taxAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-17T20:09:24.929Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T03:05:54.306Z'),
     ),
     connectionId: '<id>',
 );
@@ -697,7 +697,7 @@ if ($response->accountingCreditmemo !== null) {
 
 ## createAccountingExpense
 
-Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpense.
+Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpense.
 
 ### Example Usage
 
@@ -723,13 +723,13 @@ $request = new Operations\CreateAccountingExpenseRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://avaricious-larva.biz',
-                id: '16a37c18-19f8-4245-b226-542bedbe915c',
+                id: '9b6f55b4-738c-44b7-a82a-bbf8d9be8abd',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://precious-comparison.net/',
-                id: '981cd596-b885-4ae6-abfd-959fc6e4b2c3',
+                id: '161c7aed-b933-4b00-88a6-909c9eafa32c',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696-1.pdf',
             ),
@@ -738,10 +738,10 @@ $request = new Operations\CreateAccountingExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-06-11T03:39:37.305Z'),
         currency: 'GBP',
         externalNumber: 'EXP-38303',
-        id: '0d164f84-f39f-499d-b36d-a7d51ea196d7',
+        id: '442ba87e-a45c-4865-ac90-b388d49e338a',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: '2816b0b0-b8cb-429c-b030-bdd46d84aa2b',
+                id: 'eb3e0ebb-1bac-44bd-b97d-8b6e4a2593a0',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 364.74,
@@ -749,7 +749,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '34524831-7c18-45ef-9eb7-e8f06635ba5c',
+                id: 'aa70bee5-4125-4537-9491-4b890da79d89',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 258.35,
@@ -757,7 +757,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'ed321b07-2e6a-4f4d-8068-0780a6cad344',
+                id: '381fda44-41e2-4c0f-b5fd-ec75ddd1963d',
                 itemName: 'Conference ticket',
                 notes: 'Sint spiculum carcer ago charisma.',
                 taxAmount: 0,
@@ -766,7 +766,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '8dfebb4f-3bd4-45be-be5b-37d6590594be',
+                id: '5cb2832f-db79-4b79-aa0a-6dc7ad5963cc',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 157.04,
@@ -774,7 +774,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'd6b119f8-2284-43e8-b950-b46d1b9251ab',
+                id: '64d7dba0-601d-4339-8b59-5eaa7d734942',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 164.02,
@@ -790,7 +790,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
         taxAmount: 0,
         totalAmount: 972.29,
         type: Shared\AccountingExpenseType::Company,
-        updatedAt: Utils\Utils::parseDateTime('2020-09-04T08:13:31.054Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-09-04T09:57:12.506Z'),
     ),
     connectionId: '<id>',
 );
@@ -822,7 +822,7 @@ if ($response->accountingExpense !== null) {
 
 ## createAccountingExpensereport
 
-Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpensereport.
+Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpensereport.
 
 ### Example Usage
 
@@ -845,16 +845,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateAccountingExpensereportRequest(
     accountingExpensereport: new Shared\AccountingExpensereport(
-        approvedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.323Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.301Z'),
         attachments: [],
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         currency: 'GBP',
         externalNumber: 'ER-31240',
-        id: 'e590f94e-f95c-4ef5-9445-76a80751aef2',
+        id: '53cd309b-fca2-46c2-993d-aeddffdf2603',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: 'b7e2ba44-8b17-4fc4-b094-1556709d49b8',
+                id: 'adff0ce8-1425-44e1-9c6e-cdcabeb6c992',
                 itemName: 'Conference ticket',
                 taxAmount: 0,
                 totalAmount: 39.9,
@@ -862,7 +862,7 @@ $request = new Operations\CreateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '1384f85b-221b-4ed5-970b-73aef13b987c',
+                id: '63953f34-6e78-4e2a-83eb-7403931ed7ec',
                 itemName: 'Flight',
                 notes: 'Aliquam soluta omnis dolor.',
                 taxAmount: 0,
@@ -871,7 +871,7 @@ $request = new Operations\CreateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'fa195ebc-f7d7-4a9c-9f96-01af04e03dd9',
+                id: 'e3b5e76b-cf89-4503-a679-20b7289253ab',
                 itemName: 'Client dinner',
                 notes: 'Altus caveo capio.',
                 taxAmount: 0,
@@ -880,7 +880,7 @@ $request = new Operations\CreateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '6b473420-27dc-4f4a-965e-c4a9096231cf',
+                id: '0f4887bd-0ec8-42e9-ae71-56fdb410002a',
                 itemName: 'Flight',
                 taxAmount: 0,
                 totalAmount: 445.27,
@@ -892,11 +892,11 @@ $request = new Operations\CreateAccountingExpensereportRequest(
         name: 'Jamil Christiansen - October expenses',
         postedAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         reimbursedAmount: 908.46,
-        reimbursedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.323Z'),
+        reimbursedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.301Z'),
         status: Shared\AccountingExpensereportStatus::Paid,
         taxAmount: 0,
         totalAmount: 908.46,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.323Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.301Z'),
     ),
     connectionId: '<id>',
 );
@@ -928,7 +928,7 @@ if ($response->accountingExpensereport !== null) {
 
 ## createAccountingInvoice
 
-Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Returns the created AccountingInvoice.
+Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingInvoice.
 
 ### Example Usage
 
@@ -954,13 +954,13 @@ $request = new Operations\CreateAccountingInvoiceRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://simplistic-translation.com',
-                id: 'e1f1fa59-a278-4168-808a-9b1e741b4d61',
+                id: '75dba407-8ba4-4123-93d3-a27e8f762cb9',
                 mimeType: 'application/pdf',
                 name: 'INV-77705.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://squiggly-amnesty.name/',
-                id: '174c0e62-b786-4d50-a041-55417411c431',
+                id: '8f550599-077f-42b6-9bd6-9240ea258f2b',
                 mimeType: 'application/pdf',
                 name: 'INV-77705-1.pdf',
             ),
@@ -972,7 +972,7 @@ $request = new Operations\CreateAccountingInvoiceRequest(
         discountAmount: 0,
         dueAt: Utils\Utils::parseDateTime('2022-12-07T14:17:29.587Z'),
         extendedNotes: [],
-        id: '10045d90-2fbc-4527-81bf-693676d8e6cd',
+        id: 'd6e513fb-19b6-4c11-896c-2c1205105679',
         invoiceNumber: 'INV-77705',
         isInclusiveOfTax: false,
         issuedAt: Utils\Utils::parseDateTime('2022-11-07T14:17:29.587Z'),
@@ -991,7 +991,7 @@ $request = new Operations\CreateAccountingInvoiceRequest(
         term: Shared\AccountingInvoiceTerm::Net25,
         totalAmount: 0,
         type: Shared\AccountingInvoiceType::Invoice,
-        updatedAt: Utils\Utils::parseDateTime('2026-06-12T09:15:39.262Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-14T03:30:09.305Z'),
         url: 'https://helpful-exterior.com/invoices/INV-77705',
     ),
     connectionId: '<id>',
@@ -1024,7 +1024,7 @@ if ($response->accountingInvoice !== null) {
 
 ## createAccountingJournal
 
-Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Returns the created AccountingJournal.
+Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingJournal.
 
 ### Example Usage
 
@@ -1052,16 +1052,16 @@ $request = new Operations\CreateAccountingJournalRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T15:14:55.881Z'),
         currency: 'CAD',
         description: 'Constans adipisci.',
-        id: '19a8aebf-48d9-461d-ab18-7f5716bfdfef',
+        id: '997cc0c9-b7a1-4496-9ede-2544db09b1f0',
         isInclusiveOfTax: true,
         lineitems: [],
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2023-12-08T03:31:38.380Z'),
+        postedAt: Utils\Utils::parseDateTime('2023-12-09T06:23:42.982Z'),
         reference: 'JE-78884',
         source: 'crustulum',
         status: Shared\AccountingJournalStatus::Void,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2022-01-26T23:18:54.959Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-27T13:00:09.756Z'),
     ),
     connectionId: '<id>',
 );
@@ -1093,7 +1093,7 @@ if ($response->accountingJournal !== null) {
 
 ## ~~createAccountingOrder~~
 
-Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Returns the created AccountingOrder.
+Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -1128,7 +1128,7 @@ $request = new Operations\CreateAccountingOrderRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
         currency: 'GBP',
-        id: '59444fff-3ad8-47b1-bec8-15df5e8ecac0',
+        id: '453471f3-815b-468c-b9c1-cee5ac3279e1',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
@@ -1143,7 +1143,7 @@ $request = new Operations\CreateAccountingOrderRequest(
         status: Shared\AccountingOrderStatus::Authorized,
         totalAmount: 0,
         type: Shared\AccountingOrderType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2022-02-20T00:56:54.886Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-20T10:53:38.365Z'),
     ),
     connectionId: '<id>',
 );
@@ -1175,7 +1175,7 @@ if ($response->accountingOrder !== null) {
 
 ## createAccountingPaymentterm
 
-Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Returns the created AccountingPaymentterm.
+Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPaymentterm.
 
 ### Example Usage
 
@@ -1207,12 +1207,12 @@ $request = new Operations\CreateAccountingPaymenttermRequest(
         discountPercent: 5,
         dueDays: 57,
         dueNextMonthDays: 9,
-        id: 'f784ec91-e9cd-499b-a3eb-b44f212cb3ae',
+        id: '302a195b-aafb-4dbf-b4ea-0b9c8d7c32fd',
         isActive: false,
         metadata: [],
         name: 'Net 30',
         type: Shared\AccountingPaymenttermType::Net15,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-25T19:14:50.921Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-27T12:12:43.483Z'),
     ),
     connectionId: '<id>',
 );
@@ -1244,7 +1244,7 @@ if ($response->accountingPaymentterm !== null) {
 
 ## createAccountingProject
 
-Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Returns the created AccountingProject.
+Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingProject.
 
 ### Example Usage
 
@@ -1296,7 +1296,7 @@ if ($response->accountingProject !== null) {
 
 ## createAccountingPurchaseorder
 
-Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingPurchaseorder.
+Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPurchaseorder.
 
 ### Example Usage
 
@@ -1332,7 +1332,7 @@ $request = new Operations\CreateAccountingPurchaseorderRequest(
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-12-12T07:17:47.021Z'),
         currency: 'EUR',
-        id: 'fbd7262f-ab5a-45d5-8c94-00fc64445ffe',
+        id: '854d1be2-86ec-4dc9-bf77-22409a4ae730',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-12-12T07:17:47.021Z'),
@@ -1346,7 +1346,7 @@ $request = new Operations\CreateAccountingPurchaseorderRequest(
         ),
         status: Shared\AccountingPurchaseorderStatus::Submitted,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-17T16:39:55.083Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-17T22:07:36.487Z'),
     ),
     connectionId: '<id>',
 );
@@ -1378,7 +1378,7 @@ if ($response->accountingPurchaseorder !== null) {
 
 ## createAccountingQuote
 
-Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Returns the created AccountingQuote.
+Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingQuote.
 
 ### Example Usage
 
@@ -1430,7 +1430,7 @@ if ($response->accountingQuote !== null) {
 
 ## createAccountingSalesorder
 
-Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingSalesorder.
+Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingSalesorder.
 
 ### Example Usage
 
@@ -1464,13 +1464,13 @@ $request = new Operations\CreateAccountingSalesorderRequest(
             regionCode: 'MT',
         ),
         categoryIds: [],
-        closedAt: Utils\Utils::parseDateTime('2023-04-08T16:47:39.860Z'),
+        closedAt: Utils\Utils::parseDateTime('2023-04-09T04:47:42.690Z'),
         createdAt: Utils\Utils::parseDateTime('2022-01-17T16:11:50.310Z'),
         currency: 'USD',
         discountAmount: 0,
         fees: [],
         fulfillmentType: Shared\FulfillmentType::Other,
-        id: '436a8fc8-6b5a-4a79-be4c-7232c7af0420',
+        id: 'eab6bf68-d694-4b53-8ed8-2570a3ccfcc0',
         lineitems: [],
         metadata: [],
         orderNumber: '832663',
@@ -1493,7 +1493,7 @@ $request = new Operations\CreateAccountingSalesorderRequest(
         taxAmount: 0,
         tipAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-04-08T16:47:39.860Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-09T04:47:42.690Z'),
     ),
     connectionId: '<id>',
 );
@@ -1525,7 +1525,7 @@ if ($response->accountingSalesorder !== null) {
 
 ## createAccountingTaxrate
 
-Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Returns the created AccountingTaxrate.
+Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTaxrate.
 
 ### Example Usage
 
@@ -1559,7 +1559,7 @@ $request = new Operations\CreateAccountingTaxrateRequest(
         createdAt: Utils\Utils::parseDateTime('2020-01-04T10:37:56.894Z'),
         description: 'Exempt (0%)',
         effectiveRate: 0,
-        id: '73c13dbb-8927-4613-9350-a019d4cf583b',
+        id: 'fc0c7deb-c10e-43e5-9028-5d7f2a762488',
         isActive: false,
         isCompound: false,
         metadata: [],
@@ -1568,7 +1568,7 @@ $request = new Operations\CreateAccountingTaxrateRequest(
         region: 'FL',
         totalRate: 0,
         type: Shared\AccountingTaxrateType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-14T03:04:30.172Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-14T03:50:55.647Z'),
     ),
     connectionId: '<id>',
 );
@@ -1600,7 +1600,7 @@ if ($response->accountingTaxrate !== null) {
 
 ## createAccountingTransaction
 
-Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingTransaction.
+Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTransaction.
 
 ### Example Usage
 
@@ -1624,12 +1624,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAccountingTransactionRequest(
     accountingTransaction: new Shared\AccountingTransaction(
         createdAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        id: 'c1bef103-38d6-4a1b-beda-f3295b1f90b1',
+        id: '937bce07-a6fb-47ab-8e5f-f4a4600b401b',
         lineitems: [
             new Shared\AccountingTransactionLineItem(
                 categoryIds: [],
                 description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-                id: '2403209b-faa3-4409-86df-bc4e981477c3',
+                id: 'e173091d-2921-485b-aa27-6c5a96467d2e',
                 name: 'Table',
                 totalAmount: 10184,
                 unitAmount: 536,
@@ -1642,7 +1642,7 @@ $request = new Operations\CreateAccountingTransactionRequest(
         taxAmount: 0,
         totalAmount: 10184,
         transactionAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        updatedAt: Utils\Utils::parseDateTime('2019-10-14T16:04:38.819Z'),
+        updatedAt: Utils\Utils::parseDateTime('2019-10-14T16:25:41.953Z'),
     ),
     connectionId: '<id>',
 );
@@ -1674,7 +1674,7 @@ if ($response->accountingTransaction !== null) {
 
 ## createAccountingVendorcredit
 
-Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Returns the created AccountingVendorcredit.
+Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingVendorcredit.
 
 ### Example Usage
 
@@ -1701,7 +1701,7 @@ $request = new Operations\CreateAccountingVendorcreditRequest(
         balanceAmount: 0,
         createdAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         currency: 'USD',
-        id: '025051cf-af2a-4191-8821-7e06bdd14ca0',
+        id: 'b5de45f5-ca0c-4889-a69f-0d0c47a639d4',
         issuedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         lineitems: [],
         metadata: [],
@@ -1709,7 +1709,7 @@ $request = new Operations\CreateAccountingVendorcreditRequest(
         postedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         status: Shared\AccountingVendorcreditStatus::Authorized,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-10T14:53:24.851Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-10T21:17:18.714Z'),
     ),
     connectionId: '<id>',
 );
@@ -4674,7 +4674,7 @@ if ($response->accountingVendorcredits !== null) {
 
 ## patchAccountingAccount
 
-Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4702,7 +4702,7 @@ $request = new Operations\PatchAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8f6b9204-d43c-4220-9725-99b3a1cbc5f6',
+        id: '720d433b-27d0-4bb0-aa44-9e98514050bc',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -4715,7 +4715,7 @@ $request = new Operations\PatchAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-21T09:12:01.219Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-21T21:28:20.466Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4748,7 +4748,7 @@ if ($response->accountingAccount !== null) {
 
 ## patchAccountingBankfeedaccount
 
-Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4779,12 +4779,12 @@ $request = new Operations\PatchAccountingBankfeedaccountRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-31T16:42:19.277Z'),
         currency: 'AUD',
         feedStartAt: Utils\Utils::parseDateTime('2022-10-31T16:42:19.277Z'),
-        id: '88726687-72be-4928-b814-ebc292532a4b',
+        id: '619dccb9-7d0b-49bd-a75c-7686c377c335',
         metadata: [],
         name: 'Kirlin - Rowe Checking',
         routingNumber: '104153154',
         status: Shared\AccountingBankfeedaccountStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-05-15T01:05:35.103Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-15T19:04:22.647Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4817,7 +4817,7 @@ if ($response->accountingBankfeedaccount !== null) {
 
 ## patchAccountingBankfeedtransaction
 
-Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4846,15 +4846,15 @@ $request = new Operations\PatchAccountingBankfeedtransactionRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-24T23:41:08.374Z'),
         currency: 'CAD',
         description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-        id: '3f765486-aca4-4c49-bf26-1e1526d3446f',
+        id: '49536c37-fba1-45e3-bef1-cf1bb9df036d',
         isPending: true,
         merchantName: 'McKenzie Inc',
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2025-05-22T21:41:50.504Z'),
+        postedAt: Utils\Utils::parseDateTime('2025-05-24T05:57:51.028Z'),
         reference: '09339705',
-        transactionAt: Utils\Utils::parseDateTime('2022-08-03T16:21:44.926Z'),
+        transactionAt: Utils\Utils::parseDateTime('2022-08-03T20:02:30.677Z'),
         type: Shared\AccountingBankfeedtransactionType::Credit,
-        updatedAt: Utils\Utils::parseDateTime('2022-05-27T03:43:14.207Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-27T05:29:07.600Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4887,7 +4887,7 @@ if ($response->accountingBankfeedtransaction !== null) {
 
 ## patchAccountingBill
 
-Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4913,13 +4913,13 @@ $request = new Operations\PatchAccountingBillRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://mixed-flame.biz',
-                id: 'b9a8ea4d-cd6b-4738-875f-f26ccc878038',
+                id: '09f4807c-8bdd-4a65-aaed-5f00e4f18ad5',
                 mimeType: 'application/pdf',
                 name: 'BILL-2466.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://minor-testimonial.biz',
-                id: '3a61a6fa-c6dd-41c7-aa68-e13705b4d123',
+                id: 'c461c8c1-2388-4817-9a71-e9675ede4cf0',
                 mimeType: 'application/pdf',
                 name: 'BILL-2466-1.pdf',
             ),
@@ -4932,7 +4932,7 @@ $request = new Operations\PatchAccountingBillRequest(
         discountAmount: 0,
         dueAt: Utils\Utils::parseDateTime('2019-09-07T23:03:14.104Z'),
         extendedNotes: [],
-        id: '719069ac-2441-4dcf-868b-cae292b95603',
+        id: '16cb08e1-4eb3-412f-9ac7-25b3403f95c2',
         issuedAt: Utils\Utils::parseDateTime('2019-08-08T23:03:14.104Z'),
         lineitems: [],
         metadata: [],
@@ -4949,7 +4949,7 @@ $request = new Operations\PatchAccountingBillRequest(
         taxAmount: 0,
         term: Shared\Term::Net90,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2020-06-07T13:12:16.900Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-06-07T18:33:04.257Z'),
         url: 'https://utilized-partridge.info/bills/BILL-2466',
     ),
     connectionId: '<id>',
@@ -4983,7 +4983,7 @@ if ($response->accountingBill !== null) {
 
 ## patchAccountingCategory
 
-Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5008,11 +5008,11 @@ $request = new Operations\PatchAccountingCategoryRequest(
     accountingCategory: new Shared\AccountingCategory(
         createdAt: Utils\Utils::parseDateTime('2023-05-30T12:29:04.257Z'),
         description: 'Labore basium corrumpo crinis ars subito pecto.',
-        id: '890c80bf-edae-4a72-b1bc-37623eeca869',
+        id: '18fbd069-17c3-4aeb-8ef4-ca8338c0cafe',
         isActive: false,
         metadata: [],
         name: 'Automotive',
-        updatedAt: Utils\Utils::parseDateTime('2025-10-19T21:09:25.559Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-21T05:40:46.777Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5045,7 +5045,7 @@ if ($response->accountingCategory !== null) {
 
 ## patchAccountingContact
 
-Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5092,7 +5092,7 @@ $request = new Operations\PatchAccountingContactRequest(
             ),
         ],
         firstName: 'Michele',
-        id: '3b09fb52-ff84-4c90-b705-cd9020c006c2',
+        id: '987900b7-3a66-4d98-8b04-3d21ee949e4e',
         identification: '508720595',
         isActive: true,
         isCustomer: true,
@@ -5103,7 +5103,7 @@ $request = new Operations\PatchAccountingContactRequest(
         paymentMethods: [
             new Shared\AccountingContactPaymentMethod(
                 default: true,
-                id: '6ce0236c-d2e2-44eb-91e4-3964fbc0310e',
+                id: '1b8c19f9-5320-4b25-852b-b402ed889a25',
                 name: 'Visa 5318',
                 type: Shared\AccountingContactPaymentMethodType::Card,
             ),
@@ -5126,7 +5126,7 @@ $request = new Operations\PatchAccountingContactRequest(
                 type: Shared\AccountingTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-01-14T15:26:12.808Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-15T13:16:51.444Z'),
         website: 'https://ricellc.com',
     ),
     connectionId: '<id>',
@@ -5160,7 +5160,7 @@ if ($response->accountingContact !== null) {
 
 ## patchAccountingCreditmemo
 
-Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5190,7 +5190,7 @@ $request = new Operations\PatchAccountingCreditmemoRequest(
         creditmemoNumber: 'CM-99537',
         currency: 'AUD',
         discountAmount: 0,
-        id: 'c116ab26-9042-4380-a4e3-a79cfdbf39af',
+        id: 'd2fa2b8c-a693-48ff-a246-a3096dd19335',
         issuedAt: Utils\Utils::parseDateTime('2023-09-20T01:47:01.571Z'),
         lineitems: [],
         metadata: [],
@@ -5200,7 +5200,7 @@ $request = new Operations\PatchAccountingCreditmemoRequest(
         status: Shared\AccountingCreditmemoStatus::Authorized,
         taxAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-17T20:09:24.939Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T03:05:54.316Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5233,7 +5233,7 @@ if ($response->accountingCreditmemo !== null) {
 
 ## patchAccountingExpense
 
-Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5259,13 +5259,13 @@ $request = new Operations\PatchAccountingExpenseRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://avaricious-larva.biz',
-                id: '072a1ac8-3d82-4200-804f-317fcd105298',
+                id: '19771ab8-c9ed-44d4-89d2-1c3fd52046e5',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://precious-comparison.net/',
-                id: '44f3cd63-f8ba-4f71-abb6-845d90be58c1',
+                id: '362a3ea2-d69f-4e35-98a3-05053f1ff3d9',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696-1.pdf',
             ),
@@ -5274,10 +5274,10 @@ $request = new Operations\PatchAccountingExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-06-11T03:39:37.305Z'),
         currency: 'GBP',
         externalNumber: 'EXP-38303',
-        id: 'c718698d-1fa8-4328-a3a7-e8f719b14609',
+        id: '651b5ed0-566a-4e56-8077-1d915733ddfb',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: '99ff8be5-a5a1-45ae-bc05-a5b93c48223f',
+                id: '187c2415-a0c2-45f5-ac84-2adca4ef5e7a',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 364.74,
@@ -5285,7 +5285,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '4839321a-1797-4ec5-956c-534848e93b23',
+                id: '7ab0face-78d0-497d-8088-71dab4e1102d',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 258.35,
@@ -5293,7 +5293,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'de554cc8-f260-469b-ab22-16001da36124',
+                id: '5f6d3b8b-89b4-42be-9a4e-c5d0cda0929f',
                 itemName: 'Conference ticket',
                 notes: 'Sint spiculum carcer ago charisma.',
                 taxAmount: 0,
@@ -5302,7 +5302,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'b2062ff3-4160-4b3f-a422-919992b98013',
+                id: 'feec5ab0-40d5-4d5b-a2d6-3f704d3b1e55',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 157.04,
@@ -5310,7 +5310,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '30b16a14-11a1-4079-8756-9307b02f1309',
+                id: '1ca7d707-c4b3-46ef-9e1e-a028b7205896',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 164.02,
@@ -5326,7 +5326,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
         taxAmount: 0,
         totalAmount: 972.29,
         type: Shared\AccountingExpenseType::Company,
-        updatedAt: Utils\Utils::parseDateTime('2020-09-04T08:13:31.054Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-09-04T09:57:12.506Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5359,7 +5359,7 @@ if ($response->accountingExpense !== null) {
 
 ## patchAccountingExpensereport
 
-Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5382,16 +5382,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchAccountingExpensereportRequest(
     accountingExpensereport: new Shared\AccountingExpensereport(
-        approvedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.325Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.304Z'),
         attachments: [],
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         currency: 'GBP',
         externalNumber: 'ER-31240',
-        id: '338e9b19-c92b-4dbf-b3c5-dd8381f6478f',
+        id: 'edfcd0c8-34b3-4a49-8121-d6df81904f57',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: 'aa0265de-326b-4a7b-a866-f903a5bdc49c',
+                id: '1cbfcf81-6c13-4842-8d56-c97c778c3934',
                 itemName: 'Conference ticket',
                 taxAmount: 0,
                 totalAmount: 39.9,
@@ -5399,7 +5399,7 @@ $request = new Operations\PatchAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '44d8760a-f424-4f88-a4e9-3df7171f7889',
+                id: '1972c76b-94f5-4786-b6c5-325f31d417e2',
                 itemName: 'Flight',
                 notes: 'Aliquam soluta omnis dolor.',
                 taxAmount: 0,
@@ -5408,7 +5408,7 @@ $request = new Operations\PatchAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '83275610-1a42-45be-9ecd-1c3739f3f514',
+                id: 'b4d0dbfe-1c07-4a5b-b65a-38407973c483',
                 itemName: 'Client dinner',
                 notes: 'Altus caveo capio.',
                 taxAmount: 0,
@@ -5417,7 +5417,7 @@ $request = new Operations\PatchAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '8091fd34-4e0b-43b5-941d-f8a8da451a2b',
+                id: 'e19029ab-e617-49b1-81a0-af7c99677bae',
                 itemName: 'Flight',
                 taxAmount: 0,
                 totalAmount: 445.27,
@@ -5429,11 +5429,11 @@ $request = new Operations\PatchAccountingExpensereportRequest(
         name: 'Jamil Christiansen - October expenses',
         postedAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         reimbursedAmount: 908.46,
-        reimbursedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.325Z'),
+        reimbursedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.304Z'),
         status: Shared\AccountingExpensereportStatus::Paid,
         taxAmount: 0,
         totalAmount: 908.46,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.325Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.304Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5466,7 +5466,7 @@ if ($response->accountingExpensereport !== null) {
 
 ## patchAccountingInvoice
 
-Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5492,13 +5492,13 @@ $request = new Operations\PatchAccountingInvoiceRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://simplistic-translation.com',
-                id: 'cbe5099c-70d1-46df-8bfe-522e57a648f8',
+                id: 'abb9eee3-4d42-4899-9e51-1da47644b080',
                 mimeType: 'application/pdf',
                 name: 'INV-77705.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://squiggly-amnesty.name/',
-                id: 'a86a5c70-9a59-4c02-8434-17cf1be11dce',
+                id: '63f4743f-f054-4a88-a340-8cdcdb325e85',
                 mimeType: 'application/pdf',
                 name: 'INV-77705-1.pdf',
             ),
@@ -5510,7 +5510,7 @@ $request = new Operations\PatchAccountingInvoiceRequest(
         discountAmount: 0,
         dueAt: Utils\Utils::parseDateTime('2022-12-07T14:17:29.587Z'),
         extendedNotes: [],
-        id: '8d86ebd5-720e-4407-b0b6-f4927ecfbe20',
+        id: '94927a58-cfaa-4288-9c9c-2a3a1caff777',
         invoiceNumber: 'INV-77705',
         isInclusiveOfTax: false,
         issuedAt: Utils\Utils::parseDateTime('2022-11-07T14:17:29.587Z'),
@@ -5529,7 +5529,7 @@ $request = new Operations\PatchAccountingInvoiceRequest(
         term: Shared\AccountingInvoiceTerm::Net25,
         totalAmount: 0,
         type: Shared\AccountingInvoiceType::Invoice,
-        updatedAt: Utils\Utils::parseDateTime('2026-06-12T09:15:39.282Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-14T03:30:09.325Z'),
         url: 'https://helpful-exterior.com/invoices/INV-77705',
     ),
     connectionId: '<id>',
@@ -5563,7 +5563,7 @@ if ($response->accountingInvoice !== null) {
 
 ## patchAccountingJournal
 
-Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5591,16 +5591,16 @@ $request = new Operations\PatchAccountingJournalRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T15:14:55.881Z'),
         currency: 'CAD',
         description: 'Constans adipisci.',
-        id: '194bf301-d7e8-4153-a54a-6f959f876716',
+        id: '20a36a17-b037-4576-bb51-f191eca474ae',
         isInclusiveOfTax: true,
         lineitems: [],
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2023-12-08T03:31:38.385Z'),
+        postedAt: Utils\Utils::parseDateTime('2023-12-09T06:23:42.989Z'),
         reference: 'JE-78884',
         source: 'crustulum',
         status: Shared\AccountingJournalStatus::Void,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2022-01-26T23:18:54.961Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-27T13:00:09.760Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5633,7 +5633,7 @@ if ($response->accountingJournal !== null) {
 
 ## ~~patchAccountingOrder~~
 
-Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -5668,7 +5668,7 @@ $request = new Operations\PatchAccountingOrderRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
         currency: 'GBP',
-        id: '0bcfe566-4aa7-4da3-9480-14dff0d00dd6',
+        id: 'd4d060dc-0084-4625-a7b7-4601f9721788',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
@@ -5683,7 +5683,7 @@ $request = new Operations\PatchAccountingOrderRequest(
         status: Shared\AccountingOrderStatus::Authorized,
         totalAmount: 0,
         type: Shared\AccountingOrderType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2022-02-20T00:56:54.890Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-20T10:53:38.368Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5716,7 +5716,7 @@ if ($response->accountingOrder !== null) {
 
 ## patchAccountingPaymentterm
 
-Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5748,12 +5748,12 @@ $request = new Operations\PatchAccountingPaymenttermRequest(
         discountPercent: 5,
         dueDays: 57,
         dueNextMonthDays: 9,
-        id: '2fa08b39-e422-46cf-8455-1e504f74a146',
+        id: 'aace5e8f-44b6-4a37-8e28-c94363020d72',
         isActive: false,
         metadata: [],
         name: 'Net 30',
         type: Shared\AccountingPaymenttermType::Net15,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-25T19:14:50.925Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-27T12:12:43.488Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5786,7 +5786,7 @@ if ($response->accountingPaymentterm !== null) {
 
 ## patchAccountingProject
 
-Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5839,7 +5839,7 @@ if ($response->accountingProject !== null) {
 
 ## patchAccountingPurchaseorder
 
-Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5875,7 +5875,7 @@ $request = new Operations\PatchAccountingPurchaseorderRequest(
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-12-12T07:17:47.021Z'),
         currency: 'EUR',
-        id: 'c0eac41e-c510-4a86-a0d8-507caf879514',
+        id: '036b4671-b73e-4817-9f68-daa5203a82d9',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-12-12T07:17:47.021Z'),
@@ -5889,7 +5889,7 @@ $request = new Operations\PatchAccountingPurchaseorderRequest(
         ),
         status: Shared\AccountingPurchaseorderStatus::Submitted,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-17T16:39:55.085Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-17T22:07:36.489Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5922,7 +5922,7 @@ if ($response->accountingPurchaseorder !== null) {
 
 ## patchAccountingQuote
 
-Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5975,7 +5975,7 @@ if ($response->accountingQuote !== null) {
 
 ## patchAccountingSalesorder
 
-Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6009,13 +6009,13 @@ $request = new Operations\PatchAccountingSalesorderRequest(
             regionCode: 'MT',
         ),
         categoryIds: [],
-        closedAt: Utils\Utils::parseDateTime('2023-04-08T16:47:39.866Z'),
+        closedAt: Utils\Utils::parseDateTime('2023-04-09T04:47:42.696Z'),
         createdAt: Utils\Utils::parseDateTime('2022-01-17T16:11:50.310Z'),
         currency: 'USD',
         discountAmount: 0,
         fees: [],
         fulfillmentType: Shared\FulfillmentType::Other,
-        id: '445d6d0a-05bc-4994-9114-cff89f7851c7',
+        id: '44d50acf-e69c-4b21-bccf-934047ded0b5',
         lineitems: [],
         metadata: [],
         orderNumber: '832663',
@@ -6038,7 +6038,7 @@ $request = new Operations\PatchAccountingSalesorderRequest(
         taxAmount: 0,
         tipAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-04-08T16:47:39.866Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-09T04:47:42.696Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -6071,7 +6071,7 @@ if ($response->accountingSalesorder !== null) {
 
 ## patchAccountingTaxrate
 
-Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6105,7 +6105,7 @@ $request = new Operations\PatchAccountingTaxrateRequest(
         createdAt: Utils\Utils::parseDateTime('2020-01-04T10:37:56.894Z'),
         description: 'Exempt (0%)',
         effectiveRate: 0,
-        id: '91c001be-f742-4df8-86ba-8b59d14c9c22',
+        id: '762249da-35a6-4f32-8fe5-fba142931953',
         isActive: false,
         isCompound: false,
         metadata: [],
@@ -6114,7 +6114,7 @@ $request = new Operations\PatchAccountingTaxrateRequest(
         region: 'FL',
         totalRate: 0,
         type: Shared\AccountingTaxrateType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-14T03:04:30.173Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-14T03:50:55.647Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -6147,7 +6147,7 @@ if ($response->accountingTaxrate !== null) {
 
 ## patchAccountingTransaction
 
-Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6171,12 +6171,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAccountingTransactionRequest(
     accountingTransaction: new Shared\AccountingTransaction(
         createdAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        id: '92dded54-8559-4186-8069-49703a38533b',
+        id: 'a92046cd-ddd2-4ba0-895f-a354fd643024',
         lineitems: [
             new Shared\AccountingTransactionLineItem(
                 categoryIds: [],
                 description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-                id: '57e46f33-f0be-4f5b-9168-cfa884c92be9',
+                id: '212ff512-32e3-4d6d-abf5-512d92459d6b',
                 name: 'Table',
                 totalAmount: 10184,
                 unitAmount: 536,
@@ -6189,7 +6189,7 @@ $request = new Operations\PatchAccountingTransactionRequest(
         taxAmount: 0,
         totalAmount: 10184,
         transactionAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        updatedAt: Utils\Utils::parseDateTime('2019-10-14T16:04:38.819Z'),
+        updatedAt: Utils\Utils::parseDateTime('2019-10-14T16:25:41.953Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -6222,7 +6222,7 @@ if ($response->accountingTransaction !== null) {
 
 ## patchAccountingVendorcredit
 
-Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6249,7 +6249,7 @@ $request = new Operations\PatchAccountingVendorcreditRequest(
         balanceAmount: 0,
         createdAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         currency: 'USD',
-        id: '892b07ab-d8ad-481d-85e0-baf17ab7c95e',
+        id: '719b2c4f-3ee2-41bf-bd99-d20d8fe1a13d',
         issuedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         lineitems: [],
         metadata: [],
@@ -6257,7 +6257,7 @@ $request = new Operations\PatchAccountingVendorcreditRequest(
         postedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         status: Shared\AccountingVendorcreditStatus::Authorized,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-10T14:53:24.852Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-10T21:17:18.716Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -7312,7 +7312,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingAccount
 
-Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -7340,7 +7340,7 @@ $request = new Operations\UpdateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8f6b9204-d43c-4220-9725-99b3a1cbc5f6',
+        id: '720d433b-27d0-4bb0-aa44-9e98514050bc',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -7353,7 +7353,7 @@ $request = new Operations\UpdateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-21T09:12:01.219Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-21T21:28:20.466Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -7386,7 +7386,7 @@ if ($response->accountingAccount !== null) {
 
 ## updateAccountingBankfeedaccount
 
-Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -7417,12 +7417,12 @@ $request = new Operations\UpdateAccountingBankfeedaccountRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-31T16:42:19.277Z'),
         currency: 'AUD',
         feedStartAt: Utils\Utils::parseDateTime('2022-10-31T16:42:19.277Z'),
-        id: '88726687-72be-4928-b814-ebc292532a4b',
+        id: '619dccb9-7d0b-49bd-a75c-7686c377c335',
         metadata: [],
         name: 'Kirlin - Rowe Checking',
         routingNumber: '104153154',
         status: Shared\AccountingBankfeedaccountStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-05-15T01:05:35.103Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-15T19:04:22.647Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -7455,7 +7455,7 @@ if ($response->accountingBankfeedaccount !== null) {
 
 ## updateAccountingBankfeedtransaction
 
-Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -7484,15 +7484,15 @@ $request = new Operations\UpdateAccountingBankfeedtransactionRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-24T23:41:08.374Z'),
         currency: 'CAD',
         description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-        id: '3f765486-aca4-4c49-bf26-1e1526d3446f',
+        id: '49536c37-fba1-45e3-bef1-cf1bb9df036d',
         isPending: true,
         merchantName: 'McKenzie Inc',
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2025-05-22T21:41:50.504Z'),
+        postedAt: Utils\Utils::parseDateTime('2025-05-24T05:57:51.028Z'),
         reference: '09339705',
-        transactionAt: Utils\Utils::parseDateTime('2022-08-03T16:21:44.926Z'),
+        transactionAt: Utils\Utils::parseDateTime('2022-08-03T20:02:30.677Z'),
         type: Shared\AccountingBankfeedtransactionType::Credit,
-        updatedAt: Utils\Utils::parseDateTime('2022-05-27T03:43:14.207Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-27T05:29:07.600Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -7525,7 +7525,7 @@ if ($response->accountingBankfeedtransaction !== null) {
 
 ## updateAccountingBill
 
-Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -7551,13 +7551,13 @@ $request = new Operations\UpdateAccountingBillRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://mixed-flame.biz',
-                id: 'b9a8ea4d-cd6b-4738-875f-f26ccc878038',
+                id: '09f4807c-8bdd-4a65-aaed-5f00e4f18ad5',
                 mimeType: 'application/pdf',
                 name: 'BILL-2466.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://minor-testimonial.biz',
-                id: '3a61a6fa-c6dd-41c7-aa68-e13705b4d123',
+                id: 'c461c8c1-2388-4817-9a71-e9675ede4cf0',
                 mimeType: 'application/pdf',
                 name: 'BILL-2466-1.pdf',
             ),
@@ -7570,7 +7570,7 @@ $request = new Operations\UpdateAccountingBillRequest(
         discountAmount: 0,
         dueAt: Utils\Utils::parseDateTime('2019-09-07T23:03:14.104Z'),
         extendedNotes: [],
-        id: '719069ac-2441-4dcf-868b-cae292b95603',
+        id: '16cb08e1-4eb3-412f-9ac7-25b3403f95c2',
         issuedAt: Utils\Utils::parseDateTime('2019-08-08T23:03:14.104Z'),
         lineitems: [],
         metadata: [],
@@ -7587,7 +7587,7 @@ $request = new Operations\UpdateAccountingBillRequest(
         taxAmount: 0,
         term: Shared\Term::Net90,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2020-06-07T13:12:16.900Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-06-07T18:33:04.257Z'),
         url: 'https://utilized-partridge.info/bills/BILL-2466',
     ),
     connectionId: '<id>',
@@ -7621,7 +7621,7 @@ if ($response->accountingBill !== null) {
 
 ## updateAccountingCategory
 
-Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -7646,11 +7646,11 @@ $request = new Operations\UpdateAccountingCategoryRequest(
     accountingCategory: new Shared\AccountingCategory(
         createdAt: Utils\Utils::parseDateTime('2023-05-30T12:29:04.257Z'),
         description: 'Labore basium corrumpo crinis ars subito pecto.',
-        id: '890c80bf-edae-4a72-b1bc-37623eeca869',
+        id: '18fbd069-17c3-4aeb-8ef4-ca8338c0cafe',
         isActive: false,
         metadata: [],
         name: 'Automotive',
-        updatedAt: Utils\Utils::parseDateTime('2025-10-19T21:09:25.559Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-21T05:40:46.777Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -7683,7 +7683,7 @@ if ($response->accountingCategory !== null) {
 
 ## updateAccountingContact
 
-Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -7730,7 +7730,7 @@ $request = new Operations\UpdateAccountingContactRequest(
             ),
         ],
         firstName: 'Michele',
-        id: '3b09fb52-ff84-4c90-b705-cd9020c006c2',
+        id: '987900b7-3a66-4d98-8b04-3d21ee949e4e',
         identification: '508720595',
         isActive: true,
         isCustomer: true,
@@ -7741,7 +7741,7 @@ $request = new Operations\UpdateAccountingContactRequest(
         paymentMethods: [
             new Shared\AccountingContactPaymentMethod(
                 default: true,
-                id: '6ce0236c-d2e2-44eb-91e4-3964fbc0310e',
+                id: '1b8c19f9-5320-4b25-852b-b402ed889a25',
                 name: 'Visa 5318',
                 type: Shared\AccountingContactPaymentMethodType::Card,
             ),
@@ -7764,7 +7764,7 @@ $request = new Operations\UpdateAccountingContactRequest(
                 type: Shared\AccountingTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-01-14T15:26:12.808Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-15T13:16:51.444Z'),
         website: 'https://ricellc.com',
     ),
     connectionId: '<id>',
@@ -7798,7 +7798,7 @@ if ($response->accountingContact !== null) {
 
 ## updateAccountingCreditmemo
 
-Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -7828,7 +7828,7 @@ $request = new Operations\UpdateAccountingCreditmemoRequest(
         creditmemoNumber: 'CM-99537',
         currency: 'AUD',
         discountAmount: 0,
-        id: 'c116ab26-9042-4380-a4e3-a79cfdbf39af',
+        id: 'd2fa2b8c-a693-48ff-a246-a3096dd19335',
         issuedAt: Utils\Utils::parseDateTime('2023-09-20T01:47:01.571Z'),
         lineitems: [],
         metadata: [],
@@ -7838,7 +7838,7 @@ $request = new Operations\UpdateAccountingCreditmemoRequest(
         status: Shared\AccountingCreditmemoStatus::Authorized,
         taxAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-17T20:09:24.939Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T03:05:54.316Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -7871,7 +7871,7 @@ if ($response->accountingCreditmemo !== null) {
 
 ## updateAccountingExpense
 
-Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -7897,13 +7897,13 @@ $request = new Operations\UpdateAccountingExpenseRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://avaricious-larva.biz',
-                id: '072a1ac8-3d82-4200-804f-317fcd105298',
+                id: '19771ab8-c9ed-44d4-89d2-1c3fd52046e5',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://precious-comparison.net/',
-                id: '44f3cd63-f8ba-4f71-abb6-845d90be58c1',
+                id: '362a3ea2-d69f-4e35-98a3-05053f1ff3d9',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696-1.pdf',
             ),
@@ -7912,10 +7912,10 @@ $request = new Operations\UpdateAccountingExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-06-11T03:39:37.305Z'),
         currency: 'GBP',
         externalNumber: 'EXP-38303',
-        id: 'c718698d-1fa8-4328-a3a7-e8f719b14609',
+        id: '651b5ed0-566a-4e56-8077-1d915733ddfb',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: '99ff8be5-a5a1-45ae-bc05-a5b93c48223f',
+                id: '187c2415-a0c2-45f5-ac84-2adca4ef5e7a',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 364.74,
@@ -7923,7 +7923,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '4839321a-1797-4ec5-956c-534848e93b23',
+                id: '7ab0face-78d0-497d-8088-71dab4e1102d',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 258.35,
@@ -7931,7 +7931,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'de554cc8-f260-469b-ab22-16001da36124',
+                id: '5f6d3b8b-89b4-42be-9a4e-c5d0cda0929f',
                 itemName: 'Conference ticket',
                 notes: 'Sint spiculum carcer ago charisma.',
                 taxAmount: 0,
@@ -7940,7 +7940,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'b2062ff3-4160-4b3f-a422-919992b98013',
+                id: 'feec5ab0-40d5-4d5b-a2d6-3f704d3b1e55',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 157.04,
@@ -7948,7 +7948,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '30b16a14-11a1-4079-8756-9307b02f1309',
+                id: '1ca7d707-c4b3-46ef-9e1e-a028b7205896',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 164.02,
@@ -7964,7 +7964,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
         taxAmount: 0,
         totalAmount: 972.29,
         type: Shared\AccountingExpenseType::Company,
-        updatedAt: Utils\Utils::parseDateTime('2020-09-04T08:13:31.054Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-09-04T09:57:12.506Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -7997,7 +7997,7 @@ if ($response->accountingExpense !== null) {
 
 ## updateAccountingExpensereport
 
-Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8020,16 +8020,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateAccountingExpensereportRequest(
     accountingExpensereport: new Shared\AccountingExpensereport(
-        approvedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.325Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.304Z'),
         attachments: [],
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         currency: 'GBP',
         externalNumber: 'ER-31240',
-        id: '338e9b19-c92b-4dbf-b3c5-dd8381f6478f',
+        id: 'edfcd0c8-34b3-4a49-8121-d6df81904f57',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: 'aa0265de-326b-4a7b-a866-f903a5bdc49c',
+                id: '1cbfcf81-6c13-4842-8d56-c97c778c3934',
                 itemName: 'Conference ticket',
                 taxAmount: 0,
                 totalAmount: 39.9,
@@ -8037,7 +8037,7 @@ $request = new Operations\UpdateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '44d8760a-f424-4f88-a4e9-3df7171f7889',
+                id: '1972c76b-94f5-4786-b6c5-325f31d417e2',
                 itemName: 'Flight',
                 notes: 'Aliquam soluta omnis dolor.',
                 taxAmount: 0,
@@ -8046,7 +8046,7 @@ $request = new Operations\UpdateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '83275610-1a42-45be-9ecd-1c3739f3f514',
+                id: 'b4d0dbfe-1c07-4a5b-b65a-38407973c483',
                 itemName: 'Client dinner',
                 notes: 'Altus caveo capio.',
                 taxAmount: 0,
@@ -8055,7 +8055,7 @@ $request = new Operations\UpdateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '8091fd34-4e0b-43b5-941d-f8a8da451a2b',
+                id: 'e19029ab-e617-49b1-81a0-af7c99677bae',
                 itemName: 'Flight',
                 taxAmount: 0,
                 totalAmount: 445.27,
@@ -8067,11 +8067,11 @@ $request = new Operations\UpdateAccountingExpensereportRequest(
         name: 'Jamil Christiansen - October expenses',
         postedAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         reimbursedAmount: 908.46,
-        reimbursedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.325Z'),
+        reimbursedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.304Z'),
         status: Shared\AccountingExpensereportStatus::Paid,
         taxAmount: 0,
         totalAmount: 908.46,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.325Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.304Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -8104,7 +8104,7 @@ if ($response->accountingExpensereport !== null) {
 
 ## updateAccountingInvoice
 
-Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8130,13 +8130,13 @@ $request = new Operations\UpdateAccountingInvoiceRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://simplistic-translation.com',
-                id: 'cbe5099c-70d1-46df-8bfe-522e57a648f8',
+                id: 'abb9eee3-4d42-4899-9e51-1da47644b080',
                 mimeType: 'application/pdf',
                 name: 'INV-77705.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://squiggly-amnesty.name/',
-                id: 'a86a5c70-9a59-4c02-8434-17cf1be11dce',
+                id: '63f4743f-f054-4a88-a340-8cdcdb325e85',
                 mimeType: 'application/pdf',
                 name: 'INV-77705-1.pdf',
             ),
@@ -8148,7 +8148,7 @@ $request = new Operations\UpdateAccountingInvoiceRequest(
         discountAmount: 0,
         dueAt: Utils\Utils::parseDateTime('2022-12-07T14:17:29.587Z'),
         extendedNotes: [],
-        id: '8d86ebd5-720e-4407-b0b6-f4927ecfbe20',
+        id: '94927a58-cfaa-4288-9c9c-2a3a1caff777',
         invoiceNumber: 'INV-77705',
         isInclusiveOfTax: false,
         issuedAt: Utils\Utils::parseDateTime('2022-11-07T14:17:29.587Z'),
@@ -8167,7 +8167,7 @@ $request = new Operations\UpdateAccountingInvoiceRequest(
         term: Shared\AccountingInvoiceTerm::Net25,
         totalAmount: 0,
         type: Shared\AccountingInvoiceType::Invoice,
-        updatedAt: Utils\Utils::parseDateTime('2026-06-12T09:15:39.282Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-14T03:30:09.325Z'),
         url: 'https://helpful-exterior.com/invoices/INV-77705',
     ),
     connectionId: '<id>',
@@ -8201,7 +8201,7 @@ if ($response->accountingInvoice !== null) {
 
 ## updateAccountingJournal
 
-Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8229,16 +8229,16 @@ $request = new Operations\UpdateAccountingJournalRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T15:14:55.881Z'),
         currency: 'CAD',
         description: 'Constans adipisci.',
-        id: '194bf301-d7e8-4153-a54a-6f959f876716',
+        id: '20a36a17-b037-4576-bb51-f191eca474ae',
         isInclusiveOfTax: true,
         lineitems: [],
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2023-12-08T03:31:38.385Z'),
+        postedAt: Utils\Utils::parseDateTime('2023-12-09T06:23:42.989Z'),
         reference: 'JE-78884',
         source: 'crustulum',
         status: Shared\AccountingJournalStatus::Void,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2022-01-26T23:18:54.961Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-27T13:00:09.760Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -8271,7 +8271,7 @@ if ($response->accountingJournal !== null) {
 
 ## ~~updateAccountingOrder~~
 
-Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -8306,7 +8306,7 @@ $request = new Operations\UpdateAccountingOrderRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
         currency: 'GBP',
-        id: '0bcfe566-4aa7-4da3-9480-14dff0d00dd6',
+        id: 'd4d060dc-0084-4625-a7b7-4601f9721788',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
@@ -8321,7 +8321,7 @@ $request = new Operations\UpdateAccountingOrderRequest(
         status: Shared\AccountingOrderStatus::Authorized,
         totalAmount: 0,
         type: Shared\AccountingOrderType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2022-02-20T00:56:54.890Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-20T10:53:38.368Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -8354,7 +8354,7 @@ if ($response->accountingOrder !== null) {
 
 ## updateAccountingPaymentterm
 
-Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8386,12 +8386,12 @@ $request = new Operations\UpdateAccountingPaymenttermRequest(
         discountPercent: 5,
         dueDays: 57,
         dueNextMonthDays: 9,
-        id: '2fa08b39-e422-46cf-8455-1e504f74a146',
+        id: 'aace5e8f-44b6-4a37-8e28-c94363020d72',
         isActive: false,
         metadata: [],
         name: 'Net 30',
         type: Shared\AccountingPaymenttermType::Net15,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-25T19:14:50.925Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-27T12:12:43.488Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -8424,7 +8424,7 @@ if ($response->accountingPaymentterm !== null) {
 
 ## updateAccountingProject
 
-Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8477,7 +8477,7 @@ if ($response->accountingProject !== null) {
 
 ## updateAccountingPurchaseorder
 
-Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8513,7 +8513,7 @@ $request = new Operations\UpdateAccountingPurchaseorderRequest(
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-12-12T07:17:47.021Z'),
         currency: 'EUR',
-        id: 'c0eac41e-c510-4a86-a0d8-507caf879514',
+        id: '036b4671-b73e-4817-9f68-daa5203a82d9',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-12-12T07:17:47.021Z'),
@@ -8527,7 +8527,7 @@ $request = new Operations\UpdateAccountingPurchaseorderRequest(
         ),
         status: Shared\AccountingPurchaseorderStatus::Submitted,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-17T16:39:55.085Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-17T22:07:36.489Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -8560,7 +8560,7 @@ if ($response->accountingPurchaseorder !== null) {
 
 ## updateAccountingQuote
 
-Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8613,7 +8613,7 @@ if ($response->accountingQuote !== null) {
 
 ## updateAccountingSalesorder
 
-Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8647,13 +8647,13 @@ $request = new Operations\UpdateAccountingSalesorderRequest(
             regionCode: 'MT',
         ),
         categoryIds: [],
-        closedAt: Utils\Utils::parseDateTime('2023-04-08T16:47:39.866Z'),
+        closedAt: Utils\Utils::parseDateTime('2023-04-09T04:47:42.696Z'),
         createdAt: Utils\Utils::parseDateTime('2022-01-17T16:11:50.310Z'),
         currency: 'USD',
         discountAmount: 0,
         fees: [],
         fulfillmentType: Shared\FulfillmentType::Other,
-        id: '445d6d0a-05bc-4994-9114-cff89f7851c7',
+        id: '44d50acf-e69c-4b21-bccf-934047ded0b5',
         lineitems: [],
         metadata: [],
         orderNumber: '832663',
@@ -8676,7 +8676,7 @@ $request = new Operations\UpdateAccountingSalesorderRequest(
         taxAmount: 0,
         tipAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-04-08T16:47:39.866Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-09T04:47:42.696Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -8709,7 +8709,7 @@ if ($response->accountingSalesorder !== null) {
 
 ## updateAccountingTaxrate
 
-Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8743,7 +8743,7 @@ $request = new Operations\UpdateAccountingTaxrateRequest(
         createdAt: Utils\Utils::parseDateTime('2020-01-04T10:37:56.894Z'),
         description: 'Exempt (0%)',
         effectiveRate: 0,
-        id: '91c001be-f742-4df8-86ba-8b59d14c9c22',
+        id: '762249da-35a6-4f32-8fe5-fba142931953',
         isActive: false,
         isCompound: false,
         metadata: [],
@@ -8752,7 +8752,7 @@ $request = new Operations\UpdateAccountingTaxrateRequest(
         region: 'FL',
         totalRate: 0,
         type: Shared\AccountingTaxrateType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-14T03:04:30.173Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-14T03:50:55.647Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -8785,7 +8785,7 @@ if ($response->accountingTaxrate !== null) {
 
 ## updateAccountingTransaction
 
-Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8809,12 +8809,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAccountingTransactionRequest(
     accountingTransaction: new Shared\AccountingTransaction(
         createdAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        id: '92dded54-8559-4186-8069-49703a38533b',
+        id: 'a92046cd-ddd2-4ba0-895f-a354fd643024',
         lineitems: [
             new Shared\AccountingTransactionLineItem(
                 categoryIds: [],
                 description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-                id: '57e46f33-f0be-4f5b-9168-cfa884c92be9',
+                id: '212ff512-32e3-4d6d-abf5-512d92459d6b',
                 name: 'Table',
                 totalAmount: 10184,
                 unitAmount: 536,
@@ -8827,7 +8827,7 @@ $request = new Operations\UpdateAccountingTransactionRequest(
         taxAmount: 0,
         totalAmount: 10184,
         transactionAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        updatedAt: Utils\Utils::parseDateTime('2019-10-14T16:04:38.819Z'),
+        updatedAt: Utils\Utils::parseDateTime('2019-10-14T16:25:41.953Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -8860,7 +8860,7 @@ if ($response->accountingTransaction !== null) {
 
 ## updateAccountingVendorcredit
 
-Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -8887,7 +8887,7 @@ $request = new Operations\UpdateAccountingVendorcreditRequest(
         balanceAmount: 0,
         createdAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         currency: 'USD',
-        id: '892b07ab-d8ad-481d-85e0-baf17ab7c95e',
+        id: '719b2c4f-3ee2-41bf-bd99-d20d8fe1a13d',
         issuedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         lineitems: [],
         metadata: [],
@@ -8895,7 +8895,7 @@ $request = new Operations\UpdateAccountingVendorcreditRequest(
         postedAt: Utils\Utils::parseDateTime('2023-04-15T21:14:08.197Z'),
         status: Shared\AccountingVendorcreditStatus::Authorized,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-10T14:53:24.852Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-10T21:17:18.716Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

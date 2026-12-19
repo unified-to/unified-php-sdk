@@ -13,7 +13,7 @@
 
 ## createPaymentSubscription
 
-Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Returns the created PaymentSubscription.
+Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentSubscription.
 
 ### Example Usage
 
@@ -42,7 +42,7 @@ $request = new Operations\CreatePaymentSubscriptionRequest(
         currentPeriodStartAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         dayOfMonth: 8,
         description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-        id: 'fdcde89f-e5b3-49fa-b56c-02bf6a92233d',
+        id: '50b4a76a-2596-4426-914b-092107ec6421',
         interval: 1,
         intervalUnit: Shared\IntervalUnit::Year,
         lineitems: [],
@@ -51,7 +51,7 @@ $request = new Operations\CreatePaymentSubscriptionRequest(
         startAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         status: Shared\PaymentSubscriptionStatus::Active,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-11T06:28:06.936Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-11T12:10:29.143Z'),
     ),
     connectionId: '<id>',
 );
@@ -184,7 +184,7 @@ if ($response->paymentSubscriptions !== null) {
 
 ## patchPaymentSubscription
 
-Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -213,7 +213,7 @@ $request = new Operations\PatchPaymentSubscriptionRequest(
         currentPeriodStartAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         dayOfMonth: 8,
         description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-        id: 'fc48d2d6-b271-417c-9fff-b478b4eda02c',
+        id: 'b4f95440-c36f-402b-b963-147fa3f31be4',
         interval: 1,
         intervalUnit: Shared\IntervalUnit::Year,
         lineitems: [],
@@ -222,7 +222,7 @@ $request = new Operations\PatchPaymentSubscriptionRequest(
         startAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         status: Shared\PaymentSubscriptionStatus::Active,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-11T06:28:06.937Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-11T12:10:29.144Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -306,7 +306,7 @@ if ($response->statusCode === 200) {
 
 ## updatePaymentSubscription
 
-Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -335,7 +335,7 @@ $request = new Operations\UpdatePaymentSubscriptionRequest(
         currentPeriodStartAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         dayOfMonth: 8,
         description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-        id: 'fc48d2d6-b271-417c-9fff-b478b4eda02c',
+        id: 'b4f95440-c36f-402b-b963-147fa3f31be4',
         interval: 1,
         intervalUnit: Shared\IntervalUnit::Year,
         lineitems: [],
@@ -344,7 +344,7 @@ $request = new Operations\UpdatePaymentSubscriptionRequest(
         startAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         status: Shared\PaymentSubscriptionStatus::Active,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-11T06:28:06.937Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-11T12:10:29.144Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

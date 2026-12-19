@@ -21,7 +21,7 @@
 
 ## createDmsAppointment
 
-Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Returns the created DmsAppointment.
+Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsAppointment.
 
 ### Example Usage
 
@@ -45,37 +45,37 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateDmsAppointmentRequest(
     dmsAppointment: new Shared\DmsAppointment(
         createdAt: Utils\Utils::parseDateTime('2023-10-16T02:56:45.127Z'),
-        endAt: Utils\Utils::parseDateTime('2026-05-24T11:53:05.286Z'),
-        id: '11af471e-5c41-466e-b4d1-d999fa31dce7',
+        endAt: Utils\Utils::parseDateTime('2026-05-26T03:32:28.520Z'),
+        id: '1d5fdc6a-9847-4c0b-b874-3b4e6fc7c434',
         metadata: [],
         notes: 'Soluta conitor timidus confero.',
         number: 'A541909',
         services: [
             new Shared\DmsAppointmentService(
-                id: 'c5bb7847-bcef-4f3a-8ee0-0040560ff8b8',
+                id: '46d3c4bb-cd77-427b-b939-ffa7c0a53c1e',
                 name: 'Customer concern',
                 payType: Shared\PayType::Warranty,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Check engine light on',
-                id: '55f28049-7999-4075-84f8-fb2284f16064',
+                id: '20e65f71-be8f-40fe-b697-2e7bb7d33593',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Due for service',
-                id: '848fb0bc-5dc5-400b-9576-c663b3764c99',
+                id: 'e685af4c-d300-4074-8232-d4ffc10016f4',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2026-05-24T04:53:05.286Z'),
+        startAt: Utils\Utils::parseDateTime('2026-05-25T20:32:28.520Z'),
         status: Shared\DmsAppointmentStatus::Cancelled,
         transportType: Shared\TransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-16T03:04:34.746Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-17T01:55:33.824Z'),
     ),
     connectionId: '<id>',
 );
@@ -107,7 +107,7 @@ if ($response->dmsAppointment !== null) {
 
 ## createHealthcareAppointment
 
-Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Returns the created HealthcareAppointment.
+Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareAppointment.
 
 ### Example Usage
 
@@ -133,7 +133,7 @@ $request = new Operations\CreateHealthcareAppointmentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-04-11T08:16:20.874Z'),
         description: 'cubicularis caput viriliter',
         endAt: Utils\Utils::parseDateTime('2023-12-12T13:04:41.451Z'),
-        id: '00160d0b-cd02-4400-a6c9-4cfc22b57fb4',
+        id: '3c649e88-220b-4543-9789-58d10dbfaccf',
         isVirtual: true,
         meetingUrl: 'https://cautious-cannon.com/',
         metadata: [],
@@ -149,7 +149,7 @@ $request = new Operations\CreateHealthcareAppointmentRequest(
         slotIds: [],
         startAt: Utils\Utils::parseDateTime('2023-12-12T12:34:41.451Z'),
         status: Shared\HealthcareAppointmentStatus::Booked,
-        updatedAt: Utils\Utils::parseDateTime('2026-11-16T22:07:16.775Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-18T21:19:15.486Z'),
     ),
     connectionId: '<id>',
 );
@@ -484,7 +484,7 @@ if ($response->healthcareAppointments !== null) {
 
 ## patchDmsAppointment
 
-Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -508,37 +508,37 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchDmsAppointmentRequest(
     dmsAppointment: new Shared\DmsAppointment(
         createdAt: Utils\Utils::parseDateTime('2023-10-16T02:56:45.127Z'),
-        endAt: Utils\Utils::parseDateTime('2026-05-24T11:53:05.296Z'),
-        id: 'f9611524-8c38-419a-a155-3e0817d6353e',
+        endAt: Utils\Utils::parseDateTime('2026-05-26T03:32:28.530Z'),
+        id: 'd93cc656-8d50-47e7-891f-348b1285be17',
         metadata: [],
         notes: 'Soluta conitor timidus confero.',
         number: 'A541909',
         services: [
             new Shared\DmsAppointmentService(
-                id: 'ac25065e-084c-4ac1-b879-067cd99625de',
+                id: '17e241f1-17c6-4f09-8fe6-bd1de63879cd',
                 name: 'Customer concern',
                 payType: Shared\PayType::Warranty,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Check engine light on',
-                id: '1a55f393-2dd8-4663-93d8-3ca8cb32b251',
+                id: '2645209b-69e2-42ce-b279-e238423b9611',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Due for service',
-                id: '8f82a898-bf7d-45ae-86ef-cf84f2665049',
+                id: 'ad6f7a9a-c24e-41b7-a70a-d18eddd85c51',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2026-05-24T04:53:05.296Z'),
+        startAt: Utils\Utils::parseDateTime('2026-05-25T20:32:28.530Z'),
         status: Shared\DmsAppointmentStatus::Cancelled,
         transportType: Shared\TransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-16T03:04:34.752Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-17T01:55:33.829Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -571,7 +571,7 @@ if ($response->dmsAppointment !== null) {
 
 ## patchHealthcareAppointment
 
-Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -597,7 +597,7 @@ $request = new Operations\PatchHealthcareAppointmentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-04-11T08:16:20.874Z'),
         description: 'cubicularis caput viriliter',
         endAt: Utils\Utils::parseDateTime('2023-12-12T13:04:41.451Z'),
-        id: 'f2d82a74-8fab-45a5-83ae-e4f24430e07f',
+        id: '32c222c4-c2f8-4e78-9c2b-eb48edfca441',
         isVirtual: true,
         meetingUrl: 'https://cautious-cannon.com/',
         metadata: [],
@@ -613,7 +613,7 @@ $request = new Operations\PatchHealthcareAppointmentRequest(
         slotIds: [],
         startAt: Utils\Utils::parseDateTime('2023-12-12T12:34:41.451Z'),
         status: Shared\HealthcareAppointmentStatus::Booked,
-        updatedAt: Utils\Utils::parseDateTime('2026-11-16T22:07:16.783Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-18T21:19:15.494Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -748,7 +748,7 @@ if ($response->statusCode === 200) {
 
 ## updateDmsAppointment
 
-Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -772,37 +772,37 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateDmsAppointmentRequest(
     dmsAppointment: new Shared\DmsAppointment(
         createdAt: Utils\Utils::parseDateTime('2023-10-16T02:56:45.127Z'),
-        endAt: Utils\Utils::parseDateTime('2026-05-24T11:53:05.296Z'),
-        id: 'f9611524-8c38-419a-a155-3e0817d6353e',
+        endAt: Utils\Utils::parseDateTime('2026-05-26T03:32:28.530Z'),
+        id: 'd93cc656-8d50-47e7-891f-348b1285be17',
         metadata: [],
         notes: 'Soluta conitor timidus confero.',
         number: 'A541909',
         services: [
             new Shared\DmsAppointmentService(
-                id: 'ac25065e-084c-4ac1-b879-067cd99625de',
+                id: '17e241f1-17c6-4f09-8fe6-bd1de63879cd',
                 name: 'Customer concern',
                 payType: Shared\PayType::Warranty,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Check engine light on',
-                id: '1a55f393-2dd8-4663-93d8-3ca8cb32b251',
+                id: '2645209b-69e2-42ce-b279-e238423b9611',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Due for service',
-                id: '8f82a898-bf7d-45ae-86ef-cf84f2665049',
+                id: 'ad6f7a9a-c24e-41b7-a70a-d18eddd85c51',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2026-05-24T04:53:05.296Z'),
+        startAt: Utils\Utils::parseDateTime('2026-05-25T20:32:28.530Z'),
         status: Shared\DmsAppointmentStatus::Cancelled,
         transportType: Shared\TransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-16T03:04:34.752Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-17T01:55:33.829Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -835,7 +835,7 @@ if ($response->dmsAppointment !== null) {
 
 ## updateHealthcareAppointment
 
-Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -861,7 +861,7 @@ $request = new Operations\UpdateHealthcareAppointmentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-04-11T08:16:20.874Z'),
         description: 'cubicularis caput viriliter',
         endAt: Utils\Utils::parseDateTime('2023-12-12T13:04:41.451Z'),
-        id: 'f2d82a74-8fab-45a5-83ae-e4f24430e07f',
+        id: '32c222c4-c2f8-4e78-9c2b-eb48edfca441',
         isVirtual: true,
         meetingUrl: 'https://cautious-cannon.com/',
         metadata: [],
@@ -877,7 +877,7 @@ $request = new Operations\UpdateHealthcareAppointmentRequest(
         slotIds: [],
         startAt: Utils\Utils::parseDateTime('2023-12-12T12:34:41.451Z'),
         status: Shared\HealthcareAppointmentStatus::Booked,
-        updatedAt: Utils\Utils::parseDateTime('2026-11-16T22:07:16.783Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-18T21:19:15.494Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -15,7 +15,7 @@
 
 ## createAdsConversion
 
-Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Returns the created AdsConversion.
+Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversion.
 
 ### Example Usage
 
@@ -43,14 +43,14 @@ $request = new Operations\CreateAdsConversionRequest(
         createdAt: Utils\Utils::parseDateTime('2023-01-11T01:33:27.791Z'),
         currency: 'USD',
         defaultValueAmount: 61.52031909348443,
-        id: '9d20272d-f2da-4495-9786-6c2a73874163',
+        id: 'de577b20-f333-4b4e-93d7-bcfb2f955063',
         metadata: [],
         name: 'Phone call',
         postClickWindowDays: 30,
         postViewWindowDays: 1,
         status: Shared\AdsConversionStatus::Active,
         type: Shared\AdsConversionType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-22T20:32:51.157Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-24T18:58:19.723Z'),
         urlRules: [
             new Shared\AdsConversionUrlRule(
                 matchType: Shared\MatchType::Contains,
@@ -290,7 +290,7 @@ if ($response->affiliateConversions !== null) {
 
 ## patchAdsConversion
 
-Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -318,14 +318,14 @@ $request = new Operations\PatchAdsConversionRequest(
         createdAt: Utils\Utils::parseDateTime('2023-01-11T01:33:27.791Z'),
         currency: 'USD',
         defaultValueAmount: 61.52031909348443,
-        id: 'd5e192aa-1e2a-4359-9234-34e3917456ed',
+        id: '1987e28c-b784-4328-aba8-433a3baf01e8',
         metadata: [],
         name: 'Phone call',
         postClickWindowDays: 30,
         postViewWindowDays: 1,
         status: Shared\AdsConversionStatus::Active,
         type: Shared\AdsConversionType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-22T20:32:51.163Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-24T18:58:19.730Z'),
         urlRules: [
             new Shared\AdsConversionUrlRule(
                 matchType: Shared\MatchType::Contains,
@@ -415,7 +415,7 @@ if ($response->statusCode === 200) {
 
 ## updateAdsConversion
 
-Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -443,14 +443,14 @@ $request = new Operations\UpdateAdsConversionRequest(
         createdAt: Utils\Utils::parseDateTime('2023-01-11T01:33:27.791Z'),
         currency: 'USD',
         defaultValueAmount: 61.52031909348443,
-        id: 'd5e192aa-1e2a-4359-9234-34e3917456ed',
+        id: '1987e28c-b784-4328-aba8-433a3baf01e8',
         metadata: [],
         name: 'Phone call',
         postClickWindowDays: 30,
         postViewWindowDays: 1,
         status: Shared\AdsConversionStatus::Active,
         type: Shared\AdsConversionType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-22T20:32:51.163Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-24T18:58:19.730Z'),
         urlRules: [
             new Shared\AdsConversionUrlRule(
                 matchType: Shared\MatchType::Contains,

@@ -47,7 +47,7 @@ class Deployment
     /**
      * Create a deployment
      *
-     * Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Returns the created ComputeDeployment.
+     * Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDeployment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateComputeDeploymentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateComputeDeploymentResponse
@@ -247,7 +247,7 @@ class Deployment
     /**
      * Update a deployment
      *
-     * Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+     * Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchComputeDeploymentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchComputeDeploymentResponse
@@ -379,7 +379,7 @@ class Deployment
     /**
      * Update a deployment
      *
-     * Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+     * Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateComputeDeploymentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateComputeDeploymentResponse

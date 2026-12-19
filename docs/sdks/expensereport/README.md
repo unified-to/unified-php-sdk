@@ -13,7 +13,7 @@
 
 ## createAccountingExpensereport
 
-Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpensereport.
+Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpensereport.
 
 ### Example Usage
 
@@ -36,16 +36,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateAccountingExpensereportRequest(
     accountingExpensereport: new Shared\AccountingExpensereport(
-        approvedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.323Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.301Z'),
         attachments: [],
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         currency: 'GBP',
         externalNumber: 'ER-31240',
-        id: 'e590f94e-f95c-4ef5-9445-76a80751aef2',
+        id: '53cd309b-fca2-46c2-993d-aeddffdf2603',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: 'b7e2ba44-8b17-4fc4-b094-1556709d49b8',
+                id: 'adff0ce8-1425-44e1-9c6e-cdcabeb6c992',
                 itemName: 'Conference ticket',
                 taxAmount: 0,
                 totalAmount: 39.9,
@@ -53,7 +53,7 @@ $request = new Operations\CreateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '1384f85b-221b-4ed5-970b-73aef13b987c',
+                id: '63953f34-6e78-4e2a-83eb-7403931ed7ec',
                 itemName: 'Flight',
                 notes: 'Aliquam soluta omnis dolor.',
                 taxAmount: 0,
@@ -62,7 +62,7 @@ $request = new Operations\CreateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'fa195ebc-f7d7-4a9c-9f96-01af04e03dd9',
+                id: 'e3b5e76b-cf89-4503-a679-20b7289253ab',
                 itemName: 'Client dinner',
                 notes: 'Altus caveo capio.',
                 taxAmount: 0,
@@ -71,7 +71,7 @@ $request = new Operations\CreateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '6b473420-27dc-4f4a-965e-c4a9096231cf',
+                id: '0f4887bd-0ec8-42e9-ae71-56fdb410002a',
                 itemName: 'Flight',
                 taxAmount: 0,
                 totalAmount: 445.27,
@@ -83,11 +83,11 @@ $request = new Operations\CreateAccountingExpensereportRequest(
         name: 'Jamil Christiansen - October expenses',
         postedAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         reimbursedAmount: 908.46,
-        reimbursedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.323Z'),
+        reimbursedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.301Z'),
         status: Shared\AccountingExpensereportStatus::Paid,
         taxAmount: 0,
         totalAmount: 908.46,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.323Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.301Z'),
     ),
     connectionId: '<id>',
 );
@@ -220,7 +220,7 @@ if ($response->accountingExpensereports !== null) {
 
 ## patchAccountingExpensereport
 
-Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -243,16 +243,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchAccountingExpensereportRequest(
     accountingExpensereport: new Shared\AccountingExpensereport(
-        approvedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.325Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.304Z'),
         attachments: [],
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         currency: 'GBP',
         externalNumber: 'ER-31240',
-        id: '338e9b19-c92b-4dbf-b3c5-dd8381f6478f',
+        id: 'edfcd0c8-34b3-4a49-8121-d6df81904f57',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: 'aa0265de-326b-4a7b-a866-f903a5bdc49c',
+                id: '1cbfcf81-6c13-4842-8d56-c97c778c3934',
                 itemName: 'Conference ticket',
                 taxAmount: 0,
                 totalAmount: 39.9,
@@ -260,7 +260,7 @@ $request = new Operations\PatchAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '44d8760a-f424-4f88-a4e9-3df7171f7889',
+                id: '1972c76b-94f5-4786-b6c5-325f31d417e2',
                 itemName: 'Flight',
                 notes: 'Aliquam soluta omnis dolor.',
                 taxAmount: 0,
@@ -269,7 +269,7 @@ $request = new Operations\PatchAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '83275610-1a42-45be-9ecd-1c3739f3f514',
+                id: 'b4d0dbfe-1c07-4a5b-b65a-38407973c483',
                 itemName: 'Client dinner',
                 notes: 'Altus caveo capio.',
                 taxAmount: 0,
@@ -278,7 +278,7 @@ $request = new Operations\PatchAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '8091fd34-4e0b-43b5-941d-f8a8da451a2b',
+                id: 'e19029ab-e617-49b1-81a0-af7c99677bae',
                 itemName: 'Flight',
                 taxAmount: 0,
                 totalAmount: 445.27,
@@ -290,11 +290,11 @@ $request = new Operations\PatchAccountingExpensereportRequest(
         name: 'Jamil Christiansen - October expenses',
         postedAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         reimbursedAmount: 908.46,
-        reimbursedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.325Z'),
+        reimbursedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.304Z'),
         status: Shared\AccountingExpensereportStatus::Paid,
         taxAmount: 0,
         totalAmount: 908.46,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.325Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.304Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -378,7 +378,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingExpensereport
 
-Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -401,16 +401,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateAccountingExpensereportRequest(
     accountingExpensereport: new Shared\AccountingExpensereport(
-        approvedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.325Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.304Z'),
         attachments: [],
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         currency: 'GBP',
         externalNumber: 'ER-31240',
-        id: '338e9b19-c92b-4dbf-b3c5-dd8381f6478f',
+        id: 'edfcd0c8-34b3-4a49-8121-d6df81904f57',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: 'aa0265de-326b-4a7b-a866-f903a5bdc49c',
+                id: '1cbfcf81-6c13-4842-8d56-c97c778c3934',
                 itemName: 'Conference ticket',
                 taxAmount: 0,
                 totalAmount: 39.9,
@@ -418,7 +418,7 @@ $request = new Operations\UpdateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '44d8760a-f424-4f88-a4e9-3df7171f7889',
+                id: '1972c76b-94f5-4786-b6c5-325f31d417e2',
                 itemName: 'Flight',
                 notes: 'Aliquam soluta omnis dolor.',
                 taxAmount: 0,
@@ -427,7 +427,7 @@ $request = new Operations\UpdateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '83275610-1a42-45be-9ecd-1c3739f3f514',
+                id: 'b4d0dbfe-1c07-4a5b-b65a-38407973c483',
                 itemName: 'Client dinner',
                 notes: 'Altus caveo capio.',
                 taxAmount: 0,
@@ -436,7 +436,7 @@ $request = new Operations\UpdateAccountingExpensereportRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '8091fd34-4e0b-43b5-941d-f8a8da451a2b',
+                id: 'e19029ab-e617-49b1-81a0-af7c99677bae',
                 itemName: 'Flight',
                 taxAmount: 0,
                 totalAmount: 445.27,
@@ -448,11 +448,11 @@ $request = new Operations\UpdateAccountingExpensereportRequest(
         name: 'Jamil Christiansen - October expenses',
         postedAt: Utils\Utils::parseDateTime('2020-05-29T02:04:59.078Z'),
         reimbursedAmount: 908.46,
-        reimbursedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.325Z'),
+        reimbursedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.304Z'),
         status: Shared\AccountingExpensereportStatus::Paid,
         taxAmount: 0,
         totalAmount: 908.46,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-27T09:55:31.325Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-27T16:39:01.304Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

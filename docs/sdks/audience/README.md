@@ -13,7 +13,7 @@
 
 ## createAdsAudience
 
-Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Returns the created AdsAudience.
+Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudience.
 
 ### Example Usage
 
@@ -37,7 +37,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAdsAudienceRequest(
     adsAudience: new Shared\AdsAudience(
         createdAt: Utils\Utils::parseDateTime('2023-11-10T10:18:59.315Z'),
-        id: 'c69d8747-2e84-4e96-ba0c-6b0e23705329',
+        id: '25f1f7f4-a7f9-4a2f-99fc-7de2f82d1819',
         isReadOnly: false,
         matchRatePercent: 32,
         membershipDurationDays: 30,
@@ -46,7 +46,7 @@ $request = new Operations\CreateAdsAudienceRequest(
         size: 352652,
         status: Shared\AdsAudienceStatus::Active,
         type: Shared\AdsAudienceType::Lookalike,
-        updatedAt: Utils\Utils::parseDateTime('2024-09-20T08:07:44.291Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-20T21:33:10.351Z'),
     ),
     connectionId: '<id>',
 );
@@ -179,7 +179,7 @@ if ($response->adsAudiences !== null) {
 
 ## patchAdsAudience
 
-Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -203,7 +203,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAdsAudienceRequest(
     adsAudience: new Shared\AdsAudience(
         createdAt: Utils\Utils::parseDateTime('2023-11-10T10:18:59.315Z'),
-        id: 'bdd933fe-6cd2-4449-a9e8-1dd9a475c3b7',
+        id: '8656bfc3-d904-48a8-9dcd-f9ad552cd391',
         isReadOnly: false,
         matchRatePercent: 32,
         membershipDurationDays: 30,
@@ -212,7 +212,7 @@ $request = new Operations\PatchAdsAudienceRequest(
         size: 352652,
         status: Shared\AdsAudienceStatus::Active,
         type: Shared\AdsAudienceType::Lookalike,
-        updatedAt: Utils\Utils::parseDateTime('2024-09-20T08:07:44.308Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-20T21:33:10.369Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -296,7 +296,7 @@ if ($response->statusCode === 200) {
 
 ## updateAdsAudience
 
-Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -320,7 +320,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAdsAudienceRequest(
     adsAudience: new Shared\AdsAudience(
         createdAt: Utils\Utils::parseDateTime('2023-11-10T10:18:59.315Z'),
-        id: 'bdd933fe-6cd2-4449-a9e8-1dd9a475c3b7',
+        id: '8656bfc3-d904-48a8-9dcd-f9ad552cd391',
         isReadOnly: false,
         matchRatePercent: 32,
         membershipDurationDays: 30,
@@ -329,7 +329,7 @@ $request = new Operations\UpdateAdsAudienceRequest(
         size: 352652,
         status: Shared\AdsAudienceStatus::Active,
         type: Shared\AdsAudienceType::Lookalike,
-        updatedAt: Utils\Utils::parseDateTime('2024-09-20T08:07:44.308Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-20T21:33:10.369Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

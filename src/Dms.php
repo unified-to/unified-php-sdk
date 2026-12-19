@@ -47,7 +47,7 @@ class Dms
     /**
      * Create an appointment
      *
-     * Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Returns the created DmsAppointment.
+     * Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsAppointment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDmsAppointmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDmsAppointmentResponse
@@ -117,7 +117,7 @@ class Dms
     /**
      * Create an opcode
      *
-     * Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Returns the created DmsOpcode.
+     * Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsOpcode.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDmsOpcodeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDmsOpcodeResponse
@@ -187,7 +187,7 @@ class Dms
     /**
      * Create a part
      *
-     * Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Returns the created DmsPart.
+     * Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPart.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDmsPartRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDmsPartResponse
@@ -257,7 +257,7 @@ class Dms
     /**
      * Create a partsale
      *
-     * Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Returns the created DmsPartsale.
+     * Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPartsale.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDmsPartsaleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDmsPartsaleResponse
@@ -327,7 +327,7 @@ class Dms
     /**
      * Create a repairorder
      *
-     * Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are mapped to the provider's API. Returns the created DmsRepairorder.
+     * Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsRepairorder.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDmsRepairorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDmsRepairorderResponse
@@ -397,7 +397,7 @@ class Dms
     /**
      * Create a vehicle
      *
-     * Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to the provider's API. Returns the created DmsVehicle.
+     * Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehicle.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDmsVehicleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDmsVehicleResponse
@@ -467,7 +467,7 @@ class Dms
     /**
      * Create a vehiclesale
      *
-     * Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider's API. Returns the created DmsVehiclesale.
+     * Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehiclesale.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDmsVehiclesaleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDmsVehiclesaleResponse
@@ -1447,7 +1447,7 @@ class Dms
     /**
      * Update an appointment
      *
-     * Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+     * Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchDmsAppointmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchDmsAppointmentResponse
@@ -1517,7 +1517,7 @@ class Dms
     /**
      * Update an opcode
      *
-     * Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+     * Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchDmsOpcodeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchDmsOpcodeResponse
@@ -1587,7 +1587,7 @@ class Dms
     /**
      * Update a part
      *
-     * Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+     * Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchDmsPartRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchDmsPartResponse
@@ -1657,7 +1657,7 @@ class Dms
     /**
      * Update a partsale
      *
-     * Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+     * Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchDmsPartsaleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchDmsPartsaleResponse
@@ -1727,7 +1727,7 @@ class Dms
     /**
      * Update a repairorder
      *
-     * Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body.
+     * Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchDmsRepairorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchDmsRepairorderResponse
@@ -1797,7 +1797,7 @@ class Dms
     /**
      * Update a vehicle
      *
-     * Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+     * Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchDmsVehicleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchDmsVehicleResponse
@@ -1867,7 +1867,7 @@ class Dms
     /**
      * Update a vehiclesale
      *
-     * Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body.
+     * Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchDmsVehiclesaleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchDmsVehiclesaleResponse
@@ -1999,7 +1999,7 @@ class Dms
     /**
      * Update an appointment
      *
-     * Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+     * Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateDmsAppointmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateDmsAppointmentResponse
@@ -2069,7 +2069,7 @@ class Dms
     /**
      * Update an opcode
      *
-     * Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+     * Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateDmsOpcodeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateDmsOpcodeResponse
@@ -2139,7 +2139,7 @@ class Dms
     /**
      * Update a part
      *
-     * Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+     * Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateDmsPartRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateDmsPartResponse
@@ -2209,7 +2209,7 @@ class Dms
     /**
      * Update a partsale
      *
-     * Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+     * Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateDmsPartsaleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateDmsPartsaleResponse
@@ -2279,7 +2279,7 @@ class Dms
     /**
      * Update a repairorder
      *
-     * Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body.
+     * Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateDmsRepairorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateDmsRepairorderResponse
@@ -2349,7 +2349,7 @@ class Dms
     /**
      * Update a vehicle
      *
-     * Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+     * Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateDmsVehicleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateDmsVehicleResponse
@@ -2419,7 +2419,7 @@ class Dms
     /**
      * Update a vehiclesale
      *
-     * Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body.
+     * Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateDmsVehiclesaleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateDmsVehiclesaleResponse

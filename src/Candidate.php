@@ -47,7 +47,7 @@ class Candidate
     /**
      * Create a candidate
      *
-     * Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Returns the created AtsCandidate.
+     * Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCandidate.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsCandidateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsCandidateResponse
@@ -247,7 +247,7 @@ class Candidate
     /**
      * Update a candidate
      *
-     * Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+     * Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsCandidateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsCandidateResponse
@@ -379,7 +379,7 @@ class Candidate
     /**
      * Update a candidate
      *
-     * Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+     * Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsCandidateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsCandidateResponse

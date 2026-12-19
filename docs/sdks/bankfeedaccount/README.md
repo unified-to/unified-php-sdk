@@ -13,7 +13,7 @@
 
 ## createAccountingBankfeedaccount
 
-Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedaccount.
+Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedaccount.
 
 ### Example Usage
 
@@ -44,12 +44,12 @@ $request = new Operations\CreateAccountingBankfeedaccountRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-31T16:42:19.277Z'),
         currency: 'AUD',
         feedStartAt: Utils\Utils::parseDateTime('2022-10-31T16:42:19.277Z'),
-        id: '04438af8-aed9-43ac-96c9-553a51e5fd6c',
+        id: '3752c9ec-9bd9-4b84-9de9-849b6574e83a',
         metadata: [],
         name: 'Kirlin - Rowe Checking',
         routingNumber: '104153154',
         status: Shared\AccountingBankfeedaccountStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-05-15T01:05:35.101Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-15T19:04:22.645Z'),
     ),
     connectionId: '<id>',
 );
@@ -182,7 +182,7 @@ if ($response->accountingBankfeedaccounts !== null) {
 
 ## patchAccountingBankfeedaccount
 
-Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -213,12 +213,12 @@ $request = new Operations\PatchAccountingBankfeedaccountRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-31T16:42:19.277Z'),
         currency: 'AUD',
         feedStartAt: Utils\Utils::parseDateTime('2022-10-31T16:42:19.277Z'),
-        id: '88726687-72be-4928-b814-ebc292532a4b',
+        id: '619dccb9-7d0b-49bd-a75c-7686c377c335',
         metadata: [],
         name: 'Kirlin - Rowe Checking',
         routingNumber: '104153154',
         status: Shared\AccountingBankfeedaccountStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-05-15T01:05:35.103Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-15T19:04:22.647Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -302,7 +302,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingBankfeedaccount
 
-Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -333,12 +333,12 @@ $request = new Operations\UpdateAccountingBankfeedaccountRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-31T16:42:19.277Z'),
         currency: 'AUD',
         feedStartAt: Utils\Utils::parseDateTime('2022-10-31T16:42:19.277Z'),
-        id: '88726687-72be-4928-b814-ebc292532a4b',
+        id: '619dccb9-7d0b-49bd-a75c-7686c377c335',
         metadata: [],
         name: 'Kirlin - Rowe Checking',
         routingNumber: '104153154',
         status: Shared\AccountingBankfeedaccountStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-05-15T01:05:35.103Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-15T19:04:22.647Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

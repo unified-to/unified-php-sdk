@@ -47,7 +47,7 @@ class Segment
     /**
      * Create a segment
      *
-     * Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Returns the created CdpSegment.
+     * Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSegment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCdpSegmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCdpSegmentResponse
@@ -247,7 +247,7 @@ class Segment
     /**
      * Update a segment
      *
-     * Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+     * Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCdpSegmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCdpSegmentResponse
@@ -379,7 +379,7 @@ class Segment
     /**
      * Update a segment
      *
-     * Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+     * Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCdpSegmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCdpSegmentResponse

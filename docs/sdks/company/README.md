@@ -27,7 +27,7 @@
 
 ## createAtsCompany
 
-Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Returns the created AtsCompany.
+Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCompany.
 
 ### Example Usage
 
@@ -57,10 +57,10 @@ $request = new Operations\CreateAtsCompanyRequest(
                 type: Shared\AtsFeeType::Contingency,
             ),
         ],
-        id: '06233273-57d9-4e45-a859-642f5181a287',
+        id: '449858d3-6315-465a-8fdc-38cfe9d44d91',
         name: 'Streich, Mohr and Barton',
         phone: '245-586-5728 x0090',
-        updatedAt: Utils\Utils::parseDateTime('2020-10-12T03:46:09.266Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-10-12T13:04:35.377Z'),
         websiteUrl: 'https://www.streichmohr.com',
     ),
     connectionId: '<id>',
@@ -93,7 +93,7 @@ if ($response->atsCompany !== null) {
 
 ## createCrmCompany
 
-Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Returns the created CrmCompany.
+Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmCompany.
 
 ### Example Usage
 
@@ -145,7 +145,7 @@ $request = new Operations\CreateCrmCompanyRequest(
             ),
         ],
         employees: 4177,
-        id: 'fcbe514d-ed64-47aa-891c-49bb249c93b3',
+        id: 'c0437c3f-b956-4b6f-96ec-09381beeceeb',
         industry: 'Accounts',
         isActive: true,
         linkUrls: [
@@ -158,7 +158,7 @@ $request = new Operations\CreateCrmCompanyRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '78a97f20-3294-46d7-a078-9b4396a2a9fa',
+                id: '6445804b-058b-45c5-9405-f43b40c3ea24',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'crur',
@@ -177,7 +177,7 @@ $request = new Operations\CreateCrmCompanyRequest(
             ),
         ],
         timezone: 'Australia/Hobart',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-14T16:06:57.323Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-16T04:08:55.244Z'),
         websites: [
             'https://www.muellergroup.com',
         ],
@@ -212,7 +212,7 @@ if ($response->crmCompany !== null) {
 
 ## createHrisCompany
 
-Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Returns the created HrisCompany.
+Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisCompany.
 
 ### Example Usage
 
@@ -244,11 +244,11 @@ $request = new Operations\CreateHrisCompanyRequest(
             regionCode: 'DE',
         ),
         createdAt: Utils\Utils::parseDateTime('2021-05-02T22:27:38.970Z'),
-        id: 'e98586b5-0045-416b-9e5f-4c2bb66b3c13',
+        id: '689f9f3d-0143-4cb1-bdbf-7389e7dca6dc',
         legalName: 'Robel LLC LLC',
         metadata: [],
         name: 'Robel LLC',
-        updatedAt: Utils\Utils::parseDateTime('2026-12-04T07:03:50.996Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-06T07:02:37.070Z'),
     ),
     connectionId: '<id>',
 );
@@ -633,7 +633,7 @@ if ($response->hrisCompanies !== null) {
 
 ## patchAtsCompany
 
-Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -663,10 +663,10 @@ $request = new Operations\PatchAtsCompanyRequest(
                 type: Shared\AtsFeeType::Contingency,
             ),
         ],
-        id: '753fa530-310a-42e9-ac17-3d92bfcedffb',
+        id: 'ac67e0a0-acf3-4276-ab75-b207490746ed',
         name: 'Streich, Mohr and Barton',
         phone: '245-586-5728 x0090',
-        updatedAt: Utils\Utils::parseDateTime('2020-10-12T03:46:09.268Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-10-12T13:04:35.379Z'),
         websiteUrl: 'https://www.streichmohr.com',
     ),
     connectionId: '<id>',
@@ -700,7 +700,7 @@ if ($response->atsCompany !== null) {
 
 ## patchCrmCompany
 
-Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -752,7 +752,7 @@ $request = new Operations\PatchCrmCompanyRequest(
             ),
         ],
         employees: 4177,
-        id: '251b1864-66be-47c7-b76d-581108a2cefb',
+        id: 'b296c3a5-e942-4d56-bd52-354fcf08f53e',
         industry: 'Accounts',
         isActive: true,
         linkUrls: [
@@ -765,7 +765,7 @@ $request = new Operations\PatchCrmCompanyRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '2de631d3-f8d8-4f5e-81fd-13b6d403b450',
+                id: '4d4922f5-f7c3-4214-afc6-05afd92e4ab7',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'crur',
@@ -784,7 +784,7 @@ $request = new Operations\PatchCrmCompanyRequest(
             ),
         ],
         timezone: 'Australia/Hobart',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-14T16:06:57.330Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-16T04:08:55.251Z'),
         websites: [
             'https://www.muellergroup.com',
         ],
@@ -820,7 +820,7 @@ if ($response->crmCompany !== null) {
 
 ## patchHrisCompany
 
-Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -852,11 +852,11 @@ $request = new Operations\PatchHrisCompanyRequest(
             regionCode: 'DE',
         ),
         createdAt: Utils\Utils::parseDateTime('2021-05-02T22:27:38.970Z'),
-        id: 'afebea7d-dbc3-4f0b-930b-da2ad4dd24da',
+        id: '0b77830c-6279-4579-949e-c940ef9bd8aa',
         legalName: 'Robel LLC LLC',
         metadata: [],
         name: 'Robel LLC',
-        updatedAt: Utils\Utils::parseDateTime('2026-12-04T07:03:51.002Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-06T07:02:37.076Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1092,7 +1092,7 @@ if ($response->enrichCompanies !== null) {
 
 ## updateAtsCompany
 
-Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1122,10 +1122,10 @@ $request = new Operations\UpdateAtsCompanyRequest(
                 type: Shared\AtsFeeType::Contingency,
             ),
         ],
-        id: '753fa530-310a-42e9-ac17-3d92bfcedffb',
+        id: 'ac67e0a0-acf3-4276-ab75-b207490746ed',
         name: 'Streich, Mohr and Barton',
         phone: '245-586-5728 x0090',
-        updatedAt: Utils\Utils::parseDateTime('2020-10-12T03:46:09.268Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-10-12T13:04:35.379Z'),
         websiteUrl: 'https://www.streichmohr.com',
     ),
     connectionId: '<id>',
@@ -1159,7 +1159,7 @@ if ($response->atsCompany !== null) {
 
 ## updateCrmCompany
 
-Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1211,7 +1211,7 @@ $request = new Operations\UpdateCrmCompanyRequest(
             ),
         ],
         employees: 4177,
-        id: '251b1864-66be-47c7-b76d-581108a2cefb',
+        id: 'b296c3a5-e942-4d56-bd52-354fcf08f53e',
         industry: 'Accounts',
         isActive: true,
         linkUrls: [
@@ -1224,7 +1224,7 @@ $request = new Operations\UpdateCrmCompanyRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '2de631d3-f8d8-4f5e-81fd-13b6d403b450',
+                id: '4d4922f5-f7c3-4214-afc6-05afd92e4ab7',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'crur',
@@ -1243,7 +1243,7 @@ $request = new Operations\UpdateCrmCompanyRequest(
             ),
         ],
         timezone: 'Australia/Hobart',
-        updatedAt: Utils\Utils::parseDateTime('2025-04-14T16:06:57.330Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-16T04:08:55.251Z'),
         websites: [
             'https://www.muellergroup.com',
         ],
@@ -1279,7 +1279,7 @@ if ($response->crmCompany !== null) {
 
 ## updateHrisCompany
 
-Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1311,11 +1311,11 @@ $request = new Operations\UpdateHrisCompanyRequest(
             regionCode: 'DE',
         ),
         createdAt: Utils\Utils::parseDateTime('2021-05-02T22:27:38.970Z'),
-        id: 'afebea7d-dbc3-4f0b-930b-da2ad4dd24da',
+        id: '0b77830c-6279-4579-949e-c940ef9bd8aa',
         legalName: 'Robel LLC LLC',
         metadata: [],
         name: 'Robel LLC',
-        updatedAt: Utils\Utils::parseDateTime('2026-12-04T07:03:51.002Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-06T07:02:37.076Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

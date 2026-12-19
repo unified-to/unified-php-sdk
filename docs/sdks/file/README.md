@@ -16,7 +16,7 @@
 
 ## createPrintingFile
 
-Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider's API. Returns the created PrintingFile.
+Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingFile.
 
 ### Example Usage
 
@@ -42,7 +42,7 @@ $request = new Operations\CreatePrintingFileRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-22T04:25:39.825Z'),
         dpi: 300,
         height: 5400,
-        id: '5ac33ea0-29d2-42d9-a376-165d799a32b4',
+        id: 'da34305d-fe32-427e-8c90-fca3bfe610ec',
         metadata: [],
         mimeType: 'image/jpeg',
         name: 'blond-ecliptic.jpg',
@@ -83,7 +83,7 @@ if ($response->printingFile !== null) {
 
 ## createStorageFile
 
-Creates a StorageFile. Provide the unified StorageFile fields in the request body; they are mapped to the provider's API. Returns the created StorageFile.
+Creates a StorageFile. Provide the unified StorageFile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created StorageFile.
 
 ### Example Usage
 
@@ -110,7 +110,7 @@ $request = new Operations\CreateStorageFileRequest(
         description: 'Debilito cimentarius virgo acidus thymbra.',
         downloadUrl: 'https://messy-clamp.net/',
         hash: '9d88dda7bc0acaa8472fdef2307f94a1fc355cef',
-        id: 'cbceeb4c-f568-4df7-9aee-b3ee0c2565b1',
+        id: '55f3dfbb-95f1-40b5-a198-ebd71d0cab7a',
         metadata: [],
         mimeType: 'application/pdf',
         name: 'joshingly.pdf',
@@ -119,7 +119,7 @@ $request = new Operations\CreateStorageFileRequest(
             'derelinquo',
         ],
         type: Shared\StorageFileType::Folder,
-        updatedAt: Utils\Utils::parseDateTime('2023-02-21T03:36:42.244Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-21T16:50:25.123Z'),
         version: '1',
         webUrl: 'https://likable-widow.org/',
     ),
@@ -355,7 +355,7 @@ if ($response->storageFiles !== null) {
 
 ## patchStorageFile
 
-Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body.
+Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -382,7 +382,7 @@ $request = new Operations\PatchStorageFileRequest(
         description: 'Debilito cimentarius virgo acidus thymbra.',
         downloadUrl: 'https://messy-clamp.net/',
         hash: '9d88dda7bc0acaa8472fdef2307f94a1fc355cef',
-        id: '59964aae-75d7-4687-aa98-47f0ce4500c1',
+        id: 'be394cd1-6a03-4589-9791-c889d6ae7617',
         metadata: [],
         mimeType: 'application/pdf',
         name: 'joshingly.pdf',
@@ -391,7 +391,7 @@ $request = new Operations\PatchStorageFileRequest(
             'derelinquo',
         ],
         type: Shared\StorageFileType::Folder,
-        updatedAt: Utils\Utils::parseDateTime('2023-02-21T03:36:42.246Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-21T16:50:25.125Z'),
         version: '1',
         webUrl: 'https://likable-widow.org/',
     ),
@@ -477,7 +477,7 @@ if ($response->statusCode === 200) {
 
 ## updateStorageFile
 
-Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body.
+Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -504,7 +504,7 @@ $request = new Operations\UpdateStorageFileRequest(
         description: 'Debilito cimentarius virgo acidus thymbra.',
         downloadUrl: 'https://messy-clamp.net/',
         hash: '9d88dda7bc0acaa8472fdef2307f94a1fc355cef',
-        id: '59964aae-75d7-4687-aa98-47f0ce4500c1',
+        id: 'be394cd1-6a03-4589-9791-c889d6ae7617',
         metadata: [],
         mimeType: 'application/pdf',
         name: 'joshingly.pdf',
@@ -513,7 +513,7 @@ $request = new Operations\UpdateStorageFileRequest(
             'derelinquo',
         ],
         type: Shared\StorageFileType::Folder,
-        updatedAt: Utils\Utils::parseDateTime('2023-02-21T03:36:42.246Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-21T16:50:25.125Z'),
         version: '1',
         webUrl: 'https://likable-widow.org/',
     ),

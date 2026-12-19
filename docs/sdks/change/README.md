@@ -14,7 +14,7 @@
 
 ## createPlmChange
 
-Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Returns the created PlmChange.
+Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmChange.
 
 ### Example Usage
 
@@ -40,14 +40,14 @@ $request = new Operations\CreatePlmChangeRequest(
         affectedItems: [],
         createdAt: Utils\Utils::parseDateTime('2021-08-02T05:58:32.287Z'),
         description: 'Adipiscor callide caelestis vigilo.',
-        id: '67924ae0-f930-4416-9555-711ff235bf9a',
+        id: '052265f3-56a9-4aed-821a-3c73749872c4',
         metadata: [],
         name: 'Update planula',
         number: 'ECO-6591',
         priority: 'Medium',
         status: Shared\PlmChangeStatus::InReview,
         type: Shared\PlmChangeType::Order,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-29T13:35:47.832Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-31T12:41:00.589Z'),
         url: 'https://candid-integer.org/',
     ),
     connectionId: '<id>',
@@ -282,7 +282,7 @@ if ($response->taskChanges !== null) {
 
 ## patchPlmChange
 
-Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -308,14 +308,14 @@ $request = new Operations\PatchPlmChangeRequest(
         affectedItems: [],
         createdAt: Utils\Utils::parseDateTime('2021-08-02T05:58:32.287Z'),
         description: 'Adipiscor callide caelestis vigilo.',
-        id: '16fcf754-39a5-4ee1-9669-0c660a24b7b8',
+        id: '2261195d-3d18-48b7-bc8a-a1db356a2e53',
         metadata: [],
         name: 'Update planula',
         number: 'ECO-6591',
         priority: 'Medium',
         status: Shared\PlmChangeStatus::InReview,
         type: Shared\PlmChangeType::Order,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-29T13:35:47.841Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-31T12:41:00.596Z'),
         url: 'https://candid-integer.org/',
     ),
     connectionId: '<id>',
@@ -349,7 +349,7 @@ if ($response->plmChange !== null) {
 
 ## updatePlmChange
 
-Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -375,14 +375,14 @@ $request = new Operations\UpdatePlmChangeRequest(
         affectedItems: [],
         createdAt: Utils\Utils::parseDateTime('2021-08-02T05:58:32.287Z'),
         description: 'Adipiscor callide caelestis vigilo.',
-        id: '16fcf754-39a5-4ee1-9669-0c660a24b7b8',
+        id: '2261195d-3d18-48b7-bc8a-a1db356a2e53',
         metadata: [],
         name: 'Update planula',
         number: 'ECO-6591',
         priority: 'Medium',
         status: Shared\PlmChangeStatus::InReview,
         type: Shared\PlmChangeType::Order,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-29T13:35:47.841Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-31T12:41:00.596Z'),
         url: 'https://candid-integer.org/',
     ),
     connectionId: '<id>',

@@ -15,7 +15,7 @@
 
 ## createCommerceInventory
 
-Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Returns the created CommerceInventory.
+Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceInventory.
 
 ### Example Usage
 
@@ -39,9 +39,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateCommerceInventoryRequest(
     commerceInventory: new Shared\CommerceInventory(
         available: 337,
-        id: 'cf19b816-abbf-4f99-ada0-2bdd83463d8f',
+        id: 'ec2cfb0c-b8df-40d2-814c-56e172fedfcb',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2026-01-05T07:20:25.878Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-01-06T22:14:20.866Z'),
     ),
     connectionId: '<id>',
 );
@@ -275,7 +275,7 @@ if ($response->commerceInventories !== null) {
 
 ## patchCommerceInventory
 
-Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -299,9 +299,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchCommerceInventoryRequest(
     commerceInventory: new Shared\CommerceInventory(
         available: 337,
-        id: '7a5092c1-ace3-4a85-927a-a6ef859fc01c',
+        id: '5281cd26-46c8-4149-810b-50c4150ba08b',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2026-01-05T07:20:25.881Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-01-06T22:14:20.870Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -385,7 +385,7 @@ if ($response->statusCode === 200) {
 
 ## updateCommerceInventory
 
-Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -409,9 +409,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateCommerceInventoryRequest(
     commerceInventory: new Shared\CommerceInventory(
         available: 337,
-        id: '7a5092c1-ace3-4a85-927a-a6ef859fc01c',
+        id: '5281cd26-46c8-4149-810b-50c4150ba08b',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2026-01-05T07:20:25.881Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-01-06T22:14:20.870Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -47,7 +47,7 @@ class Saleschannel
     /**
      * Create a saleschannel
      *
-     * Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Returns the created CommerceSaleschannel.
+     * Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceSaleschannel.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCommerceSaleschannelRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCommerceSaleschannelResponse
@@ -247,7 +247,7 @@ class Saleschannel
     /**
      * Update a saleschannel
      *
-     * Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+     * Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCommerceSaleschannelRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCommerceSaleschannelResponse
@@ -379,7 +379,7 @@ class Saleschannel
     /**
      * Update a saleschannel
      *
-     * Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+     * Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCommerceSaleschannelRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCommerceSaleschannelResponse

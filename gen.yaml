@@ -31,7 +31,7 @@ generation:
   baseServerURL: ""
   flattenGlobalSecurity: true
 php:
-  version: 1.7.45
+  version: 1.8.0
   additionalDependencies:
     autoload: {}
     autoload-dev: {}
@@ -41,6 +41,9 @@ php:
   clientServerStatusCodesAsErrors: true
   defaultErrorName: SDKException
   enableOpenEnums: false
+  fixFlags:
+    encodePathParams: false
+    preserveEmptyObjects: false
   flattenGlobalSecurity: true
   forwardCompatibleEnumsByDefault: false
   imports:

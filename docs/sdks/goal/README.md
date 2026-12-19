@@ -17,7 +17,7 @@
 
 ## createPerformanceGoal
 
-Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider's API. Returns the created PerformanceGoal.
+Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PerformanceGoal.
 
 ### Example Usage
 
@@ -42,14 +42,14 @@ $request = new Operations\CreatePerformanceGoalRequest(
     performanceGoal: new Shared\PerformanceGoal(
         createdAt: Utils\Utils::parseDateTime('2020-01-09T20:43:07.380Z'),
         description: 'Vel facere valeo vallum degero vado thymum patruus.',
-        dueAt: Utils\Utils::parseDateTime('2026-09-22T19:34:12.468Z'),
-        id: '943a81b2-1999-4123-81be-d811cd65445c',
+        dueAt: Utils\Utils::parseDateTime('2026-09-24T18:13:28.353Z'),
+        id: '576e2d61-fdd8-44fc-b439-38961f5e8eba',
         metadata: [],
         milestones: [
             new Shared\PerformanceGoalMilestone(
                 currentValue: 10,
-                dueAt: Utils\Utils::parseDateTime('2026-07-27T15:24:40.075Z'),
-                id: '21a38766-de17-4e63-a6f7-5ce2c9b1dd28',
+                dueAt: Utils\Utils::parseDateTime('2026-07-29T12:58:33.256Z'),
+                id: 'd99ef9ca-f3b0-4399-a388-dd1184e37e96',
                 isCompleted: true,
                 name: 'Balanced system-worthy collaboration',
                 targetValue: 32,
@@ -58,8 +58,8 @@ $request = new Operations\CreatePerformanceGoalRequest(
             ),
             new Shared\PerformanceGoalMilestone(
                 currentValue: 0,
-                dueAt: Utils\Utils::parseDateTime('2026-10-02T17:46:24.435Z'),
-                id: '27d096e4-e737-4c7f-954a-06aa53f1b9bb',
+                dueAt: Utils\Utils::parseDateTime('2026-10-04T16:37:01.291Z'),
+                id: 'ccd1fd41-f962-4f7d-aac2-18c9f8c5b8af',
                 isCompleted: true,
                 name: 'Persevering zero tolerance forecast',
                 targetValue: 32,
@@ -68,8 +68,8 @@ $request = new Operations\CreatePerformanceGoalRequest(
             new Shared\PerformanceGoalMilestone(
                 currentValue: 31,
                 description: 'Adiuvo ullus magnam eos cohors.',
-                dueAt: Utils\Utils::parseDateTime('2026-12-06T03:21:47.571Z'),
-                id: 'd430db0a-8a1c-4766-944d-00f19819f01a',
+                dueAt: Utils\Utils::parseDateTime('2026-12-08T03:26:02.931Z'),
+                id: 'd2570791-4fc4-4929-9cf5-3af789cbf173',
                 isCompleted: true,
                 name: 'Networked logistical toolset',
                 targetValue: 32,
@@ -78,10 +78,10 @@ $request = new Operations\CreatePerformanceGoalRequest(
         ],
         name: 'User-centric radical parallelism',
         progress: 3,
-        startAt: Utils\Utils::parseDateTime('2025-09-07T21:18:31.970Z'),
+        startAt: Utils\Utils::parseDateTime('2025-09-09T12:43:20.732Z'),
         status: Shared\PerformanceGoalStatus::Closed,
         type: Shared\PerformanceGoalSchemasType::Company,
-        updatedAt: Utils\Utils::parseDateTime('2022-10-05T13:00:37.549Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-06T08:03:46.284Z'),
         weight: 5,
     ),
     connectionId: '<id>',
@@ -417,7 +417,7 @@ if ($response->performanceGoals !== null) {
 
 ## patchPerformanceGoal
 
-Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body.
+Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -442,14 +442,14 @@ $request = new Operations\PatchPerformanceGoalRequest(
     performanceGoal: new Shared\PerformanceGoal(
         createdAt: Utils\Utils::parseDateTime('2020-01-09T20:43:07.380Z'),
         description: 'Vel facere valeo vallum degero vado thymum patruus.',
-        dueAt: Utils\Utils::parseDateTime('2026-09-22T19:34:12.478Z'),
-        id: '1173bbda-cd01-4b7b-b05b-72e629553168',
+        dueAt: Utils\Utils::parseDateTime('2026-09-24T18:13:28.365Z'),
+        id: 'bdfd07f9-7a12-497b-b6cc-66f7144b3eca',
         metadata: [],
         milestones: [
             new Shared\PerformanceGoalMilestone(
                 currentValue: 10,
-                dueAt: Utils\Utils::parseDateTime('2026-07-27T15:24:40.085Z'),
-                id: 'd1225bc5-94f2-45fe-b276-692f50354d9f',
+                dueAt: Utils\Utils::parseDateTime('2026-07-29T12:58:33.268Z'),
+                id: 'ad5858e0-1c44-4bbd-8c92-5eab899ad2d5',
                 isCompleted: true,
                 name: 'Balanced system-worthy collaboration',
                 targetValue: 32,
@@ -458,8 +458,8 @@ $request = new Operations\PatchPerformanceGoalRequest(
             ),
             new Shared\PerformanceGoalMilestone(
                 currentValue: 0,
-                dueAt: Utils\Utils::parseDateTime('2026-10-02T17:46:24.444Z'),
-                id: '2e4e9dc4-2afd-47dd-99a6-4253af27a417',
+                dueAt: Utils\Utils::parseDateTime('2026-10-04T16:37:01.302Z'),
+                id: '0102dcdc-46bf-459f-bf61-4ca6cbee6ec6',
                 isCompleted: true,
                 name: 'Persevering zero tolerance forecast',
                 targetValue: 32,
@@ -468,8 +468,8 @@ $request = new Operations\PatchPerformanceGoalRequest(
             new Shared\PerformanceGoalMilestone(
                 currentValue: 31,
                 description: 'Adiuvo ullus magnam eos cohors.',
-                dueAt: Utils\Utils::parseDateTime('2026-12-06T03:21:47.580Z'),
-                id: 'ee7b7990-5e86-45b6-a9ed-282d9f8650c4',
+                dueAt: Utils\Utils::parseDateTime('2026-12-08T03:26:02.943Z'),
+                id: '295d35c9-1cea-4ff8-a592-baf79344dc96',
                 isCompleted: true,
                 name: 'Networked logistical toolset',
                 targetValue: 32,
@@ -478,10 +478,10 @@ $request = new Operations\PatchPerformanceGoalRequest(
         ],
         name: 'User-centric radical parallelism',
         progress: 3,
-        startAt: Utils\Utils::parseDateTime('2025-09-07T21:18:31.978Z'),
+        startAt: Utils\Utils::parseDateTime('2025-09-09T12:43:20.742Z'),
         status: Shared\PerformanceGoalStatus::Closed,
         type: Shared\PerformanceGoalSchemasType::Company,
-        updatedAt: Utils\Utils::parseDateTime('2022-10-05T13:00:37.553Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-06T08:03:46.289Z'),
         weight: 5,
     ),
     connectionId: '<id>',
@@ -566,7 +566,7 @@ if ($response->statusCode === 200) {
 
 ## updatePerformanceGoal
 
-Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body.
+Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -591,14 +591,14 @@ $request = new Operations\UpdatePerformanceGoalRequest(
     performanceGoal: new Shared\PerformanceGoal(
         createdAt: Utils\Utils::parseDateTime('2020-01-09T20:43:07.380Z'),
         description: 'Vel facere valeo vallum degero vado thymum patruus.',
-        dueAt: Utils\Utils::parseDateTime('2026-09-22T19:34:12.478Z'),
-        id: '1173bbda-cd01-4b7b-b05b-72e629553168',
+        dueAt: Utils\Utils::parseDateTime('2026-09-24T18:13:28.365Z'),
+        id: 'bdfd07f9-7a12-497b-b6cc-66f7144b3eca',
         metadata: [],
         milestones: [
             new Shared\PerformanceGoalMilestone(
                 currentValue: 10,
-                dueAt: Utils\Utils::parseDateTime('2026-07-27T15:24:40.085Z'),
-                id: 'd1225bc5-94f2-45fe-b276-692f50354d9f',
+                dueAt: Utils\Utils::parseDateTime('2026-07-29T12:58:33.268Z'),
+                id: 'ad5858e0-1c44-4bbd-8c92-5eab899ad2d5',
                 isCompleted: true,
                 name: 'Balanced system-worthy collaboration',
                 targetValue: 32,
@@ -607,8 +607,8 @@ $request = new Operations\UpdatePerformanceGoalRequest(
             ),
             new Shared\PerformanceGoalMilestone(
                 currentValue: 0,
-                dueAt: Utils\Utils::parseDateTime('2026-10-02T17:46:24.444Z'),
-                id: '2e4e9dc4-2afd-47dd-99a6-4253af27a417',
+                dueAt: Utils\Utils::parseDateTime('2026-10-04T16:37:01.302Z'),
+                id: '0102dcdc-46bf-459f-bf61-4ca6cbee6ec6',
                 isCompleted: true,
                 name: 'Persevering zero tolerance forecast',
                 targetValue: 32,
@@ -617,8 +617,8 @@ $request = new Operations\UpdatePerformanceGoalRequest(
             new Shared\PerformanceGoalMilestone(
                 currentValue: 31,
                 description: 'Adiuvo ullus magnam eos cohors.',
-                dueAt: Utils\Utils::parseDateTime('2026-12-06T03:21:47.580Z'),
-                id: 'ee7b7990-5e86-45b6-a9ed-282d9f8650c4',
+                dueAt: Utils\Utils::parseDateTime('2026-12-08T03:26:02.943Z'),
+                id: '295d35c9-1cea-4ff8-a592-baf79344dc96',
                 isCompleted: true,
                 name: 'Networked logistical toolset',
                 targetValue: 32,
@@ -627,10 +627,10 @@ $request = new Operations\UpdatePerformanceGoalRequest(
         ],
         name: 'User-centric radical parallelism',
         progress: 3,
-        startAt: Utils\Utils::parseDateTime('2025-09-07T21:18:31.978Z'),
+        startAt: Utils\Utils::parseDateTime('2025-09-09T12:43:20.742Z'),
         status: Shared\PerformanceGoalStatus::Closed,
         type: Shared\PerformanceGoalSchemasType::Company,
-        updatedAt: Utils\Utils::parseDateTime('2022-10-05T13:00:37.553Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-06T08:03:46.289Z'),
         weight: 5,
     ),
     connectionId: '<id>',

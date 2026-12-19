@@ -47,7 +47,7 @@ class Webinar
     /**
      * Create a webinar
      *
-     * Creates a CalendarWebinar. Provide the unified CalendarWebinar fields in the request body; they are mapped to the provider's API. Returns the created CalendarWebinar.
+     * Creates a CalendarWebinar. Provide the unified CalendarWebinar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarWebinar.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCalendarWebinarRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCalendarWebinarResponse
@@ -247,7 +247,7 @@ class Webinar
     /**
      * Update a webinar
      *
-     * Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body.
+     * Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCalendarWebinarRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCalendarWebinarResponse
@@ -379,7 +379,7 @@ class Webinar
     /**
      * Update a webinar
      *
-     * Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body.
+     * Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCalendarWebinarRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCalendarWebinarResponse

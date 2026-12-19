@@ -51,7 +51,7 @@
 
 ## createHealthcareAppointment
 
-Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Returns the created HealthcareAppointment.
+Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareAppointment.
 
 ### Example Usage
 
@@ -77,7 +77,7 @@ $request = new Operations\CreateHealthcareAppointmentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-04-11T08:16:20.874Z'),
         description: 'cubicularis caput viriliter',
         endAt: Utils\Utils::parseDateTime('2023-12-12T13:04:41.451Z'),
-        id: '00160d0b-cd02-4400-a6c9-4cfc22b57fb4',
+        id: '3c649e88-220b-4543-9789-58d10dbfaccf',
         isVirtual: true,
         meetingUrl: 'https://cautious-cannon.com/',
         metadata: [],
@@ -93,7 +93,7 @@ $request = new Operations\CreateHealthcareAppointmentRequest(
         slotIds: [],
         startAt: Utils\Utils::parseDateTime('2023-12-12T12:34:41.451Z'),
         status: Shared\HealthcareAppointmentStatus::Booked,
-        updatedAt: Utils\Utils::parseDateTime('2026-11-16T22:07:16.775Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-18T21:19:15.486Z'),
     ),
     connectionId: '<id>',
 );
@@ -125,7 +125,7 @@ if ($response->healthcareAppointment !== null) {
 
 ## createHealthcareDocument
 
-Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Returns the created HealthcareDocument.
+Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareDocument.
 
 ### Example Usage
 
@@ -159,7 +159,7 @@ $request = new Operations\CreateHealthcareDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-07-16T04:00:25.853Z'),
         documentUrl: 'https://noxious-abacus.biz/',
         filename: 'quip.eot',
-        id: 'b9036308-98fa-411b-afaa-faebfe668a9c',
+        id: '110c25e0-0919-4619-a1d7-71f4029bb7d0',
         isAiGenerated: false,
         isDraft: false,
         metadata: [],
@@ -167,7 +167,7 @@ $request = new Operations\CreateHealthcareDocumentRequest(
         name: 'History and physical',
         status: Shared\HealthcareDocumentStatus::Superseded,
         type: Shared\HealthcareDocumentType::ConsultationNote,
-        updatedAt: Utils\Utils::parseDateTime('2025-01-21T01:30:04.244Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-01-21T22:56:09.056Z'),
     ),
     connectionId: '<id>',
 );
@@ -199,7 +199,7 @@ if ($response->healthcareDocument !== null) {
 
 ## createHealthcareObservation
 
-Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Returns the created HealthcareObservation.
+Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareObservation.
 
 ### Example Usage
 
@@ -254,15 +254,15 @@ $request = new Operations\CreateHealthcareObservationRequest(
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2022-12-06T21:34:04.293Z'),
-        id: 'd0d7ad4a-f7fb-474a-bd13-2e4e9d97c5dc',
+        id: '4189e92c-37f0-436f-a984-524fcfd032d2',
         interpretation: Shared\Interpretation::CriticalHigh,
-        issuedAt: Utils\Utils::parseDateTime('2025-06-16T03:34:29.175Z'),
+        issuedAt: Utils\Utils::parseDateTime('2025-06-17T09:50:28.290Z'),
         metadata: [],
         name: 'Blood pressure panel',
-        observedAt: Utils\Utils::parseDateTime('2025-02-20T09:30:53.220Z'),
+        observedAt: Utils\Utils::parseDateTime('2025-02-21T11:58:56.774Z'),
         status: Shared\HealthcareObservationStatus::Corrected,
         type: Shared\HealthcareObservationType::VitalSigns,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-11T17:47:50.851Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-13T10:52:49.633Z'),
     ),
     connectionId: '<id>',
 );
@@ -294,7 +294,7 @@ if ($response->healthcareObservation !== null) {
 
 ## createHealthcarePatient
 
-Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Returns the created HealthcarePatient.
+Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcarePatient.
 
 ### Example Usage
 
@@ -324,7 +324,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-15',
+        birthdate: '1942-01-17',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -347,7 +347,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: '9ed82582-0d97-46d8-8720-8bc004c0f77d',
+        id: '8beadb0a-0792-4a1b-9ee8-11d3c85b92a5',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -367,7 +367,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-15T07:44:50.648Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-17T05:04:11.439Z'),
     ),
     connectionId: '<id>',
 );
@@ -2167,7 +2167,7 @@ if ($response->healthcareSlots !== null) {
 
 ## patchHealthcareAppointment
 
-Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2193,7 +2193,7 @@ $request = new Operations\PatchHealthcareAppointmentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-04-11T08:16:20.874Z'),
         description: 'cubicularis caput viriliter',
         endAt: Utils\Utils::parseDateTime('2023-12-12T13:04:41.451Z'),
-        id: 'f2d82a74-8fab-45a5-83ae-e4f24430e07f',
+        id: '32c222c4-c2f8-4e78-9c2b-eb48edfca441',
         isVirtual: true,
         meetingUrl: 'https://cautious-cannon.com/',
         metadata: [],
@@ -2209,7 +2209,7 @@ $request = new Operations\PatchHealthcareAppointmentRequest(
         slotIds: [],
         startAt: Utils\Utils::parseDateTime('2023-12-12T12:34:41.451Z'),
         status: Shared\HealthcareAppointmentStatus::Booked,
-        updatedAt: Utils\Utils::parseDateTime('2026-11-16T22:07:16.783Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-18T21:19:15.494Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2242,7 +2242,7 @@ if ($response->healthcareAppointment !== null) {
 
 ## patchHealthcarePatient
 
-Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2272,7 +2272,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-15',
+        birthdate: '1942-01-17',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -2295,7 +2295,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: 'b5fbd3ed-f384-4bdb-b9e6-67e606661c13',
+        id: '074f9703-f9bc-4a5f-ae77-3cc2674c494b',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -2315,7 +2315,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-15T07:44:50.663Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-17T05:04:11.456Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2399,7 +2399,7 @@ if ($response->statusCode === 200) {
 
 ## updateHealthcareAppointment
 
-Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2425,7 +2425,7 @@ $request = new Operations\UpdateHealthcareAppointmentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-04-11T08:16:20.874Z'),
         description: 'cubicularis caput viriliter',
         endAt: Utils\Utils::parseDateTime('2023-12-12T13:04:41.451Z'),
-        id: 'f2d82a74-8fab-45a5-83ae-e4f24430e07f',
+        id: '32c222c4-c2f8-4e78-9c2b-eb48edfca441',
         isVirtual: true,
         meetingUrl: 'https://cautious-cannon.com/',
         metadata: [],
@@ -2441,7 +2441,7 @@ $request = new Operations\UpdateHealthcareAppointmentRequest(
         slotIds: [],
         startAt: Utils\Utils::parseDateTime('2023-12-12T12:34:41.451Z'),
         status: Shared\HealthcareAppointmentStatus::Booked,
-        updatedAt: Utils\Utils::parseDateTime('2026-11-16T22:07:16.783Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-18T21:19:15.494Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2474,7 +2474,7 @@ if ($response->healthcareAppointment !== null) {
 
 ## updateHealthcarePatient
 
-Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2504,7 +2504,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-15',
+        birthdate: '1942-01-17',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -2527,7 +2527,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: 'b5fbd3ed-f384-4bdb-b9e6-67e606661c13',
+        id: '074f9703-f9bc-4a5f-ae77-3cc2674c494b',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -2547,7 +2547,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-15T07:44:50.663Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-17T05:04:11.456Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

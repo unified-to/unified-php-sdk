@@ -47,7 +47,7 @@ class Patient
     /**
      * Create a patient
      *
-     * Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Returns the created HealthcarePatient.
+     * Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcarePatient.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHealthcarePatientRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHealthcarePatientResponse
@@ -504,7 +504,7 @@ class Patient
     /**
      * Update a patient
      *
-     * Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+     * Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHealthcarePatientRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHealthcarePatientResponse
@@ -574,7 +574,7 @@ class Patient
     /**
      * Update a patient
      *
-     * Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+     * Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHealthcarePatientRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHealthcarePatientResponse

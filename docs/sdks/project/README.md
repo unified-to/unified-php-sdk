@@ -19,7 +19,7 @@
 
 ## createAccountingProject
 
-Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Returns the created AccountingProject.
+Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingProject.
 
 ### Example Usage
 
@@ -71,7 +71,7 @@ if ($response->accountingProject !== null) {
 
 ## createTaskProject
 
-Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Returns the created TaskProject.
+Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskProject.
 
 ### Example Usage
 
@@ -98,14 +98,14 @@ $request = new Operations\CreateTaskProjectRequest(
         description: 'Curiositas.',
         hasChildren: false,
         hasTasks: false,
-        id: '766de60a-84aa-4c4a-bb76-10a14d5e9312',
+        id: '84a98265-4dad-4bcc-abcc-c9902bf5eafc',
         metadata: [
             new Shared\TaskMetadata(
                 extraData: [
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: 'b978adac-ca0c-4e52-86bc-03b5ddc890c3',
+                id: 'f42ffa3b-5501-4c21-a323-060c7df6089b',
                 namespace: 'custom',
                 slug: 'vox',
                 value: 'decens',
@@ -115,14 +115,14 @@ $request = new Operations\CreateTaskProjectRequest(
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: 'f7f20b7c-998c-470c-b7ff-a87c68d85f22',
+                id: '0eb81916-8b05-41b4-b568-bdfc9eb8b4f1',
                 namespace: 'custom',
                 slug: 'uterque',
                 value: 'benevolentia',
             ),
         ],
         name: 'Baby',
-        updatedAt: Utils\Utils::parseDateTime('2023-10-16T18:08:57.576Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-16T22:30:55.669Z'),
     ),
     connectionId: '<id>',
 );
@@ -356,7 +356,7 @@ if ($response->taskProjects !== null) {
 
 ## patchAccountingProject
 
-Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -409,7 +409,7 @@ if ($response->accountingProject !== null) {
 
 ## patchTaskProject
 
-Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -436,14 +436,14 @@ $request = new Operations\PatchTaskProjectRequest(
         description: 'Curiositas.',
         hasChildren: false,
         hasTasks: false,
-        id: 'd527d2fb-bc8f-443a-b34c-228930ee7147',
+        id: '4c105604-7e20-4e8f-a6ea-2497b13a4f61',
         metadata: [
             new Shared\TaskMetadata(
                 extraData: [
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: '707ba53c-44a5-4c4c-b38f-97cbf38d36f2',
+                id: 'f690d1f4-f4e3-4fea-ac1a-6274cf327cea',
                 namespace: 'custom',
                 slug: 'vox',
                 value: 'decens',
@@ -453,14 +453,14 @@ $request = new Operations\PatchTaskProjectRequest(
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: '2de4708b-5165-4b02-b495-89cea1aa1c30',
+                id: '81f9c9c8-3786-4cd5-8815-199504575d25',
                 namespace: 'custom',
                 slug: 'uterque',
                 value: 'benevolentia',
             ),
         ],
         name: 'Baby',
-        updatedAt: Utils\Utils::parseDateTime('2023-10-16T18:08:57.577Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-16T22:30:55.672Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -595,7 +595,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingProject
 
-Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -648,7 +648,7 @@ if ($response->accountingProject !== null) {
 
 ## updateTaskProject
 
-Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -675,14 +675,14 @@ $request = new Operations\UpdateTaskProjectRequest(
         description: 'Curiositas.',
         hasChildren: false,
         hasTasks: false,
-        id: 'd527d2fb-bc8f-443a-b34c-228930ee7147',
+        id: '4c105604-7e20-4e8f-a6ea-2497b13a4f61',
         metadata: [
             new Shared\TaskMetadata(
                 extraData: [
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: '707ba53c-44a5-4c4c-b38f-97cbf38d36f2',
+                id: 'f690d1f4-f4e3-4fea-ac1a-6274cf327cea',
                 namespace: 'custom',
                 slug: 'vox',
                 value: 'decens',
@@ -692,14 +692,14 @@ $request = new Operations\UpdateTaskProjectRequest(
 
                 ],
                 format: Shared\TaskMetadataFormat::Text,
-                id: '2de4708b-5165-4b02-b495-89cea1aa1c30',
+                id: '81f9c9c8-3786-4cd5-8815-199504575d25',
                 namespace: 'custom',
                 slug: 'uterque',
                 value: 'benevolentia',
             ),
         ],
         name: 'Baby',
-        updatedAt: Utils\Utils::parseDateTime('2023-10-16T18:08:57.577Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-16T22:30:55.672Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

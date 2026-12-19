@@ -13,7 +13,7 @@
 
 ## createAdsKeyword
 
-Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Returns the created AdsKeyword.
+Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsKeyword.
 
 ### Example Usage
 
@@ -40,14 +40,14 @@ $request = new Operations\CreateAdsKeywordRequest(
         bidAmount: 1.4326869390904902,
         createdAt: Utils\Utils::parseDateTime('2019-02-09T06:31:13.682Z'),
         finalUrl: 'https://focused-utilization.info/',
-        id: 'fdb03b30-87a1-4a98-bf16-07f25c9fa0bf',
+        id: '7045976e-2bad-4b22-9748-5b0148d1bc81',
         isNegative: false,
         matchType: Shared\AdsKeywordMatchType::Phrase,
         metadata: [],
         qualityScore: 10,
         status: Shared\AdsKeywordStatus::Paused,
         text: 'trail running shoes',
-        updatedAt: Utils\Utils::parseDateTime('2020-12-16T15:34:08.479Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-12-17T02:57:20.621Z'),
     ),
     connectionId: '<id>',
 );
@@ -180,7 +180,7 @@ if ($response->adsKeywords !== null) {
 
 ## patchAdsKeyword
 
-Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -207,14 +207,14 @@ $request = new Operations\PatchAdsKeywordRequest(
         bidAmount: 1.4326869390904902,
         createdAt: Utils\Utils::parseDateTime('2019-02-09T06:31:13.682Z'),
         finalUrl: 'https://focused-utilization.info/',
-        id: '4f2a6dd5-41f0-4071-b27b-5365ef31cd61',
+        id: 'e0086070-ae6e-4993-95e7-b823574ef5e7',
         isNegative: false,
         matchType: Shared\AdsKeywordPatchMatchType::Phrase,
         metadata: [],
         qualityScore: 10,
         status: Shared\AdsKeywordPatchStatus::Paused,
         text: 'trail running shoes',
-        updatedAt: Utils\Utils::parseDateTime('2020-12-16T15:34:08.482Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-12-17T02:57:20.624Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -298,7 +298,7 @@ if ($response->statusCode === 200) {
 
 ## updateAdsKeyword
 
-Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -325,14 +325,14 @@ $request = new Operations\UpdateAdsKeywordRequest(
         bidAmount: 1.4326869390904902,
         createdAt: Utils\Utils::parseDateTime('2019-02-09T06:31:13.682Z'),
         finalUrl: 'https://focused-utilization.info/',
-        id: 'd2090d9b-2011-4cbf-af15-53e4b44ccb67',
+        id: '552980ec-9e60-490b-b945-29282b975985',
         isNegative: false,
         matchType: Shared\AdsKeywordMatchType::Phrase,
         metadata: [],
         qualityScore: 10,
         status: Shared\AdsKeywordStatus::Paused,
         text: 'trail running shoes',
-        updatedAt: Utils\Utils::parseDateTime('2020-12-16T15:34:08.481Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-12-17T02:57:20.623Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

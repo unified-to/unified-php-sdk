@@ -27,7 +27,7 @@
 
 ## createSocialComment
 
-Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Returns the created SocialComment.
+Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialComment.
 
 ### Example Usage
 
@@ -79,7 +79,7 @@ if ($response->socialComment !== null) {
 
 ## createSocialPost
 
-Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider's API. Returns the created SocialPost.
+Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialPost.
 
 ### Example Usage
 
@@ -636,7 +636,7 @@ if ($response->socialReviews !== null) {
 
 ## patchSocialComment
 
-Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -689,7 +689,7 @@ if ($response->socialComment !== null) {
 
 ## patchSocialPost
 
-Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body.
+Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -742,7 +742,7 @@ if ($response->socialPost !== null) {
 
 ## patchSocialReview
 
-Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -897,7 +897,7 @@ if ($response->statusCode === 200) {
 
 ## updateSocialComment
 
-Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -950,7 +950,7 @@ if ($response->socialComment !== null) {
 
 ## updateSocialPost
 
-Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body.
+Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1003,7 +1003,7 @@ if ($response->socialPost !== null) {
 
 ## updateSocialReview
 
-Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 

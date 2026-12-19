@@ -13,7 +13,7 @@
 
 ## createHrisTaxwithholding
 
-Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxwithholding.
 
 ### Example Usage
 
@@ -43,7 +43,7 @@ $request = new Operations\CreateHrisTaxwithholdingRequest(
         extraWithholdingAmount: 10,
         filingStatus: Shared\FilingStatus::QualifyingSurvivor,
         form: Shared\Form::StateForm,
-        id: '01eb08fe-1a98-49ae-afcd-d686e37909a9',
+        id: '577420f9-59f8-4f9c-b01e-e8900e243cb1',
         isExempt: false,
         isResident: true,
         jurisdiction: 'MI',
@@ -51,7 +51,7 @@ $request = new Operations\CreateHrisTaxwithholdingRequest(
         metadata: [],
         overrideAmount: 19,
         overrideType: Shared\OverrideType::FixedAmount,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-27T08:49:59.740Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-29T07:34:12.783Z'),
     ),
     connectionId: '<id>',
 );
@@ -184,7 +184,7 @@ if ($response->hrisTaxwithholdings !== null) {
 
 ## patchHrisTaxwithholding
 
-Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -214,7 +214,7 @@ $request = new Operations\PatchHrisTaxwithholdingRequest(
         extraWithholdingAmount: 10,
         filingStatus: Shared\FilingStatus::QualifyingSurvivor,
         form: Shared\Form::StateForm,
-        id: '0347da96-688b-4026-91d9-d646b3de5614',
+        id: '6db1b33a-eaec-451c-aec0-fa9e383cbdc4',
         isExempt: false,
         isResident: true,
         jurisdiction: 'MI',
@@ -222,7 +222,7 @@ $request = new Operations\PatchHrisTaxwithholdingRequest(
         metadata: [],
         overrideAmount: 19,
         overrideType: Shared\OverrideType::FixedAmount,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-27T08:49:59.749Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-29T07:34:12.792Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -306,7 +306,7 @@ if ($response->statusCode === 200) {
 
 ## updateHrisTaxwithholding
 
-Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -336,7 +336,7 @@ $request = new Operations\UpdateHrisTaxwithholdingRequest(
         extraWithholdingAmount: 10,
         filingStatus: Shared\FilingStatus::QualifyingSurvivor,
         form: Shared\Form::StateForm,
-        id: '0347da96-688b-4026-91d9-d646b3de5614',
+        id: '6db1b33a-eaec-451c-aec0-fa9e383cbdc4',
         isExempt: false,
         isResident: true,
         jurisdiction: 'MI',
@@ -344,7 +344,7 @@ $request = new Operations\UpdateHrisTaxwithholdingRequest(
         metadata: [],
         overrideAmount: 19,
         overrideType: Shared\OverrideType::FixedAmount,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-27T08:49:59.749Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-29T07:34:12.792Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

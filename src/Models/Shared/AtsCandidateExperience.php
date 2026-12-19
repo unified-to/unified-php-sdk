@@ -20,6 +20,15 @@ class AtsCandidateExperience
     public ?string $companyName = null;
 
     /**
+     * The duties or summary of the candidate's work in this position
+     *
+     * @var ?string $description
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('description')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $description = null;
+
+    /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      *
      * @var ?\DateTime $endAt
@@ -27,6 +36,15 @@ class AtsCandidateExperience
     #[\Speakeasy\Serializer\Annotation\SerializedName('end_at')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?\DateTime $endAt = null;
+
+    /**
+     * Whether this is the candidate's current position, from the vendor's explicit flag
+     *
+     * @var ?bool $isCurrent
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('is_current')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $isCurrent = null;
 
     /**
      * (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -47,15 +65,19 @@ class AtsCandidateExperience
 
     /**
      * @param  ?string  $companyName
+     * @param  ?string  $description
      * @param  ?\DateTime  $endAt
+     * @param  ?bool  $isCurrent
      * @param  ?\DateTime  $startAt
      * @param  ?string  $title
      * @phpstan-pure
      */
-    public function __construct(?string $companyName = null, ?\DateTime $endAt = null, ?\DateTime $startAt = null, ?string $title = null)
+    public function __construct(?string $companyName = null, ?string $description = null, ?\DateTime $endAt = null, ?bool $isCurrent = null, ?\DateTime $startAt = null, ?string $title = null)
     {
         $this->companyName = $companyName;
+        $this->description = $description;
         $this->endAt = $endAt;
+        $this->isCurrent = $isCurrent;
         $this->startAt = $startAt;
         $this->title = $title;
     }

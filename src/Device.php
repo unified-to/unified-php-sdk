@@ -47,7 +47,7 @@ class Device
     /**
      * Create a device
      *
-     * Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Returns the created HrisDevice.
+     * Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDevice.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisDeviceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisDeviceResponse
@@ -247,7 +247,7 @@ class Device
     /**
      * Update a device
      *
-     * Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+     * Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisDeviceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisDeviceResponse
@@ -379,7 +379,7 @@ class Device
     /**
      * Update a device
      *
-     * Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+     * Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisDeviceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisDeviceResponse

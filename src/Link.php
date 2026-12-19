@@ -47,7 +47,7 @@ class Link
     /**
      * Create a link
      *
-     * Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Returns the created CalendarLink.
+     * Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarLink.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCalendarLinkRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCalendarLinkResponse
@@ -117,7 +117,7 @@ class Link
     /**
      * Create a link
      *
-     * Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Returns the created PaymentLink.
+     * Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentLink.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePaymentLinkRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePaymentLinkResponse
@@ -447,7 +447,7 @@ class Link
     /**
      * Update a link
      *
-     * Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+     * Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCalendarLinkRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCalendarLinkResponse
@@ -517,7 +517,7 @@ class Link
     /**
      * Update a link
      *
-     * Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+     * Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPaymentLinkRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPaymentLinkResponse
@@ -711,7 +711,7 @@ class Link
     /**
      * Update a link
      *
-     * Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+     * Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCalendarLinkRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCalendarLinkResponse
@@ -781,7 +781,7 @@ class Link
     /**
      * Update a link
      *
-     * Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+     * Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePaymentLinkRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePaymentLinkResponse

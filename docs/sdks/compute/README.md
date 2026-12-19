@@ -66,7 +66,7 @@
 
 ## createComputeDeployment
 
-Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Returns the created ComputeDeployment.
+Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDeployment.
 
 ### Example Usage
 
@@ -94,13 +94,13 @@ $request = new Operations\CreateComputeDeploymentRequest(
         commitMessage: 'transmit auxiliary microchip',
         createdAt: Utils\Utils::parseDateTime('2022-06-07T03:52:04.613Z'),
         environment: Shared\Environment::Preview,
-        finishedAt: Utils\Utils::parseDateTime('2025-10-10T16:53:07.814Z'),
-        id: '207adad5-b9b9-41bf-84ad-67af28416586',
+        finishedAt: Utils\Utils::parseDateTime('2025-10-12T04:32:40.026Z'),
+        id: '235e4af1-df03-4f20-921a-50a310b232db',
         metadata: [],
-        startedAt: Utils\Utils::parseDateTime('2025-05-17T08:18:17.633Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-05-18T15:41:29.094Z'),
         status: Shared\ComputeDeploymentStatus::Live,
         trigger: Shared\Trigger::Api,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-18T08:37:13.229Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-20T01:48:56.400Z'),
         url: 'https://dismal-creature.info',
     ),
     connectionId: '<id>',
@@ -133,7 +133,7 @@ if ($response->computeDeployment !== null) {
 
 ## createComputeDomain
 
-Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Returns the created ComputeDomain.
+Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDomain.
 
 ### Example Usage
 
@@ -157,12 +157,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateComputeDomainRequest(
     computeDomain: new Shared\ComputeDomain(
         createdAt: Utils\Utils::parseDateTime('2019-11-22T16:38:26.009Z'),
-        id: 'f043927c-a3ee-49f6-81e4-19852e90a621',
+        id: '13fe0582-1ff2-4e51-ab61-37159d07e8b3',
         isPrimary: false,
         metadata: [],
         name: 'steel-hovercraft.humiliating-lender.com',
         status: Shared\ComputeDomainStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-06T04:07:16.753Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-07T07:41:53.981Z'),
     ),
     connectionId: '<id>',
 );
@@ -194,7 +194,7 @@ if ($response->computeDomain !== null) {
 
 ## createComputeEnvvar
 
-Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Returns the created ComputeEnvvar.
+Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeEnvvar.
 
 ### Example Usage
 
@@ -221,11 +221,11 @@ $request = new Operations\CreateComputeEnvvarRequest(
         environments: [
             Shared\PropertyComputeEnvvarEnvironments::Preview,
         ],
-        id: 'b989a076-59a7-40bc-9e04-2f635d34cf09',
+        id: '2831d16e-8d76-4e41-862c-d4d9cb200e27',
         isSecret: true,
         metadata: [],
         name: 'CLAMO_TOLLO',
-        updatedAt: Utils\Utils::parseDateTime('2025-08-15T06:37:53.791Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-16T18:48:06.195Z'),
     ),
     connectionId: '<id>',
 );
@@ -257,7 +257,7 @@ if ($response->computeEnvvar !== null) {
 
 ## createComputeInstance
 
-Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Returns the created ComputeInstance.
+Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeInstance.
 
 ### Example Usage
 
@@ -298,7 +298,7 @@ $request = new Operations\CreateComputeInstanceRequest(
         ],
         gpuCount: 0,
         hasInternetAccess: true,
-        id: 'd58b6792-642e-4c26-ad78-4ec67d23ebf7',
+        id: '41170d8f-cd94-4800-803d-f8d5f41944b4',
         image: 'ubuntu:24.04',
         market: Shared\Market::Spot,
         memoryMb: 2048,
@@ -313,11 +313,11 @@ $request = new Operations\CreateComputeInstanceRequest(
             port: 22,
             username: 'root',
         ),
-        startedAt: Utils\Utils::parseDateTime('2025-04-27T16:18:21.183Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-04-28T21:43:19.077Z'),
         status: Shared\ComputeInstanceStatus::Error,
         statusReason: 'Alioqui reiciendis arca.',
         type: Shared\ComputeInstanceType::Baremetal,
-        updatedAt: Utils\Utils::parseDateTime('2025-07-24T03:57:01.113Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-25T12:07:27.917Z'),
     ),
     connectionId: '<id>',
 );
@@ -349,7 +349,7 @@ if ($response->computeInstance !== null) {
 
 ## createComputeKey
 
-Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Returns the created ComputeKey.
+Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeKey.
 
 ### Example Usage
 
@@ -373,11 +373,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateComputeKeyRequest(
     computeKey: new Shared\ComputeKey(
         createdAt: Utils\Utils::parseDateTime('2023-08-19T14:31:46.492Z'),
-        id: 'f42075b8-e73d-4618-afb6-f39607270e3c',
+        id: 'a2e45a30-9ff0-45d6-875f-f878feeca4fc',
         metadata: [],
         name: 'huels-secret',
         type: Shared\ComputeKeyType::Secret,
-        updatedAt: Utils\Utils::parseDateTime('2024-10-27T08:22:32.164Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-28T01:38:41.522Z'),
     ),
     connectionId: '<id>',
 );
@@ -409,7 +409,7 @@ if ($response->computeKey !== null) {
 
 ## createComputeService
 
-Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Returns the created ComputeService.
+Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeService.
 
 ### Example Usage
 
@@ -435,7 +435,7 @@ $request = new Operations\CreateComputeServiceRequest(
         branch: 'main',
         buildCommand: 'npm run build',
         createdAt: Utils\Utils::parseDateTime('2023-10-04T02:06:29.391Z'),
-        id: '0093ecee-dfbb-47fc-b8f2-7f97d49bce0a',
+        id: '3a686003-1923-4e00-bdfa-18c631f7bbad',
         instanceCount: 6,
         maxInstanceCount: 6,
         metadata: [],
@@ -446,7 +446,7 @@ $request = new Operations\CreateComputeServiceRequest(
         runtime: 'python',
         status: Shared\ComputeServiceStatus::Suspended,
         type: Shared\ComputeServiceType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2025-05-02T18:25:01.449Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T18:12:54.157Z'),
         url: 'https://infatuated-operating.warlike-publication.name',
     ),
     connectionId: '<id>',
@@ -479,7 +479,7 @@ if ($response->computeService !== null) {
 
 ## createComputeSnapshot
 
-Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Returns the created ComputeSnapshot.
+Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeSnapshot.
 
 ### Example Usage
 
@@ -503,13 +503,13 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateComputeSnapshotRequest(
     computeSnapshot: new Shared\ComputeSnapshot(
         createdAt: Utils\Utils::parseDateTime('2021-09-24T14:40:06.110Z'),
-        id: '13e3b0e6-c690-437e-baf6-52532b20388a',
+        id: '8c0da5b9-e072-43dd-a504-104d13b1e402',
         metadata: [],
         name: 'snap-cito',
         sizeMb: 169984,
         status: Shared\ComputeSnapshotStatus::Deleting,
         type: Shared\ComputeSnapshotType::Disk,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-20T13:53:00.556Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-22T08:50:28.625Z'),
     ),
     connectionId: '<id>',
 );
@@ -541,7 +541,7 @@ if ($response->computeSnapshot !== null) {
 
 ## createComputeTemplate
 
-Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Returns the created ComputeTemplate.
+Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeTemplate.
 
 ### Example Usage
 
@@ -570,10 +570,10 @@ $request = new Operations\CreateComputeTemplateRequest(
         dockerfile: 'FROM ubuntu:24.04\nRUN apt-get update',
         gpuCount: 2,
         gpuModel: Shared\ComputeTemplateGpuModel::NvidiaGh200,
-        id: '2ddfa0b8-532b-47f7-aa36-aca5727dcb74',
+        id: '09a8a2f5-4b71-49ad-b326-6aff52244b67',
         image: 'jaunty-tarragon/demum:5.2',
         isPublic: false,
-        lastUsedAt: Utils\Utils::parseDateTime('2026-05-10T19:28:57.983Z'),
+        lastUsedAt: Utils\Utils::parseDateTime('2026-05-12T12:07:45.791Z'),
         memoryMb: 8192,
         metadata: [],
         name: 'online-matrix',
@@ -581,7 +581,7 @@ $request = new Operations\CreateComputeTemplateRequest(
             8080,
         ],
         status: Shared\ComputeTemplateStatus::Other,
-        updatedAt: Utils\Utils::parseDateTime('2025-03-15T12:08:39.071Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-16T14:11:15.459Z'),
     ),
     connectionId: '<id>',
 );
@@ -613,7 +613,7 @@ if ($response->computeTemplate !== null) {
 
 ## createComputeVolume
 
-Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Returns the created ComputeVolume.
+Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeVolume.
 
 ### Example Usage
 
@@ -637,14 +637,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateComputeVolumeRequest(
     computeVolume: new Shared\ComputeVolume(
         createdAt: Utils\Utils::parseDateTime('2022-11-15T15:12:48.055Z'),
-        id: '2efd1eeb-1d6d-43ac-a7c9-24128e6cc9d1',
+        id: '9086e711-06c4-461f-8d36-4307069bdf3b',
         instanceIds: [],
         metadata: [],
         name: 'vol-accommodo',
         sizeMb: 1024000,
         status: Shared\ComputeVolumeStatus::Other,
         type: Shared\ComputeVolumeType::HighPerformance,
-        updatedAt: Utils\Utils::parseDateTime('2024-02-27T19:40:21.687Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-02-28T10:51:03.687Z'),
         usedMb: 524986,
     ),
     connectionId: '<id>',
@@ -1838,7 +1838,7 @@ if ($response->computeVolumes !== null) {
 
 ## patchComputeDeployment
 
-Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1866,13 +1866,13 @@ $request = new Operations\PatchComputeDeploymentRequest(
         commitMessage: 'transmit auxiliary microchip',
         createdAt: Utils\Utils::parseDateTime('2022-06-07T03:52:04.613Z'),
         environment: Shared\Environment::Preview,
-        finishedAt: Utils\Utils::parseDateTime('2025-10-10T16:53:07.818Z'),
-        id: '55161f4d-5d8c-4244-80d5-ae2b11a3d7c3',
+        finishedAt: Utils\Utils::parseDateTime('2025-10-12T04:32:40.031Z'),
+        id: '02b00e8d-a024-43d3-96d8-79ceda283212',
         metadata: [],
-        startedAt: Utils\Utils::parseDateTime('2025-05-17T08:18:17.636Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-05-18T15:41:29.098Z'),
         status: Shared\ComputeDeploymentStatus::Live,
         trigger: Shared\Trigger::Api,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-18T08:37:13.234Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-20T01:48:56.406Z'),
         url: 'https://dismal-creature.info',
     ),
     connectionId: '<id>',
@@ -1906,7 +1906,7 @@ if ($response->computeDeployment !== null) {
 
 ## patchComputeDomain
 
-Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1930,12 +1930,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchComputeDomainRequest(
     computeDomain: new Shared\ComputeDomain(
         createdAt: Utils\Utils::parseDateTime('2019-11-22T16:38:26.009Z'),
-        id: 'ca92ab7f-171c-4dd1-9e08-68724aa75e55',
+        id: 'e8f93526-817f-47b1-a7cb-51773b114c32',
         isPrimary: false,
         metadata: [],
         name: 'steel-hovercraft.humiliating-lender.com',
         status: Shared\ComputeDomainStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-06T04:07:16.756Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-07T07:41:53.984Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1968,7 +1968,7 @@ if ($response->computeDomain !== null) {
 
 ## patchComputeEnvvar
 
-Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1995,11 +1995,11 @@ $request = new Operations\PatchComputeEnvvarRequest(
         environments: [
             Shared\PropertyComputeEnvvarEnvironments::Preview,
         ],
-        id: '7131a1c3-74ea-4541-b16c-570fb55566a0',
+        id: '171f9edd-cbb6-4b1f-b263-9ac8ff602c17',
         isSecret: true,
         metadata: [],
         name: 'CLAMO_TOLLO',
-        updatedAt: Utils\Utils::parseDateTime('2025-08-15T06:37:53.793Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-16T18:48:06.198Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2032,7 +2032,7 @@ if ($response->computeEnvvar !== null) {
 
 ## patchComputeInstance
 
-Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2073,7 +2073,7 @@ $request = new Operations\PatchComputeInstanceRequest(
         ],
         gpuCount: 0,
         hasInternetAccess: true,
-        id: '4c351e60-a0de-4597-a25e-978f941a0a70',
+        id: 'ee26acad-e3ec-476a-a040-a2c98ebce25f',
         image: 'ubuntu:24.04',
         market: Shared\Market::Spot,
         memoryMb: 2048,
@@ -2088,11 +2088,11 @@ $request = new Operations\PatchComputeInstanceRequest(
             port: 22,
             username: 'root',
         ),
-        startedAt: Utils\Utils::parseDateTime('2025-04-27T16:18:21.192Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-04-28T21:43:19.087Z'),
         status: Shared\ComputeInstanceStatus::Error,
         statusReason: 'Alioqui reiciendis arca.',
         type: Shared\ComputeInstanceType::Baremetal,
-        updatedAt: Utils\Utils::parseDateTime('2025-07-24T03:57:01.123Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-25T12:07:27.928Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2125,7 +2125,7 @@ if ($response->computeInstance !== null) {
 
 ## patchComputeKey
 
-Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2149,11 +2149,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchComputeKeyRequest(
     computeKey: new Shared\ComputeKey(
         createdAt: Utils\Utils::parseDateTime('2023-08-19T14:31:46.492Z'),
-        id: 'f912f8ea-ab97-4f0b-91d9-0f99e23144a8',
+        id: 'd0c04b69-bbaa-44b0-afeb-0b31f8e2f696',
         metadata: [],
         name: 'huels-secret',
         type: Shared\ComputeKeyType::Secret,
-        updatedAt: Utils\Utils::parseDateTime('2024-10-27T08:22:32.167Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-28T01:38:41.524Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2186,7 +2186,7 @@ if ($response->computeKey !== null) {
 
 ## patchComputeService
 
-Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2212,7 +2212,7 @@ $request = new Operations\PatchComputeServiceRequest(
         branch: 'main',
         buildCommand: 'npm run build',
         createdAt: Utils\Utils::parseDateTime('2023-10-04T02:06:29.391Z'),
-        id: 'abda3db5-1bee-416d-b0a6-27fc3e041304',
+        id: '7227b4a0-80df-448c-85c2-a764df16a4cd',
         instanceCount: 6,
         maxInstanceCount: 6,
         metadata: [],
@@ -2223,7 +2223,7 @@ $request = new Operations\PatchComputeServiceRequest(
         runtime: 'python',
         status: Shared\ComputeServiceStatus::Suspended,
         type: Shared\ComputeServiceType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2025-05-02T18:25:01.453Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T18:12:54.162Z'),
         url: 'https://infatuated-operating.warlike-publication.name',
     ),
     connectionId: '<id>',
@@ -2257,7 +2257,7 @@ if ($response->computeService !== null) {
 
 ## patchComputeSnapshot
 
-Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2281,13 +2281,13 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchComputeSnapshotRequest(
     computeSnapshot: new Shared\ComputeSnapshot(
         createdAt: Utils\Utils::parseDateTime('2021-09-24T14:40:06.110Z'),
-        id: 'b0333737-b12a-4e0a-9a60-ffd487f65036',
+        id: '0e300904-c586-4894-be5a-dd6b351886d0',
         metadata: [],
         name: 'snap-cito',
         sizeMb: 169984,
         status: Shared\ComputeSnapshotStatus::Deleting,
         type: Shared\ComputeSnapshotType::Disk,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-20T13:53:00.560Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-22T08:50:28.629Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2320,7 +2320,7 @@ if ($response->computeSnapshot !== null) {
 
 ## patchComputeTemplate
 
-Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2349,10 +2349,10 @@ $request = new Operations\PatchComputeTemplateRequest(
         dockerfile: 'FROM ubuntu:24.04\nRUN apt-get update',
         gpuCount: 2,
         gpuModel: Shared\ComputeTemplateGpuModel::NvidiaGh200,
-        id: 'cc8a25ca-9aed-4db4-8918-fb60866012a7',
+        id: '9fce7058-17a6-49af-baa9-c864657c5828',
         image: 'jaunty-tarragon/demum:5.2',
         isPublic: false,
-        lastUsedAt: Utils\Utils::parseDateTime('2026-05-10T19:28:57.988Z'),
+        lastUsedAt: Utils\Utils::parseDateTime('2026-05-12T12:07:45.798Z'),
         memoryMb: 8192,
         metadata: [],
         name: 'online-matrix',
@@ -2360,7 +2360,7 @@ $request = new Operations\PatchComputeTemplateRequest(
             8080,
         ],
         status: Shared\ComputeTemplateStatus::Other,
-        updatedAt: Utils\Utils::parseDateTime('2025-03-15T12:08:39.074Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-16T14:11:15.463Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2393,7 +2393,7 @@ if ($response->computeTemplate !== null) {
 
 ## patchComputeVolume
 
-Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2417,14 +2417,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchComputeVolumeRequest(
     computeVolume: new Shared\ComputeVolume(
         createdAt: Utils\Utils::parseDateTime('2022-11-15T15:12:48.055Z'),
-        id: 'b05c1f7a-f683-45a0-86ac-ecd91ac55635',
+        id: '763a758a-6346-4936-801b-23711bad3b9c',
         instanceIds: [],
         metadata: [],
         name: 'vol-accommodo',
         sizeMb: 1024000,
         status: Shared\ComputeVolumeStatus::Other,
         type: Shared\ComputeVolumeType::HighPerformance,
-        updatedAt: Utils\Utils::parseDateTime('2024-02-27T19:40:21.688Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-02-28T10:51:03.688Z'),
         usedMb: 524986,
     ),
     connectionId: '<id>',
@@ -2917,7 +2917,7 @@ if ($response->statusCode === 200) {
 
 ## updateComputeDeployment
 
-Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2945,13 +2945,13 @@ $request = new Operations\UpdateComputeDeploymentRequest(
         commitMessage: 'transmit auxiliary microchip',
         createdAt: Utils\Utils::parseDateTime('2022-06-07T03:52:04.613Z'),
         environment: Shared\Environment::Preview,
-        finishedAt: Utils\Utils::parseDateTime('2025-10-10T16:53:07.818Z'),
-        id: '55161f4d-5d8c-4244-80d5-ae2b11a3d7c3',
+        finishedAt: Utils\Utils::parseDateTime('2025-10-12T04:32:40.031Z'),
+        id: '02b00e8d-a024-43d3-96d8-79ceda283212',
         metadata: [],
-        startedAt: Utils\Utils::parseDateTime('2025-05-17T08:18:17.636Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-05-18T15:41:29.098Z'),
         status: Shared\ComputeDeploymentStatus::Live,
         trigger: Shared\Trigger::Api,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-18T08:37:13.234Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-20T01:48:56.406Z'),
         url: 'https://dismal-creature.info',
     ),
     connectionId: '<id>',
@@ -2985,7 +2985,7 @@ if ($response->computeDeployment !== null) {
 
 ## updateComputeDomain
 
-Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3009,12 +3009,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateComputeDomainRequest(
     computeDomain: new Shared\ComputeDomain(
         createdAt: Utils\Utils::parseDateTime('2019-11-22T16:38:26.009Z'),
-        id: 'ca92ab7f-171c-4dd1-9e08-68724aa75e55',
+        id: 'e8f93526-817f-47b1-a7cb-51773b114c32',
         isPrimary: false,
         metadata: [],
         name: 'steel-hovercraft.humiliating-lender.com',
         status: Shared\ComputeDomainStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-06T04:07:16.756Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-07T07:41:53.984Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3047,7 +3047,7 @@ if ($response->computeDomain !== null) {
 
 ## updateComputeEnvvar
 
-Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3074,11 +3074,11 @@ $request = new Operations\UpdateComputeEnvvarRequest(
         environments: [
             Shared\PropertyComputeEnvvarEnvironments::Preview,
         ],
-        id: '7131a1c3-74ea-4541-b16c-570fb55566a0',
+        id: '171f9edd-cbb6-4b1f-b263-9ac8ff602c17',
         isSecret: true,
         metadata: [],
         name: 'CLAMO_TOLLO',
-        updatedAt: Utils\Utils::parseDateTime('2025-08-15T06:37:53.793Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-16T18:48:06.198Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3111,7 +3111,7 @@ if ($response->computeEnvvar !== null) {
 
 ## updateComputeInstance
 
-Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3152,7 +3152,7 @@ $request = new Operations\UpdateComputeInstanceRequest(
         ],
         gpuCount: 0,
         hasInternetAccess: true,
-        id: '4c351e60-a0de-4597-a25e-978f941a0a70',
+        id: 'ee26acad-e3ec-476a-a040-a2c98ebce25f',
         image: 'ubuntu:24.04',
         market: Shared\Market::Spot,
         memoryMb: 2048,
@@ -3167,11 +3167,11 @@ $request = new Operations\UpdateComputeInstanceRequest(
             port: 22,
             username: 'root',
         ),
-        startedAt: Utils\Utils::parseDateTime('2025-04-27T16:18:21.192Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-04-28T21:43:19.087Z'),
         status: Shared\ComputeInstanceStatus::Error,
         statusReason: 'Alioqui reiciendis arca.',
         type: Shared\ComputeInstanceType::Baremetal,
-        updatedAt: Utils\Utils::parseDateTime('2025-07-24T03:57:01.123Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-25T12:07:27.928Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3204,7 +3204,7 @@ if ($response->computeInstance !== null) {
 
 ## updateComputeKey
 
-Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3228,11 +3228,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateComputeKeyRequest(
     computeKey: new Shared\ComputeKey(
         createdAt: Utils\Utils::parseDateTime('2023-08-19T14:31:46.492Z'),
-        id: 'f912f8ea-ab97-4f0b-91d9-0f99e23144a8',
+        id: 'd0c04b69-bbaa-44b0-afeb-0b31f8e2f696',
         metadata: [],
         name: 'huels-secret',
         type: Shared\ComputeKeyType::Secret,
-        updatedAt: Utils\Utils::parseDateTime('2024-10-27T08:22:32.167Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-28T01:38:41.524Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3265,7 +3265,7 @@ if ($response->computeKey !== null) {
 
 ## updateComputeService
 
-Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3291,7 +3291,7 @@ $request = new Operations\UpdateComputeServiceRequest(
         branch: 'main',
         buildCommand: 'npm run build',
         createdAt: Utils\Utils::parseDateTime('2023-10-04T02:06:29.391Z'),
-        id: 'abda3db5-1bee-416d-b0a6-27fc3e041304',
+        id: '7227b4a0-80df-448c-85c2-a764df16a4cd',
         instanceCount: 6,
         maxInstanceCount: 6,
         metadata: [],
@@ -3302,7 +3302,7 @@ $request = new Operations\UpdateComputeServiceRequest(
         runtime: 'python',
         status: Shared\ComputeServiceStatus::Suspended,
         type: Shared\ComputeServiceType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2025-05-02T18:25:01.453Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T18:12:54.162Z'),
         url: 'https://infatuated-operating.warlike-publication.name',
     ),
     connectionId: '<id>',
@@ -3336,7 +3336,7 @@ if ($response->computeService !== null) {
 
 ## updateComputeSnapshot
 
-Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3360,13 +3360,13 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateComputeSnapshotRequest(
     computeSnapshot: new Shared\ComputeSnapshot(
         createdAt: Utils\Utils::parseDateTime('2021-09-24T14:40:06.110Z'),
-        id: 'b0333737-b12a-4e0a-9a60-ffd487f65036',
+        id: '0e300904-c586-4894-be5a-dd6b351886d0',
         metadata: [],
         name: 'snap-cito',
         sizeMb: 169984,
         status: Shared\ComputeSnapshotStatus::Deleting,
         type: Shared\ComputeSnapshotType::Disk,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-20T13:53:00.560Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-22T08:50:28.629Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3399,7 +3399,7 @@ if ($response->computeSnapshot !== null) {
 
 ## updateComputeTemplate
 
-Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3428,10 +3428,10 @@ $request = new Operations\UpdateComputeTemplateRequest(
         dockerfile: 'FROM ubuntu:24.04\nRUN apt-get update',
         gpuCount: 2,
         gpuModel: Shared\ComputeTemplateGpuModel::NvidiaGh200,
-        id: 'cc8a25ca-9aed-4db4-8918-fb60866012a7',
+        id: '9fce7058-17a6-49af-baa9-c864657c5828',
         image: 'jaunty-tarragon/demum:5.2',
         isPublic: false,
-        lastUsedAt: Utils\Utils::parseDateTime('2026-05-10T19:28:57.988Z'),
+        lastUsedAt: Utils\Utils::parseDateTime('2026-05-12T12:07:45.798Z'),
         memoryMb: 8192,
         metadata: [],
         name: 'online-matrix',
@@ -3439,7 +3439,7 @@ $request = new Operations\UpdateComputeTemplateRequest(
             8080,
         ],
         status: Shared\ComputeTemplateStatus::Other,
-        updatedAt: Utils\Utils::parseDateTime('2025-03-15T12:08:39.074Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-16T14:11:15.463Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3472,7 +3472,7 @@ if ($response->computeTemplate !== null) {
 
 ## updateComputeVolume
 
-Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3496,14 +3496,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateComputeVolumeRequest(
     computeVolume: new Shared\ComputeVolume(
         createdAt: Utils\Utils::parseDateTime('2022-11-15T15:12:48.055Z'),
-        id: 'b05c1f7a-f683-45a0-86ac-ecd91ac55635',
+        id: '763a758a-6346-4936-801b-23711bad3b9c',
         instanceIds: [],
         metadata: [],
         name: 'vol-accommodo',
         sizeMb: 1024000,
         status: Shared\ComputeVolumeStatus::Other,
         type: Shared\ComputeVolumeType::HighPerformance,
-        updatedAt: Utils\Utils::parseDateTime('2024-02-27T19:40:21.688Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-02-28T10:51:03.688Z'),
         usedMb: 524986,
     ),
     connectionId: '<id>',

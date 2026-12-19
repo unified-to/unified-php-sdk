@@ -19,7 +19,7 @@
 
 ## createAccountingExpense
 
-Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpense.
+Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpense.
 
 ### Example Usage
 
@@ -45,13 +45,13 @@ $request = new Operations\CreateAccountingExpenseRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://avaricious-larva.biz',
-                id: '16a37c18-19f8-4245-b226-542bedbe915c',
+                id: '9b6f55b4-738c-44b7-a82a-bbf8d9be8abd',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://precious-comparison.net/',
-                id: '981cd596-b885-4ae6-abfd-959fc6e4b2c3',
+                id: '161c7aed-b933-4b00-88a6-909c9eafa32c',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696-1.pdf',
             ),
@@ -60,10 +60,10 @@ $request = new Operations\CreateAccountingExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-06-11T03:39:37.305Z'),
         currency: 'GBP',
         externalNumber: 'EXP-38303',
-        id: '0d164f84-f39f-499d-b36d-a7d51ea196d7',
+        id: '442ba87e-a45c-4865-ac90-b388d49e338a',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: '2816b0b0-b8cb-429c-b030-bdd46d84aa2b',
+                id: 'eb3e0ebb-1bac-44bd-b97d-8b6e4a2593a0',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 364.74,
@@ -71,7 +71,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '34524831-7c18-45ef-9eb7-e8f06635ba5c',
+                id: 'aa70bee5-4125-4537-9491-4b890da79d89',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 258.35,
@@ -79,7 +79,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'ed321b07-2e6a-4f4d-8068-0780a6cad344',
+                id: '381fda44-41e2-4c0f-b5fd-ec75ddd1963d',
                 itemName: 'Conference ticket',
                 notes: 'Sint spiculum carcer ago charisma.',
                 taxAmount: 0,
@@ -88,7 +88,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '8dfebb4f-3bd4-45be-be5b-37d6590594be',
+                id: '5cb2832f-db79-4b79-aa0a-6dc7ad5963cc',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 157.04,
@@ -96,7 +96,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'd6b119f8-2284-43e8-b950-b46d1b9251ab',
+                id: '64d7dba0-601d-4339-8b59-5eaa7d734942',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 164.02,
@@ -112,7 +112,7 @@ $request = new Operations\CreateAccountingExpenseRequest(
         taxAmount: 0,
         totalAmount: 972.29,
         type: Shared\AccountingExpenseType::Company,
-        updatedAt: Utils\Utils::parseDateTime('2020-09-04T08:13:31.054Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-09-04T09:57:12.506Z'),
     ),
     connectionId: '<id>',
 );
@@ -144,7 +144,7 @@ if ($response->accountingExpense !== null) {
 
 ## createLegalExpense
 
-Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Returns the created LegalExpense.
+Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalExpense.
 
 ### Example Usage
 
@@ -171,7 +171,7 @@ $request = new Operations\CreateLegalExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         currency: 'GBP',
         description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-        id: '5184bd86-5c62-47c2-b2d8-ee2729405c22',
+        id: '7450cf24-f3af-4a35-a2fb-fd46fa6100bd',
         incurredAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         isBilled: false,
         metadata: [],
@@ -179,7 +179,7 @@ $request = new Operations\CreateLegalExpenseRequest(
         quantity: 3,
         totalAmount: 300,
         type: Shared\LegalExpenseType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2024-05-02T10:49:41.092Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-03T14:21:14.037Z'),
     ),
     connectionId: '<id>',
 );
@@ -413,7 +413,7 @@ if ($response->legalExpenses !== null) {
 
 ## patchAccountingExpense
 
-Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -439,13 +439,13 @@ $request = new Operations\PatchAccountingExpenseRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://avaricious-larva.biz',
-                id: '072a1ac8-3d82-4200-804f-317fcd105298',
+                id: '19771ab8-c9ed-44d4-89d2-1c3fd52046e5',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://precious-comparison.net/',
-                id: '44f3cd63-f8ba-4f71-abb6-845d90be58c1',
+                id: '362a3ea2-d69f-4e35-98a3-05053f1ff3d9',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696-1.pdf',
             ),
@@ -454,10 +454,10 @@ $request = new Operations\PatchAccountingExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-06-11T03:39:37.305Z'),
         currency: 'GBP',
         externalNumber: 'EXP-38303',
-        id: 'c718698d-1fa8-4328-a3a7-e8f719b14609',
+        id: '651b5ed0-566a-4e56-8077-1d915733ddfb',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: '99ff8be5-a5a1-45ae-bc05-a5b93c48223f',
+                id: '187c2415-a0c2-45f5-ac84-2adca4ef5e7a',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 364.74,
@@ -465,7 +465,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '4839321a-1797-4ec5-956c-534848e93b23',
+                id: '7ab0face-78d0-497d-8088-71dab4e1102d',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 258.35,
@@ -473,7 +473,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'de554cc8-f260-469b-ab22-16001da36124',
+                id: '5f6d3b8b-89b4-42be-9a4e-c5d0cda0929f',
                 itemName: 'Conference ticket',
                 notes: 'Sint spiculum carcer ago charisma.',
                 taxAmount: 0,
@@ -482,7 +482,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'b2062ff3-4160-4b3f-a422-919992b98013',
+                id: 'feec5ab0-40d5-4d5b-a2d6-3f704d3b1e55',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 157.04,
@@ -490,7 +490,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '30b16a14-11a1-4079-8756-9307b02f1309',
+                id: '1ca7d707-c4b3-46ef-9e1e-a028b7205896',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 164.02,
@@ -506,7 +506,7 @@ $request = new Operations\PatchAccountingExpenseRequest(
         taxAmount: 0,
         totalAmount: 972.29,
         type: Shared\AccountingExpenseType::Company,
-        updatedAt: Utils\Utils::parseDateTime('2020-09-04T08:13:31.054Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-09-04T09:57:12.506Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -539,7 +539,7 @@ if ($response->accountingExpense !== null) {
 
 ## patchLegalExpense
 
-Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -566,7 +566,7 @@ $request = new Operations\PatchLegalExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         currency: 'GBP',
         description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-        id: '1e1aaab0-1b58-4da3-a9a9-9c051d5d8a08',
+        id: '100a75d3-543c-4663-adea-21d25acf40a3',
         incurredAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         isBilled: false,
         metadata: [],
@@ -574,7 +574,7 @@ $request = new Operations\PatchLegalExpenseRequest(
         quantity: 3,
         totalAmount: 300,
         type: Shared\LegalExpenseType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2024-05-02T10:49:41.095Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-03T14:21:14.040Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -709,7 +709,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingExpense
 
-Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -735,13 +735,13 @@ $request = new Operations\UpdateAccountingExpenseRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://avaricious-larva.biz',
-                id: '072a1ac8-3d82-4200-804f-317fcd105298',
+                id: '19771ab8-c9ed-44d4-89d2-1c3fd52046e5',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://precious-comparison.net/',
-                id: '44f3cd63-f8ba-4f71-abb6-845d90be58c1',
+                id: '362a3ea2-d69f-4e35-98a3-05053f1ff3d9',
                 mimeType: 'application/pdf',
                 name: 'receipt-9696-1.pdf',
             ),
@@ -750,10 +750,10 @@ $request = new Operations\UpdateAccountingExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-06-11T03:39:37.305Z'),
         currency: 'GBP',
         externalNumber: 'EXP-38303',
-        id: 'c718698d-1fa8-4328-a3a7-e8f719b14609',
+        id: '651b5ed0-566a-4e56-8077-1d915733ddfb',
         lineitems: [
             new Shared\AccountingLineitem(
-                id: '99ff8be5-a5a1-45ae-bc05-a5b93c48223f',
+                id: '187c2415-a0c2-45f5-ac84-2adca4ef5e7a',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 364.74,
@@ -761,7 +761,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '4839321a-1797-4ec5-956c-534848e93b23',
+                id: '7ab0face-78d0-497d-8088-71dab4e1102d',
                 itemName: 'Client dinner',
                 taxAmount: 0,
                 totalAmount: 258.35,
@@ -769,7 +769,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'de554cc8-f260-469b-ab22-16001da36124',
+                id: '5f6d3b8b-89b4-42be-9a4e-c5d0cda0929f',
                 itemName: 'Conference ticket',
                 notes: 'Sint spiculum carcer ago charisma.',
                 taxAmount: 0,
@@ -778,7 +778,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: 'b2062ff3-4160-4b3f-a422-919992b98013',
+                id: 'feec5ab0-40d5-4d5b-a2d6-3f704d3b1e55',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 157.04,
@@ -786,7 +786,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
                 unitQuantity: 1,
             ),
             new Shared\AccountingLineitem(
-                id: '30b16a14-11a1-4079-8756-9307b02f1309',
+                id: '1ca7d707-c4b3-46ef-9e1e-a028b7205896',
                 itemName: 'Hotel',
                 taxAmount: 0,
                 totalAmount: 164.02,
@@ -802,7 +802,7 @@ $request = new Operations\UpdateAccountingExpenseRequest(
         taxAmount: 0,
         totalAmount: 972.29,
         type: Shared\AccountingExpenseType::Company,
-        updatedAt: Utils\Utils::parseDateTime('2020-09-04T08:13:31.054Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-09-04T09:57:12.506Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -835,7 +835,7 @@ if ($response->accountingExpense !== null) {
 
 ## updateLegalExpense
 
-Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -862,7 +862,7 @@ $request = new Operations\UpdateLegalExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         currency: 'GBP',
         description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-        id: '1e1aaab0-1b58-4da3-a9a9-9c051d5d8a08',
+        id: '100a75d3-543c-4663-adea-21d25acf40a3',
         incurredAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         isBilled: false,
         metadata: [],
@@ -870,7 +870,7 @@ $request = new Operations\UpdateLegalExpenseRequest(
         quantity: 3,
         totalAmount: 300,
         type: Shared\LegalExpenseType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2024-05-02T10:49:41.095Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-03T14:21:14.040Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

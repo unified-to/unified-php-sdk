@@ -47,7 +47,7 @@ class Inventory
     /**
      * Create an inventory
      *
-     * Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Returns the created CommerceInventory.
+     * Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceInventory.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCommerceInventoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCommerceInventoryResponse
@@ -377,7 +377,7 @@ class Inventory
     /**
      * Update an inventory
      *
-     * Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+     * Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCommerceInventoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCommerceInventoryResponse
@@ -509,7 +509,7 @@ class Inventory
     /**
      * Update an inventory
      *
-     * Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+     * Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCommerceInventoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCommerceInventoryResponse

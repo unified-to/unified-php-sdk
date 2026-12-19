@@ -8,7 +8,7 @@
 
 ## createGenaiEmbedding
 
-Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Returns the created GenaiEmbedding.
+Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiEmbedding.
 
 ### Example Usage
 
@@ -38,7 +38,7 @@ $request = new Operations\CreateGenaiEmbeddingRequest(
         dimension: 423,
         embeddings: 'Venia tutis cernuus viscus officiis utilis porro utique.',
         encodingFormat: Shared\EncodingFormat::Float,
-        id: 'd59a1702-5193-4028-a920-83d62cd30c42',
+        id: 'c547d38e-42c9-4f32-a8ef-00ee24d9e9df',
         maxTokens: 223,
         tokensUsed: 836,
         type: 'classification',

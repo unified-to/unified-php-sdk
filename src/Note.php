@@ -47,7 +47,7 @@ class Note
     /**
      * Create a note
      *
-     * Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Returns the created TicketingNote.
+     * Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingNote.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateTicketingNoteRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateTicketingNoteResponse
@@ -247,7 +247,7 @@ class Note
     /**
      * Update a note
      *
-     * Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+     * Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchTicketingNoteRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchTicketingNoteResponse
@@ -379,7 +379,7 @@ class Note
     /**
      * Update a note
      *
-     * Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+     * Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateTicketingNoteRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateTicketingNoteResponse

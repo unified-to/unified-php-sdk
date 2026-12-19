@@ -47,7 +47,7 @@ class Partner
     /**
      * Create a partner
      *
-     * Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Returns the created AffiliatePartner.
+     * Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliatePartner.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAffiliatePartnerRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAffiliatePartnerResponse
@@ -247,7 +247,7 @@ class Partner
     /**
      * Update a partner
      *
-     * Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+     * Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAffiliatePartnerRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAffiliatePartnerResponse
@@ -379,7 +379,7 @@ class Partner
     /**
      * Update a partner
      *
-     * Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+     * Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAffiliatePartnerRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAffiliatePartnerResponse

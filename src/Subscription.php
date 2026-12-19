@@ -47,7 +47,7 @@ class Subscription
     /**
      * Create a subscription
      *
-     * Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Returns the created PaymentSubscription.
+     * Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentSubscription.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePaymentSubscriptionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePaymentSubscriptionResponse
@@ -247,7 +247,7 @@ class Subscription
     /**
      * Update a subscription
      *
-     * Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+     * Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPaymentSubscriptionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPaymentSubscriptionResponse
@@ -379,7 +379,7 @@ class Subscription
     /**
      * Update a subscription
      *
-     * Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+     * Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePaymentSubscriptionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePaymentSubscriptionResponse

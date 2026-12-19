@@ -25,7 +25,7 @@
 
 ## createKmsComment
 
-Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Returns the created KmsComment.
+Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsComment.
 
 ### Example Usage
 
@@ -51,10 +51,10 @@ $request = new Operations\CreateKmsCommentRequest(
         content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
         contentType: Shared\KmsCommentContentType::Html,
         createdAt: Utils\Utils::parseDateTime('2022-08-26T14:40:49.732Z'),
-        id: '3d87fcf7-9a6d-491a-8f19-32c401d99c54',
+        id: '7c30f828-adcf-4c02-8441-ba93beb1f914',
         metadata: [],
         type: Shared\KmsCommentType::Page,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-13T10:30:41.305Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-14T01:03:01.981Z'),
     ),
     connectionId: '<id>',
 );
@@ -86,7 +86,7 @@ if ($response->kmsComment !== null) {
 
 ## createKmsPage
 
-Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Returns the created KmsPage.
+Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsPage.
 
 ### Example Usage
 
@@ -112,12 +112,12 @@ $request = new Operations\CreateKmsPageRequest(
         createdAt: Utils\Utils::parseDateTime('2019-05-20T18:06:50.749Z'),
         downloadUrl: 'https://rusty-amnesty.name/',
         hasChildren: true,
-        id: 'b5977d03-5eb8-4b10-8a81-cbf2844415f1',
+        id: '86d816ff-f77f-4570-b6d9-dc1d410348a9',
         isActive: true,
         metadata: [],
         title: 'unbearably phooey validity',
         type: Shared\KmsPageType::Html,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-27T05:24:43.681Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-28T22:58:37.551Z'),
         webUrl: 'https://spiffy-bend.org/',
     ),
     connectionId: '<id>',
@@ -150,7 +150,7 @@ if ($response->kmsPage !== null) {
 
 ## createKmsSpace
 
-Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the provider's API. Returns the created KmsSpace.
+Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsSpace.
 
 ### Example Usage
 
@@ -175,11 +175,11 @@ $request = new Operations\CreateKmsSpaceRequest(
     kmsSpace: new Shared\KmsSpace(
         createdAt: Utils\Utils::parseDateTime('2022-10-31T00:56:54.246Z'),
         description: 'Ante statua defluo virga autem.',
-        id: 'd0a7769b-775f-4852-85af-167d18ebcc13',
+        id: '83b58a90-ed26-4f23-88f4-50bf4b47e214',
         isActive: false,
         metadata: [],
         name: 'remark',
-        updatedAt: Utils\Utils::parseDateTime('2026-02-13T07:59:42.443Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-14T22:27:19.751Z'),
     ),
     connectionId: '<id>',
 );
@@ -514,7 +514,7 @@ if ($response->kmsSpaces !== null) {
 
 ## patchKmsComment
 
-Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -540,10 +540,10 @@ $request = new Operations\PatchKmsCommentRequest(
         content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
         contentType: Shared\KmsCommentContentType::Html,
         createdAt: Utils\Utils::parseDateTime('2022-08-26T14:40:49.732Z'),
-        id: '6e8dd6df-a0c1-4f90-bbf0-6b6758bd1141',
+        id: '35f2d10a-e22b-49bf-8fc2-6d7822e7a1a1',
         metadata: [],
         type: Shared\KmsCommentType::Page,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-13T10:30:41.306Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-14T01:03:01.983Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -576,7 +576,7 @@ if ($response->kmsComment !== null) {
 
 ## patchKmsPage
 
-Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -602,12 +602,12 @@ $request = new Operations\PatchKmsPageRequest(
         createdAt: Utils\Utils::parseDateTime('2019-05-20T18:06:50.749Z'),
         downloadUrl: 'https://rusty-amnesty.name/',
         hasChildren: true,
-        id: 'ef8dce56-f9e1-4862-aee4-3b0e614aaf78',
+        id: '26fb7322-d827-46fd-951b-61bbe63ba245',
         isActive: true,
         metadata: [],
         title: 'unbearably phooey validity',
         type: Shared\KmsPageType::Html,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-27T05:24:43.685Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-28T22:58:37.559Z'),
         webUrl: 'https://spiffy-bend.org/',
     ),
     connectionId: '<id>',
@@ -641,7 +641,7 @@ if ($response->kmsPage !== null) {
 
 ## patchKmsSpace
 
-Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body.
+Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -666,11 +666,11 @@ $request = new Operations\PatchKmsSpaceRequest(
     kmsSpace: new Shared\KmsSpace(
         createdAt: Utils\Utils::parseDateTime('2022-10-31T00:56:54.246Z'),
         description: 'Ante statua defluo virga autem.',
-        id: '45adee11-8586-4665-b7aa-85f9b6e5f008',
+        id: 'd94aff5e-f2dc-4a61-98c8-3758eb0cfd9f',
         isActive: false,
         metadata: [],
         name: 'remark',
-        updatedAt: Utils\Utils::parseDateTime('2026-02-13T07:59:42.446Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-14T22:27:19.757Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -856,7 +856,7 @@ if ($response->statusCode === 200) {
 
 ## updateKmsComment
 
-Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -882,10 +882,10 @@ $request = new Operations\UpdateKmsCommentRequest(
         content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
         contentType: Shared\KmsCommentContentType::Html,
         createdAt: Utils\Utils::parseDateTime('2022-08-26T14:40:49.732Z'),
-        id: '6e8dd6df-a0c1-4f90-bbf0-6b6758bd1141',
+        id: '35f2d10a-e22b-49bf-8fc2-6d7822e7a1a1',
         metadata: [],
         type: Shared\KmsCommentType::Page,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-13T10:30:41.306Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-14T01:03:01.983Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -918,7 +918,7 @@ if ($response->kmsComment !== null) {
 
 ## updateKmsPage
 
-Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -944,12 +944,12 @@ $request = new Operations\UpdateKmsPageRequest(
         createdAt: Utils\Utils::parseDateTime('2019-05-20T18:06:50.749Z'),
         downloadUrl: 'https://rusty-amnesty.name/',
         hasChildren: true,
-        id: 'ef8dce56-f9e1-4862-aee4-3b0e614aaf78',
+        id: '26fb7322-d827-46fd-951b-61bbe63ba245',
         isActive: true,
         metadata: [],
         title: 'unbearably phooey validity',
         type: Shared\KmsPageType::Html,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-27T05:24:43.685Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-28T22:58:37.559Z'),
         webUrl: 'https://spiffy-bend.org/',
     ),
     connectionId: '<id>',
@@ -983,7 +983,7 @@ if ($response->kmsPage !== null) {
 
 ## updateKmsSpace
 
-Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body.
+Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1008,11 +1008,11 @@ $request = new Operations\UpdateKmsSpaceRequest(
     kmsSpace: new Shared\KmsSpace(
         createdAt: Utils\Utils::parseDateTime('2022-10-31T00:56:54.246Z'),
         description: 'Ante statua defluo virga autem.',
-        id: '45adee11-8586-4665-b7aa-85f9b6e5f008',
+        id: 'd94aff5e-f2dc-4a61-98c8-3758eb0cfd9f',
         isActive: false,
         metadata: [],
         name: 'remark',
-        updatedAt: Utils\Utils::parseDateTime('2026-02-13T07:59:42.446Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-14T22:27:19.757Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

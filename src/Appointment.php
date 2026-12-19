@@ -47,7 +47,7 @@ class Appointment
     /**
      * Create an appointment
      *
-     * Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Returns the created DmsAppointment.
+     * Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsAppointment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDmsAppointmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDmsAppointmentResponse
@@ -117,7 +117,7 @@ class Appointment
     /**
      * Create an appointment
      *
-     * Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Returns the created HealthcareAppointment.
+     * Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareAppointment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHealthcareAppointmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHealthcareAppointmentResponse
@@ -574,7 +574,7 @@ class Appointment
     /**
      * Update an appointment
      *
-     * Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+     * Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchDmsAppointmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchDmsAppointmentResponse
@@ -644,7 +644,7 @@ class Appointment
     /**
      * Update an appointment
      *
-     * Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+     * Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHealthcareAppointmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHealthcareAppointmentResponse
@@ -838,7 +838,7 @@ class Appointment
     /**
      * Update an appointment
      *
-     * Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+     * Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateDmsAppointmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateDmsAppointmentResponse
@@ -908,7 +908,7 @@ class Appointment
     /**
      * Update an appointment
      *
-     * Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+     * Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHealthcareAppointmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHealthcareAppointmentResponse

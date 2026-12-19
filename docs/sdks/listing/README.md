@@ -13,7 +13,7 @@
 
 ## createPropertyListing
 
-Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Returns the created PropertyListing.
+Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyListing.
 
 ### Example Usage
 
@@ -67,7 +67,7 @@ $request = new Operations\CreatePropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: 'd022ae70-b0f3-42f1-9226-f67542758a95',
+        id: 'fe81d423-144f-42f8-94a3-7c6afcb3dc37',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -84,7 +84,7 @@ $request = new Operations\CreatePropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-23T15:01:19.788Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-25T14:05:23.145Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',
@@ -218,7 +218,7 @@ if ($response->propertyListings !== null) {
 
 ## patchPropertyListing
 
-Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -272,7 +272,7 @@ $request = new Operations\PatchPropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: '7fbde6b1-f9b2-4e6e-8632-e03316346974',
+        id: '04dc2688-09ad-4305-a505-920a9d785f4e',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -289,7 +289,7 @@ $request = new Operations\PatchPropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-23T15:01:19.802Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-25T14:05:23.168Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',
@@ -374,7 +374,7 @@ if ($response->statusCode === 200) {
 
 ## updatePropertyListing
 
-Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -428,7 +428,7 @@ $request = new Operations\UpdatePropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: '7fbde6b1-f9b2-4e6e-8632-e03316346974',
+        id: '04dc2688-09ad-4305-a505-920a9d785f4e',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -445,7 +445,7 @@ $request = new Operations\UpdatePropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-23T15:01:19.802Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-25T14:05:23.168Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',

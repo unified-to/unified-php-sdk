@@ -47,7 +47,7 @@ class Customer
     /**
      * Create a customer
      *
-     * Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Returns the created TicketingCustomer.
+     * Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCustomer.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateTicketingCustomerRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateTicketingCustomerResponse
@@ -247,7 +247,7 @@ class Customer
     /**
      * Update a customer
      *
-     * Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+     * Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchTicketingCustomerRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchTicketingCustomerResponse
@@ -379,7 +379,7 @@ class Customer
     /**
      * Update a customer
      *
-     * Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+     * Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateTicketingCustomerRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateTicketingCustomerResponse

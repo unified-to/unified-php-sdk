@@ -47,7 +47,7 @@ class Label
     /**
      * Create a label
      *
-     * Creates a ShippingLabel. Provide the unified ShippingLabel fields in the request body; they are mapped to the provider's API. Returns the created ShippingLabel.
+     * Creates a ShippingLabel. Provide the unified ShippingLabel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingLabel.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateShippingLabelRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateShippingLabelResponse
@@ -247,7 +247,7 @@ class Label
     /**
      * Update a label
      *
-     * Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body.
+     * Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchShippingLabelRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchShippingLabelResponse
@@ -379,7 +379,7 @@ class Label
     /**
      * Update a label
      *
-     * Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body.
+     * Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateShippingLabelRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateShippingLabelResponse

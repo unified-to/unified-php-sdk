@@ -47,7 +47,7 @@ class Event
     /**
      * Create an event
      *
-     * Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsEvent.
+     * Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsEvent.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAnalyticsEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAnalyticsEventResponse
@@ -117,7 +117,7 @@ class Event
     /**
      * Create an event
      *
-     * Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Returns the created CalendarEvent.
+     * Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarEvent.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCalendarEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCalendarEventResponse
@@ -187,7 +187,7 @@ class Event
     /**
      * Create an event
      *
-     * Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Returns the created CdpEvent.
+     * Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpEvent.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCdpEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCdpEventResponse
@@ -257,7 +257,7 @@ class Event
     /**
      * Create an event
      *
-     * Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Returns the created CrmEvent.
+     * Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCrmEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCrmEventResponse
@@ -977,7 +977,7 @@ class Event
     /**
      * Update an event
      *
-     * Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+     * Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCalendarEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCalendarEventResponse
@@ -1047,7 +1047,7 @@ class Event
     /**
      * Update an event
      *
-     * Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+     * Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCdpEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCdpEventResponse
@@ -1117,7 +1117,7 @@ class Event
     /**
      * Update an event
      *
-     * Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+     * Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCrmEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCrmEventResponse
@@ -1187,7 +1187,7 @@ class Event
     /**
      * Update an event
      *
-     * Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+     * Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchMessagingEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchMessagingEventResponse
@@ -1443,7 +1443,7 @@ class Event
     /**
      * Update an event
      *
-     * Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+     * Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCalendarEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCalendarEventResponse
@@ -1513,7 +1513,7 @@ class Event
     /**
      * Update an event
      *
-     * Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+     * Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCdpEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCdpEventResponse
@@ -1583,7 +1583,7 @@ class Event
     /**
      * Update an event
      *
-     * Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+     * Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCrmEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCrmEventResponse
@@ -1653,7 +1653,7 @@ class Event
     /**
      * Update an event
      *
-     * Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+     * Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateMessagingEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateMessagingEventResponse

@@ -47,7 +47,7 @@ class Expense
     /**
      * Create an expense
      *
-     * Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpense.
+     * Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpense.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingExpenseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingExpenseResponse
@@ -117,7 +117,7 @@ class Expense
     /**
      * Create an expense
      *
-     * Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Returns the created LegalExpense.
+     * Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalExpense.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLegalExpenseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLegalExpenseResponse
@@ -447,7 +447,7 @@ class Expense
     /**
      * Update an expense
      *
-     * Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+     * Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingExpenseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingExpenseResponse
@@ -517,7 +517,7 @@ class Expense
     /**
      * Update an expense
      *
-     * Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+     * Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLegalExpenseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLegalExpenseResponse
@@ -711,7 +711,7 @@ class Expense
     /**
      * Update an expense
      *
-     * Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+     * Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingExpenseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingExpenseResponse
@@ -781,7 +781,7 @@ class Expense
     /**
      * Update an expense
      *
-     * Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+     * Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLegalExpenseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLegalExpenseResponse

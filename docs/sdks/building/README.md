@@ -13,7 +13,7 @@
 
 ## createPropertyBuilding
 
-Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Returns the created PropertyBuilding.
+Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyBuilding.
 
 ### Example Usage
 
@@ -53,7 +53,7 @@ $request = new Operations\CreatePropertyBuildingRequest(
                 type: Shared\PropertyEmailType::Work,
             ),
         ],
-        id: '390c4d48-23b6-441f-8eb6-64c703e8331f',
+        id: '39c88194-6598-47d2-9f56-14f8c9ac031a',
         imageUrls: [
             'https://picsum.photos/seed/iKwTH/3933/54',
         ],
@@ -71,7 +71,7 @@ $request = new Operations\CreatePropertyBuildingRequest(
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyBuildingType::Student,
         unitCount: 132,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-01T23:38:34.844Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-03T21:08:23.807Z'),
         yearBuilt: 1963,
     ),
     connectionId: '<id>',
@@ -205,7 +205,7 @@ if ($response->propertyBuildings !== null) {
 
 ## patchPropertyBuilding
 
-Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -245,7 +245,7 @@ $request = new Operations\PatchPropertyBuildingRequest(
                 type: Shared\PropertyEmailType::Work,
             ),
         ],
-        id: 'a3ae54e6-96f1-444a-8f9e-8eacc297c025',
+        id: '1aef16b7-ce69-41bf-a964-e21649045f00',
         imageUrls: [
             'https://picsum.photos/seed/iKwTH/3933/54',
         ],
@@ -263,7 +263,7 @@ $request = new Operations\PatchPropertyBuildingRequest(
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyBuildingType::Student,
         unitCount: 132,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-01T23:38:34.854Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-03T21:08:23.816Z'),
         yearBuilt: 1963,
     ),
     connectionId: '<id>',
@@ -348,7 +348,7 @@ if ($response->statusCode === 200) {
 
 ## updatePropertyBuilding
 
-Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -388,7 +388,7 @@ $request = new Operations\UpdatePropertyBuildingRequest(
                 type: Shared\PropertyEmailType::Work,
             ),
         ],
-        id: 'a3ae54e6-96f1-444a-8f9e-8eacc297c025',
+        id: '1aef16b7-ce69-41bf-a964-e21649045f00',
         imageUrls: [
             'https://picsum.photos/seed/iKwTH/3933/54',
         ],
@@ -406,7 +406,7 @@ $request = new Operations\UpdatePropertyBuildingRequest(
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyBuildingType::Student,
         unitCount: 132,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-01T23:38:34.854Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-03T21:08:23.816Z'),
         yearBuilt: 1963,
     ),
     connectionId: '<id>',

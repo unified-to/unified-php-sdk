@@ -92,7 +92,7 @@
 
 ## createAnalyticsProperty
 
-Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsProperty.
+Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsProperty.
 
 ### Example Usage
 
@@ -117,10 +117,10 @@ $request = new Operations\CreateAnalyticsPropertyRequest(
     analyticsProperty: new Shared\AnalyticsProperty(
         createdAt: Utils\Utils::parseDateTime('2021-09-05T19:04:58.430Z'),
         currency: 'USD',
-        id: 'ba7a542d-396d-4a26-b2a3-7befd495c710',
+        id: '735c2063-c98c-4970-8534-712c1550cbb5',
         name: 'Graham - Glover',
         timezone: 'UTC',
-        updatedAt: Utils\Utils::parseDateTime('2021-09-15T03:03:18.495Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-09-15T03:17:19.664Z'),
     ),
     connectionId: '<id>',
 );
@@ -152,7 +152,7 @@ if ($response->analyticsProperty !== null) {
 
 ## createPropertyBuilding
 
-Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Returns the created PropertyBuilding.
+Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyBuilding.
 
 ### Example Usage
 
@@ -192,7 +192,7 @@ $request = new Operations\CreatePropertyBuildingRequest(
                 type: Shared\PropertyEmailType::Work,
             ),
         ],
-        id: '390c4d48-23b6-441f-8eb6-64c703e8331f',
+        id: '39c88194-6598-47d2-9f56-14f8c9ac031a',
         imageUrls: [
             'https://picsum.photos/seed/iKwTH/3933/54',
         ],
@@ -210,7 +210,7 @@ $request = new Operations\CreatePropertyBuildingRequest(
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyBuildingType::Student,
         unitCount: 132,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-01T23:38:34.844Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-03T21:08:23.807Z'),
         yearBuilt: 1963,
     ),
     connectionId: '<id>',
@@ -243,7 +243,7 @@ if ($response->propertyBuilding !== null) {
 
 ## createPropertyCharge
 
-Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Returns the created PropertyCharge.
+Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyCharge.
 
 ### Example Usage
 
@@ -270,14 +270,14 @@ $request = new Operations\CreatePropertyChargeRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-13T15:06:35.052Z'),
         currency: 'USD',
         dueAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
-        id: 'a7625112-8dd6-4c17-b6bf-3572e86e0356',
+        id: 'fb41ed11-1a8a-43b5-8017-acbbf492be99',
         isRecurring: true,
         metadata: [],
         name: 'Rent',
         postedAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
         totalAmount: 2174,
         type: Shared\PropertyChargeType::Rent,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-07T15:14:12.082Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-08T01:41:27.426Z'),
     ),
     connectionId: '<id>',
 );
@@ -309,7 +309,7 @@ if ($response->propertyCharge !== null) {
 
 ## createPropertyConversation
 
-Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Returns the created PropertyConversation.
+Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyConversation.
 
 ### Example Usage
 
@@ -334,13 +334,13 @@ $request = new Operations\CreatePropertyConversationRequest(
     propertyConversation: new Shared\PropertyConversation(
         createdAt: Utils\Utils::parseDateTime('2022-06-20T00:02:46.530Z'),
         guestName: 'Maida Funk',
-        id: '95226c7f-313d-44ee-8e24-9a04d4dbc4d7',
+        id: 'a836e1f8-7cf9-4e30-9a38-0be381fd83be',
         isUnread: false,
         messages: [
             new Shared\PropertyMessage(
                 attachments: [],
-                createdAt: Utils\Utils::parseDateTime('2025-05-23T15:05:59.028Z'),
-                id: '87b1dc70-92c3-4d1d-8cf5-5ec53f79b03e',
+                createdAt: Utils\Utils::parseDateTime('2025-05-24T22:32:20.172Z'),
+                id: '6aa4f459-3129-4fb5-a542-14dc0ade3cc8',
                 isAutomatic: false,
                 message: 'Sophismata admitto colo.',
                 senderName: 'Maida Funk',
@@ -348,8 +348,8 @@ $request = new Operations\CreatePropertyConversationRequest(
             ),
             new Shared\PropertyMessage(
                 attachments: [],
-                createdAt: Utils\Utils::parseDateTime('2026-06-17T06:46:01.981Z'),
-                id: '0e5d2cc2-fb0a-42c7-b749-4c2e67080dcd',
+                createdAt: Utils\Utils::parseDateTime('2026-06-19T01:40:12.288Z'),
+                id: '8e692320-397a-4684-83a6-8eaa0d8a325a',
                 message: 'Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.',
                 senderName: 'Alysson Sanford',
                 senderType: Shared\SenderType::Host,
@@ -357,7 +357,7 @@ $request = new Operations\CreatePropertyConversationRequest(
         ],
         metadata: [],
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-06-17T06:46:01.981Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-19T01:40:12.288Z'),
     ),
     connectionId: '<id>',
 );
@@ -389,7 +389,7 @@ if ($response->propertyConversation !== null) {
 
 ## createPropertyGuest
 
-Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Returns the created PropertyGuest.
+Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyGuest.
 
 ### Example Usage
 
@@ -429,7 +429,7 @@ $request = new Operations\CreatePropertyGuestRequest(
             ),
         ],
         firstName: 'Ed',
-        id: 'fd39b657-84a0-4862-af1e-bed41d5e908c',
+        id: 'b1119402-82ab-45a6-8684-2896f4a74dbd',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
         language: 'es',
         lastName: 'Pacocha',
@@ -443,7 +443,7 @@ $request = new Operations\CreatePropertyGuestRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-08-07T21:34:53.591Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-09T09:09:56.041Z'),
     ),
     connectionId: '<id>',
 );
@@ -475,7 +475,7 @@ if ($response->propertyGuest !== null) {
 
 ## createPropertyLease
 
-Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Returns the created PropertyLease.
+Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyLease.
 
 ### Example Usage
 
@@ -502,7 +502,7 @@ $request = new Operations\CreatePropertyLeaseRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-18T17:26:45.443Z'),
         currency: 'USD',
         endAt: Utils\Utils::parseDateTime('2023-10-11T17:49:50.467Z'),
-        id: '28ce83f3-1714-49b5-bfec-b5cb3245bbfb',
+        id: 'b2365acc-5ab7-445e-902a-0c1de14b50a5',
         isMonthToMonth: true,
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
@@ -510,7 +510,7 @@ $request = new Operations\CreatePropertyLeaseRequest(
         rentAmount: 974,
         startAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
         status: Shared\PropertyLeaseStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-01-26T07:13:08.719Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-26T15:35:39.221Z'),
     ),
     connectionId: '<id>',
 );
@@ -542,7 +542,7 @@ if ($response->propertyLease !== null) {
 
 ## createPropertyListing
 
-Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Returns the created PropertyListing.
+Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyListing.
 
 ### Example Usage
 
@@ -596,7 +596,7 @@ $request = new Operations\CreatePropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: 'd022ae70-b0f3-42f1-9226-f67542758a95',
+        id: 'fe81d423-144f-42f8-94a3-7c6afcb3dc37',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -613,7 +613,7 @@ $request = new Operations\CreatePropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-23T15:01:19.788Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-25T14:05:23.145Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',
@@ -646,7 +646,7 @@ if ($response->propertyListing !== null) {
 
 ## createPropertyPayment
 
-Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyPayment.
 
 ### Example Usage
 
@@ -671,14 +671,14 @@ $request = new Operations\CreatePropertyPaymentRequest(
     propertyPayment: new Shared\PropertyPayment(
         createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
         currency: 'USD',
-        id: 'b7c1da9f-a99b-4b91-adcf-33e3099acf5b',
+        id: 'cc8418d9-2437-4360-ad7e-fe2935707ea1',
         metadata: [],
         method: Shared\Method::DebitCard,
         notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
         paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
         status: Shared\PropertyPaymentStatus::Other,
         totalAmount: 4484,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-23T08:31:34.523Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-23T14:27:09.880Z'),
     ),
     connectionId: '<id>',
 );
@@ -710,7 +710,7 @@ if ($response->propertyPayment !== null) {
 
 ## createPropertyProspect
 
-Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Returns the created PropertyProspect.
+Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyProspect.
 
 ### Example Usage
 
@@ -743,7 +743,7 @@ $request = new Operations\CreatePropertyProspectRequest(
             ),
         ],
         firstName: 'Kristian',
-        id: 'df0a6b65-a1b3-4207-b0e8-7fc501c87004',
+        id: '049b34bd-27cb-4346-b4e9-643ea2ca6b70',
         lastName: 'Howe',
         maxRentAmount: 1113,
         metadata: [],
@@ -756,7 +756,7 @@ $request = new Operations\CreatePropertyProspectRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-11-11T19:25:33.606Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-13T18:56:40.574Z'),
     ),
     connectionId: '<id>',
 );
@@ -788,7 +788,7 @@ if ($response->propertyProspect !== null) {
 
 ## createPropertyQuote
 
-Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Returns the created PropertyQuote.
+Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyQuote.
 
 ### Example Usage
 
@@ -816,9 +816,9 @@ $request = new Operations\CreatePropertyQuoteRequest(
         createdAt: Utils\Utils::parseDateTime('2020-12-18T19:14:11.415Z'),
         currency: 'USD',
         depositAmount: 594.54,
-        endAt: Utils\Utils::parseDateTime('2026-12-31'),
+        endAt: Utils\Utils::parseDateTime('2027-01-02'),
         guests: 2,
-        id: 'ed10fdf3-8cb0-44ba-b89a-8151402f10bd',
+        id: 'e39358a2-1c0c-4921-bdaf-407401265ac3',
         lineItems: [
             new Shared\PropertyLineitem(
                 amount: 1665,
@@ -840,7 +840,7 @@ $request = new Operations\CreatePropertyQuoteRequest(
                 type: Shared\PropertyLineitemType::Tax,
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2026-12-22'),
+        startAt: Utils\Utils::parseDateTime('2026-12-24'),
         totalAmount: 1981.8,
     ),
     connectionId: '<id>',
@@ -873,7 +873,7 @@ if ($response->propertyQuote !== null) {
 
 ## createPropertyReservation
 
-Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Returns the created PropertyReservation.
+Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyReservation.
 
 ### Example Usage
 
@@ -907,7 +907,7 @@ $request = new Operations\CreatePropertyReservationRequest(
         guestEmail: 'mariam.metz@hotmail.com',
         guestName: 'Mariam Metz',
         guests: 6,
-        id: '2442592b-ed11-41cc-87e4-f14669c317ea',
+        id: '9507cb24-b636-409e-aef0-1901fc34e972',
         lineItems: [
             new Shared\PropertyLineitem(
                 amount: 1980,
@@ -944,7 +944,7 @@ $request = new Operations\CreatePropertyReservationRequest(
         startAt: Utils\Utils::parseDateTime('2022-09-25T17:17:08.838Z'),
         status: Shared\PropertyReservationStatus::Pending,
         totalAmount: 2181.6,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-21T09:41:23.533Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-21T14:40:44.662Z'),
         webUrl: 'https://winged-lox.name/',
     ),
     connectionId: '<id>',
@@ -977,7 +977,7 @@ if ($response->propertyReservation !== null) {
 
 ## createPropertyResident
 
-Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Returns the created PropertyResident.
+Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyResident.
 
 ### Example Usage
 
@@ -1010,7 +1010,7 @@ $request = new Operations\CreatePropertyResidentRequest(
             ),
         ],
         firstName: 'Sallie',
-        id: '467203f1-9206-44cb-a761-a7b02ebc8104',
+        id: 'd601c741-0575-4f98-b0aa-7bb740d03abb',
         lastName: 'Daniel',
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
@@ -1024,7 +1024,7 @@ $request = new Operations\CreatePropertyResidentRequest(
             ),
         ],
         type: Shared\PropertyResidentType::CoResident,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-31T06:58:43.744Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-31T18:03:59.418Z'),
     ),
     connectionId: '<id>',
 );
@@ -1056,7 +1056,7 @@ if ($response->propertyResident !== null) {
 
 ## createPropertyUnit
 
-Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Returns the created PropertyUnit.
+Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyUnit.
 
 ### Example Usage
 
@@ -1090,7 +1090,7 @@ $request = new Operations\CreatePropertyUnitRequest(
         currency: 'USD',
         description: 'Conqueror optio vix fuga voveo.',
         floor: '2',
-        id: '4adf75e8-184b-41c7-ab05-bdb5d710ae04',
+        id: 'e00836f0-2399-456a-8a56-d96b138aa30a',
         imageUrls: [],
         isAvailable: false,
         marketRentAmount: 3829,
@@ -1098,7 +1098,7 @@ $request = new Operations\CreatePropertyUnitRequest(
         name: '1946',
         squareFeet: 598,
         status: Shared\PropertyUnitStatus::Unavailable,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-21T20:26:49.148Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-23T13:46:28.368Z'),
     ),
     connectionId: '<id>',
 );
@@ -1130,7 +1130,7 @@ if ($response->propertyUnit !== null) {
 
 ## createPropertyWorkorder
 
-Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Returns the created PropertyWorkorder.
+Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyWorkorder.
 
 ### Example Usage
 
@@ -1154,20 +1154,20 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreatePropertyWorkorderRequest(
     propertyWorkorder: new Shared\PropertyWorkorder(
         category: 'General',
-        completedAt: Utils\Utils::parseDateTime('2021-12-14T17:37:31.600Z'),
+        completedAt: Utils\Utils::parseDateTime('2021-12-15T06:20:52.557Z'),
         costAmount: 1363,
         createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
         currency: 'USD',
         description: 'Substantia confido accommodo verumtamen valetudo numquam.',
         dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
-        id: '16fa5d61-c485-4426-8377-7cc07bd23938',
+        id: '2ebafa37-6e70-42bb-82d7-f6a86512874d',
         isEntryPermitted: false,
         metadata: [],
         name: 'Broken dishwasher',
         priority: Shared\Priority::High,
         scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
         status: Shared\PropertyWorkorderStatus::Completed,
-        updatedAt: Utils\Utils::parseDateTime('2020-11-28T16:04:13.828Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-11-28T21:22:55.866Z'),
     ),
     connectionId: '<id>',
 );
@@ -2865,7 +2865,7 @@ if ($response->propertyWorkorders !== null) {
 
 ## patchAnalyticsProperty
 
-Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2890,10 +2890,10 @@ $request = new Operations\PatchAnalyticsPropertyRequest(
     analyticsProperty: new Shared\AnalyticsProperty(
         createdAt: Utils\Utils::parseDateTime('2021-09-05T19:04:58.430Z'),
         currency: 'USD',
-        id: 'aca3fe26-ea38-4594-882e-04d4b96ca599',
+        id: '04b8e555-1778-4475-b8bb-66398c3b6b71',
         name: 'Graham - Glover',
         timezone: 'UTC',
-        updatedAt: Utils\Utils::parseDateTime('2021-09-15T03:03:18.495Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-09-15T03:17:19.664Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2926,7 +2926,7 @@ if ($response->analyticsProperty !== null) {
 
 ## patchPropertyBuilding
 
-Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2966,7 +2966,7 @@ $request = new Operations\PatchPropertyBuildingRequest(
                 type: Shared\PropertyEmailType::Work,
             ),
         ],
-        id: 'a3ae54e6-96f1-444a-8f9e-8eacc297c025',
+        id: '1aef16b7-ce69-41bf-a964-e21649045f00',
         imageUrls: [
             'https://picsum.photos/seed/iKwTH/3933/54',
         ],
@@ -2984,7 +2984,7 @@ $request = new Operations\PatchPropertyBuildingRequest(
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyBuildingType::Student,
         unitCount: 132,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-01T23:38:34.854Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-03T21:08:23.816Z'),
         yearBuilt: 1963,
     ),
     connectionId: '<id>',
@@ -3018,7 +3018,7 @@ if ($response->propertyBuilding !== null) {
 
 ## patchPropertyCharge
 
-Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3045,14 +3045,14 @@ $request = new Operations\PatchPropertyChargeRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-13T15:06:35.052Z'),
         currency: 'USD',
         dueAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
-        id: 'c73523c3-6566-4b6d-8aaf-48cd3015f97f',
+        id: 'ae3a5a7d-b83b-4fd3-a721-cf9d61b02f67',
         isRecurring: true,
         metadata: [],
         name: 'Rent',
         postedAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
         totalAmount: 2174,
         type: Shared\PropertyChargeType::Rent,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-07T15:14:12.086Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-08T01:41:27.428Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3085,7 +3085,7 @@ if ($response->propertyCharge !== null) {
 
 ## patchPropertyGuest
 
-Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3125,7 +3125,7 @@ $request = new Operations\PatchPropertyGuestRequest(
             ),
         ],
         firstName: 'Ed',
-        id: 'c70e3311-7e9d-44b9-9189-b9c2275ea77b',
+        id: '37aab846-a60c-4996-8f87-f7f6e3682d47',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
         language: 'es',
         lastName: 'Pacocha',
@@ -3139,7 +3139,7 @@ $request = new Operations\PatchPropertyGuestRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-08-07T21:34:53.597Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-09T09:09:56.048Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3172,7 +3172,7 @@ if ($response->propertyGuest !== null) {
 
 ## patchPropertyLease
 
-Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3199,7 +3199,7 @@ $request = new Operations\PatchPropertyLeaseRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-18T17:26:45.443Z'),
         currency: 'USD',
         endAt: Utils\Utils::parseDateTime('2023-10-11T17:49:50.467Z'),
-        id: '4534bbf9-8156-414d-b4a1-b672cfe9c557',
+        id: '080e1667-c165-43eb-85c8-1b1d682928ca',
         isMonthToMonth: true,
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
@@ -3207,7 +3207,7 @@ $request = new Operations\PatchPropertyLeaseRequest(
         rentAmount: 974,
         startAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
         status: Shared\PropertyLeaseStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-01-26T07:13:08.720Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-26T15:35:39.223Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3240,7 +3240,7 @@ if ($response->propertyLease !== null) {
 
 ## patchPropertyListing
 
-Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3294,7 +3294,7 @@ $request = new Operations\PatchPropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: '7fbde6b1-f9b2-4e6e-8632-e03316346974',
+        id: '04dc2688-09ad-4305-a505-920a9d785f4e',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -3311,7 +3311,7 @@ $request = new Operations\PatchPropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-23T15:01:19.802Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-25T14:05:23.168Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',
@@ -3345,7 +3345,7 @@ if ($response->propertyListing !== null) {
 
 ## patchPropertyPayment
 
-Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3370,14 +3370,14 @@ $request = new Operations\PatchPropertyPaymentRequest(
     propertyPayment: new Shared\PropertyPayment(
         createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
         currency: 'USD',
-        id: '7bf6c09f-4fb4-4303-b312-cba81e0adc2a',
+        id: '926ade1a-e9e4-4b8c-a754-90463177733d',
         metadata: [],
         method: Shared\Method::DebitCard,
         notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
         paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
         status: Shared\PropertyPaymentStatus::Other,
         totalAmount: 4484,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-23T08:31:34.524Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-23T14:27:09.880Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3410,7 +3410,7 @@ if ($response->propertyPayment !== null) {
 
 ## patchPropertyProspect
 
-Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3443,7 +3443,7 @@ $request = new Operations\PatchPropertyProspectRequest(
             ),
         ],
         firstName: 'Kristian',
-        id: '80c67c0a-3cd2-487d-8a54-305d7b2117e0',
+        id: '9e7033d7-de99-4f19-9fde-242dcfcc55b0',
         lastName: 'Howe',
         maxRentAmount: 1113,
         metadata: [],
@@ -3456,7 +3456,7 @@ $request = new Operations\PatchPropertyProspectRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-11-11T19:25:33.613Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-13T18:56:40.581Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3489,7 +3489,7 @@ if ($response->propertyProspect !== null) {
 
 ## patchPropertyReservation
 
-Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3523,7 +3523,7 @@ $request = new Operations\PatchPropertyReservationRequest(
         guestEmail: 'mariam.metz@hotmail.com',
         guestName: 'Mariam Metz',
         guests: 6,
-        id: '0793cfb7-d5a9-4acf-b61d-fef272e5cfe4',
+        id: 'cc9441f9-3f62-4d55-ba5e-b4e243031936',
         lineItems: [
             new Shared\PropertyLineitem(
                 amount: 1980,
@@ -3560,7 +3560,7 @@ $request = new Operations\PatchPropertyReservationRequest(
         startAt: Utils\Utils::parseDateTime('2022-09-25T17:17:08.838Z'),
         status: Shared\PropertyReservationStatus::Pending,
         totalAmount: 2181.6,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-21T09:41:23.533Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-21T14:40:44.664Z'),
         webUrl: 'https://winged-lox.name/',
     ),
     connectionId: '<id>',
@@ -3594,7 +3594,7 @@ if ($response->propertyReservation !== null) {
 
 ## patchPropertyResident
 
-Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3627,7 +3627,7 @@ $request = new Operations\PatchPropertyResidentRequest(
             ),
         ],
         firstName: 'Sallie',
-        id: 'a5dfc01b-9b06-4f0f-b4a9-cefd5249a954',
+        id: '2b115fc6-a9b4-4b9a-a03e-1620c20ebfdd',
         lastName: 'Daniel',
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
@@ -3641,7 +3641,7 @@ $request = new Operations\PatchPropertyResidentRequest(
             ),
         ],
         type: Shared\PropertyResidentType::CoResident,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-31T06:58:43.748Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-31T18:03:59.421Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3674,7 +3674,7 @@ if ($response->propertyResident !== null) {
 
 ## patchPropertyReview
 
-Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3729,13 +3729,13 @@ $request = new Operations\PatchPropertyReviewRequest(
         ],
         content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
         createdAt: Utils\Utils::parseDateTime('2022-10-17T11:17:07.682Z'),
-        id: '3ad3c29b-2b80-457d-833d-ab7081d66bf7',
+        id: '0547f01e-13de-4cf8-b2c3-b0b8079daea3',
         isPublic: true,
         metadata: [],
         privateFeedback: 'Patria stella magni.',
         rating: 3,
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-30T02:03:15.306Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-31T18:01:19.959Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3768,7 +3768,7 @@ if ($response->propertyReview !== null) {
 
 ## patchPropertyUnit
 
-Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3802,7 +3802,7 @@ $request = new Operations\PatchPropertyUnitRequest(
         currency: 'USD',
         description: 'Conqueror optio vix fuga voveo.',
         floor: '2',
-        id: '5b21f522-0309-4287-89a3-a1a1eddfcb8f',
+        id: 'a4d466bd-74d2-418e-a5f3-e99d0eddf637',
         imageUrls: [],
         isAvailable: false,
         marketRentAmount: 3829,
@@ -3810,7 +3810,7 @@ $request = new Operations\PatchPropertyUnitRequest(
         name: '1946',
         squareFeet: 598,
         status: Shared\PropertyUnitStatus::Unavailable,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-21T20:26:49.155Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-23T13:46:28.377Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3843,7 +3843,7 @@ if ($response->propertyUnit !== null) {
 
 ## patchPropertyWorkorder
 
-Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3867,20 +3867,20 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchPropertyWorkorderRequest(
     propertyWorkorder: new Shared\PropertyWorkorder(
         category: 'General',
-        completedAt: Utils\Utils::parseDateTime('2021-12-14T17:37:31.601Z'),
+        completedAt: Utils\Utils::parseDateTime('2021-12-15T06:20:52.559Z'),
         costAmount: 1363,
         createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
         currency: 'USD',
         description: 'Substantia confido accommodo verumtamen valetudo numquam.',
         dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
-        id: '2a644d91-777c-4d3f-b412-b0d781d7f9b2',
+        id: 'df6a3c5f-fc28-4bb6-ae81-7428fb2fc8de',
         isEntryPermitted: false,
         metadata: [],
         name: 'Broken dishwasher',
         priority: Shared\Priority::High,
         scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
         status: Shared\PropertyWorkorderStatus::Completed,
-        updatedAt: Utils\Utils::parseDateTime('2020-11-28T16:04:13.828Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-11-28T21:22:55.866Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4525,7 +4525,7 @@ if ($response->statusCode === 200) {
 
 ## updateAnalyticsProperty
 
-Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4550,10 +4550,10 @@ $request = new Operations\UpdateAnalyticsPropertyRequest(
     analyticsProperty: new Shared\AnalyticsProperty(
         createdAt: Utils\Utils::parseDateTime('2021-09-05T19:04:58.430Z'),
         currency: 'USD',
-        id: 'aca3fe26-ea38-4594-882e-04d4b96ca599',
+        id: '04b8e555-1778-4475-b8bb-66398c3b6b71',
         name: 'Graham - Glover',
         timezone: 'UTC',
-        updatedAt: Utils\Utils::parseDateTime('2021-09-15T03:03:18.495Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-09-15T03:17:19.664Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4586,7 +4586,7 @@ if ($response->analyticsProperty !== null) {
 
 ## updatePropertyBuilding
 
-Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4626,7 +4626,7 @@ $request = new Operations\UpdatePropertyBuildingRequest(
                 type: Shared\PropertyEmailType::Work,
             ),
         ],
-        id: 'a3ae54e6-96f1-444a-8f9e-8eacc297c025',
+        id: '1aef16b7-ce69-41bf-a964-e21649045f00',
         imageUrls: [
             'https://picsum.photos/seed/iKwTH/3933/54',
         ],
@@ -4644,7 +4644,7 @@ $request = new Operations\UpdatePropertyBuildingRequest(
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyBuildingType::Student,
         unitCount: 132,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-01T23:38:34.854Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-03T21:08:23.816Z'),
         yearBuilt: 1963,
     ),
     connectionId: '<id>',
@@ -4678,7 +4678,7 @@ if ($response->propertyBuilding !== null) {
 
 ## updatePropertyCharge
 
-Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4705,14 +4705,14 @@ $request = new Operations\UpdatePropertyChargeRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-13T15:06:35.052Z'),
         currency: 'USD',
         dueAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
-        id: 'c73523c3-6566-4b6d-8aaf-48cd3015f97f',
+        id: 'ae3a5a7d-b83b-4fd3-a721-cf9d61b02f67',
         isRecurring: true,
         metadata: [],
         name: 'Rent',
         postedAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
         totalAmount: 2174,
         type: Shared\PropertyChargeType::Rent,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-07T15:14:12.086Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-08T01:41:27.428Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4745,7 +4745,7 @@ if ($response->propertyCharge !== null) {
 
 ## updatePropertyGuest
 
-Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4785,7 +4785,7 @@ $request = new Operations\UpdatePropertyGuestRequest(
             ),
         ],
         firstName: 'Ed',
-        id: 'c70e3311-7e9d-44b9-9189-b9c2275ea77b',
+        id: '37aab846-a60c-4996-8f87-f7f6e3682d47',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
         language: 'es',
         lastName: 'Pacocha',
@@ -4799,7 +4799,7 @@ $request = new Operations\UpdatePropertyGuestRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-08-07T21:34:53.597Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-09T09:09:56.048Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4832,7 +4832,7 @@ if ($response->propertyGuest !== null) {
 
 ## updatePropertyLease
 
-Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4859,7 +4859,7 @@ $request = new Operations\UpdatePropertyLeaseRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-18T17:26:45.443Z'),
         currency: 'USD',
         endAt: Utils\Utils::parseDateTime('2023-10-11T17:49:50.467Z'),
-        id: '4534bbf9-8156-414d-b4a1-b672cfe9c557',
+        id: '080e1667-c165-43eb-85c8-1b1d682928ca',
         isMonthToMonth: true,
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
@@ -4867,7 +4867,7 @@ $request = new Operations\UpdatePropertyLeaseRequest(
         rentAmount: 974,
         startAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
         status: Shared\PropertyLeaseStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-01-26T07:13:08.720Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-26T15:35:39.223Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4900,7 +4900,7 @@ if ($response->propertyLease !== null) {
 
 ## updatePropertyListing
 
-Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4954,7 +4954,7 @@ $request = new Operations\UpdatePropertyListingRequest(
         currency: 'USD',
         description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
         houseRules: 'No smoking. No parties or events.',
-        id: '7fbde6b1-f9b2-4e6e-8632-e03316346974',
+        id: '04dc2688-09ad-4305-a505-920a9d785f4e',
         imageUrls: [
             'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
             'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -4971,7 +4971,7 @@ $request = new Operations\UpdatePropertyListingRequest(
         startPriceAmount: 470,
         timezone: 'America/Los_Angeles',
         type: Shared\PropertyListingType::Room,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-23T15:01:19.802Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-25T14:05:23.168Z'),
         webUrl: 'https://oval-junior.info',
     ),
     connectionId: '<id>',
@@ -5005,7 +5005,7 @@ if ($response->propertyListing !== null) {
 
 ## updatePropertyPayment
 
-Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5030,14 +5030,14 @@ $request = new Operations\UpdatePropertyPaymentRequest(
     propertyPayment: new Shared\PropertyPayment(
         createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
         currency: 'USD',
-        id: '7bf6c09f-4fb4-4303-b312-cba81e0adc2a',
+        id: '926ade1a-e9e4-4b8c-a754-90463177733d',
         metadata: [],
         method: Shared\Method::DebitCard,
         notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
         paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
         status: Shared\PropertyPaymentStatus::Other,
         totalAmount: 4484,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-23T08:31:34.524Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-23T14:27:09.880Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5070,7 +5070,7 @@ if ($response->propertyPayment !== null) {
 
 ## updatePropertyProspect
 
-Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5103,7 +5103,7 @@ $request = new Operations\UpdatePropertyProspectRequest(
             ),
         ],
         firstName: 'Kristian',
-        id: '80c67c0a-3cd2-487d-8a54-305d7b2117e0',
+        id: '9e7033d7-de99-4f19-9fde-242dcfcc55b0',
         lastName: 'Howe',
         maxRentAmount: 1113,
         metadata: [],
@@ -5116,7 +5116,7 @@ $request = new Operations\UpdatePropertyProspectRequest(
                 type: Shared\PropertyTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-11-11T19:25:33.613Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-11-13T18:56:40.581Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5149,7 +5149,7 @@ if ($response->propertyProspect !== null) {
 
 ## updatePropertyReservation
 
-Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5183,7 +5183,7 @@ $request = new Operations\UpdatePropertyReservationRequest(
         guestEmail: 'mariam.metz@hotmail.com',
         guestName: 'Mariam Metz',
         guests: 6,
-        id: '0793cfb7-d5a9-4acf-b61d-fef272e5cfe4',
+        id: 'cc9441f9-3f62-4d55-ba5e-b4e243031936',
         lineItems: [
             new Shared\PropertyLineitem(
                 amount: 1980,
@@ -5220,7 +5220,7 @@ $request = new Operations\UpdatePropertyReservationRequest(
         startAt: Utils\Utils::parseDateTime('2022-09-25T17:17:08.838Z'),
         status: Shared\PropertyReservationStatus::Pending,
         totalAmount: 2181.6,
-        updatedAt: Utils\Utils::parseDateTime('2022-11-21T09:41:23.533Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-11-21T14:40:44.664Z'),
         webUrl: 'https://winged-lox.name/',
     ),
     connectionId: '<id>',
@@ -5254,7 +5254,7 @@ if ($response->propertyReservation !== null) {
 
 ## updatePropertyResident
 
-Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5287,7 +5287,7 @@ $request = new Operations\UpdatePropertyResidentRequest(
             ),
         ],
         firstName: 'Sallie',
-        id: 'a5dfc01b-9b06-4f0f-b4a9-cefd5249a954',
+        id: '2b115fc6-a9b4-4b9a-a03e-1620c20ebfdd',
         lastName: 'Daniel',
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
@@ -5301,7 +5301,7 @@ $request = new Operations\UpdatePropertyResidentRequest(
             ),
         ],
         type: Shared\PropertyResidentType::CoResident,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-31T06:58:43.748Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-31T18:03:59.421Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5334,7 +5334,7 @@ if ($response->propertyResident !== null) {
 
 ## updatePropertyReview
 
-Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5389,13 +5389,13 @@ $request = new Operations\UpdatePropertyReviewRequest(
         ],
         content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
         createdAt: Utils\Utils::parseDateTime('2022-10-17T11:17:07.682Z'),
-        id: '3ad3c29b-2b80-457d-833d-ab7081d66bf7',
+        id: '0547f01e-13de-4cf8-b2c3-b0b8079daea3',
         isPublic: true,
         metadata: [],
         privateFeedback: 'Patria stella magni.',
         rating: 3,
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-30T02:03:15.306Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-31T18:01:19.959Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5428,7 +5428,7 @@ if ($response->propertyReview !== null) {
 
 ## updatePropertyUnit
 
-Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5462,7 +5462,7 @@ $request = new Operations\UpdatePropertyUnitRequest(
         currency: 'USD',
         description: 'Conqueror optio vix fuga voveo.',
         floor: '2',
-        id: '5b21f522-0309-4287-89a3-a1a1eddfcb8f',
+        id: 'a4d466bd-74d2-418e-a5f3-e99d0eddf637',
         imageUrls: [],
         isAvailable: false,
         marketRentAmount: 3829,
@@ -5470,7 +5470,7 @@ $request = new Operations\UpdatePropertyUnitRequest(
         name: '1946',
         squareFeet: 598,
         status: Shared\PropertyUnitStatus::Unavailable,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-21T20:26:49.155Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-23T13:46:28.377Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5503,7 +5503,7 @@ if ($response->propertyUnit !== null) {
 
 ## updatePropertyWorkorder
 
-Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5527,20 +5527,20 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdatePropertyWorkorderRequest(
     propertyWorkorder: new Shared\PropertyWorkorder(
         category: 'General',
-        completedAt: Utils\Utils::parseDateTime('2021-12-14T17:37:31.601Z'),
+        completedAt: Utils\Utils::parseDateTime('2021-12-15T06:20:52.559Z'),
         costAmount: 1363,
         createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
         currency: 'USD',
         description: 'Substantia confido accommodo verumtamen valetudo numquam.',
         dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
-        id: '2a644d91-777c-4d3f-b412-b0d781d7f9b2',
+        id: 'df6a3c5f-fc28-4bb6-ae81-7428fb2fc8de',
         isEntryPermitted: false,
         metadata: [],
         name: 'Broken dishwasher',
         priority: Shared\Priority::High,
         scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
         status: Shared\PropertyWorkorderStatus::Completed,
-        updatedAt: Utils\Utils::parseDateTime('2020-11-28T16:04:13.828Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-11-28T21:22:55.866Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

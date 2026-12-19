@@ -13,7 +13,7 @@
 
 ## createHrisDeduction
 
-Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Returns the created HrisDeduction.
+Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDeduction.
 
 ### Example Usage
 
@@ -43,15 +43,15 @@ $request = new Operations\CreateHrisDeductionRequest(
         employerType: Shared\EmployerType::Percentage,
         frequency: Shared\HrisDeductionFrequency::OneTime,
         garnishmentType: Shared\GarnishmentType::ChildSupport,
-        id: 'd7cf7d7c-26ff-4101-b904-1ad97c4152ab',
+        id: '1bdf3773-9d31-44fa-aacb-f9c2baa18b1c',
         isActive: true,
         loanIdentifier: '9M6VMN15',
         maxAmount: 21794,
         metadata: [],
         notes: 'Tepidus colligo.',
-        startAt: Utils\Utils::parseDateTime('2025-04-27T16:31:39.640Z'),
+        startAt: Utils\Utils::parseDateTime('2025-04-29T05:17:00.235Z'),
         type: Shared\HrisDeductionType::Fixed,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-26T08:03:09.328Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-27T13:45:11.363Z'),
     ),
     connectionId: '<id>',
 );
@@ -184,7 +184,7 @@ if ($response->hrisDeductions !== null) {
 
 ## patchHrisDeduction
 
-Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -214,15 +214,15 @@ $request = new Operations\PatchHrisDeductionRequest(
         employerType: Shared\EmployerType::Percentage,
         frequency: Shared\HrisDeductionFrequency::OneTime,
         garnishmentType: Shared\GarnishmentType::ChildSupport,
-        id: 'ec79b7ee-9a1b-4b62-b7f0-bbe3a7ce3149',
+        id: '21ecb9e5-968b-48f1-8a7d-b120dae09511',
         isActive: true,
         loanIdentifier: '9M6VMN15',
         maxAmount: 21794,
         metadata: [],
         notes: 'Tepidus colligo.',
-        startAt: Utils\Utils::parseDateTime('2025-04-27T16:31:39.645Z'),
+        startAt: Utils\Utils::parseDateTime('2025-04-29T05:17:00.241Z'),
         type: Shared\HrisDeductionType::Fixed,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-26T08:03:09.332Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-27T13:45:11.368Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -306,7 +306,7 @@ if ($response->statusCode === 200) {
 
 ## updateHrisDeduction
 
-Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -336,15 +336,15 @@ $request = new Operations\UpdateHrisDeductionRequest(
         employerType: Shared\EmployerType::Percentage,
         frequency: Shared\HrisDeductionFrequency::OneTime,
         garnishmentType: Shared\GarnishmentType::ChildSupport,
-        id: 'ec79b7ee-9a1b-4b62-b7f0-bbe3a7ce3149',
+        id: '21ecb9e5-968b-48f1-8a7d-b120dae09511',
         isActive: true,
         loanIdentifier: '9M6VMN15',
         maxAmount: 21794,
         metadata: [],
         notes: 'Tepidus colligo.',
-        startAt: Utils\Utils::parseDateTime('2025-04-27T16:31:39.645Z'),
+        startAt: Utils\Utils::parseDateTime('2025-04-29T05:17:00.241Z'),
         type: Shared\HrisDeductionType::Fixed,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-26T08:03:09.332Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-27T13:45:11.368Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

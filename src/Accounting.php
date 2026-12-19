@@ -47,7 +47,7 @@ class Accounting
     /**
      * Create an account
      *
-     * Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingAccount.
+     * Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingAccount.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingAccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingAccountResponse
@@ -117,7 +117,7 @@ class Accounting
     /**
      * Create a bankfeedaccount
      *
-     * Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedaccount.
+     * Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedaccount.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingBankfeedaccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingBankfeedaccountResponse
@@ -187,7 +187,7 @@ class Accounting
     /**
      * Create a bankfeedtransaction
      *
-     * Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedtransaction.
+     * Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedtransaction.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingBankfeedtransactionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingBankfeedtransactionResponse
@@ -257,7 +257,7 @@ class Accounting
     /**
      * Create a bill
      *
-     * Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Returns the created AccountingBill.
+     * Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBill.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingBillRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingBillResponse
@@ -327,7 +327,7 @@ class Accounting
     /**
      * Create a category
      *
-     * Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Returns the created AccountingCategory.
+     * Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCategory.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingCategoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingCategoryResponse
@@ -397,7 +397,7 @@ class Accounting
     /**
      * Create a contact
      *
-     * Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Returns the created AccountingContact.
+     * Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingContact.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingContactResponse
@@ -467,7 +467,7 @@ class Accounting
     /**
      * Create a creditmemo
      *
-     * Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Returns the created AccountingCreditmemo.
+     * Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCreditmemo.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingCreditmemoRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingCreditmemoResponse
@@ -537,7 +537,7 @@ class Accounting
     /**
      * Create an expense
      *
-     * Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpense.
+     * Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpense.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingExpenseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingExpenseResponse
@@ -607,7 +607,7 @@ class Accounting
     /**
      * Create an expensereport
      *
-     * Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpensereport.
+     * Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpensereport.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingExpensereportRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingExpensereportResponse
@@ -677,7 +677,7 @@ class Accounting
     /**
      * Create an invoice
      *
-     * Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Returns the created AccountingInvoice.
+     * Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingInvoice.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingInvoiceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingInvoiceResponse
@@ -747,7 +747,7 @@ class Accounting
     /**
      * Create a journal
      *
-     * Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Returns the created AccountingJournal.
+     * Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingJournal.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingJournalRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingJournalResponse
@@ -817,7 +817,7 @@ class Accounting
     /**
      * Create an order
      *
-     * Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Returns the created AccountingOrder.
+     * Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingOrderResponse
@@ -889,7 +889,7 @@ class Accounting
     /**
      * Create a paymentterm
      *
-     * Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Returns the created AccountingPaymentterm.
+     * Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPaymentterm.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingPaymenttermRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingPaymenttermResponse
@@ -959,7 +959,7 @@ class Accounting
     /**
      * Create a project
      *
-     * Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Returns the created AccountingProject.
+     * Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingProject.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingProjectRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingProjectResponse
@@ -1029,7 +1029,7 @@ class Accounting
     /**
      * Create a purchaseorder
      *
-     * Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingPurchaseorder.
+     * Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPurchaseorder.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingPurchaseorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingPurchaseorderResponse
@@ -1099,7 +1099,7 @@ class Accounting
     /**
      * Create a quote
      *
-     * Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Returns the created AccountingQuote.
+     * Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingQuote.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingQuoteRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingQuoteResponse
@@ -1169,7 +1169,7 @@ class Accounting
     /**
      * Create a salesorder
      *
-     * Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingSalesorder.
+     * Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingSalesorder.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingSalesorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingSalesorderResponse
@@ -1239,7 +1239,7 @@ class Accounting
     /**
      * Create a taxrate
      *
-     * Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Returns the created AccountingTaxrate.
+     * Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTaxrate.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingTaxrateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingTaxrateResponse
@@ -1309,7 +1309,7 @@ class Accounting
     /**
      * Create a transaction
      *
-     * Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingTransaction.
+     * Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTransaction.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingTransactionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingTransactionResponse
@@ -1379,7 +1379,7 @@ class Accounting
     /**
      * Create a vendorcredit
      *
-     * Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Returns the created AccountingVendorcredit.
+     * Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingVendorcredit.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingVendorcreditRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingVendorcreditResponse
@@ -5223,7 +5223,7 @@ class Accounting
     /**
      * Update an account
      *
-     * Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+     * Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingAccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingAccountResponse
@@ -5293,7 +5293,7 @@ class Accounting
     /**
      * Update a bankfeedaccount
      *
-     * Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+     * Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingBankfeedaccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingBankfeedaccountResponse
@@ -5363,7 +5363,7 @@ class Accounting
     /**
      * Update a bankfeedtransaction
      *
-     * Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+     * Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingBankfeedtransactionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingBankfeedtransactionResponse
@@ -5433,7 +5433,7 @@ class Accounting
     /**
      * Update a bill
      *
-     * Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+     * Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingBillRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingBillResponse
@@ -5503,7 +5503,7 @@ class Accounting
     /**
      * Update a category
      *
-     * Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+     * Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingCategoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingCategoryResponse
@@ -5573,7 +5573,7 @@ class Accounting
     /**
      * Update a contact
      *
-     * Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+     * Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingContactResponse
@@ -5643,7 +5643,7 @@ class Accounting
     /**
      * Update a creditmemo
      *
-     * Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+     * Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingCreditmemoRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingCreditmemoResponse
@@ -5713,7 +5713,7 @@ class Accounting
     /**
      * Update an expense
      *
-     * Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+     * Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingExpenseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingExpenseResponse
@@ -5783,7 +5783,7 @@ class Accounting
     /**
      * Update an expensereport
      *
-     * Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+     * Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingExpensereportRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingExpensereportResponse
@@ -5853,7 +5853,7 @@ class Accounting
     /**
      * Update an invoice
      *
-     * Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+     * Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingInvoiceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingInvoiceResponse
@@ -5923,7 +5923,7 @@ class Accounting
     /**
      * Update a journal
      *
-     * Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+     * Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingJournalRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingJournalResponse
@@ -5993,7 +5993,7 @@ class Accounting
     /**
      * Update an order
      *
-     * Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+     * Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingOrderResponse
@@ -6065,7 +6065,7 @@ class Accounting
     /**
      * Update a paymentterm
      *
-     * Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+     * Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingPaymenttermRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingPaymenttermResponse
@@ -6135,7 +6135,7 @@ class Accounting
     /**
      * Update a project
      *
-     * Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+     * Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingProjectRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingProjectResponse
@@ -6205,7 +6205,7 @@ class Accounting
     /**
      * Update a purchaseorder
      *
-     * Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+     * Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingPurchaseorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingPurchaseorderResponse
@@ -6275,7 +6275,7 @@ class Accounting
     /**
      * Update a quote
      *
-     * Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+     * Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingQuoteRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingQuoteResponse
@@ -6345,7 +6345,7 @@ class Accounting
     /**
      * Update a salesorder
      *
-     * Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+     * Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingSalesorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingSalesorderResponse
@@ -6415,7 +6415,7 @@ class Accounting
     /**
      * Update a taxrate
      *
-     * Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+     * Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingTaxrateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingTaxrateResponse
@@ -6485,7 +6485,7 @@ class Accounting
     /**
      * Update a transaction
      *
-     * Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+     * Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingTransactionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingTransactionResponse
@@ -6555,7 +6555,7 @@ class Accounting
     /**
      * Update a vendorcredit
      *
-     * Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+     * Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingVendorcreditRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingVendorcreditResponse
@@ -7867,7 +7867,7 @@ class Accounting
     /**
      * Update an account
      *
-     * Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+     * Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingAccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingAccountResponse
@@ -7937,7 +7937,7 @@ class Accounting
     /**
      * Update a bankfeedaccount
      *
-     * Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+     * Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingBankfeedaccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingBankfeedaccountResponse
@@ -8007,7 +8007,7 @@ class Accounting
     /**
      * Update a bankfeedtransaction
      *
-     * Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+     * Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingBankfeedtransactionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingBankfeedtransactionResponse
@@ -8077,7 +8077,7 @@ class Accounting
     /**
      * Update a bill
      *
-     * Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+     * Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingBillRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingBillResponse
@@ -8147,7 +8147,7 @@ class Accounting
     /**
      * Update a category
      *
-     * Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+     * Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingCategoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingCategoryResponse
@@ -8217,7 +8217,7 @@ class Accounting
     /**
      * Update a contact
      *
-     * Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+     * Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingContactResponse
@@ -8287,7 +8287,7 @@ class Accounting
     /**
      * Update a creditmemo
      *
-     * Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+     * Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingCreditmemoRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingCreditmemoResponse
@@ -8357,7 +8357,7 @@ class Accounting
     /**
      * Update an expense
      *
-     * Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+     * Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingExpenseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingExpenseResponse
@@ -8427,7 +8427,7 @@ class Accounting
     /**
      * Update an expensereport
      *
-     * Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+     * Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingExpensereportRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingExpensereportResponse
@@ -8497,7 +8497,7 @@ class Accounting
     /**
      * Update an invoice
      *
-     * Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+     * Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingInvoiceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingInvoiceResponse
@@ -8567,7 +8567,7 @@ class Accounting
     /**
      * Update a journal
      *
-     * Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+     * Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingJournalRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingJournalResponse
@@ -8637,7 +8637,7 @@ class Accounting
     /**
      * Update an order
      *
-     * Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+     * Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingOrderResponse
@@ -8709,7 +8709,7 @@ class Accounting
     /**
      * Update a paymentterm
      *
-     * Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+     * Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingPaymenttermRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingPaymenttermResponse
@@ -8779,7 +8779,7 @@ class Accounting
     /**
      * Update a project
      *
-     * Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+     * Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingProjectRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingProjectResponse
@@ -8849,7 +8849,7 @@ class Accounting
     /**
      * Update a purchaseorder
      *
-     * Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+     * Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingPurchaseorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingPurchaseorderResponse
@@ -8919,7 +8919,7 @@ class Accounting
     /**
      * Update a quote
      *
-     * Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+     * Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingQuoteRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingQuoteResponse
@@ -8989,7 +8989,7 @@ class Accounting
     /**
      * Update a salesorder
      *
-     * Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+     * Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingSalesorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingSalesorderResponse
@@ -9059,7 +9059,7 @@ class Accounting
     /**
      * Update a taxrate
      *
-     * Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+     * Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingTaxrateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingTaxrateResponse
@@ -9129,7 +9129,7 @@ class Accounting
     /**
      * Update a transaction
      *
-     * Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+     * Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingTransactionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingTransactionResponse
@@ -9199,7 +9199,7 @@ class Accounting
     /**
      * Update a vendorcredit
      *
-     * Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+     * Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingVendorcreditRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingVendorcreditResponse

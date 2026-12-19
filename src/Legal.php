@@ -47,7 +47,7 @@ class Legal
     /**
      * Create an expense
      *
-     * Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Returns the created LegalExpense.
+     * Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalExpense.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLegalExpenseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLegalExpenseResponse
@@ -117,7 +117,7 @@ class Legal
     /**
      * Create a matter
      *
-     * Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Returns the created LegalMatter.
+     * Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalMatter.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLegalMatterRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLegalMatterResponse
@@ -187,7 +187,7 @@ class Legal
     /**
      * Create a practicearea
      *
-     * Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Returns the created LegalPracticearea.
+     * Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalPracticearea.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLegalPracticeareaRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLegalPracticeareaResponse
@@ -257,7 +257,7 @@ class Legal
     /**
      * Create a timeentry
      *
-     * Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Returns the created LegalTimeentry.
+     * Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalTimeentry.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLegalTimeentryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLegalTimeentryResponse
@@ -847,7 +847,7 @@ class Legal
     /**
      * Update an expense
      *
-     * Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+     * Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLegalExpenseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLegalExpenseResponse
@@ -917,7 +917,7 @@ class Legal
     /**
      * Update a matter
      *
-     * Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+     * Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLegalMatterRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLegalMatterResponse
@@ -987,7 +987,7 @@ class Legal
     /**
      * Update a practicearea
      *
-     * Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+     * Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLegalPracticeareaRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLegalPracticeareaResponse
@@ -1057,7 +1057,7 @@ class Legal
     /**
      * Update a timeentry
      *
-     * Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+     * Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLegalTimeentryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLegalTimeentryResponse
@@ -1375,7 +1375,7 @@ class Legal
     /**
      * Update an expense
      *
-     * Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+     * Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLegalExpenseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLegalExpenseResponse
@@ -1445,7 +1445,7 @@ class Legal
     /**
      * Update a matter
      *
-     * Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+     * Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLegalMatterRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLegalMatterResponse
@@ -1515,7 +1515,7 @@ class Legal
     /**
      * Update a practicearea
      *
-     * Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+     * Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLegalPracticeareaRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLegalPracticeareaResponse
@@ -1585,7 +1585,7 @@ class Legal
     /**
      * Update a timeentry
      *
-     * Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+     * Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLegalTimeentryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLegalTimeentryResponse

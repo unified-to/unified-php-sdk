@@ -47,7 +47,7 @@ class Reservation
     /**
      * Create a reservation
      *
-     * Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Returns the created CommerceReservation.
+     * Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReservation.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCommerceReservationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCommerceReservationResponse
@@ -117,7 +117,7 @@ class Reservation
     /**
      * Create a reservation
      *
-     * Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Returns the created PropertyReservation.
+     * Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyReservation.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePropertyReservationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePropertyReservationResponse
@@ -447,7 +447,7 @@ class Reservation
     /**
      * Update a reservation
      *
-     * Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+     * Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCommerceReservationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCommerceReservationResponse
@@ -517,7 +517,7 @@ class Reservation
     /**
      * Update a reservation
      *
-     * Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+     * Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPropertyReservationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPropertyReservationResponse
@@ -711,7 +711,7 @@ class Reservation
     /**
      * Update a reservation
      *
-     * Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+     * Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCommerceReservationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCommerceReservationResponse
@@ -781,7 +781,7 @@ class Reservation
     /**
      * Update a reservation
      *
-     * Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+     * Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePropertyReservationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePropertyReservationResponse

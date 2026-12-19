@@ -35,7 +35,7 @@
 
 ## createPaymentLink
 
-Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Returns the created PaymentLink.
+Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentLink.
 
 ### Example Usage
 
@@ -65,13 +65,13 @@ $request = new Operations\CreatePaymentLinkRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
         currency: 'CAD',
         description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-        id: 'bbd0463c-05c1-440b-bf82-43b59a720a79',
+        id: 'b2528322-ff7f-4525-bc61-69ec8b8f6885',
         isActive: true,
         isChargeableNow: true,
         lineitems: [
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '56439d4a-9d82-48a4-a535-95edbf3e3fa3',
+                id: 'c58c8bfb-d3b9-48e0-b013-eda901d4f4ca',
                 itemDescription: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
                 itemName: 'Electronic Metal Tuna',
                 taxAmount: 0,
@@ -83,7 +83,7 @@ $request = new Operations\CreatePaymentLinkRequest(
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
                 discountAmount: 424.32,
-                id: '5dbe94d1-4753-41a9-9bea-87bbda5aa3fc',
+                id: '8564e58a-8d38-4fa0-8702-055676b8c608',
                 itemDescription: 'Soft Computer designed with Bronze for junior performance',
                 itemName: 'Rustic Concrete Shoes',
                 notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -95,7 +95,7 @@ $request = new Operations\CreatePaymentLinkRequest(
             ),
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '2cdb7f9d-05f9-480f-bfaa-019bec0a0c37',
+                id: 'f425a1cb-1def-4ce2-8967-90e5973e5686',
                 itemDescription: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
                 itemName: 'Intelligent Marble Keyboard',
                 notes: 'Damnatio aut bene.',
@@ -108,8 +108,8 @@ $request = new Operations\CreatePaymentLinkRequest(
         ],
         metadata: [],
         successUrl: 'https://finished-retention.com',
-        updatedAt: Utils\Utils::parseDateTime('2024-04-27T20:59:51.651Z'),
-        url: 'https://pay.example.com/bbd0463c-05c1-440b-bf82-43b59a720a79',
+        updatedAt: Utils\Utils::parseDateTime('2024-04-28T09:16:05.188Z'),
+        url: 'https://pay.example.com/b2528322-ff7f-4525-bc61-69ec8b8f6885',
     ),
     connectionId: '<id>',
 );
@@ -141,7 +141,7 @@ if ($response->paymentLink !== null) {
 
 ## createPaymentPayment
 
-Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider's API. Returns the created PaymentPayment.
+Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentPayment.
 
 ### Example Usage
 
@@ -171,7 +171,7 @@ $request = new Operations\CreatePaymentPaymentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-10T00:19:42.086Z'),
         currency: 'EUR',
         feeAmount: 2055.82,
-        id: 'd8985b93-db82-4478-9754-e27f0a64d133',
+        id: 'd063eb18-dbe3-41fa-8330-1d40e459173b',
         metadata: [],
         netAmount: 68824.18,
         notes: 'Auctus patruus causa vulnus decet thymum curvo eligendi.',
@@ -183,7 +183,7 @@ $request = new Operations\CreatePaymentPaymentRequest(
         tipAmount: 0,
         totalAmount: 70880,
         type: Shared\PaymentPaymentType::Invoice,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-21T05:13:20.033Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-22T18:40:35.103Z'),
     ),
     connectionId: '<id>',
 );
@@ -215,7 +215,7 @@ if ($response->paymentPayment !== null) {
 
 ## createPaymentSubscription
 
-Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Returns the created PaymentSubscription.
+Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentSubscription.
 
 ### Example Usage
 
@@ -244,7 +244,7 @@ $request = new Operations\CreatePaymentSubscriptionRequest(
         currentPeriodStartAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         dayOfMonth: 8,
         description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-        id: 'fdcde89f-e5b3-49fa-b56c-02bf6a92233d',
+        id: '50b4a76a-2596-4426-914b-092107ec6421',
         interval: 1,
         intervalUnit: Shared\IntervalUnit::Year,
         lineitems: [],
@@ -253,7 +253,7 @@ $request = new Operations\CreatePaymentSubscriptionRequest(
         startAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         status: Shared\PaymentSubscriptionStatus::Active,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-11T06:28:06.936Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-11T12:10:29.143Z'),
     ),
     connectionId: '<id>',
 );
@@ -285,7 +285,7 @@ if ($response->paymentSubscription !== null) {
 
 ## createPropertyPayment
 
-Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyPayment.
 
 ### Example Usage
 
@@ -310,14 +310,14 @@ $request = new Operations\CreatePropertyPaymentRequest(
     propertyPayment: new Shared\PropertyPayment(
         createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
         currency: 'USD',
-        id: 'b7c1da9f-a99b-4b91-adcf-33e3099acf5b',
+        id: 'cc8418d9-2437-4360-ad7e-fe2935707ea1',
         metadata: [],
         method: Shared\Method::DebitCard,
         notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
         paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
         status: Shared\PropertyPaymentStatus::Other,
         totalAmount: 4484,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-23T08:31:34.523Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-23T14:27:09.880Z'),
     ),
     connectionId: '<id>',
 );
@@ -955,7 +955,7 @@ if ($response->propertyPayments !== null) {
 
 ## patchPaymentLink
 
-Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -985,13 +985,13 @@ $request = new Operations\PatchPaymentLinkRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
         currency: 'CAD',
         description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-        id: '2549c0f9-adff-4da8-9428-9b5c95c76199',
+        id: '14183744-d6f3-4249-8f15-ff8802c51e64',
         isActive: true,
         isChargeableNow: true,
         lineitems: [
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: 'bb7e5290-0daf-4b6c-b48e-15dbb59e813b',
+                id: 'e3e99e4e-eed2-4737-88e8-ea8c16ce95c6',
                 itemDescription: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
                 itemName: 'Electronic Metal Tuna',
                 taxAmount: 0,
@@ -1003,7 +1003,7 @@ $request = new Operations\PatchPaymentLinkRequest(
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
                 discountAmount: 424.32,
-                id: '6b45c540-9b9a-4973-b50c-00abae11ec9e',
+                id: '0f8bab76-0653-4220-b6ea-21fdc820fc2d',
                 itemDescription: 'Soft Computer designed with Bronze for junior performance',
                 itemName: 'Rustic Concrete Shoes',
                 notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -1015,7 +1015,7 @@ $request = new Operations\PatchPaymentLinkRequest(
             ),
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '73ea1b83-7a4d-488b-95dc-432746643ec1',
+                id: 'acf7e3f3-b846-445c-a6f7-40024a531fca',
                 itemDescription: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
                 itemName: 'Intelligent Marble Keyboard',
                 notes: 'Damnatio aut bene.',
@@ -1028,8 +1028,8 @@ $request = new Operations\PatchPaymentLinkRequest(
         ],
         metadata: [],
         successUrl: 'https://finished-retention.com',
-        updatedAt: Utils\Utils::parseDateTime('2024-04-27T20:59:51.653Z'),
-        url: 'https://pay.example.com/2549c0f9-adff-4da8-9428-9b5c95c76199',
+        updatedAt: Utils\Utils::parseDateTime('2024-04-28T09:16:05.190Z'),
+        url: 'https://pay.example.com/14183744-d6f3-4249-8f15-ff8802c51e64',
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1062,7 +1062,7 @@ if ($response->paymentLink !== null) {
 
 ## patchPaymentPayment
 
-Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body.
+Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1092,7 +1092,7 @@ $request = new Operations\PatchPaymentPaymentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-10T00:19:42.086Z'),
         currency: 'EUR',
         feeAmount: 2055.82,
-        id: '485cb224-168a-4b56-b4fa-7c1da290a3a5',
+        id: 'e9ff1363-bf86-472e-9162-7cdd6a0df464',
         metadata: [],
         netAmount: 68824.18,
         notes: 'Auctus patruus causa vulnus decet thymum curvo eligendi.',
@@ -1104,7 +1104,7 @@ $request = new Operations\PatchPaymentPaymentRequest(
         tipAmount: 0,
         totalAmount: 70880,
         type: Shared\PaymentPaymentType::Invoice,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-21T05:13:20.042Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-22T18:40:35.114Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1137,7 +1137,7 @@ if ($response->paymentPayment !== null) {
 
 ## patchPaymentSubscription
 
-Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1166,7 +1166,7 @@ $request = new Operations\PatchPaymentSubscriptionRequest(
         currentPeriodStartAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         dayOfMonth: 8,
         description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-        id: 'fc48d2d6-b271-417c-9fff-b478b4eda02c',
+        id: 'b4f95440-c36f-402b-b963-147fa3f31be4',
         interval: 1,
         intervalUnit: Shared\IntervalUnit::Year,
         lineitems: [],
@@ -1175,7 +1175,7 @@ $request = new Operations\PatchPaymentSubscriptionRequest(
         startAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         status: Shared\PaymentSubscriptionStatus::Active,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-11T06:28:06.937Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-11T12:10:29.144Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1208,7 +1208,7 @@ if ($response->paymentSubscription !== null) {
 
 ## patchPropertyPayment
 
-Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1233,14 +1233,14 @@ $request = new Operations\PatchPropertyPaymentRequest(
     propertyPayment: new Shared\PropertyPayment(
         createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
         currency: 'USD',
-        id: '7bf6c09f-4fb4-4303-b312-cba81e0adc2a',
+        id: '926ade1a-e9e4-4b8c-a754-90463177733d',
         metadata: [],
         method: Shared\Method::DebitCard,
         notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
         paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
         status: Shared\PropertyPaymentStatus::Other,
         totalAmount: 4484,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-23T08:31:34.524Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-23T14:27:09.880Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1477,7 +1477,7 @@ if ($response->statusCode === 200) {
 
 ## updatePaymentLink
 
-Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1507,13 +1507,13 @@ $request = new Operations\UpdatePaymentLinkRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
         currency: 'CAD',
         description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-        id: '2549c0f9-adff-4da8-9428-9b5c95c76199',
+        id: '14183744-d6f3-4249-8f15-ff8802c51e64',
         isActive: true,
         isChargeableNow: true,
         lineitems: [
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: 'bb7e5290-0daf-4b6c-b48e-15dbb59e813b',
+                id: 'e3e99e4e-eed2-4737-88e8-ea8c16ce95c6',
                 itemDescription: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
                 itemName: 'Electronic Metal Tuna',
                 taxAmount: 0,
@@ -1525,7 +1525,7 @@ $request = new Operations\UpdatePaymentLinkRequest(
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
                 discountAmount: 424.32,
-                id: '6b45c540-9b9a-4973-b50c-00abae11ec9e',
+                id: '0f8bab76-0653-4220-b6ea-21fdc820fc2d',
                 itemDescription: 'Soft Computer designed with Bronze for junior performance',
                 itemName: 'Rustic Concrete Shoes',
                 notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -1537,7 +1537,7 @@ $request = new Operations\UpdatePaymentLinkRequest(
             ),
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '73ea1b83-7a4d-488b-95dc-432746643ec1',
+                id: 'acf7e3f3-b846-445c-a6f7-40024a531fca',
                 itemDescription: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
                 itemName: 'Intelligent Marble Keyboard',
                 notes: 'Damnatio aut bene.',
@@ -1550,8 +1550,8 @@ $request = new Operations\UpdatePaymentLinkRequest(
         ],
         metadata: [],
         successUrl: 'https://finished-retention.com',
-        updatedAt: Utils\Utils::parseDateTime('2024-04-27T20:59:51.653Z'),
-        url: 'https://pay.example.com/2549c0f9-adff-4da8-9428-9b5c95c76199',
+        updatedAt: Utils\Utils::parseDateTime('2024-04-28T09:16:05.190Z'),
+        url: 'https://pay.example.com/14183744-d6f3-4249-8f15-ff8802c51e64',
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1584,7 +1584,7 @@ if ($response->paymentLink !== null) {
 
 ## updatePaymentPayment
 
-Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body.
+Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1614,7 +1614,7 @@ $request = new Operations\UpdatePaymentPaymentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-10T00:19:42.086Z'),
         currency: 'EUR',
         feeAmount: 2055.82,
-        id: '485cb224-168a-4b56-b4fa-7c1da290a3a5',
+        id: 'e9ff1363-bf86-472e-9162-7cdd6a0df464',
         metadata: [],
         netAmount: 68824.18,
         notes: 'Auctus patruus causa vulnus decet thymum curvo eligendi.',
@@ -1626,7 +1626,7 @@ $request = new Operations\UpdatePaymentPaymentRequest(
         tipAmount: 0,
         totalAmount: 70880,
         type: Shared\PaymentPaymentType::Invoice,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-21T05:13:20.042Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-22T18:40:35.114Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1659,7 +1659,7 @@ if ($response->paymentPayment !== null) {
 
 ## updatePaymentSubscription
 
-Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1688,7 +1688,7 @@ $request = new Operations\UpdatePaymentSubscriptionRequest(
         currentPeriodStartAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         dayOfMonth: 8,
         description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-        id: 'fc48d2d6-b271-417c-9fff-b478b4eda02c',
+        id: 'b4f95440-c36f-402b-b963-147fa3f31be4',
         interval: 1,
         intervalUnit: Shared\IntervalUnit::Year,
         lineitems: [],
@@ -1697,7 +1697,7 @@ $request = new Operations\UpdatePaymentSubscriptionRequest(
         startAt: Utils\Utils::parseDateTime('2023-05-08T10:11:03.414Z'),
         status: Shared\PaymentSubscriptionStatus::Active,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-11T06:28:06.937Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-11T12:10:29.144Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1730,7 +1730,7 @@ if ($response->paymentSubscription !== null) {
 
 ## updatePropertyPayment
 
-Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1755,14 +1755,14 @@ $request = new Operations\UpdatePropertyPaymentRequest(
     propertyPayment: new Shared\PropertyPayment(
         createdAt: Utils\Utils::parseDateTime('2021-04-12T17:20:54.352Z'),
         currency: 'USD',
-        id: '7bf6c09f-4fb4-4303-b312-cba81e0adc2a',
+        id: '926ade1a-e9e4-4b8c-a754-90463177733d',
         metadata: [],
         method: Shared\Method::DebitCard,
         notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
         paidAt: Utils\Utils::parseDateTime('2023-12-18T07:11:07.579Z'),
         status: Shared\PropertyPaymentStatus::Other,
         totalAmount: 4484,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-23T08:31:34.524Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-23T14:27:09.880Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

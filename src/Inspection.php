@@ -47,7 +47,7 @@ class Inspection
     /**
      * Create an inspection
      *
-     * Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Returns the created QmsInspection.
+     * Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsInspection.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateQmsInspectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateQmsInspectionResponse
@@ -247,7 +247,7 @@ class Inspection
     /**
      * Update an inspection
      *
-     * Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+     * Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchQmsInspectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchQmsInspectionResponse
@@ -317,7 +317,7 @@ class Inspection
     /**
      * Update an inspection
      *
-     * Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+     * Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateQmsInspectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateQmsInspectionResponse

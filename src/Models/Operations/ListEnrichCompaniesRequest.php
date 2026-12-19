@@ -20,6 +20,14 @@ class ListEnrichCompaniesRequest
     public string $connectionId;
 
     /**
+     * The company's country (an ISO 3166-1 alpha-2 code or a name), to narrow the lookup; required by some integrations
+     *
+     * @var ?string $country
+     */
+    #[SpeakeasyMetadata('queryParam:style=form,explode=true,name=country')]
+    public ?string $country = null;
+
+    /**
      * The domain of the company to search
      *
      * @var ?string $domain
@@ -37,13 +45,15 @@ class ListEnrichCompaniesRequest
 
     /**
      * @param  string  $connectionId
+     * @param  ?string  $country
      * @param  ?string  $domain
      * @param  ?string  $name
      * @phpstan-pure
      */
-    public function __construct(string $connectionId, ?string $domain = null, ?string $name = null)
+    public function __construct(string $connectionId, ?string $country = null, ?string $domain = null, ?string $name = null)
     {
         $this->connectionId = $connectionId;
+        $this->country = $country;
         $this->domain = $domain;
         $this->name = $name;
     }

@@ -12,7 +12,7 @@
 
 ## createHealthcareObservation
 
-Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Returns the created HealthcareObservation.
+Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareObservation.
 
 ### Example Usage
 
@@ -67,15 +67,15 @@ $request = new Operations\CreateHealthcareObservationRequest(
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2022-12-06T21:34:04.293Z'),
-        id: 'd0d7ad4a-f7fb-474a-bd13-2e4e9d97c5dc',
+        id: '4189e92c-37f0-436f-a984-524fcfd032d2',
         interpretation: Shared\Interpretation::CriticalHigh,
-        issuedAt: Utils\Utils::parseDateTime('2025-06-16T03:34:29.175Z'),
+        issuedAt: Utils\Utils::parseDateTime('2025-06-17T09:50:28.290Z'),
         metadata: [],
         name: 'Blood pressure panel',
-        observedAt: Utils\Utils::parseDateTime('2025-02-20T09:30:53.220Z'),
+        observedAt: Utils\Utils::parseDateTime('2025-02-21T11:58:56.774Z'),
         status: Shared\HealthcareObservationStatus::Corrected,
         type: Shared\HealthcareObservationType::VitalSigns,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-11T17:47:50.851Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-13T10:52:49.633Z'),
     ),
     connectionId: '<id>',
 );

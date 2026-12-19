@@ -47,7 +47,7 @@ class Scorecard
     /**
      * Create a scorecard
      *
-     * Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Returns the created AtsScorecard.
+     * Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsScorecard.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsScorecardRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsScorecardResponse
@@ -377,7 +377,7 @@ class Scorecard
     /**
      * Update a scorecard
      *
-     * Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+     * Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsScorecardRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsScorecardResponse
@@ -509,7 +509,7 @@ class Scorecard
     /**
      * Update a scorecard
      *
-     * Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+     * Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsScorecardRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsScorecardResponse

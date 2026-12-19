@@ -13,7 +13,7 @@
 
 ## createHrisBenefit
 
-Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Returns the created HrisBenefit.
+Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBenefit.
 
 ### Example Usage
 
@@ -45,13 +45,13 @@ $request = new Operations\CreateHrisBenefitRequest(
         employerContributionMaxAmount: 179093,
         employerContributionType: Shared\EmployerContributionType::Percentage,
         frequency: Shared\HrisBenefitFrequency::Month,
-        id: 'be2e4272-5291-4171-b21d-fd7f9c62eb02',
+        id: 'bfe7c8b2-10fc-437d-8ff5-01c1e71169c1',
         isActive: false,
         metadata: [],
         name: 'Unbranded Wooden Keyboard',
         tax: Shared\Tax::PreTax,
         type: Shared\HrisBenefitType::EmployerTaxContribution,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-08T16:34:52.992Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-10T06:48:42.496Z'),
     ),
     connectionId: '<id>',
 );
@@ -184,7 +184,7 @@ if ($response->hrisBenefits !== null) {
 
 ## patchHrisBenefit
 
-Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -216,13 +216,13 @@ $request = new Operations\PatchHrisBenefitRequest(
         employerContributionMaxAmount: 179093,
         employerContributionType: Shared\EmployerContributionType::Percentage,
         frequency: Shared\HrisBenefitFrequency::Month,
-        id: '4bb86a17-c92f-4568-9598-e6ea6ef97697',
+        id: 'd08b0686-8c29-4f18-8bec-337e2c8d798f',
         isActive: false,
         metadata: [],
         name: 'Unbranded Wooden Keyboard',
         tax: Shared\Tax::PreTax,
         type: Shared\HrisBenefitType::EmployerTaxContribution,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-08T16:34:52.998Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-10T06:48:42.504Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -306,7 +306,7 @@ if ($response->statusCode === 200) {
 
 ## updateHrisBenefit
 
-Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -338,13 +338,13 @@ $request = new Operations\UpdateHrisBenefitRequest(
         employerContributionMaxAmount: 179093,
         employerContributionType: Shared\EmployerContributionType::Percentage,
         frequency: Shared\HrisBenefitFrequency::Month,
-        id: '4bb86a17-c92f-4568-9598-e6ea6ef97697',
+        id: 'd08b0686-8c29-4f18-8bec-337e2c8d798f',
         isActive: false,
         metadata: [],
         name: 'Unbranded Wooden Keyboard',
         tax: Shared\Tax::PreTax,
         type: Shared\HrisBenefitType::EmployerTaxContribution,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-08T16:34:52.998Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-10T06:48:42.504Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

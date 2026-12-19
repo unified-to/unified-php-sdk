@@ -13,7 +13,7 @@
 
 ## createFormsForm
 
-Creates a FormsForm. Provide the unified FormsForm fields in the request body; they are mapped to the provider's API. Returns the created FormsForm.
+Creates a FormsForm. Provide the unified FormsForm fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created FormsForm.
 
 ### Example Usage
 
@@ -42,24 +42,24 @@ $request = new Operations\CreateFormsFormRequest(
         fields: [
             new Shared\FormField(
                 createdAt: Utils\Utils::parseDateTime('2023-10-05T21:34:29.094Z'),
-                id: 'ca7aa785-4f4b-4556-873d-4c712ba9fe17',
+                id: 'e3f8badf-bf94-4525-bd5a-5e5274d61249',
                 isActive: true,
                 isRequired: true,
                 maxLength: 146,
                 name: 'voluntarius argumentum decumbo',
                 order: 0,
                 type: Shared\FormFieldType::Textarea,
-                updatedAt: Utils\Utils::parseDateTime('2025-05-27T22:28:22.300Z'),
+                updatedAt: Utils\Utils::parseDateTime('2025-05-28T23:16:23.308Z'),
             ),
             new Shared\FormField(
                 createdAt: Utils\Utils::parseDateTime('2023-10-05T21:34:29.094Z'),
-                id: '28f36c03-1805-4cd8-8721-3b75684b9e0f',
+                id: '990caaa1-ebda-4678-8b88-4f4498682c7e',
                 isActive: true,
                 isRequired: false,
                 name: 'desidero clibanus calcar',
                 order: 1,
                 type: Shared\FormFieldType::Textarea,
-                updatedAt: Utils\Utils::parseDateTime('2024-09-19T04:51:55.015Z'),
+                updatedAt: Utils\Utils::parseDateTime('2024-09-19T19:18:08.761Z'),
             ),
             new Shared\FormField(
                 choices: [
@@ -71,36 +71,36 @@ $request = new Operations\CreateFormsFormRequest(
                 ],
                 createdAt: Utils\Utils::parseDateTime('2023-10-05T21:34:29.094Z'),
                 defaultValue: 'fugiat',
-                id: '43a91497-ca5f-4f37-8a5f-51c4bc03aa42',
+                id: '84f7ab5a-06d8-47f4-b321-15bcb18c769e',
                 isActive: true,
                 isRequired: false,
                 name: 'consequatur error cena',
                 order: 2,
                 type: Shared\FormFieldType::MultipleSelect,
-                updatedAt: Utils\Utils::parseDateTime('2024-03-04T17:01:03.540Z'),
+                updatedAt: Utils\Utils::parseDateTime('2024-03-04T23:15:02.940Z'),
             ),
             new Shared\FormField(
                 createdAt: Utils\Utils::parseDateTime('2023-10-05T21:34:29.094Z'),
                 description: 'Aurum voluptatum placeat audax tripudio amo.',
-                id: '124ecff9-fca3-479c-b7e5-8e24343c8d91',
+                id: 'dcf83771-ad4f-4b52-be15-f1d08287dff9',
                 isActive: true,
                 isRequired: false,
                 name: 'audentia subseco antepono',
                 order: 3,
                 type: Shared\FormFieldType::Textarea,
-                updatedAt: Utils\Utils::parseDateTime('2024-12-18T21:01:55.335Z'),
+                updatedAt: Utils\Utils::parseDateTime('2024-12-19T15:13:00.626Z'),
             ),
         ],
         hasMultipleSubmissions: false,
         hasProgressBar: false,
         hasShuffleQuestions: true,
-        id: '971f7afd-1d99-40e2-bd80-d5b7b80760da',
+        id: '4b0dd51c-8998-4e76-9b10-3eba64fd70c9',
         isActive: false,
         metadata: [],
         name: 'tandem tracto vivo Form',
         publishedUrl: 'https://massive-blowgun.info',
         responseCount: 423,
-        updatedAt: Utils\Utils::parseDateTime('2024-09-10T09:50:04.954Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-10T23:54:30.378Z'),
     ),
     connectionId: '<id>',
 );
@@ -233,7 +233,7 @@ if ($response->formsForms !== null) {
 
 ## patchFormsForm
 
-Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body.
+Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -262,24 +262,24 @@ $request = new Operations\PatchFormsFormRequest(
         fields: [
             new Shared\FormField(
                 createdAt: Utils\Utils::parseDateTime('2023-10-05T21:34:29.094Z'),
-                id: '0956a1cc-0a98-4ae2-bd73-7608435cb471',
+                id: '04f9d3e1-4bc8-4fe5-853a-e47e50ac0ddd',
                 isActive: true,
                 isRequired: true,
                 maxLength: 146,
                 name: 'voluntarius argumentum decumbo',
                 order: 0,
                 type: Shared\FormFieldType::Textarea,
-                updatedAt: Utils\Utils::parseDateTime('2025-05-27T22:28:22.311Z'),
+                updatedAt: Utils\Utils::parseDateTime('2025-05-28T23:16:23.313Z'),
             ),
             new Shared\FormField(
                 createdAt: Utils\Utils::parseDateTime('2023-10-05T21:34:29.094Z'),
-                id: 'e52c0a35-9e9e-4a98-90fa-207da9c9bcb0',
+                id: 'ac602a9c-4741-47ea-8eae-bc982b726e61',
                 isActive: true,
                 isRequired: false,
                 name: 'desidero clibanus calcar',
                 order: 1,
                 type: Shared\FormFieldType::Textarea,
-                updatedAt: Utils\Utils::parseDateTime('2024-09-19T04:51:55.021Z'),
+                updatedAt: Utils\Utils::parseDateTime('2024-09-19T19:18:08.764Z'),
             ),
             new Shared\FormField(
                 choices: [
@@ -291,36 +291,36 @@ $request = new Operations\PatchFormsFormRequest(
                 ],
                 createdAt: Utils\Utils::parseDateTime('2023-10-05T21:34:29.094Z'),
                 defaultValue: 'fugiat',
-                id: 'a143e0ae-080c-4e0b-83d5-a4bdb4d4bdb5',
+                id: '84687132-0eef-4e47-8108-4567e6809811',
                 isActive: true,
                 isRequired: false,
                 name: 'consequatur error cena',
                 order: 2,
                 type: Shared\FormFieldType::MultipleSelect,
-                updatedAt: Utils\Utils::parseDateTime('2024-03-04T17:01:03.543Z'),
+                updatedAt: Utils\Utils::parseDateTime('2024-03-04T23:15:02.941Z'),
             ),
             new Shared\FormField(
                 createdAt: Utils\Utils::parseDateTime('2023-10-05T21:34:29.094Z'),
                 description: 'Aurum voluptatum placeat audax tripudio amo.',
-                id: 'ae76d7f4-195e-4b2a-bf1e-631f4efd4c12',
+                id: 'cca7b305-59b3-4a58-852e-ee1e38eb4af7',
                 isActive: true,
                 isRequired: false,
                 name: 'audentia subseco antepono',
                 order: 3,
                 type: Shared\FormFieldType::Textarea,
-                updatedAt: Utils\Utils::parseDateTime('2024-12-18T21:01:55.343Z'),
+                updatedAt: Utils\Utils::parseDateTime('2024-12-19T15:13:00.630Z'),
             ),
         ],
         hasMultipleSubmissions: false,
         hasProgressBar: false,
         hasShuffleQuestions: true,
-        id: 'f271de16-2e05-4dd5-87c9-58d44be9977a',
+        id: 'fd88105a-e061-4de5-a4ba-40f978f5d65d',
         isActive: false,
         metadata: [],
         name: 'tandem tracto vivo Form',
         publishedUrl: 'https://massive-blowgun.info',
         responseCount: 423,
-        updatedAt: Utils\Utils::parseDateTime('2024-09-10T09:50:04.960Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-10T23:54:30.380Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -404,7 +404,7 @@ if ($response->statusCode === 200) {
 
 ## updateFormsForm
 
-Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body.
+Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -433,24 +433,24 @@ $request = new Operations\UpdateFormsFormRequest(
         fields: [
             new Shared\FormField(
                 createdAt: Utils\Utils::parseDateTime('2023-10-05T21:34:29.094Z'),
-                id: '0956a1cc-0a98-4ae2-bd73-7608435cb471',
+                id: '04f9d3e1-4bc8-4fe5-853a-e47e50ac0ddd',
                 isActive: true,
                 isRequired: true,
                 maxLength: 146,
                 name: 'voluntarius argumentum decumbo',
                 order: 0,
                 type: Shared\FormFieldType::Textarea,
-                updatedAt: Utils\Utils::parseDateTime('2025-05-27T22:28:22.311Z'),
+                updatedAt: Utils\Utils::parseDateTime('2025-05-28T23:16:23.313Z'),
             ),
             new Shared\FormField(
                 createdAt: Utils\Utils::parseDateTime('2023-10-05T21:34:29.094Z'),
-                id: 'e52c0a35-9e9e-4a98-90fa-207da9c9bcb0',
+                id: 'ac602a9c-4741-47ea-8eae-bc982b726e61',
                 isActive: true,
                 isRequired: false,
                 name: 'desidero clibanus calcar',
                 order: 1,
                 type: Shared\FormFieldType::Textarea,
-                updatedAt: Utils\Utils::parseDateTime('2024-09-19T04:51:55.021Z'),
+                updatedAt: Utils\Utils::parseDateTime('2024-09-19T19:18:08.764Z'),
             ),
             new Shared\FormField(
                 choices: [
@@ -462,36 +462,36 @@ $request = new Operations\UpdateFormsFormRequest(
                 ],
                 createdAt: Utils\Utils::parseDateTime('2023-10-05T21:34:29.094Z'),
                 defaultValue: 'fugiat',
-                id: 'a143e0ae-080c-4e0b-83d5-a4bdb4d4bdb5',
+                id: '84687132-0eef-4e47-8108-4567e6809811',
                 isActive: true,
                 isRequired: false,
                 name: 'consequatur error cena',
                 order: 2,
                 type: Shared\FormFieldType::MultipleSelect,
-                updatedAt: Utils\Utils::parseDateTime('2024-03-04T17:01:03.543Z'),
+                updatedAt: Utils\Utils::parseDateTime('2024-03-04T23:15:02.941Z'),
             ),
             new Shared\FormField(
                 createdAt: Utils\Utils::parseDateTime('2023-10-05T21:34:29.094Z'),
                 description: 'Aurum voluptatum placeat audax tripudio amo.',
-                id: 'ae76d7f4-195e-4b2a-bf1e-631f4efd4c12',
+                id: 'cca7b305-59b3-4a58-852e-ee1e38eb4af7',
                 isActive: true,
                 isRequired: false,
                 name: 'audentia subseco antepono',
                 order: 3,
                 type: Shared\FormFieldType::Textarea,
-                updatedAt: Utils\Utils::parseDateTime('2024-12-18T21:01:55.343Z'),
+                updatedAt: Utils\Utils::parseDateTime('2024-12-19T15:13:00.630Z'),
             ),
         ],
         hasMultipleSubmissions: false,
         hasProgressBar: false,
         hasShuffleQuestions: true,
-        id: 'f271de16-2e05-4dd5-87c9-58d44be9977a',
+        id: 'fd88105a-e061-4de5-a4ba-40f978f5d65d',
         isActive: false,
         metadata: [],
         name: 'tandem tracto vivo Form',
         publishedUrl: 'https://massive-blowgun.info',
         responseCount: 423,
-        updatedAt: Utils\Utils::parseDateTime('2024-09-10T09:50:04.960Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-10T23:54:30.380Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

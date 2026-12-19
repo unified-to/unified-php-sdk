@@ -13,7 +13,7 @@
 
 ## createComputeVolume
 
-Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Returns the created ComputeVolume.
+Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeVolume.
 
 ### Example Usage
 
@@ -37,14 +37,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateComputeVolumeRequest(
     computeVolume: new Shared\ComputeVolume(
         createdAt: Utils\Utils::parseDateTime('2022-11-15T15:12:48.055Z'),
-        id: '2efd1eeb-1d6d-43ac-a7c9-24128e6cc9d1',
+        id: '9086e711-06c4-461f-8d36-4307069bdf3b',
         instanceIds: [],
         metadata: [],
         name: 'vol-accommodo',
         sizeMb: 1024000,
         status: Shared\ComputeVolumeStatus::Other,
         type: Shared\ComputeVolumeType::HighPerformance,
-        updatedAt: Utils\Utils::parseDateTime('2024-02-27T19:40:21.687Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-02-28T10:51:03.687Z'),
         usedMb: 524986,
     ),
     connectionId: '<id>',
@@ -178,7 +178,7 @@ if ($response->computeVolumes !== null) {
 
 ## patchComputeVolume
 
-Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -202,14 +202,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchComputeVolumeRequest(
     computeVolume: new Shared\ComputeVolume(
         createdAt: Utils\Utils::parseDateTime('2022-11-15T15:12:48.055Z'),
-        id: 'b05c1f7a-f683-45a0-86ac-ecd91ac55635',
+        id: '763a758a-6346-4936-801b-23711bad3b9c',
         instanceIds: [],
         metadata: [],
         name: 'vol-accommodo',
         sizeMb: 1024000,
         status: Shared\ComputeVolumeStatus::Other,
         type: Shared\ComputeVolumeType::HighPerformance,
-        updatedAt: Utils\Utils::parseDateTime('2024-02-27T19:40:21.688Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-02-28T10:51:03.688Z'),
         usedMb: 524986,
     ),
     connectionId: '<id>',
@@ -294,7 +294,7 @@ if ($response->statusCode === 200) {
 
 ## updateComputeVolume
 
-Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -318,14 +318,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateComputeVolumeRequest(
     computeVolume: new Shared\ComputeVolume(
         createdAt: Utils\Utils::parseDateTime('2022-11-15T15:12:48.055Z'),
-        id: 'b05c1f7a-f683-45a0-86ac-ecd91ac55635',
+        id: '763a758a-6346-4936-801b-23711bad3b9c',
         instanceIds: [],
         metadata: [],
         name: 'vol-accommodo',
         sizeMb: 1024000,
         status: Shared\ComputeVolumeStatus::Other,
         type: Shared\ComputeVolumeType::HighPerformance,
-        updatedAt: Utils\Utils::parseDateTime('2024-02-27T19:40:21.688Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-02-28T10:51:03.688Z'),
         usedMb: 524986,
     ),
     connectionId: '<id>',

@@ -43,7 +43,7 @@
 
 ## createDmsAppointment
 
-Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Returns the created DmsAppointment.
+Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsAppointment.
 
 ### Example Usage
 
@@ -67,37 +67,37 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateDmsAppointmentRequest(
     dmsAppointment: new Shared\DmsAppointment(
         createdAt: Utils\Utils::parseDateTime('2023-10-16T02:56:45.127Z'),
-        endAt: Utils\Utils::parseDateTime('2026-05-24T11:53:05.286Z'),
-        id: '11af471e-5c41-466e-b4d1-d999fa31dce7',
+        endAt: Utils\Utils::parseDateTime('2026-05-26T03:32:28.520Z'),
+        id: '1d5fdc6a-9847-4c0b-b874-3b4e6fc7c434',
         metadata: [],
         notes: 'Soluta conitor timidus confero.',
         number: 'A541909',
         services: [
             new Shared\DmsAppointmentService(
-                id: 'c5bb7847-bcef-4f3a-8ee0-0040560ff8b8',
+                id: '46d3c4bb-cd77-427b-b939-ffa7c0a53c1e',
                 name: 'Customer concern',
                 payType: Shared\PayType::Warranty,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Check engine light on',
-                id: '55f28049-7999-4075-84f8-fb2284f16064',
+                id: '20e65f71-be8f-40fe-b697-2e7bb7d33593',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Due for service',
-                id: '848fb0bc-5dc5-400b-9576-c663b3764c99',
+                id: 'e685af4c-d300-4074-8232-d4ffc10016f4',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2026-05-24T04:53:05.286Z'),
+        startAt: Utils\Utils::parseDateTime('2026-05-25T20:32:28.520Z'),
         status: Shared\DmsAppointmentStatus::Cancelled,
         transportType: Shared\TransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-16T03:04:34.746Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-17T01:55:33.824Z'),
     ),
     connectionId: '<id>',
 );
@@ -129,7 +129,7 @@ if ($response->dmsAppointment !== null) {
 
 ## createDmsOpcode
 
-Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Returns the created DmsOpcode.
+Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsOpcode.
 
 ### Example Usage
 
@@ -159,7 +159,7 @@ $request = new Operations\CreateDmsOpcodeRequest(
         description: 'Oil and filter change',
         estimatedHours: 3.2,
         flatRateHours: 3.5,
-        id: '29363da6-e770-4ba7-bb50-c8f41b639187',
+        id: '4270a98b-e460-4d00-be8c-8679479e5069',
         isActive: true,
         laborRateAmount: 216,
         metadata: [],
@@ -168,7 +168,7 @@ $request = new Operations\CreateDmsOpcodeRequest(
         payType: Shared\DmsOpcodePayType::Customer,
         skillCode: 'A',
         type: Shared\DmsOpcodeType::Labor,
-        updatedAt: Utils\Utils::parseDateTime('2021-11-06T09:38:44.582Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-11-06T16:17:04.616Z'),
     ),
     connectionId: '<id>',
 );
@@ -200,7 +200,7 @@ if ($response->dmsOpcode !== null) {
 
 ## createDmsPart
 
-Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Returns the created DmsPart.
+Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPart.
 
 ### Example Usage
 
@@ -231,8 +231,8 @@ $request = new Operations\CreateDmsPartRequest(
         createdAt: Utils\Utils::parseDateTime('2020-07-02T08:18:03.858Z'),
         currency: 'USD',
         description: 'Cabin filter',
-        id: '6865e0b3-ae34-4053-8886-d82f2580559f',
-        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T09:59:50.121Z'),
+        id: '94f988d0-b3bb-4ffe-a61d-993f9de5360d',
+        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T12:57:59.860Z'),
         listPriceAmount: 39.61,
         manufacturerCode: 'TOY',
         maxStockQuantity: 21,
@@ -245,7 +245,7 @@ $request = new Operations\CreateDmsPartRequest(
         quantityOnOrder: 14,
         sourceCode: '30',
         tradePriceAmount: 29.05,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-03T20:42:02.373Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-04T22:16:34.785Z'),
     ),
     connectionId: '<id>',
 );
@@ -277,7 +277,7 @@ if ($response->dmsPart !== null) {
 
 ## createDmsPartsale
 
-Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Returns the created DmsPartsale.
+Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPartsale.
 
 ### Example Usage
 
@@ -305,10 +305,10 @@ $request = new Operations\CreateDmsPartsaleRequest(
         currency: 'USD',
         discountAmount: 0,
         freightAmount: 0,
-        id: '7384ba17-8c44-4d09-914c-f920dc2d0372',
+        id: '0b998ad0-da63-4572-8892-d4896d95505b',
         lines: [
             new Shared\DmsPartline(
-                id: '1f50fa05-192b-47a1-8200-d70d067dfdce',
+                id: '4d0f5888-a2da-4017-8b5a-aec69559dfd2',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 5,
                 quantityOrdered: 5,
@@ -316,7 +316,7 @@ $request = new Operations\CreateDmsPartsaleRequest(
                 unitPriceAmount: 98.29,
             ),
             new Shared\DmsPartline(
-                id: '5702027f-0645-4982-a3c7-cb666e930ba2',
+                id: 'd66aaa1a-fb9f-4e45-80e4-a437bd1413fa',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 2,
                 quantityOrdered: 2,
@@ -324,7 +324,7 @@ $request = new Operations\CreateDmsPartsaleRequest(
                 unitPriceAmount: 120.45,
             ),
             new Shared\DmsPartline(
-                id: '5b5cc1ee-c327-4f14-a3c1-f86c5504506c',
+                id: '8bc71386-a6f8-4582-afb0-8367170fe479',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 3,
                 quantityOrdered: 3,
@@ -340,7 +340,7 @@ $request = new Operations\CreateDmsPartsaleRequest(
         taxAmount: 68.73,
         totalAmount: 1050.62,
         type: Shared\DmsPartsaleType::Sale,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-05T01:05:53.186Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-06T17:01:00.230Z'),
     ),
     connectionId: '<id>',
 );
@@ -372,7 +372,7 @@ if ($response->dmsPartsale !== null) {
 
 ## createDmsRepairorder
 
-Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are mapped to the provider's API. Returns the created DmsRepairorder.
+Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsRepairorder.
 
 ### Example Usage
 
@@ -396,23 +396,23 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateDmsRepairorderRequest(
     dmsRepairorder: new Shared\DmsRepairorder(
         balanceAmount: 3193.86,
-        completedAt: Utils\Utils::parseDateTime('2026-12-03T15:13:21.674Z'),
+        completedAt: Utils\Utils::parseDateTime('2026-12-05T15:04:29.539Z'),
         createdAt: Utils\Utils::parseDateTime('2022-10-25T15:50:48.007Z'),
         currency: 'USD',
         discountAmount: 0,
         estimateAmount: 3264,
-        id: '6eebd28d-541e-4252-bc43-ba39ca081640',
+        id: 'a3417c10-7985-4c56-98bd-796d2e72167f',
         jobs: [
             new Shared\DmsRepairorderJob(
                 actualHours: 3.6,
                 cause: 'Scheduled maintenance',
                 complaint: 'Due for service',
                 correction: 'Aufero cumque vicinus aptus assumenda quis aptus.',
-                id: 'f16cd48c-cc17-4066-8a70-dab822812be6',
+                id: 'a41194ba-0de9-47dd-847f-42ea61685f53',
                 laborAmount: 681.6,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: '860b03ad-8671-4283-bb0b-651566b834dc',
+                        id: 'b64e8ecd-62e9-41ec-aec5-a0c951027a75',
                         payType: Shared\DmsRepairorderLaborPayType::Warranty,
                         rateAmount: 213,
                         soldHours: 3.2,
@@ -435,11 +435,11 @@ $request = new Operations\CreateDmsRepairorderRequest(
                 cause: 'Worn brake pads',
                 complaint: 'Vibration at highway speed',
                 correction: 'Somnus avaritia utroque vulnero ullam ancilla.',
-                id: '9ee3f6d8-8319-4656-88e2-6076e262dbb5',
+                id: '53772465-8e3c-4af6-9653-deee5e9fae33',
                 laborAmount: 446.4,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: 'bb9f9003-6f9c-4ea2-b81e-1c621d35e970',
+                        id: 'bd324b42-81c1-432f-916b-6a83bfbba6b7',
                         payType: Shared\DmsRepairorderLaborPayType::Warranty,
                         rateAmount: 144,
                         soldHours: 3.1,
@@ -451,7 +451,7 @@ $request = new Operations\CreateDmsRepairorderRequest(
                 number: 'B',
                 parts: [
                     new Shared\DmsPartline(
-                        id: 'bbf2d0e1-05ba-4bd5-a241-426982b30447',
+                        id: '53c7f993-4cf4-49c5-8c42-69a392f43d95',
                         payType: Shared\DmsPartlinePayType::Warranty,
                         quantity: 4,
                         quantityOrdered: 4,
@@ -459,7 +459,7 @@ $request = new Operations\CreateDmsRepairorderRequest(
                         unitPriceAmount: 222.61,
                     ),
                     new Shared\DmsPartline(
-                        id: '948c6a34-1a54-4a9e-a301-ebde36feb138',
+                        id: '7ceccef1-876f-45b9-a667-fd5bbdd44947',
                         payType: Shared\DmsPartlinePayType::Warranty,
                         quantity: 2,
                         quantityOrdered: 2,
@@ -479,11 +479,11 @@ $request = new Operations\CreateDmsRepairorderRequest(
                 cause: 'Scheduled maintenance',
                 complaint: 'Noise when braking',
                 correction: 'Degero theca natus.',
-                id: 'd6e4bb8d-d4a7-48ca-abba-9d413ee5138b',
+                id: '4a286e99-01ef-4970-982e-d992d3cf52aa',
                 laborAmount: 232.4,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: 'a63ad174-78ba-4a87-af98-7f27805cf90e',
+                        id: '0dbf61de-e9d9-4dbd-b458-d31f8be60f47',
                         payType: Shared\DmsRepairorderLaborPayType::Customer,
                         rateAmount: 166,
                         soldHours: 1.4,
@@ -495,7 +495,7 @@ $request = new Operations\CreateDmsRepairorderRequest(
                 number: 'C',
                 parts: [
                     new Shared\DmsPartline(
-                        id: '2753ac4c-64d6-4a00-984f-9d968882f41a',
+                        id: 'dc923220-24ae-4ef7-a38a-bc8afcf4e1d9',
                         payType: Shared\DmsPartlinePayType::Customer,
                         quantity: 1,
                         quantityOrdered: 1,
@@ -503,7 +503,7 @@ $request = new Operations\CreateDmsRepairorderRequest(
                         unitPriceAmount: 216.02,
                     ),
                     new Shared\DmsPartline(
-                        id: 'd3d1172b-4cdd-46b1-bc2b-b7a983d241d3',
+                        id: '6824bdf5-fde8-42c3-860f-b606048d8b72',
                         payType: Shared\DmsPartlinePayType::Customer,
                         quantity: 2,
                         quantityOrdered: 2,
@@ -526,10 +526,10 @@ $request = new Operations\CreateDmsRepairorderRequest(
         odometerIn: 7776,
         odometerOut: 7776,
         odometerUnit: Shared\DmsRepairorderOdometerUnit::Miles,
-        openedAt: Utils\Utils::parseDateTime('2025-02-19T13:49:25.512Z'),
+        openedAt: Utils\Utils::parseDateTime('2025-02-20T16:52:26.286Z'),
         partsAmount: 1680.8000000000002,
         payType: Shared\DmsRepairorderPayType::Warranty,
-        promisedAt: Utils\Utils::parseDateTime('2025-02-20T21:49:25.512Z'),
+        promisedAt: Utils\Utils::parseDateTime('2025-02-22T00:52:26.286Z'),
         purchaseOrderNumber: '182743',
         status: Shared\DmsRepairorderStatus::Completed,
         subletAmount: 0,
@@ -556,7 +556,7 @@ $request = new Operations\CreateDmsRepairorderRequest(
             ),
         ],
         transportType: Shared\DmsRepairorderTransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-12-13T19:46:02.668Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-15T08:18:01.513Z'),
     ),
     connectionId: '<id>',
 );
@@ -588,7 +588,7 @@ if ($response->dmsRepairorder !== null) {
 
 ## createDmsVehicle
 
-Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to the provider's API. Returns the created DmsVehicle.
+Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehicle.
 
 ### Example Usage
 
@@ -619,7 +619,7 @@ $request = new Operations\CreateDmsVehicleRequest(
         description: '2023 Citroën Silverado',
         exteriorColor: 'lavender',
         fuelType: Shared\FuelType::Electric,
-        id: '8334aa3f-694c-4b50-970a-8878065a369b',
+        id: 'ec83168a-fdd3-4ec1-a30d-c5b581e7df02',
         imageUrls: [
             'https://picsum.photos/seed/tOUr5K/1358/1877',
         ],
@@ -659,7 +659,7 @@ $request = new Operations\CreateDmsVehicleRequest(
         transmission: 'Manual',
         trim: 'Base',
         type: Shared\DmsVehicleType::Suv,
-        updatedAt: Utils\Utils::parseDateTime('2023-11-13T00:05:29.665Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-11-13T22:54:31.778Z'),
         vin: 'C29ZDU474DDR70955',
         warrantyExpiresAt: Utils\Utils::parseDateTime('2022-03-28T09:10:09.889Z'),
         year: 2023,
@@ -694,7 +694,7 @@ if ($response->dmsVehicle !== null) {
 
 ## createDmsVehiclesale
 
-Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider's API. Returns the created DmsVehiclesale.
+Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehiclesale.
 
 ### Example Usage
 
@@ -736,7 +736,7 @@ $request = new Operations\CreateDmsVehiclesaleRequest(
         ],
         finance: new Shared\PropertyDmsVehiclesaleFinance(
             financedAmount: 0,
-            firstPaymentAt: Utils\Utils::parseDateTime('2022-08-23T13:56:14.636Z'),
+            firstPaymentAt: Utils\Utils::parseDateTime('2022-08-24T07:06:53.858Z'),
             interestRate: 6.68,
             lenderName: 'Mueller, Yundt and Murray Financial',
             paymentAmount: 339,
@@ -744,7 +744,7 @@ $request = new Operations\CreateDmsVehiclesaleRequest(
             termMonths: 72,
         ),
         financeType: Shared\FinanceType::Finance,
-        id: 'afb262c3-22f1-45fe-b7b8-6a35100e81e9',
+        id: '949e21fd-e10a-4492-bdf1-91934485b681',
         metadata: [],
         number: 'D84591',
         products: [
@@ -769,7 +769,7 @@ $request = new Operations\CreateDmsVehiclesaleRequest(
             ),
         ],
         rebateAmount: 500,
-        soldAt: Utils\Utils::parseDateTime('2022-08-21T22:40:40.349Z'),
+        soldAt: Utils\Utils::parseDateTime('2022-08-22T15:51:19.571Z'),
         source: 'Website',
         status: Shared\DmsVehiclesaleStatus::Sold,
         taxAmount: 0,
@@ -783,7 +783,7 @@ $request = new Operations\CreateDmsVehiclesaleRequest(
         totalAmount: 7891,
         tradeIns: [],
         type: Shared\DmsVehiclesaleType::Retail,
-        updatedAt: Utils\Utils::parseDateTime('2025-05-02T00:29:42.769Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T13:04:01.165Z'),
         vehicles: [],
     ),
     connectionId: '<id>',
@@ -1523,7 +1523,7 @@ if ($response->dmsVehiclesales !== null) {
 
 ## patchDmsAppointment
 
-Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1547,37 +1547,37 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchDmsAppointmentRequest(
     dmsAppointment: new Shared\DmsAppointment(
         createdAt: Utils\Utils::parseDateTime('2023-10-16T02:56:45.127Z'),
-        endAt: Utils\Utils::parseDateTime('2026-05-24T11:53:05.296Z'),
-        id: 'f9611524-8c38-419a-a155-3e0817d6353e',
+        endAt: Utils\Utils::parseDateTime('2026-05-26T03:32:28.530Z'),
+        id: 'd93cc656-8d50-47e7-891f-348b1285be17',
         metadata: [],
         notes: 'Soluta conitor timidus confero.',
         number: 'A541909',
         services: [
             new Shared\DmsAppointmentService(
-                id: 'ac25065e-084c-4ac1-b879-067cd99625de',
+                id: '17e241f1-17c6-4f09-8fe6-bd1de63879cd',
                 name: 'Customer concern',
                 payType: Shared\PayType::Warranty,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Check engine light on',
-                id: '1a55f393-2dd8-4663-93d8-3ca8cb32b251',
+                id: '2645209b-69e2-42ce-b279-e238423b9611',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Due for service',
-                id: '8f82a898-bf7d-45ae-86ef-cf84f2665049',
+                id: 'ad6f7a9a-c24e-41b7-a70a-d18eddd85c51',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2026-05-24T04:53:05.296Z'),
+        startAt: Utils\Utils::parseDateTime('2026-05-25T20:32:28.530Z'),
         status: Shared\DmsAppointmentStatus::Cancelled,
         transportType: Shared\TransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-16T03:04:34.752Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-17T01:55:33.829Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1610,7 +1610,7 @@ if ($response->dmsAppointment !== null) {
 
 ## patchDmsOpcode
 
-Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1640,7 +1640,7 @@ $request = new Operations\PatchDmsOpcodeRequest(
         description: 'Oil and filter change',
         estimatedHours: 3.2,
         flatRateHours: 3.5,
-        id: '07737c45-2ce2-4368-8224-a27193af2ca9',
+        id: '5e20f17a-1434-40be-9187-cd02f63dbbd5',
         isActive: true,
         laborRateAmount: 216,
         metadata: [],
@@ -1649,7 +1649,7 @@ $request = new Operations\PatchDmsOpcodeRequest(
         payType: Shared\DmsOpcodePayType::Customer,
         skillCode: 'A',
         type: Shared\DmsOpcodeType::Labor,
-        updatedAt: Utils\Utils::parseDateTime('2021-11-06T09:38:44.583Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-11-06T16:17:04.617Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1682,7 +1682,7 @@ if ($response->dmsOpcode !== null) {
 
 ## patchDmsPart
 
-Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1713,8 +1713,8 @@ $request = new Operations\PatchDmsPartRequest(
         createdAt: Utils\Utils::parseDateTime('2020-07-02T08:18:03.858Z'),
         currency: 'USD',
         description: 'Cabin filter',
-        id: '394de525-e2dc-4575-880b-2a6237276a95',
-        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T09:59:50.121Z'),
+        id: '8b3b7cf1-ab2f-4411-b903-e7b03ca8572e',
+        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T12:57:59.860Z'),
         listPriceAmount: 39.61,
         manufacturerCode: 'TOY',
         maxStockQuantity: 21,
@@ -1727,7 +1727,7 @@ $request = new Operations\PatchDmsPartRequest(
         quantityOnOrder: 14,
         sourceCode: '30',
         tradePriceAmount: 29.05,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-03T20:42:02.376Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-04T22:16:34.789Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1760,7 +1760,7 @@ if ($response->dmsPart !== null) {
 
 ## patchDmsPartsale
 
-Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1788,10 +1788,10 @@ $request = new Operations\PatchDmsPartsaleRequest(
         currency: 'USD',
         discountAmount: 0,
         freightAmount: 0,
-        id: '9d6edf85-a489-4aca-94c2-0cb6a863f251',
+        id: 'c1a239c9-87f0-49a1-9406-83a3c3d6a305',
         lines: [
             new Shared\DmsPartline(
-                id: '140e6ac3-4119-4b31-ae62-b2c6dd6dc2d3',
+                id: '8a09fe1f-d779-45c2-bf7e-e89f030f688c',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 5,
                 quantityOrdered: 5,
@@ -1799,7 +1799,7 @@ $request = new Operations\PatchDmsPartsaleRequest(
                 unitPriceAmount: 98.29,
             ),
             new Shared\DmsPartline(
-                id: '8d086b9f-48b0-42c8-add9-aa8cd7f711fa',
+                id: '92fc879a-f791-42ad-a911-557b1fd84fb0',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 2,
                 quantityOrdered: 2,
@@ -1807,7 +1807,7 @@ $request = new Operations\PatchDmsPartsaleRequest(
                 unitPriceAmount: 120.45,
             ),
             new Shared\DmsPartline(
-                id: '65b2c59a-c9c2-42a7-8251-3827596a47ba',
+                id: '10d181c8-26e7-435d-baed-877e44643d48',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 3,
                 quantityOrdered: 3,
@@ -1823,7 +1823,7 @@ $request = new Operations\PatchDmsPartsaleRequest(
         taxAmount: 68.73,
         totalAmount: 1050.62,
         type: Shared\DmsPartsaleType::Sale,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-05T01:05:53.196Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-06T17:01:00.244Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1856,7 +1856,7 @@ if ($response->dmsPartsale !== null) {
 
 ## patchDmsRepairorder
 
-Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body.
+Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1880,23 +1880,23 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchDmsRepairorderRequest(
     dmsRepairorder: new Shared\DmsRepairorder(
         balanceAmount: 3193.86,
-        completedAt: Utils\Utils::parseDateTime('2026-12-03T15:13:21.696Z'),
+        completedAt: Utils\Utils::parseDateTime('2026-12-05T15:04:29.566Z'),
         createdAt: Utils\Utils::parseDateTime('2022-10-25T15:50:48.007Z'),
         currency: 'USD',
         discountAmount: 0,
         estimateAmount: 3264,
-        id: '03459a15-6b12-46e5-8e60-b99117769aa3',
+        id: 'e540bb50-1240-40eb-af0b-1d659f67be03',
         jobs: [
             new Shared\DmsRepairorderJob(
                 actualHours: 3.6,
                 cause: 'Scheduled maintenance',
                 complaint: 'Due for service',
                 correction: 'Aufero cumque vicinus aptus assumenda quis aptus.',
-                id: '69ecab7c-4864-4b86-bcfc-b94b8929bf24',
+                id: '7117135a-c3bf-4198-8656-6fe275fd18b8',
                 laborAmount: 681.6,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: '7b295e11-753d-4438-8501-f794cdf04091',
+                        id: 'a0f7bf52-eb4d-4c72-b95a-aae0c21a63d8',
                         payType: Shared\DmsRepairorderLaborPayType::Warranty,
                         rateAmount: 213,
                         soldHours: 3.2,
@@ -1919,11 +1919,11 @@ $request = new Operations\PatchDmsRepairorderRequest(
                 cause: 'Worn brake pads',
                 complaint: 'Vibration at highway speed',
                 correction: 'Somnus avaritia utroque vulnero ullam ancilla.',
-                id: '2fd902c0-0bab-45da-9d7d-fbb597170dc0',
+                id: 'eb35a3b0-001f-469f-9633-f03000c6c1f8',
                 laborAmount: 446.4,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: '155e3cc2-7c34-4f6f-a838-43ad8efaa974',
+                        id: '29eaeb97-d0fa-4148-bd07-9de69327138b',
                         payType: Shared\DmsRepairorderLaborPayType::Warranty,
                         rateAmount: 144,
                         soldHours: 3.1,
@@ -1935,7 +1935,7 @@ $request = new Operations\PatchDmsRepairorderRequest(
                 number: 'B',
                 parts: [
                     new Shared\DmsPartline(
-                        id: '237ebae5-49b1-483c-8775-84e9e853816e',
+                        id: '4d63ee60-0939-401e-b6a0-d378b37ba042',
                         payType: Shared\DmsPartlinePayType::Warranty,
                         quantity: 4,
                         quantityOrdered: 4,
@@ -1943,7 +1943,7 @@ $request = new Operations\PatchDmsRepairorderRequest(
                         unitPriceAmount: 222.61,
                     ),
                     new Shared\DmsPartline(
-                        id: 'ae7e6d45-dc06-4633-9c70-c2c78d68b06f',
+                        id: '7420752c-cbbb-43f7-8d08-3a4652e700d1',
                         payType: Shared\DmsPartlinePayType::Warranty,
                         quantity: 2,
                         quantityOrdered: 2,
@@ -1963,11 +1963,11 @@ $request = new Operations\PatchDmsRepairorderRequest(
                 cause: 'Scheduled maintenance',
                 complaint: 'Noise when braking',
                 correction: 'Degero theca natus.',
-                id: '98df4ee6-8e43-421a-9607-504f019ca8fa',
+                id: '1cdce9cd-cd23-467b-9221-bc71d930d968',
                 laborAmount: 232.4,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: '457c84ee-92af-49a5-8109-47d7e066209c',
+                        id: 'd38ae7e0-2ba1-47f0-b3db-bdcf62c11511',
                         payType: Shared\DmsRepairorderLaborPayType::Customer,
                         rateAmount: 166,
                         soldHours: 1.4,
@@ -1979,7 +1979,7 @@ $request = new Operations\PatchDmsRepairorderRequest(
                 number: 'C',
                 parts: [
                     new Shared\DmsPartline(
-                        id: 'ec03331e-2dea-40b3-bf84-a6e0f939b293',
+                        id: 'f891113b-4368-4ad1-80a9-48201b8cf26d',
                         payType: Shared\DmsPartlinePayType::Customer,
                         quantity: 1,
                         quantityOrdered: 1,
@@ -1987,7 +1987,7 @@ $request = new Operations\PatchDmsRepairorderRequest(
                         unitPriceAmount: 216.02,
                     ),
                     new Shared\DmsPartline(
-                        id: 'be6cde29-b19d-4f7b-85cb-63953de32d79',
+                        id: '9b171552-e2a7-4300-8c37-ebbef0bcdfeb',
                         payType: Shared\DmsPartlinePayType::Customer,
                         quantity: 2,
                         quantityOrdered: 2,
@@ -2010,10 +2010,10 @@ $request = new Operations\PatchDmsRepairorderRequest(
         odometerIn: 7776,
         odometerOut: 7776,
         odometerUnit: Shared\DmsRepairorderOdometerUnit::Miles,
-        openedAt: Utils\Utils::parseDateTime('2025-02-19T13:49:25.525Z'),
+        openedAt: Utils\Utils::parseDateTime('2025-02-20T16:52:26.301Z'),
         partsAmount: 1680.8000000000002,
         payType: Shared\DmsRepairorderPayType::Warranty,
-        promisedAt: Utils\Utils::parseDateTime('2025-02-20T21:49:25.525Z'),
+        promisedAt: Utils\Utils::parseDateTime('2025-02-22T00:52:26.301Z'),
         purchaseOrderNumber: '182743',
         status: Shared\DmsRepairorderStatus::Completed,
         subletAmount: 0,
@@ -2040,7 +2040,7 @@ $request = new Operations\PatchDmsRepairorderRequest(
             ),
         ],
         transportType: Shared\DmsRepairorderTransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-12-13T19:46:02.685Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-15T08:18:01.533Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2073,7 +2073,7 @@ if ($response->dmsRepairorder !== null) {
 
 ## patchDmsVehicle
 
-Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2104,7 +2104,7 @@ $request = new Operations\PatchDmsVehicleRequest(
         description: '2023 Citroën Silverado',
         exteriorColor: 'lavender',
         fuelType: Shared\FuelType::Electric,
-        id: 'e4eab5f1-6c72-42c1-b007-7480ddc353db',
+        id: 'e7e2ffbd-6587-4e02-91c3-b104f5510c33',
         imageUrls: [
             'https://picsum.photos/seed/tOUr5K/1358/1877',
         ],
@@ -2144,7 +2144,7 @@ $request = new Operations\PatchDmsVehicleRequest(
         transmission: 'Manual',
         trim: 'Base',
         type: Shared\DmsVehicleType::Suv,
-        updatedAt: Utils\Utils::parseDateTime('2023-11-13T00:05:29.675Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-11-13T22:54:31.786Z'),
         vin: 'C29ZDU474DDR70955',
         warrantyExpiresAt: Utils\Utils::parseDateTime('2022-03-28T09:10:09.889Z'),
         year: 2023,
@@ -2180,7 +2180,7 @@ if ($response->dmsVehicle !== null) {
 
 ## patchDmsVehiclesale
 
-Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body.
+Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2222,7 +2222,7 @@ $request = new Operations\PatchDmsVehiclesaleRequest(
         ],
         finance: new Shared\PropertyDmsVehiclesaleFinance(
             financedAmount: 0,
-            firstPaymentAt: Utils\Utils::parseDateTime('2022-08-23T13:56:14.644Z'),
+            firstPaymentAt: Utils\Utils::parseDateTime('2022-08-24T07:06:53.866Z'),
             interestRate: 6.68,
             lenderName: 'Mueller, Yundt and Murray Financial',
             paymentAmount: 339,
@@ -2230,7 +2230,7 @@ $request = new Operations\PatchDmsVehiclesaleRequest(
             termMonths: 72,
         ),
         financeType: Shared\FinanceType::Finance,
-        id: 'b3ef23da-58ba-4c35-b5ac-83aff2d3281f',
+        id: 'f0f05e06-eda4-480c-8069-ee99d7f0fdd7',
         metadata: [],
         number: 'D84591',
         products: [
@@ -2255,7 +2255,7 @@ $request = new Operations\PatchDmsVehiclesaleRequest(
             ),
         ],
         rebateAmount: 500,
-        soldAt: Utils\Utils::parseDateTime('2022-08-21T22:40:40.357Z'),
+        soldAt: Utils\Utils::parseDateTime('2022-08-22T15:51:19.579Z'),
         source: 'Website',
         status: Shared\DmsVehiclesaleStatus::Sold,
         taxAmount: 0,
@@ -2269,7 +2269,7 @@ $request = new Operations\PatchDmsVehiclesaleRequest(
         totalAmount: 7891,
         tradeIns: [],
         type: Shared\DmsVehiclesaleType::Retail,
-        updatedAt: Utils\Utils::parseDateTime('2025-05-02T00:29:42.785Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T13:04:01.183Z'),
         vehicles: [],
     ),
     connectionId: '<id>',
@@ -2354,7 +2354,7 @@ if ($response->statusCode === 200) {
 
 ## updateDmsAppointment
 
-Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2378,37 +2378,37 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateDmsAppointmentRequest(
     dmsAppointment: new Shared\DmsAppointment(
         createdAt: Utils\Utils::parseDateTime('2023-10-16T02:56:45.127Z'),
-        endAt: Utils\Utils::parseDateTime('2026-05-24T11:53:05.296Z'),
-        id: 'f9611524-8c38-419a-a155-3e0817d6353e',
+        endAt: Utils\Utils::parseDateTime('2026-05-26T03:32:28.530Z'),
+        id: 'd93cc656-8d50-47e7-891f-348b1285be17',
         metadata: [],
         notes: 'Soluta conitor timidus confero.',
         number: 'A541909',
         services: [
             new Shared\DmsAppointmentService(
-                id: 'ac25065e-084c-4ac1-b879-067cd99625de',
+                id: '17e241f1-17c6-4f09-8fe6-bd1de63879cd',
                 name: 'Customer concern',
                 payType: Shared\PayType::Warranty,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Check engine light on',
-                id: '1a55f393-2dd8-4663-93d8-3ca8cb32b251',
+                id: '2645209b-69e2-42ce-b279-e238423b9611',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
             new Shared\DmsAppointmentService(
                 complaint: 'Due for service',
-                id: '8f82a898-bf7d-45ae-86ef-cf84f2665049',
+                id: 'ad6f7a9a-c24e-41b7-a70a-d18eddd85c51',
                 name: 'Customer concern',
                 payType: Shared\PayType::Customer,
                 technicianUserIds: [],
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2026-05-24T04:53:05.296Z'),
+        startAt: Utils\Utils::parseDateTime('2026-05-25T20:32:28.530Z'),
         status: Shared\DmsAppointmentStatus::Cancelled,
         transportType: Shared\TransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-16T03:04:34.752Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-17T01:55:33.829Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2441,7 +2441,7 @@ if ($response->dmsAppointment !== null) {
 
 ## updateDmsOpcode
 
-Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2471,7 +2471,7 @@ $request = new Operations\UpdateDmsOpcodeRequest(
         description: 'Oil and filter change',
         estimatedHours: 3.2,
         flatRateHours: 3.5,
-        id: '07737c45-2ce2-4368-8224-a27193af2ca9',
+        id: '5e20f17a-1434-40be-9187-cd02f63dbbd5',
         isActive: true,
         laborRateAmount: 216,
         metadata: [],
@@ -2480,7 +2480,7 @@ $request = new Operations\UpdateDmsOpcodeRequest(
         payType: Shared\DmsOpcodePayType::Customer,
         skillCode: 'A',
         type: Shared\DmsOpcodeType::Labor,
-        updatedAt: Utils\Utils::parseDateTime('2021-11-06T09:38:44.583Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-11-06T16:17:04.617Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2513,7 +2513,7 @@ if ($response->dmsOpcode !== null) {
 
 ## updateDmsPart
 
-Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2544,8 +2544,8 @@ $request = new Operations\UpdateDmsPartRequest(
         createdAt: Utils\Utils::parseDateTime('2020-07-02T08:18:03.858Z'),
         currency: 'USD',
         description: 'Cabin filter',
-        id: '394de525-e2dc-4575-880b-2a6237276a95',
-        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T09:59:50.121Z'),
+        id: '8b3b7cf1-ab2f-4411-b903-e7b03ca8572e',
+        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T12:57:59.860Z'),
         listPriceAmount: 39.61,
         manufacturerCode: 'TOY',
         maxStockQuantity: 21,
@@ -2558,7 +2558,7 @@ $request = new Operations\UpdateDmsPartRequest(
         quantityOnOrder: 14,
         sourceCode: '30',
         tradePriceAmount: 29.05,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-03T20:42:02.376Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-04T22:16:34.789Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2591,7 +2591,7 @@ if ($response->dmsPart !== null) {
 
 ## updateDmsPartsale
 
-Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2619,10 +2619,10 @@ $request = new Operations\UpdateDmsPartsaleRequest(
         currency: 'USD',
         discountAmount: 0,
         freightAmount: 0,
-        id: '9d6edf85-a489-4aca-94c2-0cb6a863f251',
+        id: 'c1a239c9-87f0-49a1-9406-83a3c3d6a305',
         lines: [
             new Shared\DmsPartline(
-                id: '140e6ac3-4119-4b31-ae62-b2c6dd6dc2d3',
+                id: '8a09fe1f-d779-45c2-bf7e-e89f030f688c',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 5,
                 quantityOrdered: 5,
@@ -2630,7 +2630,7 @@ $request = new Operations\UpdateDmsPartsaleRequest(
                 unitPriceAmount: 98.29,
             ),
             new Shared\DmsPartline(
-                id: '8d086b9f-48b0-42c8-add9-aa8cd7f711fa',
+                id: '92fc879a-f791-42ad-a911-557b1fd84fb0',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 2,
                 quantityOrdered: 2,
@@ -2638,7 +2638,7 @@ $request = new Operations\UpdateDmsPartsaleRequest(
                 unitPriceAmount: 120.45,
             ),
             new Shared\DmsPartline(
-                id: '65b2c59a-c9c2-42a7-8251-3827596a47ba',
+                id: '10d181c8-26e7-435d-baed-877e44643d48',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 3,
                 quantityOrdered: 3,
@@ -2654,7 +2654,7 @@ $request = new Operations\UpdateDmsPartsaleRequest(
         taxAmount: 68.73,
         totalAmount: 1050.62,
         type: Shared\DmsPartsaleType::Sale,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-05T01:05:53.196Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-06T17:01:00.244Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2687,7 +2687,7 @@ if ($response->dmsPartsale !== null) {
 
 ## updateDmsRepairorder
 
-Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body.
+Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2711,23 +2711,23 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateDmsRepairorderRequest(
     dmsRepairorder: new Shared\DmsRepairorder(
         balanceAmount: 3193.86,
-        completedAt: Utils\Utils::parseDateTime('2026-12-03T15:13:21.696Z'),
+        completedAt: Utils\Utils::parseDateTime('2026-12-05T15:04:29.566Z'),
         createdAt: Utils\Utils::parseDateTime('2022-10-25T15:50:48.007Z'),
         currency: 'USD',
         discountAmount: 0,
         estimateAmount: 3264,
-        id: '03459a15-6b12-46e5-8e60-b99117769aa3',
+        id: 'e540bb50-1240-40eb-af0b-1d659f67be03',
         jobs: [
             new Shared\DmsRepairorderJob(
                 actualHours: 3.6,
                 cause: 'Scheduled maintenance',
                 complaint: 'Due for service',
                 correction: 'Aufero cumque vicinus aptus assumenda quis aptus.',
-                id: '69ecab7c-4864-4b86-bcfc-b94b8929bf24',
+                id: '7117135a-c3bf-4198-8656-6fe275fd18b8',
                 laborAmount: 681.6,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: '7b295e11-753d-4438-8501-f794cdf04091',
+                        id: 'a0f7bf52-eb4d-4c72-b95a-aae0c21a63d8',
                         payType: Shared\DmsRepairorderLaborPayType::Warranty,
                         rateAmount: 213,
                         soldHours: 3.2,
@@ -2750,11 +2750,11 @@ $request = new Operations\UpdateDmsRepairorderRequest(
                 cause: 'Worn brake pads',
                 complaint: 'Vibration at highway speed',
                 correction: 'Somnus avaritia utroque vulnero ullam ancilla.',
-                id: '2fd902c0-0bab-45da-9d7d-fbb597170dc0',
+                id: 'eb35a3b0-001f-469f-9633-f03000c6c1f8',
                 laborAmount: 446.4,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: '155e3cc2-7c34-4f6f-a838-43ad8efaa974',
+                        id: '29eaeb97-d0fa-4148-bd07-9de69327138b',
                         payType: Shared\DmsRepairorderLaborPayType::Warranty,
                         rateAmount: 144,
                         soldHours: 3.1,
@@ -2766,7 +2766,7 @@ $request = new Operations\UpdateDmsRepairorderRequest(
                 number: 'B',
                 parts: [
                     new Shared\DmsPartline(
-                        id: '237ebae5-49b1-483c-8775-84e9e853816e',
+                        id: '4d63ee60-0939-401e-b6a0-d378b37ba042',
                         payType: Shared\DmsPartlinePayType::Warranty,
                         quantity: 4,
                         quantityOrdered: 4,
@@ -2774,7 +2774,7 @@ $request = new Operations\UpdateDmsRepairorderRequest(
                         unitPriceAmount: 222.61,
                     ),
                     new Shared\DmsPartline(
-                        id: 'ae7e6d45-dc06-4633-9c70-c2c78d68b06f',
+                        id: '7420752c-cbbb-43f7-8d08-3a4652e700d1',
                         payType: Shared\DmsPartlinePayType::Warranty,
                         quantity: 2,
                         quantityOrdered: 2,
@@ -2794,11 +2794,11 @@ $request = new Operations\UpdateDmsRepairorderRequest(
                 cause: 'Scheduled maintenance',
                 complaint: 'Noise when braking',
                 correction: 'Degero theca natus.',
-                id: '98df4ee6-8e43-421a-9607-504f019ca8fa',
+                id: '1cdce9cd-cd23-467b-9221-bc71d930d968',
                 laborAmount: 232.4,
                 labors: [
                     new Shared\DmsRepairorderLabor(
-                        id: '457c84ee-92af-49a5-8109-47d7e066209c',
+                        id: 'd38ae7e0-2ba1-47f0-b3db-bdcf62c11511',
                         payType: Shared\DmsRepairorderLaborPayType::Customer,
                         rateAmount: 166,
                         soldHours: 1.4,
@@ -2810,7 +2810,7 @@ $request = new Operations\UpdateDmsRepairorderRequest(
                 number: 'C',
                 parts: [
                     new Shared\DmsPartline(
-                        id: 'ec03331e-2dea-40b3-bf84-a6e0f939b293',
+                        id: 'f891113b-4368-4ad1-80a9-48201b8cf26d',
                         payType: Shared\DmsPartlinePayType::Customer,
                         quantity: 1,
                         quantityOrdered: 1,
@@ -2818,7 +2818,7 @@ $request = new Operations\UpdateDmsRepairorderRequest(
                         unitPriceAmount: 216.02,
                     ),
                     new Shared\DmsPartline(
-                        id: 'be6cde29-b19d-4f7b-85cb-63953de32d79',
+                        id: '9b171552-e2a7-4300-8c37-ebbef0bcdfeb',
                         payType: Shared\DmsPartlinePayType::Customer,
                         quantity: 2,
                         quantityOrdered: 2,
@@ -2841,10 +2841,10 @@ $request = new Operations\UpdateDmsRepairorderRequest(
         odometerIn: 7776,
         odometerOut: 7776,
         odometerUnit: Shared\DmsRepairorderOdometerUnit::Miles,
-        openedAt: Utils\Utils::parseDateTime('2025-02-19T13:49:25.525Z'),
+        openedAt: Utils\Utils::parseDateTime('2025-02-20T16:52:26.301Z'),
         partsAmount: 1680.8000000000002,
         payType: Shared\DmsRepairorderPayType::Warranty,
-        promisedAt: Utils\Utils::parseDateTime('2025-02-20T21:49:25.525Z'),
+        promisedAt: Utils\Utils::parseDateTime('2025-02-22T00:52:26.301Z'),
         purchaseOrderNumber: '182743',
         status: Shared\DmsRepairorderStatus::Completed,
         subletAmount: 0,
@@ -2871,7 +2871,7 @@ $request = new Operations\UpdateDmsRepairorderRequest(
             ),
         ],
         transportType: Shared\DmsRepairorderTransportType::Loaner,
-        updatedAt: Utils\Utils::parseDateTime('2025-12-13T19:46:02.685Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-15T08:18:01.533Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2904,7 +2904,7 @@ if ($response->dmsRepairorder !== null) {
 
 ## updateDmsVehicle
 
-Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2935,7 +2935,7 @@ $request = new Operations\UpdateDmsVehicleRequest(
         description: '2023 Citroën Silverado',
         exteriorColor: 'lavender',
         fuelType: Shared\FuelType::Electric,
-        id: 'e4eab5f1-6c72-42c1-b007-7480ddc353db',
+        id: 'e7e2ffbd-6587-4e02-91c3-b104f5510c33',
         imageUrls: [
             'https://picsum.photos/seed/tOUr5K/1358/1877',
         ],
@@ -2975,7 +2975,7 @@ $request = new Operations\UpdateDmsVehicleRequest(
         transmission: 'Manual',
         trim: 'Base',
         type: Shared\DmsVehicleType::Suv,
-        updatedAt: Utils\Utils::parseDateTime('2023-11-13T00:05:29.675Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-11-13T22:54:31.786Z'),
         vin: 'C29ZDU474DDR70955',
         warrantyExpiresAt: Utils\Utils::parseDateTime('2022-03-28T09:10:09.889Z'),
         year: 2023,
@@ -3011,7 +3011,7 @@ if ($response->dmsVehicle !== null) {
 
 ## updateDmsVehiclesale
 
-Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body.
+Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3053,7 +3053,7 @@ $request = new Operations\UpdateDmsVehiclesaleRequest(
         ],
         finance: new Shared\PropertyDmsVehiclesaleFinance(
             financedAmount: 0,
-            firstPaymentAt: Utils\Utils::parseDateTime('2022-08-23T13:56:14.644Z'),
+            firstPaymentAt: Utils\Utils::parseDateTime('2022-08-24T07:06:53.866Z'),
             interestRate: 6.68,
             lenderName: 'Mueller, Yundt and Murray Financial',
             paymentAmount: 339,
@@ -3061,7 +3061,7 @@ $request = new Operations\UpdateDmsVehiclesaleRequest(
             termMonths: 72,
         ),
         financeType: Shared\FinanceType::Finance,
-        id: 'b3ef23da-58ba-4c35-b5ac-83aff2d3281f',
+        id: 'f0f05e06-eda4-480c-8069-ee99d7f0fdd7',
         metadata: [],
         number: 'D84591',
         products: [
@@ -3086,7 +3086,7 @@ $request = new Operations\UpdateDmsVehiclesaleRequest(
             ),
         ],
         rebateAmount: 500,
-        soldAt: Utils\Utils::parseDateTime('2022-08-21T22:40:40.357Z'),
+        soldAt: Utils\Utils::parseDateTime('2022-08-22T15:51:19.579Z'),
         source: 'Website',
         status: Shared\DmsVehiclesaleStatus::Sold,
         taxAmount: 0,
@@ -3100,7 +3100,7 @@ $request = new Operations\UpdateDmsVehiclesaleRequest(
         totalAmount: 7891,
         tradeIns: [],
         type: Shared\DmsVehiclesaleType::Retail,
-        updatedAt: Utils\Utils::parseDateTime('2025-05-02T00:29:42.785Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T13:04:01.183Z'),
         vehicles: [],
     ),
     connectionId: '<id>',

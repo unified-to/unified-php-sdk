@@ -13,7 +13,7 @@
 
 ## createMartechList
 
-Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are mapped to the provider's API. Returns the created MarketingList.
+Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingList.
 
 ### Example Usage
 
@@ -46,7 +46,7 @@ $request = new Operations\CreateMartechListRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2019-09-18T02:01:36.950Z'),
         description: 'Adamo currus at tutamen cubo.',
-        id: '66f13bd6-d6d8-4d8f-9b0e-180f47092124',
+        id: '6f22e448-df40-4fad-81bd-3ec149fa3f0f',
         isActive: true,
         language: 'pl',
         metadata: [],
@@ -56,7 +56,7 @@ $request = new Operations\CreateMartechListRequest(
         senderName: 'Kaci Weissnat',
         senderPhone: '595.823.3882 x724',
         subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-        updatedAt: Utils\Utils::parseDateTime('2022-10-07T10:13:07.660Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-08T06:33:42.523Z'),
     ),
     connectionId: '<id>',
 );
@@ -189,7 +189,7 @@ if ($response->marketingLists !== null) {
 
 ## patchMartechList
 
-Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body.
+Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -222,7 +222,7 @@ $request = new Operations\PatchMartechListRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2019-09-18T02:01:36.950Z'),
         description: 'Adamo currus at tutamen cubo.',
-        id: 'b41fd72f-aace-41af-9dcf-d634907e6a5b',
+        id: '4287deeb-e04a-4788-907a-1172d0990dbf',
         isActive: true,
         language: 'pl',
         metadata: [],
@@ -232,7 +232,7 @@ $request = new Operations\PatchMartechListRequest(
         senderName: 'Kaci Weissnat',
         senderPhone: '595.823.3882 x724',
         subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-        updatedAt: Utils\Utils::parseDateTime('2022-10-07T10:13:07.663Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-08T06:33:42.526Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -316,7 +316,7 @@ if ($response->statusCode === 200) {
 
 ## updateMartechList
 
-Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body.
+Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -349,7 +349,7 @@ $request = new Operations\UpdateMartechListRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2019-09-18T02:01:36.950Z'),
         description: 'Adamo currus at tutamen cubo.',
-        id: 'b41fd72f-aace-41af-9dcf-d634907e6a5b',
+        id: '4287deeb-e04a-4788-907a-1172d0990dbf',
         isActive: true,
         language: 'pl',
         metadata: [],
@@ -359,7 +359,7 @@ $request = new Operations\UpdateMartechListRequest(
         senderName: 'Kaci Weissnat',
         senderPhone: '595.823.3882 x724',
         subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-        updatedAt: Utils\Utils::parseDateTime('2022-10-07T10:13:07.663Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-08T06:33:42.526Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

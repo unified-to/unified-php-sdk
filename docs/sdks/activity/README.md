@@ -21,7 +21,7 @@
 
 ## createAtsActivity
 
-Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Returns the created AtsActivity.
+Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsActivity.
 
 ### Example Usage
 
@@ -46,7 +46,7 @@ $request = new Operations\CreateAtsActivityRequest(
     atsActivity: new Shared\AtsActivity(
         createdAt: Utils\Utils::parseDateTime('2022-08-07T03:16:43.865Z'),
         description: 'Reprehenderit.',
-        id: '1db3dcd8-0d7f-451e-a96a-047b26064b80',
+        id: 'ff61e7ff-8e6b-4bea-ade7-2f2c349c0d3b',
         isPrivate: false,
         metadata: [
             new Shared\AtsMetadata(
@@ -54,7 +54,7 @@ $request = new Operations\CreateAtsActivityRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '13105375-f0e1-4920-8794-427cc902c671',
+                id: '6c70b033-5d77-49b3-9249-4a18017cf621',
                 namespace: 'activity',
                 slug: 'verto',
                 value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.',
@@ -63,7 +63,7 @@ $request = new Operations\CreateAtsActivityRequest(
         subType: 'TASK',
         title: 'Amplus sapiente cimentarius.',
         type: Shared\AtsActivityType::Task,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-23T19:58:29.147Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-25T13:58:26.811Z'),
     ),
     connectionId: '<id>',
 );
@@ -95,7 +95,7 @@ if ($response->atsActivity !== null) {
 
 ## createLmsActivity
 
-Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Returns the created LmsActivity.
+Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsActivity.
 
 ### Example Usage
 
@@ -119,15 +119,15 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateLmsActivityRequest(
     lmsActivity: new Shared\LmsActivity(
         assignedGrade: 'deserunt',
-        completedAt: Utils\Utils::parseDateTime('2024-01-04T16:47:33.117Z'),
+        completedAt: Utils\Utils::parseDateTime('2024-01-05T17:58:29.840Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-17T01:25:21.745Z'),
         durationMinutes: 55,
-        id: '75f9a186-c336-4db3-bba5-b1f1c2906321',
+        id: 'c7031473-48b0-4069-9201-0cdb759ebbb9',
         isCompleted: true,
         metadata: [],
         progressPercentage: 100,
-        startedAt: Utils\Utils::parseDateTime('2021-04-30T02:48:37.602Z'),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-12T05:00:18.739Z'),
+        startedAt: Utils\Utils::parseDateTime('2021-04-30T06:59:31.829Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-12T15:21:47.367Z'),
     ),
     connectionId: '<id>',
 );
@@ -462,7 +462,7 @@ if ($response->lmsActivities !== null) {
 
 ## patchAtsActivity
 
-Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -487,7 +487,7 @@ $request = new Operations\PatchAtsActivityRequest(
     atsActivity: new Shared\AtsActivity(
         createdAt: Utils\Utils::parseDateTime('2022-08-07T03:16:43.865Z'),
         description: 'Reprehenderit.',
-        id: 'a5f057a3-0c57-451e-ab6b-74e279ef8b39',
+        id: 'd9c4613e-5127-42a1-a7ac-6829721fb613',
         isPrivate: false,
         metadata: [
             new Shared\AtsMetadata(
@@ -495,7 +495,7 @@ $request = new Operations\PatchAtsActivityRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '5795c645-f9ab-4683-81df-80b94e2d7734',
+                id: 'c0233cd8-0845-4451-9119-dd9d3b85ecf6',
                 namespace: 'activity',
                 slug: 'verto',
                 value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.',
@@ -504,7 +504,7 @@ $request = new Operations\PatchAtsActivityRequest(
         subType: 'TASK',
         title: 'Amplus sapiente cimentarius.',
         type: Shared\AtsActivityType::Task,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-23T19:58:29.155Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-25T13:58:26.820Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -537,7 +537,7 @@ if ($response->atsActivity !== null) {
 
 ## patchLmsActivity
 
-Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -561,15 +561,15 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchLmsActivityRequest(
     lmsActivity: new Shared\LmsActivity(
         assignedGrade: 'deserunt',
-        completedAt: Utils\Utils::parseDateTime('2024-01-04T16:47:33.119Z'),
+        completedAt: Utils\Utils::parseDateTime('2024-01-05T17:58:29.843Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-17T01:25:21.745Z'),
         durationMinutes: 55,
-        id: 'bedf8da9-7ad9-4850-b3c3-9d6f7840c32d',
+        id: '6f34c14c-f48b-4512-8b92-da0a9bae6ba8',
         isCompleted: true,
         metadata: [],
         progressPercentage: 100,
-        startedAt: Utils\Utils::parseDateTime('2021-04-30T02:48:37.602Z'),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-12T05:00:18.739Z'),
+        startedAt: Utils\Utils::parseDateTime('2021-04-30T06:59:31.829Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-12T15:21:47.368Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -704,7 +704,7 @@ if ($response->statusCode === 200) {
 
 ## updateAtsActivity
 
-Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -729,7 +729,7 @@ $request = new Operations\UpdateAtsActivityRequest(
     atsActivity: new Shared\AtsActivity(
         createdAt: Utils\Utils::parseDateTime('2022-08-07T03:16:43.865Z'),
         description: 'Reprehenderit.',
-        id: 'a5f057a3-0c57-451e-ab6b-74e279ef8b39',
+        id: 'd9c4613e-5127-42a1-a7ac-6829721fb613',
         isPrivate: false,
         metadata: [
             new Shared\AtsMetadata(
@@ -737,7 +737,7 @@ $request = new Operations\UpdateAtsActivityRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '5795c645-f9ab-4683-81df-80b94e2d7734',
+                id: 'c0233cd8-0845-4451-9119-dd9d3b85ecf6',
                 namespace: 'activity',
                 slug: 'verto',
                 value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.',
@@ -746,7 +746,7 @@ $request = new Operations\UpdateAtsActivityRequest(
         subType: 'TASK',
         title: 'Amplus sapiente cimentarius.',
         type: Shared\AtsActivityType::Task,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-23T19:58:29.155Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-25T13:58:26.820Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -779,7 +779,7 @@ if ($response->atsActivity !== null) {
 
 ## updateLmsActivity
 
-Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -803,15 +803,15 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateLmsActivityRequest(
     lmsActivity: new Shared\LmsActivity(
         assignedGrade: 'deserunt',
-        completedAt: Utils\Utils::parseDateTime('2024-01-04T16:47:33.119Z'),
+        completedAt: Utils\Utils::parseDateTime('2024-01-05T17:58:29.843Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-17T01:25:21.745Z'),
         durationMinutes: 55,
-        id: 'bedf8da9-7ad9-4850-b3c3-9d6f7840c32d',
+        id: '6f34c14c-f48b-4512-8b92-da0a9bae6ba8',
         isCompleted: true,
         metadata: [],
         progressPercentage: 100,
-        startedAt: Utils\Utils::parseDateTime('2021-04-30T02:48:37.602Z'),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-12T05:00:18.739Z'),
+        startedAt: Utils\Utils::parseDateTime('2021-04-30T06:59:31.829Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-12T15:21:47.368Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

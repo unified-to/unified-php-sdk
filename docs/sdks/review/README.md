@@ -23,7 +23,7 @@
 
 ## createCommerceReview
 
-Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Returns the created CommerceReview.
+Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReview.
 
 ### Example Usage
 
@@ -54,7 +54,7 @@ $request = new Operations\CreateCommerceReviewRequest(
         content: 'Vix taedium thymum adipiscor amicitia.',
         createdAt: Utils\Utils::parseDateTime('2019-12-12T18:10:22.988Z'),
         helpfulVotes: 66,
-        id: 'fe22ea98-0d00-475d-9ea4-cace48949ebf',
+        id: '5138c49a-8981-46a9-b96b-2ae7efdeb5e2',
         isFeatured: false,
         isPublic: true,
         isVerified: false,
@@ -62,10 +62,10 @@ $request = new Operations\CreateCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Teneo.',
                 height: 749,
-                id: 'eedc7b74-566e-4ea2-a6c8-06fd6b591b11',
+                id: '0922fba6-9ace-4137-8388-55d188143d14',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'b40dd3db-5be7-4011-b87e-6bb255c18b3e',
+                        id: 'eca99328-9bef-48b8-baf7-5374a54057ca',
                         slug: 'numquam',
                         value: 'bos',
                     ),
@@ -78,10 +78,10 @@ $request = new Operations\CreateCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Ratione vulticulus arbitro ultio pauci.',
                 height: 957,
-                id: '8e744458-3a89-4d3c-907c-d4b96adb0b37',
+                id: '8c41e455-9272-4d63-b9cd-469ef36058da',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '676e4a9b-b738-4fcf-89a3-341e5851cb67',
+                        id: '941134bc-08df-4e77-a4e3-58f5f397cf17',
                         slug: 'timidus',
                         value: 'sol',
                     ),
@@ -97,7 +97,7 @@ $request = new Operations\CreateCommerceReviewRequest(
         status: Shared\CommerceReviewStatus::Approved,
         title: 'Auxilium.',
         unhelpfulVotes: 88,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-07T15:27:31.173Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-09T07:31:49.198Z'),
         url: 'https://whispered-hawk.name',
         verifiedPurchase: true,
     ),
@@ -535,7 +535,7 @@ if ($response->socialReviews !== null) {
 
 ## patchCommerceReview
 
-Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -566,7 +566,7 @@ $request = new Operations\PatchCommerceReviewRequest(
         content: 'Vix taedium thymum adipiscor amicitia.',
         createdAt: Utils\Utils::parseDateTime('2019-12-12T18:10:22.988Z'),
         helpfulVotes: 66,
-        id: '9b951159-c93b-4e13-97a5-350e936037b5',
+        id: '30df3d4a-ef59-49dd-b0b4-2069355e0401',
         isFeatured: false,
         isPublic: true,
         isVerified: false,
@@ -574,10 +574,10 @@ $request = new Operations\PatchCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Teneo.',
                 height: 749,
-                id: '1e2249dc-584d-4e67-b209-8e047258229b',
+                id: '57833813-3d76-4664-a00a-176a886d6aaf',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'af85aeab-a2c3-43ae-b99e-2a68a1437921',
+                        id: 'ec56c8f9-2891-4f83-8294-7c58e989c742',
                         slug: 'numquam',
                         value: 'bos',
                     ),
@@ -590,10 +590,10 @@ $request = new Operations\PatchCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Ratione vulticulus arbitro ultio pauci.',
                 height: 957,
-                id: '7df1dee6-19c4-4c39-a0b7-ffb51b39f0ef',
+                id: '812c39d9-4e1e-45c4-bab3-46dfcde0dcfb',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '1502a9ac-a10f-472e-8876-e80dce1552d1',
+                        id: '4c590c66-5a6e-47ef-bd1f-2a25a726f1e1',
                         slug: 'timidus',
                         value: 'sol',
                     ),
@@ -609,7 +609,7 @@ $request = new Operations\PatchCommerceReviewRequest(
         status: Shared\CommerceReviewStatus::Approved,
         title: 'Auxilium.',
         unhelpfulVotes: 88,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-07T15:27:31.188Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-09T07:31:49.214Z'),
         url: 'https://whispered-hawk.name',
         verifiedPurchase: true,
     ),
@@ -644,7 +644,7 @@ if ($response->commerceReview !== null) {
 
 ## patchPropertyReview
 
-Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -699,13 +699,13 @@ $request = new Operations\PatchPropertyReviewRequest(
         ],
         content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
         createdAt: Utils\Utils::parseDateTime('2022-10-17T11:17:07.682Z'),
-        id: '3ad3c29b-2b80-457d-833d-ab7081d66bf7',
+        id: '0547f01e-13de-4cf8-b2c3-b0b8079daea3',
         isPublic: true,
         metadata: [],
         privateFeedback: 'Patria stella magni.',
         rating: 3,
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-30T02:03:15.306Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-31T18:01:19.959Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -738,7 +738,7 @@ if ($response->propertyReview !== null) {
 
 ## patchSocialReview
 
-Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -842,7 +842,7 @@ if ($response->statusCode === 200) {
 
 ## updateCommerceReview
 
-Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -873,7 +873,7 @@ $request = new Operations\UpdateCommerceReviewRequest(
         content: 'Vix taedium thymum adipiscor amicitia.',
         createdAt: Utils\Utils::parseDateTime('2019-12-12T18:10:22.988Z'),
         helpfulVotes: 66,
-        id: '9b951159-c93b-4e13-97a5-350e936037b5',
+        id: '30df3d4a-ef59-49dd-b0b4-2069355e0401',
         isFeatured: false,
         isPublic: true,
         isVerified: false,
@@ -881,10 +881,10 @@ $request = new Operations\UpdateCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Teneo.',
                 height: 749,
-                id: '1e2249dc-584d-4e67-b209-8e047258229b',
+                id: '57833813-3d76-4664-a00a-176a886d6aaf',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'af85aeab-a2c3-43ae-b99e-2a68a1437921',
+                        id: 'ec56c8f9-2891-4f83-8294-7c58e989c742',
                         slug: 'numquam',
                         value: 'bos',
                     ),
@@ -897,10 +897,10 @@ $request = new Operations\UpdateCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Ratione vulticulus arbitro ultio pauci.',
                 height: 957,
-                id: '7df1dee6-19c4-4c39-a0b7-ffb51b39f0ef',
+                id: '812c39d9-4e1e-45c4-bab3-46dfcde0dcfb',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '1502a9ac-a10f-472e-8876-e80dce1552d1',
+                        id: '4c590c66-5a6e-47ef-bd1f-2a25a726f1e1',
                         slug: 'timidus',
                         value: 'sol',
                     ),
@@ -916,7 +916,7 @@ $request = new Operations\UpdateCommerceReviewRequest(
         status: Shared\CommerceReviewStatus::Approved,
         title: 'Auxilium.',
         unhelpfulVotes: 88,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-07T15:27:31.188Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-09T07:31:49.214Z'),
         url: 'https://whispered-hawk.name',
         verifiedPurchase: true,
     ),
@@ -951,7 +951,7 @@ if ($response->commerceReview !== null) {
 
 ## updatePropertyReview
 
-Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1006,13 +1006,13 @@ $request = new Operations\UpdatePropertyReviewRequest(
         ],
         content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
         createdAt: Utils\Utils::parseDateTime('2022-10-17T11:17:07.682Z'),
-        id: '3ad3c29b-2b80-457d-833d-ab7081d66bf7',
+        id: '0547f01e-13de-4cf8-b2c3-b0b8079daea3',
         isPublic: true,
         metadata: [],
         privateFeedback: 'Patria stella magni.',
         rating: 3,
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-30T02:03:15.306Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-31T18:01:19.959Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1045,7 +1045,7 @@ if ($response->propertyReview !== null) {
 
 ## updateSocialReview
 
-Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 

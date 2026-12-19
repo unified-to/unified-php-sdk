@@ -47,7 +47,7 @@ class Commit
     /**
      * Create a commit
      *
-     * Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Returns the created RepoCommit.
+     * Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoCommit.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateRepoCommitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateRepoCommitResponse
@@ -247,7 +247,7 @@ class Commit
     /**
      * Update a commit
      *
-     * Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+     * Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchRepoCommitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchRepoCommitResponse
@@ -379,7 +379,7 @@ class Commit
     /**
      * Update a commit
      *
-     * Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+     * Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateRepoCommitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateRepoCommitResponse

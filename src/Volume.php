@@ -47,7 +47,7 @@ class Volume
     /**
      * Create a volume
      *
-     * Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Returns the created ComputeVolume.
+     * Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeVolume.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateComputeVolumeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateComputeVolumeResponse
@@ -247,7 +247,7 @@ class Volume
     /**
      * Update a volume
      *
-     * Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+     * Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchComputeVolumeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchComputeVolumeResponse
@@ -379,7 +379,7 @@ class Volume
     /**
      * Update a volume
      *
-     * Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+     * Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateComputeVolumeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateComputeVolumeResponse

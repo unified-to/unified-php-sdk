@@ -47,7 +47,7 @@ class Bomline
     /**
      * Create a bomline
      *
-     * Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Returns the created PlmBomline.
+     * Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmBomline.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePlmBomlineRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePlmBomlineResponse
@@ -247,7 +247,7 @@ class Bomline
     /**
      * Update a bomline
      *
-     * Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+     * Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPlmBomlineRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPlmBomlineResponse
@@ -379,7 +379,7 @@ class Bomline
     /**
      * Update a bomline
      *
-     * Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+     * Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePlmBomlineRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePlmBomlineResponse

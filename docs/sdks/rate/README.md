@@ -8,7 +8,7 @@
 
 ## createShippingRate
 
-Creates a ShippingRate. Provide the unified ShippingRate fields in the request body; they are mapped to the provider's API. Returns the created ShippingRate.
+Creates a ShippingRate. Provide the unified ShippingRate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingRate.
 
 ### Example Usage
 
@@ -32,7 +32,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateShippingRateRequest(
     shippingRate: new Shared\ShippingRate(
         currency: 'USD',
-        id: 'd5277499-edea-4817-af61-bc8452b16d7e',
+        id: '0661cb10-c625-4a1c-96f9-d2edfdca2c40',
         metadata: [],
         rates: [
             new Shared\ShippingRateRate(

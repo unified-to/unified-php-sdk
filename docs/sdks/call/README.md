@@ -12,7 +12,7 @@
 
 ## createUcCall
 
-Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Returns the created UcCall.
+Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcCall.
 
 ### Example Usage
 
@@ -35,16 +35,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateUcCallRequest(
     ucCall: new Shared\UcCall(
-        answerAt: Utils\Utils::parseDateTime('2025-06-16T04:07:04.916Z'),
+        answerAt: Utils\Utils::parseDateTime('2025-06-17T08:32:13.885Z'),
         contacts: [],
-        conversationIdentifier: 'a18357ed-158a-4a3d-9c7a-d3dec33aaaa9',
+        conversationIdentifier: '251b2d01-24c5-457e-ace7-b3be84e7421f',
         costAmount: 2.7016,
         createdAt: Utils\Utils::parseDateTime('2023-04-22T19:05:34.882Z'),
         currency: 'USD',
         disposition: 'CALLBACK',
         durationSeconds: 2132,
-        endAt: Utils\Utils::parseDateTime('2024-06-17T01:14:33.055Z'),
-        id: 'a18357ed-158a-4a3d-9c7a-d3dec33aaaa9',
+        endAt: Utils\Utils::parseDateTime('2024-06-17T16:29:09.048Z'),
+        id: '251b2d01-24c5-457e-ace7-b3be84e7421f',
         isPrivate: false,
         metadata: [
             new Shared\UcMetadata(
@@ -52,7 +52,7 @@ $request = new Operations\CreateUcCallRequest(
 
                 ],
                 format: Shared\UcMetadataFormat::Text,
-                id: '7f8cebd8-8b9c-45b5-ba7e-4a533d48e296',
+                id: 'e3766429-1150-4b0b-b144-ce4f3a214d06',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'curo',
@@ -60,7 +60,7 @@ $request = new Operations\CreateUcCallRequest(
         ],
         notes: 'Torrens est arbor audentia laboriosam.',
         queueIdentifier: 'YvIYeD8s',
-        startAt: Utils\Utils::parseDateTime('2023-12-28T01:26:47.151Z'),
+        startAt: Utils\Utils::parseDateTime('2023-12-28T10:27:58.242Z'),
         status: Shared\UcCallStatus::InProgress,
         tags: [
             'ratione',
@@ -70,7 +70,7 @@ $request = new Operations\CreateUcCallRequest(
             type: Shared\PropertyUcCallTelephoneType::Mobile,
         ),
         type: Shared\UcCallType::Inbound,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-07T22:21:34.350Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-08T02:14:10.702Z'),
         userPhone: '1-894-431-7163 x39343',
     ),
     connectionId: '<id>',
@@ -204,7 +204,7 @@ if ($response->ucCalls !== null) {
 
 ## patchUcCall
 
-Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -227,16 +227,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchUcCallRequest(
     ucCall: new Shared\UcCall(
-        answerAt: Utils\Utils::parseDateTime('2025-06-16T04:07:04.924Z'),
+        answerAt: Utils\Utils::parseDateTime('2025-06-17T08:32:13.894Z'),
         contacts: [],
-        conversationIdentifier: '07330b25-b06c-4c5b-8a49-4b2bb7c19c48',
+        conversationIdentifier: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
         costAmount: 2.7016,
         createdAt: Utils\Utils::parseDateTime('2023-04-22T19:05:34.882Z'),
         currency: 'USD',
         disposition: 'CALLBACK',
         durationSeconds: 2132,
-        endAt: Utils\Utils::parseDateTime('2024-06-17T01:14:33.059Z'),
-        id: '07330b25-b06c-4c5b-8a49-4b2bb7c19c48',
+        endAt: Utils\Utils::parseDateTime('2024-06-17T16:29:09.053Z'),
+        id: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
         isPrivate: false,
         metadata: [
             new Shared\UcMetadata(
@@ -244,7 +244,7 @@ $request = new Operations\PatchUcCallRequest(
 
                 ],
                 format: Shared\UcMetadataFormat::Text,
-                id: '8cad42f5-8fb6-4a9a-9f61-c43ba8e12214',
+                id: '428ee12e-bd0a-44be-b722-a5672911a343',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'curo',
@@ -252,7 +252,7 @@ $request = new Operations\PatchUcCallRequest(
         ],
         notes: 'Torrens est arbor audentia laboriosam.',
         queueIdentifier: 'YvIYeD8s',
-        startAt: Utils\Utils::parseDateTime('2023-12-28T01:26:47.154Z'),
+        startAt: Utils\Utils::parseDateTime('2023-12-28T10:27:58.245Z'),
         status: Shared\UcCallStatus::InProgress,
         tags: [
             'ratione',
@@ -262,7 +262,7 @@ $request = new Operations\PatchUcCallRequest(
             type: Shared\PropertyUcCallTelephoneType::Mobile,
         ),
         type: Shared\UcCallType::Inbound,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-07T22:21:34.352Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-08T02:14:10.704Z'),
         userPhone: '1-894-431-7163 x39343',
     ),
     connectionId: '<id>',
@@ -296,7 +296,7 @@ if ($response->ucCall !== null) {
 
 ## updateUcCall
 
-Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -319,16 +319,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateUcCallRequest(
     ucCall: new Shared\UcCall(
-        answerAt: Utils\Utils::parseDateTime('2025-06-16T04:07:04.924Z'),
+        answerAt: Utils\Utils::parseDateTime('2025-06-17T08:32:13.894Z'),
         contacts: [],
-        conversationIdentifier: '07330b25-b06c-4c5b-8a49-4b2bb7c19c48',
+        conversationIdentifier: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
         costAmount: 2.7016,
         createdAt: Utils\Utils::parseDateTime('2023-04-22T19:05:34.882Z'),
         currency: 'USD',
         disposition: 'CALLBACK',
         durationSeconds: 2132,
-        endAt: Utils\Utils::parseDateTime('2024-06-17T01:14:33.059Z'),
-        id: '07330b25-b06c-4c5b-8a49-4b2bb7c19c48',
+        endAt: Utils\Utils::parseDateTime('2024-06-17T16:29:09.053Z'),
+        id: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
         isPrivate: false,
         metadata: [
             new Shared\UcMetadata(
@@ -336,7 +336,7 @@ $request = new Operations\UpdateUcCallRequest(
 
                 ],
                 format: Shared\UcMetadataFormat::Text,
-                id: '8cad42f5-8fb6-4a9a-9f61-c43ba8e12214',
+                id: '428ee12e-bd0a-44be-b722-a5672911a343',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'curo',
@@ -344,7 +344,7 @@ $request = new Operations\UpdateUcCallRequest(
         ],
         notes: 'Torrens est arbor audentia laboriosam.',
         queueIdentifier: 'YvIYeD8s',
-        startAt: Utils\Utils::parseDateTime('2023-12-28T01:26:47.154Z'),
+        startAt: Utils\Utils::parseDateTime('2023-12-28T10:27:58.245Z'),
         status: Shared\UcCallStatus::InProgress,
         tags: [
             'ratione',
@@ -354,7 +354,7 @@ $request = new Operations\UpdateUcCallRequest(
             type: Shared\PropertyUcCallTelephoneType::Mobile,
         ),
         type: Shared\UcCallType::Inbound,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-07T22:21:34.352Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-08T02:14:10.704Z'),
         userPhone: '1-894-431-7163 x39343',
     ),
     connectionId: '<id>',

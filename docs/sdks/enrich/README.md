@@ -5,6 +5,7 @@
 ### Available Operations
 
 * [listEnrichCompanies](#listenrichcompanies) - Retrieve enrichment information for a company
+* [listEnrichLocations](#listenrichlocations) - Retrieve geocoding information for a location
 * [listEnrichPeople](#listenrichpeople) - Retrieve enrichment information for a person
 * [searchEnrichCompanies](#searchenrichcompanies) - Search for companies
 * [searchEnrichPeople](#searchenrichpeople) - Search for people
@@ -52,6 +53,56 @@ if ($response->enrichCompany !== null) {
 ### Response
 
 **[?Operations\ListEnrichCompaniesResponse](../../Models/Operations/ListEnrichCompaniesResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listEnrichLocations
+
+Forward geocoding: give an address as one line of text, or its parts. Reverse geocoding: give a latitude and longitude. Returns the best match.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listEnrichLocations" method="get" path="/enrich/{connection_id}/location" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListEnrichLocationsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->enrich->listEnrichLocations(
+    request: $request
+);
+
+if ($response->enrichLocation !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\ListEnrichLocationsRequest](../../Models/Operations/ListEnrichLocationsRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\ListEnrichLocationsResponse](../../Models/Operations/ListEnrichLocationsResponse.md)**
 
 ### Errors
 

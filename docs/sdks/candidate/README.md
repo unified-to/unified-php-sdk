@@ -13,7 +13,7 @@
 
 ## createAtsCandidate
 
-Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Returns the created AtsCandidate.
+Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCandidate.
 
 ### Example Usage
 
@@ -49,18 +49,18 @@ $request = new Operations\CreateAtsCandidateRequest(
         dateOfBirth: Utils\Utils::parseDateTime('1994-07-05T19:48:57.631Z'),
         education: [
             new Shared\AtsCandidateEducation(
-                degree: 'wilt powerfully',
+                degree: 'decide wise',
                 endAt: Utils\Utils::parseDateTime('1978-04-14T07:58:36.326Z'),
-                fieldOfStudy: 'totam',
-                institution: 'Wunsch - Grimes-Heller',
+                fieldOfStudy: 'cui',
+                institution: 'Kutch, Flatley and Schumm',
                 level: 'phd',
                 startAt: Utils\Utils::parseDateTime('1994-06-09T13:31:39.059Z'),
             ),
             new Shared\AtsCandidateEducation(
-                degree: 'substantial yum',
+                degree: 'ironclad where',
                 endAt: Utils\Utils::parseDateTime('1989-09-06T03:32:39.901Z'),
-                fieldOfStudy: 'commodi',
-                institution: 'Franecki and Sons',
+                fieldOfStudy: 'admiratio',
+                institution: 'Hand Inc',
                 level: 'highschool',
                 startAt: Utils\Utils::parseDateTime('1992-11-28T20:23:20.311Z'),
             ),
@@ -75,22 +75,26 @@ $request = new Operations\CreateAtsCandidateRequest(
         experiences: [
             new Shared\AtsCandidateExperience(
                 companyName: 'Mayert - Rohan',
+                description: 'Demonstro surgo sperno ustulo usitas curtus tactus consequuntur carpo.',
                 endAt: Utils\Utils::parseDateTime('1974-03-01T17:02:58.824Z'),
+                isCurrent: false,
                 startAt: Utils\Utils::parseDateTime('1999-09-21T22:12:51.663Z'),
                 title: 'Central Response Designer',
             ),
             new Shared\AtsCandidateExperience(
-                companyName: 'Padberg, Keeling and Franey',
+                companyName: 'Buckridge and Sons',
+                description: 'Conscendo ipsa ara avaritia amplus.',
                 endAt: Utils\Utils::parseDateTime('2004-10-14T14:01:00.717Z'),
+                isCurrent: true,
                 startAt: Utils\Utils::parseDateTime('1996-12-15T04:12:04.582Z'),
-                title: 'Central Communications Producer',
+                title: 'Principal Brand Strategist',
             ),
         ],
         firstName: 'Alyce',
-        hasDoNotContact: false,
-        id: 'a72f5ce4-81c3-44f3-a638-1a3ccd748340',
+        hasDoNotContact: true,
+        id: 'fd04c1f7-40bd-4b92-a59f-22324117286f',
         imageUrl: 'https://avatars.githubusercontent.com/u/99913246',
-        isPrivate: true,
+        isPrivate: false,
         jobIds: [],
         lastName: 'Rempel',
         linkUrls: [
@@ -102,23 +106,23 @@ $request = new Operations\CreateAtsCandidateRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '6c61f267-f389-4d0e-98dd-b0cf0cc76431',
+                id: '2f0949b6-36e9-4878-844d-97c3ee3add4a',
                 namespace: 'custom',
                 slug: 'custom_field',
-                value: 'chirographum',
+                value: 'sperno',
             ),
         ],
         name: 'Alyce Rempel',
         origin: Shared\Origin::Agency,
         skills: [
-            'curvo',
-            'voveo',
+            'vobis',
+            'acquiro',
         ],
         sources: [
             'tripudio',
             'volup',
         ],
-        summary: 'Spero nostrum damnatio averto pecus cervus aspicio. Stabilis thesis admiratio. Acquiro sperno voluptate laboriosam comitatus teres doloribus canonicus considero tersus.',
+        summary: 'Laboriosam comitatus teres doloribus canonicus considero tersus adsuesco toties clam. Vulgo vesco venio absorbeo attonbitus complectus amor admitto occaecati. Curo deorsum conspergo ultio considero.',
         tags: [
             'alo',
         ],
@@ -129,7 +133,7 @@ $request = new Operations\CreateAtsCandidateRequest(
             ),
         ],
         title: 'Internal Paradigm Consultant',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-08T20:36:10.666Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-09T05:10:38.615Z'),
         webUrl: 'https://light-meander.com/',
     ),
     connectionId: '<id>',
@@ -263,7 +267,7 @@ if ($response->atsCandidates !== null) {
 
 ## patchAtsCandidate
 
-Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -299,18 +303,18 @@ $request = new Operations\PatchAtsCandidateRequest(
         dateOfBirth: Utils\Utils::parseDateTime('1994-07-05T19:48:57.631Z'),
         education: [
             new Shared\AtsCandidateEducation(
-                degree: 'wilt powerfully',
+                degree: 'decide wise',
                 endAt: Utils\Utils::parseDateTime('1978-04-14T07:58:36.326Z'),
-                fieldOfStudy: 'totam',
-                institution: 'Wunsch - Grimes-Heller',
+                fieldOfStudy: 'cui',
+                institution: 'Kutch, Flatley and Schumm',
                 level: 'phd',
                 startAt: Utils\Utils::parseDateTime('1994-06-09T13:31:39.059Z'),
             ),
             new Shared\AtsCandidateEducation(
-                degree: 'substantial yum',
+                degree: 'ironclad where',
                 endAt: Utils\Utils::parseDateTime('1989-09-06T03:32:39.901Z'),
-                fieldOfStudy: 'commodi',
-                institution: 'Franecki and Sons',
+                fieldOfStudy: 'admiratio',
+                institution: 'Hand Inc',
                 level: 'highschool',
                 startAt: Utils\Utils::parseDateTime('1992-11-28T20:23:20.311Z'),
             ),
@@ -325,22 +329,26 @@ $request = new Operations\PatchAtsCandidateRequest(
         experiences: [
             new Shared\AtsCandidateExperience(
                 companyName: 'Mayert - Rohan',
+                description: 'Demonstro surgo sperno ustulo usitas curtus tactus consequuntur carpo.',
                 endAt: Utils\Utils::parseDateTime('1974-03-01T17:02:58.824Z'),
+                isCurrent: false,
                 startAt: Utils\Utils::parseDateTime('1999-09-21T22:12:51.663Z'),
                 title: 'Central Response Designer',
             ),
             new Shared\AtsCandidateExperience(
-                companyName: 'Padberg, Keeling and Franey',
+                companyName: 'Buckridge and Sons',
+                description: 'Conscendo ipsa ara avaritia amplus.',
                 endAt: Utils\Utils::parseDateTime('2004-10-14T14:01:00.717Z'),
+                isCurrent: true,
                 startAt: Utils\Utils::parseDateTime('1996-12-15T04:12:04.582Z'),
-                title: 'Central Communications Producer',
+                title: 'Principal Brand Strategist',
             ),
         ],
         firstName: 'Alyce',
-        hasDoNotContact: false,
-        id: '5bc1f460-124b-4cb3-9b77-a05544078d27',
+        hasDoNotContact: true,
+        id: '82c8335a-e630-44a1-a225-c82fc201f1fb',
         imageUrl: 'https://avatars.githubusercontent.com/u/99913246',
-        isPrivate: true,
+        isPrivate: false,
         jobIds: [],
         lastName: 'Rempel',
         linkUrls: [
@@ -352,23 +360,23 @@ $request = new Operations\PatchAtsCandidateRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '6592f422-7dc5-4fde-bcd0-131f80a44dfc',
+                id: 'da37287a-77e6-4e63-b355-c932cd3e16e2',
                 namespace: 'custom',
                 slug: 'custom_field',
-                value: 'chirographum',
+                value: 'sperno',
             ),
         ],
         name: 'Alyce Rempel',
         origin: Shared\Origin::Agency,
         skills: [
-            'curvo',
-            'voveo',
+            'vobis',
+            'acquiro',
         ],
         sources: [
             'tripudio',
             'volup',
         ],
-        summary: 'Spero nostrum damnatio averto pecus cervus aspicio. Stabilis thesis admiratio. Acquiro sperno voluptate laboriosam comitatus teres doloribus canonicus considero tersus.',
+        summary: 'Laboriosam comitatus teres doloribus canonicus considero tersus adsuesco toties clam. Vulgo vesco venio absorbeo attonbitus complectus amor admitto occaecati. Curo deorsum conspergo ultio considero.',
         tags: [
             'alo',
         ],
@@ -379,7 +387,7 @@ $request = new Operations\PatchAtsCandidateRequest(
             ),
         ],
         title: 'Internal Paradigm Consultant',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-08T20:36:10.669Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-09T05:10:38.619Z'),
         webUrl: 'https://light-meander.com/',
     ),
     connectionId: '<id>',
@@ -464,7 +472,7 @@ if ($response->statusCode === 200) {
 
 ## updateAtsCandidate
 
-Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -500,18 +508,18 @@ $request = new Operations\UpdateAtsCandidateRequest(
         dateOfBirth: Utils\Utils::parseDateTime('1994-07-05T19:48:57.631Z'),
         education: [
             new Shared\AtsCandidateEducation(
-                degree: 'wilt powerfully',
+                degree: 'decide wise',
                 endAt: Utils\Utils::parseDateTime('1978-04-14T07:58:36.326Z'),
-                fieldOfStudy: 'totam',
-                institution: 'Wunsch - Grimes-Heller',
+                fieldOfStudy: 'cui',
+                institution: 'Kutch, Flatley and Schumm',
                 level: 'phd',
                 startAt: Utils\Utils::parseDateTime('1994-06-09T13:31:39.059Z'),
             ),
             new Shared\AtsCandidateEducation(
-                degree: 'substantial yum',
+                degree: 'ironclad where',
                 endAt: Utils\Utils::parseDateTime('1989-09-06T03:32:39.901Z'),
-                fieldOfStudy: 'commodi',
-                institution: 'Franecki and Sons',
+                fieldOfStudy: 'admiratio',
+                institution: 'Hand Inc',
                 level: 'highschool',
                 startAt: Utils\Utils::parseDateTime('1992-11-28T20:23:20.311Z'),
             ),
@@ -526,22 +534,26 @@ $request = new Operations\UpdateAtsCandidateRequest(
         experiences: [
             new Shared\AtsCandidateExperience(
                 companyName: 'Mayert - Rohan',
+                description: 'Demonstro surgo sperno ustulo usitas curtus tactus consequuntur carpo.',
                 endAt: Utils\Utils::parseDateTime('1974-03-01T17:02:58.824Z'),
+                isCurrent: false,
                 startAt: Utils\Utils::parseDateTime('1999-09-21T22:12:51.663Z'),
                 title: 'Central Response Designer',
             ),
             new Shared\AtsCandidateExperience(
-                companyName: 'Padberg, Keeling and Franey',
+                companyName: 'Buckridge and Sons',
+                description: 'Conscendo ipsa ara avaritia amplus.',
                 endAt: Utils\Utils::parseDateTime('2004-10-14T14:01:00.717Z'),
+                isCurrent: true,
                 startAt: Utils\Utils::parseDateTime('1996-12-15T04:12:04.582Z'),
-                title: 'Central Communications Producer',
+                title: 'Principal Brand Strategist',
             ),
         ],
         firstName: 'Alyce',
-        hasDoNotContact: false,
-        id: '5bc1f460-124b-4cb3-9b77-a05544078d27',
+        hasDoNotContact: true,
+        id: '82c8335a-e630-44a1-a225-c82fc201f1fb',
         imageUrl: 'https://avatars.githubusercontent.com/u/99913246',
-        isPrivate: true,
+        isPrivate: false,
         jobIds: [],
         lastName: 'Rempel',
         linkUrls: [
@@ -553,23 +565,23 @@ $request = new Operations\UpdateAtsCandidateRequest(
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '6592f422-7dc5-4fde-bcd0-131f80a44dfc',
+                id: 'da37287a-77e6-4e63-b355-c932cd3e16e2',
                 namespace: 'custom',
                 slug: 'custom_field',
-                value: 'chirographum',
+                value: 'sperno',
             ),
         ],
         name: 'Alyce Rempel',
         origin: Shared\Origin::Agency,
         skills: [
-            'curvo',
-            'voveo',
+            'vobis',
+            'acquiro',
         ],
         sources: [
             'tripudio',
             'volup',
         ],
-        summary: 'Spero nostrum damnatio averto pecus cervus aspicio. Stabilis thesis admiratio. Acquiro sperno voluptate laboriosam comitatus teres doloribus canonicus considero tersus.',
+        summary: 'Laboriosam comitatus teres doloribus canonicus considero tersus adsuesco toties clam. Vulgo vesco venio absorbeo attonbitus complectus amor admitto occaecati. Curo deorsum conspergo ultio considero.',
         tags: [
             'alo',
         ],
@@ -580,7 +592,7 @@ $request = new Operations\UpdateAtsCandidateRequest(
             ),
         ],
         title: 'Internal Paradigm Consultant',
-        updatedAt: Utils\Utils::parseDateTime('2024-05-08T20:36:10.669Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-09T05:10:38.619Z'),
         webUrl: 'https://light-meander.com/',
     ),
     connectionId: '<id>',

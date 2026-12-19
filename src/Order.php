@@ -47,7 +47,7 @@ class Order
     /**
      * Create an order
      *
-     * Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Returns the created AccountingOrder.
+     * Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingOrderResponse
@@ -119,7 +119,7 @@ class Order
     /**
      * Create an order
      *
-     * Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Returns the created AssessmentOrder.
+     * Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AssessmentOrder.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAssessmentOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAssessmentOrderResponse
@@ -189,7 +189,7 @@ class Order
     /**
      * Create an order
      *
-     * Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Returns the created PrintingOrder.
+     * Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingOrder.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePrintingOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePrintingOrderResponse
@@ -588,7 +588,7 @@ class Order
     /**
      * Update an order
      *
-     * Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+     * Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingOrderResponse
@@ -660,7 +660,7 @@ class Order
     /**
      * Update an order
      *
-     * Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+     * Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAssessmentOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAssessmentOrderResponse
@@ -730,7 +730,7 @@ class Order
     /**
      * Update an order
      *
-     * Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+     * Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPrintingOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPrintingOrderResponse
@@ -926,7 +926,7 @@ class Order
     /**
      * Update an order
      *
-     * Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+     * Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingOrderResponse
@@ -998,7 +998,7 @@ class Order
     /**
      * Update an order
      *
-     * Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+     * Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAssessmentOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAssessmentOrderResponse
@@ -1068,7 +1068,7 @@ class Order
     /**
      * Update an order
      *
-     * Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+     * Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePrintingOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePrintingOrderResponse

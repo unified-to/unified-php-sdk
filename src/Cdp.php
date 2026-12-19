@@ -47,7 +47,7 @@ class Cdp
     /**
      * Create an activation
      *
-     * Creates a CdpActivation. Provide the unified CdpActivation fields in the request body; they are mapped to the provider's API. Returns the created CdpActivation.
+     * Creates a CdpActivation. Provide the unified CdpActivation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpActivation.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCdpActivationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCdpActivationResponse
@@ -117,7 +117,7 @@ class Cdp
     /**
      * Create a destination
      *
-     * Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are mapped to the provider's API. Returns the created CdpDestination.
+     * Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpDestination.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCdpDestinationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCdpDestinationResponse
@@ -187,7 +187,7 @@ class Cdp
     /**
      * Create an event
      *
-     * Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Returns the created CdpEvent.
+     * Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpEvent.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCdpEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCdpEventResponse
@@ -257,7 +257,7 @@ class Cdp
     /**
      * Create a profile
      *
-     * Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to the provider's API. Returns the created CdpProfile.
+     * Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpProfile.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCdpProfileRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCdpProfileResponse
@@ -327,7 +327,7 @@ class Cdp
     /**
      * Create a segment
      *
-     * Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Returns the created CdpSegment.
+     * Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSegment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCdpSegmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCdpSegmentResponse
@@ -397,7 +397,7 @@ class Cdp
     /**
      * Create a source
      *
-     * Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider's API. Returns the created CdpSource.
+     * Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSource.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCdpSourceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCdpSourceResponse
@@ -1247,7 +1247,7 @@ class Cdp
     /**
      * Update an activation
      *
-     * Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body.
+     * Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCdpActivationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCdpActivationResponse
@@ -1317,7 +1317,7 @@ class Cdp
     /**
      * Update a destination
      *
-     * Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body.
+     * Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCdpDestinationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCdpDestinationResponse
@@ -1387,7 +1387,7 @@ class Cdp
     /**
      * Update an event
      *
-     * Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+     * Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCdpEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCdpEventResponse
@@ -1457,7 +1457,7 @@ class Cdp
     /**
      * Update a profile
      *
-     * Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body.
+     * Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCdpProfileRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCdpProfileResponse
@@ -1527,7 +1527,7 @@ class Cdp
     /**
      * Update a segment
      *
-     * Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+     * Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCdpSegmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCdpSegmentResponse
@@ -1597,7 +1597,7 @@ class Cdp
     /**
      * Update a source
      *
-     * Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body.
+     * Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCdpSourceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCdpSourceResponse
@@ -2039,7 +2039,7 @@ class Cdp
     /**
      * Update an activation
      *
-     * Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body.
+     * Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCdpActivationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCdpActivationResponse
@@ -2109,7 +2109,7 @@ class Cdp
     /**
      * Update a destination
      *
-     * Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body.
+     * Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCdpDestinationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCdpDestinationResponse
@@ -2179,7 +2179,7 @@ class Cdp
     /**
      * Update an event
      *
-     * Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+     * Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCdpEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCdpEventResponse
@@ -2249,7 +2249,7 @@ class Cdp
     /**
      * Update a profile
      *
-     * Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body.
+     * Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCdpProfileRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCdpProfileResponse
@@ -2319,7 +2319,7 @@ class Cdp
     /**
      * Update a segment
      *
-     * Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+     * Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCdpSegmentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCdpSegmentResponse
@@ -2389,7 +2389,7 @@ class Cdp
     /**
      * Update a source
      *
-     * Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body.
+     * Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCdpSourceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCdpSourceResponse

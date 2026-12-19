@@ -13,7 +13,7 @@
 
 ## createLmsInstructor
 
-Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Returns the created LmsInstructor.
+Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsInstructor.
 
 ### Example Usage
 
@@ -41,7 +41,7 @@ $request = new Operations\CreateLmsInstructorRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Miranda',
-        id: 'f500e7f5-7d66-4ad5-bcf3-1a648d247e2e',
+        id: '88150744-a6bb-4f1f-9ceb-eb631a10dd6b',
         imageUrl: 'https://avatars.githubusercontent.com/u/96902788',
         lastName: 'Turcotte',
         metadata: [],
@@ -57,7 +57,7 @@ $request = new Operations\CreateLmsInstructorRequest(
             ),
         ],
         title: 'Customer Brand Planner',
-        updatedAt: Utils\Utils::parseDateTime('2025-09-05T07:23:51.947Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-06T19:44:15.036Z'),
     ),
     connectionId: '<id>',
 );
@@ -190,7 +190,7 @@ if ($response->lmsInstructors !== null) {
 
 ## patchLmsInstructor
 
-Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -218,7 +218,7 @@ $request = new Operations\PatchLmsInstructorRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Miranda',
-        id: 'e669bcf2-31e3-44f3-92d7-7eb4a1e14a96',
+        id: 'cf6afc3e-44eb-42af-8e1a-fd8299ab91e0',
         imageUrl: 'https://avatars.githubusercontent.com/u/96902788',
         lastName: 'Turcotte',
         metadata: [],
@@ -234,7 +234,7 @@ $request = new Operations\PatchLmsInstructorRequest(
             ),
         ],
         title: 'Customer Brand Planner',
-        updatedAt: Utils\Utils::parseDateTime('2025-09-05T07:23:51.951Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-06T19:44:15.040Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -318,7 +318,7 @@ if ($response->statusCode === 200) {
 
 ## updateLmsInstructor
 
-Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -346,7 +346,7 @@ $request = new Operations\UpdateLmsInstructorRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Miranda',
-        id: 'e669bcf2-31e3-44f3-92d7-7eb4a1e14a96',
+        id: 'cf6afc3e-44eb-42af-8e1a-fd8299ab91e0',
         imageUrl: 'https://avatars.githubusercontent.com/u/96902788',
         lastName: 'Turcotte',
         metadata: [],
@@ -362,7 +362,7 @@ $request = new Operations\UpdateLmsInstructorRequest(
             ),
         ],
         title: 'Customer Brand Planner',
-        updatedAt: Utils\Utils::parseDateTime('2025-09-05T07:23:51.951Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-06T19:44:15.040Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

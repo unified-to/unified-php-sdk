@@ -47,7 +47,7 @@ class Partsale
     /**
      * Create a partsale
      *
-     * Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Returns the created DmsPartsale.
+     * Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPartsale.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDmsPartsaleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDmsPartsaleResponse
@@ -247,7 +247,7 @@ class Partsale
     /**
      * Update a partsale
      *
-     * Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+     * Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchDmsPartsaleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchDmsPartsaleResponse
@@ -317,7 +317,7 @@ class Partsale
     /**
      * Update a partsale
      *
-     * Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+     * Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateDmsPartsaleRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateDmsPartsaleResponse

@@ -15,6 +15,7 @@
 * [listCalendarLocations](#listcalendarlocations) - List all locations
 * [listClubsLocations](#listclubslocations) - List all locations
 * [listCommerceLocations](#listcommercelocations) - List all locations
+* [listEnrichLocations](#listenrichlocations) - Retrieve geocoding information for a location
 * [listFhirLocations](#listfhirlocations) - Search Location resources
 * [listHealthcareLocations](#listhealthcarelocations) - List all locations
 * [listHrisLocations](#listhrislocations) - List all locations
@@ -27,7 +28,7 @@
 
 ## createCommerceLocation
 
-Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Returns the created CommerceLocation.
+Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceLocation.
 
 ### Example Usage
 
@@ -62,7 +63,7 @@ $request = new Operations\CreateCommerceLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2022-12-29T04:15:21.195Z'),
         currency: 'WST',
         description: 'Vulgaris cruciamentum hic numquam tutamen.',
-        id: '59be2f88-4549-4479-ae52-4d47a7a775a5',
+        id: 'fb6e8a15-28e1-4e5d-9fee-2523a5bbc197',
         imageUrl: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
         isActive: false,
         languageLocale: 'cibus',
@@ -73,10 +74,10 @@ $request = new Operations\CreateCommerceLocationRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Amoveo cinis demulceo tutamen.',
                 height: 283,
-                id: 'ff944cd4-90a0-48b9-88d8-aa12267b4c3b',
+                id: '631f301a-d8aa-4406-9404-8c4d7ed41f64',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '05ab96a1-7016-4175-9d5f-d8ba382c9e97',
+                        id: 'eb890206-d7f2-40f1-ae4b-fc3d9f4f0256',
                         slug: 'taedium',
                         value: 'censura',
                     ),
@@ -102,7 +103,7 @@ $request = new Operations\CreateCommerceLocationRequest(
                 type: Shared\CommerceTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-05-10T08:01:23.362Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-11T00:37:23.035Z'),
         webUrl: 'https://formal-declaration.info/',
     ),
     connectionId: '<id>',
@@ -135,7 +136,7 @@ if ($response->commerceLocation !== null) {
 
 ## createHrisLocation
 
-Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Returns the created HrisLocation.
+Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisLocation.
 
 ### Example Usage
 
@@ -170,7 +171,7 @@ $request = new Operations\CreateHrisLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2021-07-18T10:32:01.414Z'),
         currency: 'ALL',
         description: 'Accendo sophismata verus.',
-        id: '57cd12e9-f047-4d91-86da-095b67e32d13',
+        id: '77a30c04-b87c-4858-ab2a-9f3cb276c966',
         isActive: false,
         isHq: true,
         languageLocale: 'it',
@@ -191,7 +192,7 @@ $request = new Operations\CreateHrisLocationRequest(
             ),
         ],
         timezone: 'America/Toronto',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-11T22:38:13.895Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-12T16:18:00.298Z'),
     ),
     connectionId: '<id>',
 );
@@ -677,6 +678,56 @@ if ($response->commerceLocations !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## listEnrichLocations
+
+Forward geocoding: give an address as one line of text, or its parts. Reverse geocoding: give a latitude and longitude. Returns the best match.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listEnrichLocations" method="get" path="/enrich/{connection_id}/location" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListEnrichLocationsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->location->listEnrichLocations(
+    request: $request
+);
+
+if ($response->enrichLocation !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\ListEnrichLocationsRequest](../../Models/Operations/ListEnrichLocationsRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\ListEnrichLocationsResponse](../../Models/Operations/ListEnrichLocationsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## listFhirLocations
 
 Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
@@ -829,7 +880,7 @@ if ($response->hrisLocations !== null) {
 
 ## patchCommerceLocation
 
-Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -864,7 +915,7 @@ $request = new Operations\PatchCommerceLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2022-12-29T04:15:21.195Z'),
         currency: 'WST',
         description: 'Vulgaris cruciamentum hic numquam tutamen.',
-        id: '925b8a55-2bdc-4847-a26d-cd853daef8e4',
+        id: 'e040e1f0-82bc-4fd6-b663-1719c2ad6793',
         imageUrl: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
         isActive: false,
         languageLocale: 'cibus',
@@ -875,10 +926,10 @@ $request = new Operations\PatchCommerceLocationRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Amoveo cinis demulceo tutamen.',
                 height: 283,
-                id: 'b7b7b6d0-0a50-4ecf-b6cf-4346443c8472',
+                id: '8c688a31-5e91-4a6e-88df-a1bd440a22fe',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '41f0cf8a-14c3-44ce-9431-99640bb2c078',
+                        id: 'c939aa0a-86cd-43e5-8022-b7efa768cbcb',
                         slug: 'taedium',
                         value: 'censura',
                     ),
@@ -904,7 +955,7 @@ $request = new Operations\PatchCommerceLocationRequest(
                 type: Shared\CommerceTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-05-10T08:01:23.367Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-11T00:37:23.040Z'),
         webUrl: 'https://formal-declaration.info/',
     ),
     connectionId: '<id>',
@@ -938,7 +989,7 @@ if ($response->commerceLocation !== null) {
 
 ## patchHrisLocation
 
-Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -973,7 +1024,7 @@ $request = new Operations\PatchHrisLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2021-07-18T10:32:01.414Z'),
         currency: 'ALL',
         description: 'Accendo sophismata verus.',
-        id: '4957e0b8-7bbe-4983-9ed4-16085ff3b63f',
+        id: '32599b6a-4890-48ef-b955-0cf473e6c361',
         isActive: false,
         isHq: true,
         languageLocale: 'it',
@@ -994,7 +1045,7 @@ $request = new Operations\PatchHrisLocationRequest(
             ),
         ],
         timezone: 'America/Toronto',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-11T22:38:13.897Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-12T16:18:00.301Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1129,7 +1180,7 @@ if ($response->statusCode === 200) {
 
 ## updateCommerceLocation
 
-Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1164,7 +1215,7 @@ $request = new Operations\UpdateCommerceLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2022-12-29T04:15:21.195Z'),
         currency: 'WST',
         description: 'Vulgaris cruciamentum hic numquam tutamen.',
-        id: '925b8a55-2bdc-4847-a26d-cd853daef8e4',
+        id: 'e040e1f0-82bc-4fd6-b663-1719c2ad6793',
         imageUrl: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
         isActive: false,
         languageLocale: 'cibus',
@@ -1175,10 +1226,10 @@ $request = new Operations\UpdateCommerceLocationRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Amoveo cinis demulceo tutamen.',
                 height: 283,
-                id: 'b7b7b6d0-0a50-4ecf-b6cf-4346443c8472',
+                id: '8c688a31-5e91-4a6e-88df-a1bd440a22fe',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '41f0cf8a-14c3-44ce-9431-99640bb2c078',
+                        id: 'c939aa0a-86cd-43e5-8022-b7efa768cbcb',
                         slug: 'taedium',
                         value: 'censura',
                     ),
@@ -1204,7 +1255,7 @@ $request = new Operations\UpdateCommerceLocationRequest(
                 type: Shared\CommerceTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-05-10T08:01:23.367Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-11T00:37:23.040Z'),
         webUrl: 'https://formal-declaration.info/',
     ),
     connectionId: '<id>',
@@ -1238,7 +1289,7 @@ if ($response->commerceLocation !== null) {
 
 ## updateHrisLocation
 
-Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1273,7 +1324,7 @@ $request = new Operations\UpdateHrisLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2021-07-18T10:32:01.414Z'),
         currency: 'ALL',
         description: 'Accendo sophismata verus.',
-        id: '4957e0b8-7bbe-4983-9ed4-16085ff3b63f',
+        id: '32599b6a-4890-48ef-b955-0cf473e6c361',
         isActive: false,
         isHq: true,
         languageLocale: 'it',
@@ -1294,7 +1345,7 @@ $request = new Operations\UpdateHrisLocationRequest(
             ),
         ],
         timezone: 'America/Toronto',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-11T22:38:13.897Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-12T16:18:00.301Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

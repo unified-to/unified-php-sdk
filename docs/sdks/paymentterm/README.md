@@ -13,7 +13,7 @@
 
 ## createAccountingPaymentterm
 
-Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Returns the created AccountingPaymentterm.
+Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPaymentterm.
 
 ### Example Usage
 
@@ -45,12 +45,12 @@ $request = new Operations\CreateAccountingPaymenttermRequest(
         discountPercent: 5,
         dueDays: 57,
         dueNextMonthDays: 9,
-        id: 'f784ec91-e9cd-499b-a3eb-b44f212cb3ae',
+        id: '302a195b-aafb-4dbf-b4ea-0b9c8d7c32fd',
         isActive: false,
         metadata: [],
         name: 'Net 30',
         type: Shared\AccountingPaymenttermType::Net15,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-25T19:14:50.921Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-27T12:12:43.483Z'),
     ),
     connectionId: '<id>',
 );
@@ -183,7 +183,7 @@ if ($response->accountingPaymentterms !== null) {
 
 ## patchAccountingPaymentterm
 
-Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -215,12 +215,12 @@ $request = new Operations\PatchAccountingPaymenttermRequest(
         discountPercent: 5,
         dueDays: 57,
         dueNextMonthDays: 9,
-        id: '2fa08b39-e422-46cf-8455-1e504f74a146',
+        id: 'aace5e8f-44b6-4a37-8e28-c94363020d72',
         isActive: false,
         metadata: [],
         name: 'Net 30',
         type: Shared\AccountingPaymenttermType::Net15,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-25T19:14:50.925Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-27T12:12:43.488Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -304,7 +304,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingPaymentterm
 
-Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -336,12 +336,12 @@ $request = new Operations\UpdateAccountingPaymenttermRequest(
         discountPercent: 5,
         dueDays: 57,
         dueNextMonthDays: 9,
-        id: '2fa08b39-e422-46cf-8455-1e504f74a146',
+        id: 'aace5e8f-44b6-4a37-8e28-c94363020d72',
         isActive: false,
         metadata: [],
         name: 'Net 30',
         type: Shared\AccountingPaymenttermType::Net15,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-25T19:14:50.925Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-27T12:12:43.488Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -27,7 +27,7 @@
 
 ## createAdsOrganization
 
-Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Returns the created AdsOrganization.
+Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsOrganization.
 
 ### Example Usage
 
@@ -53,13 +53,13 @@ $request = new Operations\CreateAdsOrganizationRequest(
         accountNumber: 'TgWQyrQXzW',
         createdAt: Utils\Utils::parseDateTime('2020-07-23T21:47:11.440Z'),
         currency: 'USD',
-        id: '88e3d128-39b4-48a4-86b1-b6dd257d3bb8',
+        id: 'e979767a-1735-46f8-95f9-c5d0d01f637d',
         managers: [],
         metadata: [],
         name: 'Ullrich, Collier and Metz',
         status: Shared\AdsOrganizationStatus::Processing,
         timezone: 'Pacific/Kanton',
-        updatedAt: Utils\Utils::parseDateTime('2026-05-19T22:45:14.443Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-21T18:40:19.994Z'),
     ),
     connectionId: '<id>',
 );
@@ -91,7 +91,7 @@ if ($response->adsOrganization !== null) {
 
 ## createGenaiOrganization
 
-Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Returns the created GenaiOrganization.
+Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiOrganization.
 
 ### Example Usage
 
@@ -116,10 +116,10 @@ $request = new Operations\CreateGenaiOrganizationRequest(
     genaiOrganization: new Shared\GenaiOrganization(
         createdAt: Utils\Utils::parseDateTime('2020-10-27T16:03:47.122Z'),
         description: 'Subito teneo arbor.',
-        id: '2e0fd099-570f-4b4d-9e7a-19061210cd76',
+        id: '4c11d067-9a79-4baa-9363-8ed5f6c5a323',
         isActive: false,
         name: 'yum yuck',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-16T20:20:34.763Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-17T14:29:00.295Z'),
     ),
     connectionId: '<id>',
 );
@@ -151,7 +151,7 @@ if ($response->genaiOrganization !== null) {
 
 ## createRepoOrganization
 
-Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Returns the created RepoOrganization.
+Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoOrganization.
 
 ### Example Usage
 
@@ -177,10 +177,10 @@ $request = new Operations\CreateRepoOrganizationRequest(
         avatarUrl: 'https://picsum.photos/seed/lrhLYL/442/3048',
         createdAt: Utils\Utils::parseDateTime('2022-07-07T00:18:40.748Z'),
         description: 'Stella coniuratio.',
-        id: 'ccd20a33-ba5d-404a-b1f7-0b957a91f0b5',
+        id: 'e993fd09-7c3f-4a75-a6bb-35e1b614f125',
         metadata: [],
         name: 'Reilly, Schamberger and Dickens',
-        updatedAt: Utils\Utils::parseDateTime('2023-09-05T13:22:53.762Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-09-06T02:01:56.420Z'),
         webUrl: 'https://authorized-convection.name/',
     ),
     connectionId: '<id>',
@@ -617,7 +617,7 @@ if ($response->repoOrganizations !== null) {
 
 ## patchAdsOrganization
 
-Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -643,13 +643,13 @@ $request = new Operations\PatchAdsOrganizationRequest(
         accountNumber: 'TgWQyrQXzW',
         createdAt: Utils\Utils::parseDateTime('2020-07-23T21:47:11.440Z'),
         currency: 'USD',
-        id: '53c81d8e-fd90-48e5-98a2-7f854b576867',
+        id: '091e2ba7-0aa0-4e2c-8bbd-6214eaa4a9aa',
         managers: [],
         metadata: [],
         name: 'Ullrich, Collier and Metz',
         status: Shared\AdsOrganizationStatus::Processing,
         timezone: 'Pacific/Kanton',
-        updatedAt: Utils\Utils::parseDateTime('2026-05-19T22:45:14.448Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-21T18:40:19.999Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -682,7 +682,7 @@ if ($response->adsOrganization !== null) {
 
 ## patchGenaiOrganization
 
-Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -707,10 +707,10 @@ $request = new Operations\PatchGenaiOrganizationRequest(
     genaiOrganization: new Shared\GenaiOrganization(
         createdAt: Utils\Utils::parseDateTime('2020-10-27T16:03:47.122Z'),
         description: 'Subito teneo arbor.',
-        id: '375498e0-49c0-4d1c-a49e-e40310c5f458',
+        id: 'd7d708c5-5841-4436-b51a-4fff96fe43ba',
         isActive: false,
         name: 'yum yuck',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-16T20:20:34.764Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-17T14:29:00.295Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -743,7 +743,7 @@ if ($response->genaiOrganization !== null) {
 
 ## patchRepoOrganization
 
-Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -769,10 +769,10 @@ $request = new Operations\PatchRepoOrganizationRequest(
         avatarUrl: 'https://picsum.photos/seed/lrhLYL/442/3048',
         createdAt: Utils\Utils::parseDateTime('2022-07-07T00:18:40.748Z'),
         description: 'Stella coniuratio.',
-        id: 'b5ce6980-d157-4aa9-ba05-1e271c90506f',
+        id: 'f2dcfa63-5577-40d9-815d-b52e61f57055',
         metadata: [],
         name: 'Reilly, Schamberger and Dickens',
-        updatedAt: Utils\Utils::parseDateTime('2023-09-05T13:22:53.763Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-09-06T02:01:56.422Z'),
         webUrl: 'https://authorized-convection.name/',
     ),
     connectionId: '<id>',
@@ -959,7 +959,7 @@ if ($response->statusCode === 200) {
 
 ## updateAdsOrganization
 
-Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -985,13 +985,13 @@ $request = new Operations\UpdateAdsOrganizationRequest(
         accountNumber: 'TgWQyrQXzW',
         createdAt: Utils\Utils::parseDateTime('2020-07-23T21:47:11.440Z'),
         currency: 'USD',
-        id: '53c81d8e-fd90-48e5-98a2-7f854b576867',
+        id: '091e2ba7-0aa0-4e2c-8bbd-6214eaa4a9aa',
         managers: [],
         metadata: [],
         name: 'Ullrich, Collier and Metz',
         status: Shared\AdsOrganizationStatus::Processing,
         timezone: 'Pacific/Kanton',
-        updatedAt: Utils\Utils::parseDateTime('2026-05-19T22:45:14.448Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-21T18:40:19.999Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1024,7 +1024,7 @@ if ($response->adsOrganization !== null) {
 
 ## updateGenaiOrganization
 
-Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1049,10 +1049,10 @@ $request = new Operations\UpdateGenaiOrganizationRequest(
     genaiOrganization: new Shared\GenaiOrganization(
         createdAt: Utils\Utils::parseDateTime('2020-10-27T16:03:47.122Z'),
         description: 'Subito teneo arbor.',
-        id: '375498e0-49c0-4d1c-a49e-e40310c5f458',
+        id: 'd7d708c5-5841-4436-b51a-4fff96fe43ba',
         isActive: false,
         name: 'yum yuck',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-16T20:20:34.764Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-17T14:29:00.295Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1085,7 +1085,7 @@ if ($response->genaiOrganization !== null) {
 
 ## updateRepoOrganization
 
-Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1111,10 +1111,10 @@ $request = new Operations\UpdateRepoOrganizationRequest(
         avatarUrl: 'https://picsum.photos/seed/lrhLYL/442/3048',
         createdAt: Utils\Utils::parseDateTime('2022-07-07T00:18:40.748Z'),
         description: 'Stella coniuratio.',
-        id: 'b5ce6980-d157-4aa9-ba05-1e271c90506f',
+        id: 'f2dcfa63-5577-40d9-815d-b52e61f57055',
         metadata: [],
         name: 'Reilly, Schamberger and Dickens',
-        updatedAt: Utils\Utils::parseDateTime('2023-09-05T13:22:53.763Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-09-06T02:01:56.422Z'),
         webUrl: 'https://authorized-convection.name/',
     ),
     connectionId: '<id>',

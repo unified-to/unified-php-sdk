@@ -14,7 +14,7 @@
 
 ## createHrisTaxonomy
 
-Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxonomy.
+Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxonomy.
 
 ### Example Usage
 
@@ -44,13 +44,13 @@ $request = new Operations\CreateHrisTaxonomyRequest(
         createdAt: Utils\Utils::parseDateTime('2022-06-23T02:10:00.789Z'),
         description: 'Ea commodo turbo.',
         domain: 'Music',
-        id: '67cc73b4-892e-4d12-bd04-ea894b8d7abf',
+        id: '610ce0f1-c8d3-4e4f-882e-96d5b5cd67f2',
         isActive: false,
         metadata: [],
         name: 'Chief Accountability Representative',
         subcategory: 'Granite',
         type: Shared\HrisTaxonomyType::Knowledge,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-10T13:37:37.648Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-11T00:00:59.817Z'),
         url: 'https://happy-go-lucky-devastation.com',
     ),
     connectionId: '<id>',
@@ -234,7 +234,7 @@ if ($response->hrisTaxonomies !== null) {
 
 ## patchHrisTaxonomy
 
-Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -264,13 +264,13 @@ $request = new Operations\PatchHrisTaxonomyRequest(
         createdAt: Utils\Utils::parseDateTime('2022-06-23T02:10:00.789Z'),
         description: 'Ea commodo turbo.',
         domain: 'Music',
-        id: '9a403a8e-c4df-4f84-81a5-4fe1b415e791',
+        id: '73b03c00-e3a4-4f56-b242-ace3106e8434',
         isActive: false,
         metadata: [],
         name: 'Chief Accountability Representative',
         subcategory: 'Granite',
         type: Shared\HrisTaxonomyType::Knowledge,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-10T13:37:37.650Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-11T00:00:59.819Z'),
         url: 'https://happy-go-lucky-devastation.com',
     ),
     connectionId: '<id>',
@@ -355,7 +355,7 @@ if ($response->statusCode === 200) {
 
 ## updateHrisTaxonomy
 
-Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -385,13 +385,13 @@ $request = new Operations\UpdateHrisTaxonomyRequest(
         createdAt: Utils\Utils::parseDateTime('2022-06-23T02:10:00.789Z'),
         description: 'Ea commodo turbo.',
         domain: 'Music',
-        id: '9a403a8e-c4df-4f84-81a5-4fe1b415e791',
+        id: '73b03c00-e3a4-4f56-b242-ace3106e8434',
         isActive: false,
         metadata: [],
         name: 'Chief Accountability Representative',
         subcategory: 'Granite',
         type: Shared\HrisTaxonomyType::Knowledge,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-10T13:37:37.650Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-11T00:00:59.819Z'),
         url: 'https://happy-go-lucky-devastation.com',
     ),
     connectionId: '<id>',

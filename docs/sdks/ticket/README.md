@@ -13,7 +13,7 @@
 
 ## createTicketingTicket
 
-Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider's API. Returns the created TicketingTicket.
+Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingTicket.
 
 ### Example Usage
 
@@ -40,7 +40,7 @@ $request = new Operations\CreateTicketingTicketRequest(
         createdAt: Utils\Utils::parseDateTime('2021-06-25T19:19:31.279Z'),
         description: 'Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.',
         dueAt: Utils\Utils::parseDateTime('2021-07-07T17:39:49.813Z'),
-        id: 'fd48ec5b-97df-49a3-8ecd-4d9d5be38aeb',
+        id: '91877b3a-e126-427b-b6cc-94461de52669',
         metadata: [],
         originalStatus: 'Pending',
         priority: 'MEDIUM',
@@ -50,7 +50,7 @@ $request = new Operations\CreateTicketingTicketRequest(
         tags: [
             'cotidie',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2021-07-04T00:05:09.742Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-04T00:17:02.115Z'),
         url: 'https://royal-flu.com',
     ),
     connectionId: '<id>',
@@ -184,7 +184,7 @@ if ($response->ticketingTickets !== null) {
 
 ## patchTicketingTicket
 
-Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body.
+Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -211,7 +211,7 @@ $request = new Operations\PatchTicketingTicketRequest(
         createdAt: Utils\Utils::parseDateTime('2021-06-25T19:19:31.279Z'),
         description: 'Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.',
         dueAt: Utils\Utils::parseDateTime('2021-07-07T17:39:49.813Z'),
-        id: 'b3c1d0e2-f5a9-4ffb-9378-83d2fd2cab3f',
+        id: 'b9235cb8-ed12-4869-94ae-45c5b2dba255',
         metadata: [],
         originalStatus: 'Pending',
         priority: 'MEDIUM',
@@ -221,7 +221,7 @@ $request = new Operations\PatchTicketingTicketRequest(
         tags: [
             'cotidie',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2021-07-04T00:05:09.742Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-04T00:17:02.115Z'),
         url: 'https://royal-flu.com',
     ),
     connectionId: '<id>',
@@ -306,7 +306,7 @@ if ($response->statusCode === 200) {
 
 ## updateTicketingTicket
 
-Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body.
+Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -333,7 +333,7 @@ $request = new Operations\UpdateTicketingTicketRequest(
         createdAt: Utils\Utils::parseDateTime('2021-06-25T19:19:31.279Z'),
         description: 'Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.',
         dueAt: Utils\Utils::parseDateTime('2021-07-07T17:39:49.813Z'),
-        id: 'b3c1d0e2-f5a9-4ffb-9378-83d2fd2cab3f',
+        id: 'b9235cb8-ed12-4869-94ae-45c5b2dba255',
         metadata: [],
         originalStatus: 'Pending',
         priority: 'MEDIUM',
@@ -343,7 +343,7 @@ $request = new Operations\UpdateTicketingTicketRequest(
         tags: [
             'cotidie',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2021-07-04T00:05:09.742Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-04T00:17:02.115Z'),
         url: 'https://royal-flu.com',
     ),
     connectionId: '<id>',

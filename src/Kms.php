@@ -47,7 +47,7 @@ class Kms
     /**
      * Create a comment
      *
-     * Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Returns the created KmsComment.
+     * Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsComment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateKmsCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateKmsCommentResponse
@@ -117,7 +117,7 @@ class Kms
     /**
      * Create a page
      *
-     * Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Returns the created KmsPage.
+     * Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsPage.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateKmsPageRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateKmsPageResponse
@@ -187,7 +187,7 @@ class Kms
     /**
      * Create a space
      *
-     * Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the provider's API. Returns the created KmsSpace.
+     * Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsSpace.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateKmsSpaceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateKmsSpaceResponse
@@ -647,7 +647,7 @@ class Kms
     /**
      * Update a comment
      *
-     * Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+     * Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchKmsCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchKmsCommentResponse
@@ -717,7 +717,7 @@ class Kms
     /**
      * Update a page
      *
-     * Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+     * Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchKmsPageRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchKmsPageResponse
@@ -787,7 +787,7 @@ class Kms
     /**
      * Update a space
      *
-     * Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body.
+     * Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchKmsSpaceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchKmsSpaceResponse
@@ -1043,7 +1043,7 @@ class Kms
     /**
      * Update a comment
      *
-     * Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+     * Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateKmsCommentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateKmsCommentResponse
@@ -1113,7 +1113,7 @@ class Kms
     /**
      * Update a page
      *
-     * Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+     * Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateKmsPageRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateKmsPageResponse
@@ -1183,7 +1183,7 @@ class Kms
     /**
      * Update a space
      *
-     * Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body.
+     * Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateKmsSpaceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateKmsSpaceResponse

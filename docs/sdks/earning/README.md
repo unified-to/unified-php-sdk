@@ -13,7 +13,7 @@
 
 ## createHrisEarning
 
-Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Returns the created HrisEarning.
+Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEarning.
 
 ### Example Usage
 
@@ -40,12 +40,12 @@ $request = new Operations\CreateHrisEarningRequest(
         createdAt: Utils\Utils::parseDateTime('2019-01-26T12:44:52.326Z'),
         currency: 'USD',
         frequency: Shared\HrisEarningFrequency::Semimonthly,
-        id: '7b99b1be-2eac-4da1-b733-e330dc48369b',
+        id: '8f6f59a0-0fd2-4e46-83dd-fe8b50d76c4a',
         metadata: [],
         notes: 'Beatae degusto decipio volo sum.',
-        startAt: Utils\Utils::parseDateTime('2022-08-20T05:24:33.665Z'),
+        startAt: Utils\Utils::parseDateTime('2022-08-21T03:13:07.211Z'),
         status: Shared\HrisEarningStatus::Ended,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-16T11:39:58.647Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-16T18:07:58.070Z'),
     ),
     connectionId: '<id>',
 );
@@ -178,7 +178,7 @@ if ($response->hrisEarnings !== null) {
 
 ## patchHrisEarning
 
-Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -205,12 +205,12 @@ $request = new Operations\PatchHrisEarningRequest(
         createdAt: Utils\Utils::parseDateTime('2019-01-26T12:44:52.326Z'),
         currency: 'USD',
         frequency: Shared\HrisEarningFrequency::Semimonthly,
-        id: '5db7149f-fb58-404b-a4ec-54bf3706c423',
+        id: '4c22e959-efed-4a0d-b06b-ae36e032e64c',
         metadata: [],
         notes: 'Beatae degusto decipio volo sum.',
-        startAt: Utils\Utils::parseDateTime('2022-08-20T05:24:33.668Z'),
+        startAt: Utils\Utils::parseDateTime('2022-08-21T03:13:07.214Z'),
         status: Shared\HrisEarningStatus::Ended,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-16T11:39:58.648Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-16T18:07:58.071Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -294,7 +294,7 @@ if ($response->statusCode === 200) {
 
 ## updateHrisEarning
 
-Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -321,12 +321,12 @@ $request = new Operations\UpdateHrisEarningRequest(
         createdAt: Utils\Utils::parseDateTime('2019-01-26T12:44:52.326Z'),
         currency: 'USD',
         frequency: Shared\HrisEarningFrequency::Semimonthly,
-        id: '5db7149f-fb58-404b-a4ec-54bf3706c423',
+        id: '4c22e959-efed-4a0d-b06b-ae36e032e64c',
         metadata: [],
         notes: 'Beatae degusto decipio volo sum.',
-        startAt: Utils\Utils::parseDateTime('2022-08-20T05:24:33.668Z'),
+        startAt: Utils\Utils::parseDateTime('2022-08-21T03:13:07.214Z'),
         status: Shared\HrisEarningStatus::Ended,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-16T11:39:58.648Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-16T18:07:58.071Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

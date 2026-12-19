@@ -13,7 +13,7 @@
 
 ## createAccountingJournal
 
-Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Returns the created AccountingJournal.
+Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingJournal.
 
 ### Example Usage
 
@@ -41,16 +41,16 @@ $request = new Operations\CreateAccountingJournalRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T15:14:55.881Z'),
         currency: 'CAD',
         description: 'Constans adipisci.',
-        id: '19a8aebf-48d9-461d-ab18-7f5716bfdfef',
+        id: '997cc0c9-b7a1-4496-9ede-2544db09b1f0',
         isInclusiveOfTax: true,
         lineitems: [],
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2023-12-08T03:31:38.380Z'),
+        postedAt: Utils\Utils::parseDateTime('2023-12-09T06:23:42.982Z'),
         reference: 'JE-78884',
         source: 'crustulum',
         status: Shared\AccountingJournalStatus::Void,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2022-01-26T23:18:54.959Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-27T13:00:09.756Z'),
     ),
     connectionId: '<id>',
 );
@@ -183,7 +183,7 @@ if ($response->accountingJournals !== null) {
 
 ## patchAccountingJournal
 
-Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -211,16 +211,16 @@ $request = new Operations\PatchAccountingJournalRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T15:14:55.881Z'),
         currency: 'CAD',
         description: 'Constans adipisci.',
-        id: '194bf301-d7e8-4153-a54a-6f959f876716',
+        id: '20a36a17-b037-4576-bb51-f191eca474ae',
         isInclusiveOfTax: true,
         lineitems: [],
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2023-12-08T03:31:38.385Z'),
+        postedAt: Utils\Utils::parseDateTime('2023-12-09T06:23:42.989Z'),
         reference: 'JE-78884',
         source: 'crustulum',
         status: Shared\AccountingJournalStatus::Void,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2022-01-26T23:18:54.961Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-27T13:00:09.760Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -304,7 +304,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingJournal
 
-Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -332,16 +332,16 @@ $request = new Operations\UpdateAccountingJournalRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T15:14:55.881Z'),
         currency: 'CAD',
         description: 'Constans adipisci.',
-        id: '194bf301-d7e8-4153-a54a-6f959f876716',
+        id: '20a36a17-b037-4576-bb51-f191eca474ae',
         isInclusiveOfTax: true,
         lineitems: [],
         metadata: [],
-        postedAt: Utils\Utils::parseDateTime('2023-12-08T03:31:38.385Z'),
+        postedAt: Utils\Utils::parseDateTime('2023-12-09T06:23:42.989Z'),
         reference: 'JE-78884',
         source: 'crustulum',
         status: Shared\AccountingJournalStatus::Void,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2022-01-26T23:18:54.961Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-27T13:00:09.760Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

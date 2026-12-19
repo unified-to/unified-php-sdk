@@ -47,7 +47,7 @@ class Charge
     /**
      * Create a charge
      *
-     * Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Returns the created PropertyCharge.
+     * Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyCharge.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePropertyChargeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePropertyChargeResponse
@@ -247,7 +247,7 @@ class Charge
     /**
      * Update a charge
      *
-     * Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+     * Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPropertyChargeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPropertyChargeResponse
@@ -379,7 +379,7 @@ class Charge
     /**
      * Update a charge
      *
-     * Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+     * Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePropertyChargeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePropertyChargeResponse

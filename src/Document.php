@@ -47,7 +47,7 @@ class Document
     /**
      * Create a document
      *
-     * Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Returns the created AtsDocument.
+     * Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsDocument.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsDocumentResponse
@@ -117,7 +117,7 @@ class Document
     /**
      * Create a document
      *
-     * Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Returns the created HealthcareDocument.
+     * Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareDocument.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHealthcareDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHealthcareDocumentResponse
@@ -187,7 +187,7 @@ class Document
     /**
      * Create a document
      *
-     * Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Returns the created HrisDocument.
+     * Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDocument.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisDocumentResponse
@@ -257,7 +257,7 @@ class Document
     /**
      * Create a document
      *
-     * Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Returns the created PlmDocument.
+     * Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmDocument.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePlmDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePlmDocumentResponse
@@ -327,7 +327,7 @@ class Document
     /**
      * Create a document
      *
-     * Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Returns the created SigningDocument.
+     * Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateSigningDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateSigningDocumentResponse
@@ -1047,7 +1047,7 @@ class Document
     /**
      * Update a document
      *
-     * Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+     * Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsDocumentResponse
@@ -1117,7 +1117,7 @@ class Document
     /**
      * Update a document
      *
-     * Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+     * Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisDocumentResponse
@@ -1187,7 +1187,7 @@ class Document
     /**
      * Update a document
      *
-     * Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+     * Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPlmDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPlmDocumentResponse
@@ -1257,7 +1257,7 @@ class Document
     /**
      * Update a document
      *
-     * Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+     * Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchSigningDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchSigningDocumentResponse
@@ -1513,7 +1513,7 @@ class Document
     /**
      * Update a document
      *
-     * Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+     * Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsDocumentResponse
@@ -1583,7 +1583,7 @@ class Document
     /**
      * Update a document
      *
-     * Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+     * Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisDocumentResponse
@@ -1653,7 +1653,7 @@ class Document
     /**
      * Update a document
      *
-     * Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+     * Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePlmDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePlmDocumentResponse
@@ -1723,7 +1723,7 @@ class Document
     /**
      * Update a document
      *
-     * Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+     * Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateSigningDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateSigningDocumentResponse

@@ -47,7 +47,7 @@ class Group
     /**
      * Create a group
      *
-     * Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Returns the created AdsGroup.
+     * Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsGroup.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsGroupRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsGroupResponse
@@ -117,7 +117,7 @@ class Group
     /**
      * Create a group
      *
-     * Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Returns the created HrisGroup.
+     * Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisGroup.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisGroupRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisGroupResponse
@@ -765,7 +765,7 @@ class Group
     /**
      * Update a group
      *
-     * Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+     * Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsGroupRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsGroupResponse
@@ -835,7 +835,7 @@ class Group
     /**
      * Update a group
      *
-     * Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+     * Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisGroupRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisGroupResponse
@@ -1151,7 +1151,7 @@ class Group
     /**
      * Update a group
      *
-     * Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+     * Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsGroupRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsGroupResponse
@@ -1221,7 +1221,7 @@ class Group
     /**
      * Update a group
      *
-     * Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+     * Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisGroupRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisGroupResponse

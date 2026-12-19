@@ -47,7 +47,7 @@ class Signing
     /**
      * Create a document
      *
-     * Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Returns the created SigningDocument.
+     * Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateSigningDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateSigningDocumentResponse
@@ -117,7 +117,7 @@ class Signing
     /**
      * Create a signatory
      *
-     * Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Returns the created SigningSignatory.
+     * Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningSignatory.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateSigningSignatoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateSigningSignatoryResponse
@@ -577,7 +577,7 @@ class Signing
     /**
      * Update a document
      *
-     * Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+     * Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchSigningDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchSigningDocumentResponse
@@ -647,7 +647,7 @@ class Signing
     /**
      * Update a signatory
      *
-     * Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+     * Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchSigningSignatoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchSigningSignatoryResponse
@@ -841,7 +841,7 @@ class Signing
     /**
      * Update a document
      *
-     * Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+     * Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateSigningDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateSigningDocumentResponse
@@ -911,7 +911,7 @@ class Signing
     /**
      * Update a signatory
      *
-     * Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+     * Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateSigningSignatoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateSigningSignatoryResponse

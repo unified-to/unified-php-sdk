@@ -12,7 +12,7 @@
 
 ## createAdsAsset
 
-Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Returns the created AdsAsset.
+Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAsset.
 
 ### Example Usage
 
@@ -41,13 +41,13 @@ $request = new Operations\CreateAdsAssetRequest(
             'talus coma alienus',
         ],
         finalUrl: 'https://distant-rosemary.org/',
-        id: 'b49dc4ba-a2eb-4bb6-b7e4-047e9fb12a5c',
+        id: 'd8d21e64-8dbe-489e-a6ed-fd77217a1c08',
         isOrganizationLevel: false,
         metadata: [],
         name: 'Gibson and Sons',
         text: 'Shop now',
         type: Shared\AdsAssetType::Sitelink,
-        updatedAt: Utils\Utils::parseDateTime('2020-07-11T10:58:40.899Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-07-11T13:03:17.307Z'),
     ),
     connectionId: '<id>',
 );
@@ -180,7 +180,7 @@ if ($response->adsAssets !== null) {
 
 ## patchAdsAsset
 
-Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -209,13 +209,13 @@ $request = new Operations\PatchAdsAssetRequest(
             'talus coma alienus',
         ],
         finalUrl: 'https://distant-rosemary.org/',
-        id: 'af1f0db6-7cb6-4b40-8dd0-5cf75bd086e1',
+        id: '1a2c5bb3-09b8-4f18-bc7a-5d7df29209dd',
         isOrganizationLevel: false,
         metadata: [],
         name: 'Gibson and Sons',
         text: 'Shop now',
         type: Shared\AdsAssetType::Sitelink,
-        updatedAt: Utils\Utils::parseDateTime('2020-07-11T10:58:40.900Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-07-11T13:03:17.308Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -248,7 +248,7 @@ if ($response->adsAsset !== null) {
 
 ## updateAdsAsset
 
-Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -277,13 +277,13 @@ $request = new Operations\UpdateAdsAssetRequest(
             'talus coma alienus',
         ],
         finalUrl: 'https://distant-rosemary.org/',
-        id: 'af1f0db6-7cb6-4b40-8dd0-5cf75bd086e1',
+        id: '1a2c5bb3-09b8-4f18-bc7a-5d7df29209dd',
         isOrganizationLevel: false,
         metadata: [],
         name: 'Gibson and Sons',
         text: 'Shop now',
         type: Shared\AdsAssetType::Sitelink,
-        updatedAt: Utils\Utils::parseDateTime('2020-07-11T10:58:40.900Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-07-11T13:03:17.308Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

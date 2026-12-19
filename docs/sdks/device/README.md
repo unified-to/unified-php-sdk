@@ -13,7 +13,7 @@
 
 ## createHrisDevice
 
-Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Returns the created HrisDevice.
+Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDevice.
 
 ### Example Usage
 
@@ -44,7 +44,7 @@ $request = new Operations\CreateHrisDeviceRequest(
         hasHdEncrypted: true,
         hasPasswordManager: true,
         hasScreenlock: false,
-        id: 'f28c7cfe-3780-4d6c-b428-8d2de4808f6b',
+        id: '0079be99-1e1f-421b-b4f5-39ba75dfea74',
         isMissing: false,
         manufacturer: 'Erdman - Huels',
         metadata: [],
@@ -52,7 +52,7 @@ $request = new Operations\CreateHrisDeviceRequest(
         name: 'nedra-laptop',
         os: 'program',
         osVersion: '4.14.16',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-09T20:02:19.995Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-10T22:45:36.190Z'),
         version: '2.15.16',
     ),
     connectionId: '<id>',
@@ -186,7 +186,7 @@ if ($response->hrisDevices !== null) {
 
 ## patchHrisDevice
 
-Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -217,7 +217,7 @@ $request = new Operations\PatchHrisDeviceRequest(
         hasHdEncrypted: true,
         hasPasswordManager: true,
         hasScreenlock: false,
-        id: '92f844f5-eda5-457f-8636-e9cc83f29083',
+        id: 'da81da7a-db4b-4a2d-b561-9b43fc261d12',
         isMissing: false,
         manufacturer: 'Erdman - Huels',
         metadata: [],
@@ -225,7 +225,7 @@ $request = new Operations\PatchHrisDeviceRequest(
         name: 'nedra-laptop',
         os: 'program',
         osVersion: '4.14.16',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-09T20:02:19.999Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-10T22:45:36.193Z'),
         version: '2.15.16',
     ),
     connectionId: '<id>',
@@ -310,7 +310,7 @@ if ($response->statusCode === 200) {
 
 ## updateHrisDevice
 
-Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -341,7 +341,7 @@ $request = new Operations\UpdateHrisDeviceRequest(
         hasHdEncrypted: true,
         hasPasswordManager: true,
         hasScreenlock: false,
-        id: '92f844f5-eda5-457f-8636-e9cc83f29083',
+        id: 'da81da7a-db4b-4a2d-b561-9b43fc261d12',
         isMissing: false,
         manufacturer: 'Erdman - Huels',
         metadata: [],
@@ -349,7 +349,7 @@ $request = new Operations\UpdateHrisDeviceRequest(
         name: 'nedra-laptop',
         os: 'program',
         osVersion: '4.14.16',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-09T20:02:19.999Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-10T22:45:36.193Z'),
         version: '2.15.16',
     ),
     connectionId: '<id>',

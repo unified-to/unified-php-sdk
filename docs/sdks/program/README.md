@@ -13,7 +13,7 @@
 
 ## createAffiliateProgram
 
-Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider's API. Returns the created AffiliateProgram.
+Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliateProgram.
 
 ### Example Usage
 
@@ -39,9 +39,9 @@ $request = new Operations\CreateAffiliateProgramRequest(
         commissionRate: 23.1,
         createdAt: Utils\Utils::parseDateTime('2022-01-28T02:01:16.336Z'),
         description: 'Summopere acervus triumphus est necessitatibus.',
-        endAt: Utils\Utils::parseDateTime('2025-03-28T10:24:15.854Z'),
+        endAt: Utils\Utils::parseDateTime('2025-03-29T17:09:41.647Z'),
         hasFreeSample: true,
-        id: '7d45952e-f6d0-40ff-937e-27f139ac95c4',
+        id: '14b837e0-83a2-400e-b390-de5ddc62ee20',
         itemIds: [],
         metadata: [],
         metrics: [
@@ -56,10 +56,10 @@ $request = new Operations\CreateAffiliateProgramRequest(
         ],
         name: 'Handcrafted Baby collaboration',
         partnerIds: [],
-        startAt: Utils\Utils::parseDateTime('2025-03-09T13:57:10.721Z'),
+        startAt: Utils\Utils::parseDateTime('2025-03-10T20:42:36.514Z'),
         status: Shared\AffiliateProgramStatus::Active,
         type: Shared\AffiliateProgramType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-28T06:31:05.715Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-30T02:57:39.515Z'),
     ),
     connectionId: '<id>',
 );
@@ -192,7 +192,7 @@ if ($response->affiliatePrograms !== null) {
 
 ## patchAffiliateProgram
 
-Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body.
+Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -218,9 +218,9 @@ $request = new Operations\PatchAffiliateProgramRequest(
         commissionRate: 23.1,
         createdAt: Utils\Utils::parseDateTime('2022-01-28T02:01:16.336Z'),
         description: 'Summopere acervus triumphus est necessitatibus.',
-        endAt: Utils\Utils::parseDateTime('2025-03-28T10:24:15.858Z'),
+        endAt: Utils\Utils::parseDateTime('2025-03-29T17:09:41.651Z'),
         hasFreeSample: true,
-        id: '62475ba2-d0a6-4e05-9798-20acd0d3a968',
+        id: '6806471b-5a3f-4df7-b312-7ec50c7254c9',
         itemIds: [],
         metadata: [],
         metrics: [
@@ -235,10 +235,10 @@ $request = new Operations\PatchAffiliateProgramRequest(
         ],
         name: 'Handcrafted Baby collaboration',
         partnerIds: [],
-        startAt: Utils\Utils::parseDateTime('2025-03-09T13:57:10.725Z'),
+        startAt: Utils\Utils::parseDateTime('2025-03-10T20:42:36.518Z'),
         status: Shared\AffiliateProgramStatus::Active,
         type: Shared\AffiliateProgramType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-28T06:31:05.721Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-30T02:57:39.522Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -322,7 +322,7 @@ if ($response->statusCode === 200) {
 
 ## updateAffiliateProgram
 
-Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body.
+Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -348,9 +348,9 @@ $request = new Operations\UpdateAffiliateProgramRequest(
         commissionRate: 23.1,
         createdAt: Utils\Utils::parseDateTime('2022-01-28T02:01:16.336Z'),
         description: 'Summopere acervus triumphus est necessitatibus.',
-        endAt: Utils\Utils::parseDateTime('2025-03-28T10:24:15.858Z'),
+        endAt: Utils\Utils::parseDateTime('2025-03-29T17:09:41.651Z'),
         hasFreeSample: true,
-        id: '62475ba2-d0a6-4e05-9798-20acd0d3a968',
+        id: '6806471b-5a3f-4df7-b312-7ec50c7254c9',
         itemIds: [],
         metadata: [],
         metrics: [
@@ -365,10 +365,10 @@ $request = new Operations\UpdateAffiliateProgramRequest(
         ],
         name: 'Handcrafted Baby collaboration',
         partnerIds: [],
-        startAt: Utils\Utils::parseDateTime('2025-03-09T13:57:10.725Z'),
+        startAt: Utils\Utils::parseDateTime('2025-03-10T20:42:36.518Z'),
         status: Shared\AffiliateProgramStatus::Active,
         type: Shared\AffiliateProgramType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-28T06:31:05.721Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-30T02:57:39.522Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

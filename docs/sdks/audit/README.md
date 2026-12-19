@@ -12,7 +12,7 @@
 
 ## createQmsAudit
 
-Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Returns the created QmsAudit.
+Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAudit.
 
 ### Example Usage
 
@@ -36,9 +36,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateQmsAuditRequest(
     qmsAudit: new Shared\QmsAudit(
         createdAt: Utils\Utils::parseDateTime('2021-02-20T23:02:37.667Z'),
-        endAt: Utils\Utils::parseDateTime('2026-04-25T19:22:13.234Z'),
+        endAt: Utils\Utils::parseDateTime('2026-04-27T14:18:18.645Z'),
         fileIds: [],
-        id: '8de889f8-2be8-4a31-b97b-747c6874d7a3',
+        id: 'a014aae7-b3b1-40ba-9198-c9febe8c1924',
         issueIds: [],
         lifecycleState: 'In Review',
         metadata: [],
@@ -47,10 +47,10 @@ $request = new Operations\CreateQmsAuditRequest(
         scheduledAt: Utils\Utils::parseDateTime('2021-02-20T23:02:37.667Z'),
         scope: 'Calibration',
         standard: 'ISO 9001:2015',
-        startAt: Utils\Utils::parseDateTime('2023-02-05T03:28:08.560Z'),
+        startAt: Utils\Utils::parseDateTime('2023-02-05T19:41:39.747Z'),
         status: Shared\QmsAuditStatus::InReview,
         type: Shared\QmsAuditType::Certification,
-        updatedAt: Utils\Utils::parseDateTime('2024-02-25T16:10:51.184Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-02-26T17:09:53.787Z'),
         url: 'https://mushy-obesity.name/',
     ),
     connectionId: '<id>',
@@ -184,7 +184,7 @@ if ($response->qmsAudits !== null) {
 
 ## patchQmsAudit
 
-Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -208,9 +208,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchQmsAuditRequest(
     qmsAudit: new Shared\QmsAudit(
         createdAt: Utils\Utils::parseDateTime('2021-02-20T23:02:37.667Z'),
-        endAt: Utils\Utils::parseDateTime('2026-04-25T19:22:13.243Z'),
+        endAt: Utils\Utils::parseDateTime('2026-04-27T14:18:18.651Z'),
         fileIds: [],
-        id: '63515631-895e-455d-bccd-6e9112d68d35',
+        id: '18c4dac6-e242-49e4-9f8d-a2124e935ac3',
         issueIds: [],
         lifecycleState: 'In Review',
         metadata: [],
@@ -219,10 +219,10 @@ $request = new Operations\PatchQmsAuditRequest(
         scheduledAt: Utils\Utils::parseDateTime('2021-02-20T23:02:37.667Z'),
         scope: 'Calibration',
         standard: 'ISO 9001:2015',
-        startAt: Utils\Utils::parseDateTime('2023-02-05T03:28:08.563Z'),
+        startAt: Utils\Utils::parseDateTime('2023-02-05T19:41:39.749Z'),
         status: Shared\QmsAuditStatus::InReview,
         type: Shared\QmsAuditType::Certification,
-        updatedAt: Utils\Utils::parseDateTime('2024-02-25T16:10:51.190Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-02-26T17:09:53.791Z'),
         url: 'https://mushy-obesity.name/',
     ),
     connectionId: '<id>',
@@ -256,7 +256,7 @@ if ($response->qmsAudit !== null) {
 
 ## updateQmsAudit
 
-Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -280,9 +280,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateQmsAuditRequest(
     qmsAudit: new Shared\QmsAudit(
         createdAt: Utils\Utils::parseDateTime('2021-02-20T23:02:37.667Z'),
-        endAt: Utils\Utils::parseDateTime('2026-04-25T19:22:13.243Z'),
+        endAt: Utils\Utils::parseDateTime('2026-04-27T14:18:18.651Z'),
         fileIds: [],
-        id: '63515631-895e-455d-bccd-6e9112d68d35',
+        id: '18c4dac6-e242-49e4-9f8d-a2124e935ac3',
         issueIds: [],
         lifecycleState: 'In Review',
         metadata: [],
@@ -291,10 +291,10 @@ $request = new Operations\UpdateQmsAuditRequest(
         scheduledAt: Utils\Utils::parseDateTime('2021-02-20T23:02:37.667Z'),
         scope: 'Calibration',
         standard: 'ISO 9001:2015',
-        startAt: Utils\Utils::parseDateTime('2023-02-05T03:28:08.563Z'),
+        startAt: Utils\Utils::parseDateTime('2023-02-05T19:41:39.749Z'),
         status: Shared\QmsAuditStatus::InReview,
         type: Shared\QmsAuditType::Certification,
-        updatedAt: Utils\Utils::parseDateTime('2024-02-25T16:10:51.190Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-02-26T17:09:53.791Z'),
         url: 'https://mushy-obesity.name/',
     ),
     connectionId: '<id>',

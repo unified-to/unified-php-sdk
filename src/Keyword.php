@@ -47,7 +47,7 @@ class Keyword
     /**
      * Create a keyword
      *
-     * Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Returns the created AdsKeyword.
+     * Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsKeyword.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsKeywordRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsKeywordResponse
@@ -247,7 +247,7 @@ class Keyword
     /**
      * Update a keyword
      *
-     * Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+     * Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsKeywordRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsKeywordResponse
@@ -379,7 +379,7 @@ class Keyword
     /**
      * Update a keyword
      *
-     * Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+     * Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsKeywordRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsKeywordResponse

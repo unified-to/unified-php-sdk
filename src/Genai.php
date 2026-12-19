@@ -47,7 +47,7 @@ class Genai
     /**
      * Create an agent
      *
-     * Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Returns the created GenaiAgent.
+     * Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiAgent.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateGenaiAgentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateGenaiAgentResponse
@@ -115,9 +115,79 @@ class Genai
     }
 
     /**
+     * Create a decision
+     *
+     * Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiDecision.
+     *
+     * @param  \Unified\Unified_to\Models\Operations\CreateGenaiDecisionRequest  $request
+     * @return \Unified\Unified_to\Models\Operations\CreateGenaiDecisionResponse
+     * @throws \Unified\Unified_to\Models\Errors\SDKException
+     */
+    public function createGenaiDecision(Operations\CreateGenaiDecisionRequest $request, ?Options $options = null): Operations\CreateGenaiDecisionResponse
+    {
+        $baseUrl = $this->sdkConfiguration->getTemplatedServerUrl();
+        $url = Utils\Utils::generateUrl($baseUrl, '/genai/{connection_id}/decision', Operations\CreateGenaiDecisionRequest::class, $request);
+        $urlOverride = null;
+        $httpOptions = ['http_errors' => false];
+        $body = Utils\Utils::serializeRequestBody($request, 'genaiDecision', 'json');
+        if ($body === null) {
+            throw new \Exception('Request body is required');
+        }
+        $httpOptions = array_merge_recursive($httpOptions, $body);
+
+        $qp = Utils\Utils::getQueryParams(Operations\CreateGenaiDecisionRequest::class, $request, $urlOverride);
+        $httpOptions['headers']['Accept'] = 'application/json';
+        $httpOptions['headers']['user-agent'] = $this->sdkConfiguration->userAgent;
+        $httpRequest = new \GuzzleHttp\Psr7\Request('POST', $url);
+        $hookContext = new HookContext($this->sdkConfiguration, $baseUrl, 'createGenaiDecision', null, $this->sdkConfiguration->securitySource);
+        $httpRequest = $this->sdkConfiguration->hooks->beforeRequest(new Hooks\BeforeRequestContext($hookContext), $httpRequest);
+        $httpOptions['query'] = Utils\QueryParameters::standardizeQueryParams($httpRequest, $qp);
+        $httpOptions = Utils\Utils::convertHeadersToOptions($httpRequest, $httpOptions);
+        $httpRequest = Utils\Utils::removeHeaders($httpRequest);
+        try {
+            $httpResponse = $this->sdkConfiguration->client->send($httpRequest, $httpOptions);
+        } catch (\GuzzleHttp\Exception\GuzzleException $error) {
+            $res = $this->sdkConfiguration->hooks->afterError(new Hooks\AfterErrorContext($hookContext), null, $error);
+            $httpResponse = $res;
+        }
+        $contentType = $httpResponse->getHeader('Content-Type')[0] ?? '';
+
+        if (Utils\Utils::matchStatusCodes($httpResponse->getStatusCode(), ['4XX', '5XX'])) {
+            $res = $this->sdkConfiguration->hooks->afterError(new Hooks\AfterErrorContext($hookContext), $httpResponse, null);
+            $httpResponse = $res;
+        }
+
+        $statusCode = $httpResponse->getStatusCode();
+        if (Utils\Utils::matchStatusCodes($statusCode, ['200'])) {
+            if (Utils\Utils::matchContentType($contentType, 'application/json')) {
+                $httpResponse = $this->sdkConfiguration->hooks->afterSuccess(new Hooks\AfterSuccessContext($hookContext), $httpResponse);
+
+                $serializer = Utils\JSON::createSerializer();
+                $responseData = (string) $httpResponse->getBody();
+                $obj = $serializer->deserialize($responseData, '\Unified\Unified_to\Models\Shared\GenaiDecision', 'json', DeserializationContext::create()->setRequireAllRequiredProperties(true));
+                $response = new Operations\CreateGenaiDecisionResponse(
+                    statusCode: $statusCode,
+                    contentType: $contentType,
+                    rawResponse: $httpResponse,
+                    genaiDecision: $obj);
+
+                return $response;
+            } else {
+                throw new \Unified\Unified_to\Models\Errors\SDKException('Unknown content type received', $statusCode, $httpResponse->getBody()->getContents(), $httpResponse);
+            }
+        } elseif (Utils\Utils::matchStatusCodes($statusCode, ['4XX'])) {
+            throw new \Unified\Unified_to\Models\Errors\SDKException('API error occurred', $statusCode, $httpResponse->getBody()->getContents(), $httpResponse);
+        } elseif (Utils\Utils::matchStatusCodes($statusCode, ['5XX'])) {
+            throw new \Unified\Unified_to\Models\Errors\SDKException('API error occurred', $statusCode, $httpResponse->getBody()->getContents(), $httpResponse);
+        } else {
+            throw new \Unified\Unified_to\Models\Errors\SDKException('Unknown status code received', $statusCode, $httpResponse->getBody()->getContents(), $httpResponse);
+        }
+    }
+
+    /**
      * Create an embedding
      *
-     * Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Returns the created GenaiEmbedding.
+     * Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiEmbedding.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateGenaiEmbeddingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateGenaiEmbeddingResponse
@@ -187,7 +257,7 @@ class Genai
     /**
      * Create a memory
      *
-     * Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Returns the created GenaiMemory.
+     * Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiMemory.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateGenaiMemoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateGenaiMemoryResponse
@@ -257,7 +327,7 @@ class Genai
     /**
      * Create an organization
      *
-     * Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Returns the created GenaiOrganization.
+     * Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiOrganization.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateGenaiOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateGenaiOrganizationResponse
@@ -327,7 +397,7 @@ class Genai
     /**
      * Create a prompt
      *
-     * Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Returns the created GenaiPrompt.
+     * Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiPrompt.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateGenaiPromptRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateGenaiPromptResponse
@@ -397,7 +467,7 @@ class Genai
     /**
      * Create a task
      *
-     * Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Returns the created GenaiTask.
+     * Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiTask.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateGenaiTaskRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateGenaiTaskResponse
@@ -1247,7 +1317,7 @@ class Genai
     /**
      * Update an agent
      *
-     * Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+     * Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchGenaiAgentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchGenaiAgentResponse
@@ -1317,7 +1387,7 @@ class Genai
     /**
      * Update a memory
      *
-     * Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+     * Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchGenaiMemoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchGenaiMemoryResponse
@@ -1387,7 +1457,7 @@ class Genai
     /**
      * Update an organization
      *
-     * Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+     * Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchGenaiOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchGenaiOrganizationResponse
@@ -1457,7 +1527,7 @@ class Genai
     /**
      * Update a task
      *
-     * Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+     * Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchGenaiTaskRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchGenaiTaskResponse
@@ -1837,7 +1907,7 @@ class Genai
     /**
      * Update an agent
      *
-     * Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+     * Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateGenaiAgentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateGenaiAgentResponse
@@ -1907,7 +1977,7 @@ class Genai
     /**
      * Update a memory
      *
-     * Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+     * Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateGenaiMemoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateGenaiMemoryResponse
@@ -1977,7 +2047,7 @@ class Genai
     /**
      * Update an organization
      *
-     * Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+     * Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateGenaiOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateGenaiOrganizationResponse
@@ -2047,7 +2117,7 @@ class Genai
     /**
      * Update a task
      *
-     * Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+     * Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateGenaiTaskRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateGenaiTaskResponse

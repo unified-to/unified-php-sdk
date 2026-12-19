@@ -47,7 +47,7 @@ class Page
     /**
      * Create a page
      *
-     * Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Returns the created KmsPage.
+     * Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsPage.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateKmsPageRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateKmsPageResponse
@@ -247,7 +247,7 @@ class Page
     /**
      * Update a page
      *
-     * Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+     * Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchKmsPageRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchKmsPageResponse
@@ -379,7 +379,7 @@ class Page
     /**
      * Update a page
      *
-     * Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+     * Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateKmsPageRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateKmsPageResponse

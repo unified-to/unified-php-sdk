@@ -13,7 +13,7 @@
 
 ## createRepoPullrequest
 
-Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Returns the created RepoPullrequest.
+Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoPullrequest.
 
 ### Example Usage
 
@@ -36,9 +36,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateRepoPullrequestRequest(
     repoPullrequest: new Shared\RepoPullrequest(
-        closedAt: Utils\Utils::parseDateTime('2025-06-04T13:14:37.037Z'),
+        closedAt: Utils\Utils::parseDateTime('2025-06-05T18:02:12.168Z'),
         createdAt: Utils\Utils::parseDateTime('2023-02-27T09:37:13.663Z'),
-        id: '7ce4cfc7-bb9a-4c6a-b907-212e4b383adb',
+        id: '4965f8a8-cb65-4e25-bdcf-2a4ba945a6ff',
         labels: [
             'crudelis',
             'uxor',
@@ -47,7 +47,7 @@ $request = new Operations\CreateRepoPullrequestRequest(
         notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
         status: Shared\RepoPullrequestStatus::Approved,
         title: 'compress redundant application',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-03T10:08:03.068Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-05T00:22:46.737Z'),
     ),
     connectionId: '<id>',
 );
@@ -180,7 +180,7 @@ if ($response->repoPullrequests !== null) {
 
 ## patchRepoPullrequest
 
-Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -203,9 +203,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchRepoPullrequestRequest(
     repoPullrequest: new Shared\RepoPullrequest(
-        closedAt: Utils\Utils::parseDateTime('2025-06-04T13:14:37.040Z'),
+        closedAt: Utils\Utils::parseDateTime('2025-06-05T18:02:12.172Z'),
         createdAt: Utils\Utils::parseDateTime('2023-02-27T09:37:13.663Z'),
-        id: 'dfc631a5-00c7-4706-89c6-97d818f8168f',
+        id: '1f9c33c5-febc-455e-8d59-34ab4b67f0d3',
         labels: [
             'crudelis',
             'uxor',
@@ -214,7 +214,7 @@ $request = new Operations\PatchRepoPullrequestRequest(
         notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
         status: Shared\RepoPullrequestStatus::Approved,
         title: 'compress redundant application',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-03T10:08:03.072Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-05T00:22:46.742Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -298,7 +298,7 @@ if ($response->statusCode === 200) {
 
 ## updateRepoPullrequest
 
-Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -321,9 +321,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateRepoPullrequestRequest(
     repoPullrequest: new Shared\RepoPullrequest(
-        closedAt: Utils\Utils::parseDateTime('2025-06-04T13:14:37.040Z'),
+        closedAt: Utils\Utils::parseDateTime('2025-06-05T18:02:12.172Z'),
         createdAt: Utils\Utils::parseDateTime('2023-02-27T09:37:13.663Z'),
-        id: 'dfc631a5-00c7-4706-89c6-97d818f8168f',
+        id: '1f9c33c5-febc-455e-8d59-34ab4b67f0d3',
         labels: [
             'crudelis',
             'uxor',
@@ -332,7 +332,7 @@ $request = new Operations\UpdateRepoPullrequestRequest(
         notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
         status: Shared\RepoPullrequestStatus::Approved,
         title: 'compress redundant application',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-03T10:08:03.072Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-05T00:22:46.742Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

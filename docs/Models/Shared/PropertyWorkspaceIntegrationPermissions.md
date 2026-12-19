@@ -205,6 +205,8 @@
 | `GenaiModelRead`                     | genai_model_read                     |
 | `GenaiPromptRead`                    | genai_prompt_read                    |
 | `GenaiPromptWrite`                   | genai_prompt_write                   |
+| `GenaiDecisionRead`                  | genai_decision_read                  |
+| `GenaiDecisionWrite`                 | genai_decision_write                 |
 | `GenaiEmbeddingRead`                 | genai_embedding_read                 |
 | `GenaiEmbeddingWrite`                | genai_embedding_write                |
 | `GenaiTaskRead`                      | genai_task_read                      |
@@ -284,6 +286,7 @@
 | `CalendarLocationRead`               | calendar_location_read               |
 | `EnrichPersonRead`                   | enrich_person_read                   |
 | `EnrichCompanyRead`                  | enrich_company_read                  |
+| `EnrichLocationRead`                 | enrich_location_read                 |
 | `AdsAdRead`                          | ads_ad_read                          |
 | `AdsAdWrite`                         | ads_ad_write                         |
 | `AdsCampaignRead`                    | ads_campaign_read                    |

@@ -15,7 +15,7 @@
 
 ## createAtsScorecard
 
-Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Returns the created AtsScorecard.
+Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsScorecard.
 
 ### Example Usage
 
@@ -40,7 +40,7 @@ $request = new Operations\CreateAtsScorecardRequest(
     atsScorecard: new Shared\AtsScorecard(
         comment: 'Aliquam.',
         createdAt: Utils\Utils::parseDateTime('2022-02-20T17:09:45.498Z'),
-        id: 'e52dc2a6-2a71-4a68-a2d7-4eeb3a821cb2',
+        id: '0ecf2401-a9a1-421d-811e-6b377365922c',
         metadata: [],
         questions: [
             new Shared\AtsScorecardQuestion(
@@ -54,7 +54,7 @@ $request = new Operations\CreateAtsScorecardRequest(
             ),
         ],
         recommendation: Shared\Recommendation::StrongYes,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-21T06:47:21.560Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-21T20:06:24.135Z'),
     ),
     connectionId: '<id>',
 );
@@ -288,7 +288,7 @@ if ($response->ucScorecards !== null) {
 
 ## patchAtsScorecard
 
-Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -313,7 +313,7 @@ $request = new Operations\PatchAtsScorecardRequest(
     atsScorecard: new Shared\AtsScorecard(
         comment: 'Aliquam.',
         createdAt: Utils\Utils::parseDateTime('2022-02-20T17:09:45.498Z'),
-        id: 'bc150be7-e52d-418a-a9c3-a509198e6671',
+        id: '84afd93c-7cc7-44e7-a363-64194b2a19bb',
         metadata: [],
         questions: [
             new Shared\AtsScorecardQuestion(
@@ -327,7 +327,7 @@ $request = new Operations\PatchAtsScorecardRequest(
             ),
         ],
         recommendation: Shared\Recommendation::StrongYes,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-21T06:47:21.561Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-21T20:06:24.137Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -411,7 +411,7 @@ if ($response->statusCode === 200) {
 
 ## updateAtsScorecard
 
-Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -436,7 +436,7 @@ $request = new Operations\UpdateAtsScorecardRequest(
     atsScorecard: new Shared\AtsScorecard(
         comment: 'Aliquam.',
         createdAt: Utils\Utils::parseDateTime('2022-02-20T17:09:45.498Z'),
-        id: 'bc150be7-e52d-418a-a9c3-a509198e6671',
+        id: '84afd93c-7cc7-44e7-a363-64194b2a19bb',
         metadata: [],
         questions: [
             new Shared\AtsScorecardQuestion(
@@ -450,7 +450,7 @@ $request = new Operations\UpdateAtsScorecardRequest(
             ),
         ],
         recommendation: Shared\Recommendation::StrongYes,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-21T06:47:21.561Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-21T20:06:24.137Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

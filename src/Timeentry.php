@@ -47,7 +47,7 @@ class Timeentry
     /**
      * Create a timeentry
      *
-     * Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Returns the created LegalTimeentry.
+     * Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalTimeentry.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLegalTimeentryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLegalTimeentryResponse
@@ -247,7 +247,7 @@ class Timeentry
     /**
      * Update a timeentry
      *
-     * Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+     * Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLegalTimeentryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLegalTimeentryResponse
@@ -379,7 +379,7 @@ class Timeentry
     /**
      * Update a timeentry
      *
-     * Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+     * Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLegalTimeentryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLegalTimeentryResponse

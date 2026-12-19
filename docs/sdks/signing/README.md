@@ -21,7 +21,7 @@
 
 ## createSigningDocument
 
-Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Returns the created SigningDocument.
+Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
 
 ### Example Usage
 
@@ -47,12 +47,12 @@ $request = new Operations\CreateSigningDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2021-05-02T09:35:23.679Z'),
         description: 'Unus ventosus caries vito spiritus patria ver.',
         expiresAt: Utils\Utils::parseDateTime('2021-06-04T01:21:34.949Z'),
-        id: '23869ab3-a6cd-4e4d-8001-ebc2a909dd8d',
+        id: 'fb156697-50f6-4a0b-83e3-f235ba10000a',
         metadata: [],
         name: 'Friesen, Casper and Blanda NDA',
-        sentAt: Utils\Utils::parseDateTime('2022-07-11T13:39:46.346Z'),
+        sentAt: Utils\Utils::parseDateTime('2022-07-11T23:53:17.906Z'),
         status: Shared\SigningDocumentStatus::Draft,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-18T02:54:06.383Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T17:11:46.589Z'),
     ),
     connectionId: '<id>',
 );
@@ -84,7 +84,7 @@ if ($response->signingDocument !== null) {
 
 ## createSigningSignatory
 
-Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Returns the created SigningSignatory.
+Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningSignatory.
 
 ### Example Usage
 
@@ -109,12 +109,12 @@ $request = new Operations\CreateSigningSignatoryRequest(
     signingSignatory: new Shared\SigningSignatory(
         createdAt: Utils\Utils::parseDateTime('2022-04-16T19:25:01.966Z'),
         email: 'karli.fisher@icloud.com',
-        id: 'cecd5091-b9ff-46c5-8a3b-9fa2bee1900e',
+        id: 'c921180b-a6e6-43ff-9138-61ce6687eaca',
         metadata: [],
         name: 'Karli Fisher',
         role: Shared\SigningSignatoryRole::Signer,
         status: Shared\SigningSignatoryStatus::Error,
-        updatedAt: Utils\Utils::parseDateTime('2024-06-13T04:02:02.591Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-06-14T02:21:16.349Z'),
     ),
     connectionId: '<id>',
 );
@@ -449,7 +449,7 @@ if ($response->signingTemplates !== null) {
 
 ## patchSigningDocument
 
-Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -475,12 +475,12 @@ $request = new Operations\PatchSigningDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2021-05-02T09:35:23.679Z'),
         description: 'Unus ventosus caries vito spiritus patria ver.',
         expiresAt: Utils\Utils::parseDateTime('2021-06-04T01:21:34.949Z'),
-        id: 'e290bcdb-4af0-4846-b1e3-de1f18e075a4',
+        id: 'bee7dc8f-a33e-48c4-901a-a97163b6765f',
         metadata: [],
         name: 'Friesen, Casper and Blanda NDA',
-        sentAt: Utils\Utils::parseDateTime('2022-07-11T13:39:46.347Z'),
+        sentAt: Utils\Utils::parseDateTime('2022-07-11T23:53:17.908Z'),
         status: Shared\SigningDocumentStatus::Draft,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-18T02:54:06.387Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T17:11:46.594Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -513,7 +513,7 @@ if ($response->signingDocument !== null) {
 
 ## patchSigningSignatory
 
-Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -538,12 +538,12 @@ $request = new Operations\PatchSigningSignatoryRequest(
     signingSignatory: new Shared\SigningSignatory(
         createdAt: Utils\Utils::parseDateTime('2022-04-16T19:25:01.966Z'),
         email: 'karli.fisher@icloud.com',
-        id: 'c6db2a6a-ddaa-4b71-b18c-1f7a9dc0f85f',
+        id: '5f5f6fbb-a291-4dfa-9065-c0b78738cdf4',
         metadata: [],
         name: 'Karli Fisher',
         role: Shared\SigningSignatoryRole::Signer,
         status: Shared\SigningSignatoryStatus::Error,
-        updatedAt: Utils\Utils::parseDateTime('2024-06-13T04:02:02.594Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-06-14T02:21:16.351Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -678,7 +678,7 @@ if ($response->statusCode === 200) {
 
 ## updateSigningDocument
 
-Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -704,12 +704,12 @@ $request = new Operations\UpdateSigningDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2021-05-02T09:35:23.679Z'),
         description: 'Unus ventosus caries vito spiritus patria ver.',
         expiresAt: Utils\Utils::parseDateTime('2021-06-04T01:21:34.949Z'),
-        id: 'e290bcdb-4af0-4846-b1e3-de1f18e075a4',
+        id: 'bee7dc8f-a33e-48c4-901a-a97163b6765f',
         metadata: [],
         name: 'Friesen, Casper and Blanda NDA',
-        sentAt: Utils\Utils::parseDateTime('2022-07-11T13:39:46.347Z'),
+        sentAt: Utils\Utils::parseDateTime('2022-07-11T23:53:17.908Z'),
         status: Shared\SigningDocumentStatus::Draft,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-18T02:54:06.387Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T17:11:46.594Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -742,7 +742,7 @@ if ($response->signingDocument !== null) {
 
 ## updateSigningSignatory
 
-Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -767,12 +767,12 @@ $request = new Operations\UpdateSigningSignatoryRequest(
     signingSignatory: new Shared\SigningSignatory(
         createdAt: Utils\Utils::parseDateTime('2022-04-16T19:25:01.966Z'),
         email: 'karli.fisher@icloud.com',
-        id: 'c6db2a6a-ddaa-4b71-b18c-1f7a9dc0f85f',
+        id: '5f5f6fbb-a291-4dfa-9065-c0b78738cdf4',
         metadata: [],
         name: 'Karli Fisher',
         role: Shared\SigningSignatoryRole::Signer,
         status: Shared\SigningSignatoryStatus::Error,
-        updatedAt: Utils\Utils::parseDateTime('2024-06-13T04:02:02.594Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-06-14T02:21:16.351Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

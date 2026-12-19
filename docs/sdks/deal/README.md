@@ -13,7 +13,7 @@
 
 ## createCrmDeal
 
-Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Returns the created CrmDeal.
+Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmDeal.
 
 ### Example Usage
 
@@ -37,19 +37,19 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateCrmDealRequest(
     crmDeal: new Shared\CrmDeal(
         amount: 98162,
-        closedAt: Utils\Utils::parseDateTime('2024-03-22T05:44:34.139Z'),
-        closingAt: Utils\Utils::parseDateTime('2025-10-07T20:10:18.769Z'),
+        closedAt: Utils\Utils::parseDateTime('2024-03-22T15:45:31.709Z'),
+        closingAt: Utils\Utils::parseDateTime('2025-10-09T03:47:46.667Z'),
         createdAt: Utils\Utils::parseDateTime('2023-07-04T12:48:48.470Z'),
         currency: 'USD',
         description: 'Trans tubineus adfectus cubo causa suus.',
-        id: '5710d079-6c94-4c87-bc40-01462c2428ff',
+        id: '66ad2a00-5858-462e-9dcc-919122e6b59b',
         metadata: [
             new Shared\CrmMetadata(
                 extraData: [
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'fd5c8dbc-b066-46c3-abfa-f77390905f4b',
+                id: '9b58ad5c-cf48-4489-971a-61a532fa3b53',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tandem',
@@ -62,7 +62,7 @@ $request = new Operations\CreateCrmDealRequest(
             'sol',
             'odit',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-11-02T21:24:30.990Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-11-03T16:03:38.824Z'),
         wonReason: 'Libero soleo cetera unus caterva.',
     ),
     connectionId: '<id>',
@@ -196,7 +196,7 @@ if ($response->crmDeals !== null) {
 
 ## patchCrmDeal
 
-Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -220,19 +220,19 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchCrmDealRequest(
     crmDeal: new Shared\CrmDeal(
         amount: 98162,
-        closedAt: Utils\Utils::parseDateTime('2024-03-22T05:44:34.140Z'),
-        closingAt: Utils\Utils::parseDateTime('2025-10-07T20:10:18.774Z'),
+        closedAt: Utils\Utils::parseDateTime('2024-03-22T15:45:31.711Z'),
+        closingAt: Utils\Utils::parseDateTime('2025-10-09T03:47:46.673Z'),
         createdAt: Utils\Utils::parseDateTime('2023-07-04T12:48:48.470Z'),
         currency: 'USD',
         description: 'Trans tubineus adfectus cubo causa suus.',
-        id: '7b00e164-d545-4f73-b0b5-8e792796e4b4',
+        id: 'a4cc1a0d-d828-44a7-972d-b4b88efa43a8',
         metadata: [
             new Shared\CrmMetadata(
                 extraData: [
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '1912edcb-dea2-41f6-b110-d3bd2ba2541d',
+                id: '524b2f4f-57b3-4dc2-9d28-cfd317d8d4af',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tandem',
@@ -245,7 +245,7 @@ $request = new Operations\PatchCrmDealRequest(
             'sol',
             'odit',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-11-02T21:24:30.993Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-11-03T16:03:38.828Z'),
         wonReason: 'Libero soleo cetera unus caterva.',
     ),
     connectionId: '<id>',
@@ -330,7 +330,7 @@ if ($response->statusCode === 200) {
 
 ## updateCrmDeal
 
-Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -354,19 +354,19 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateCrmDealRequest(
     crmDeal: new Shared\CrmDeal(
         amount: 98162,
-        closedAt: Utils\Utils::parseDateTime('2024-03-22T05:44:34.140Z'),
-        closingAt: Utils\Utils::parseDateTime('2025-10-07T20:10:18.774Z'),
+        closedAt: Utils\Utils::parseDateTime('2024-03-22T15:45:31.711Z'),
+        closingAt: Utils\Utils::parseDateTime('2025-10-09T03:47:46.673Z'),
         createdAt: Utils\Utils::parseDateTime('2023-07-04T12:48:48.470Z'),
         currency: 'USD',
         description: 'Trans tubineus adfectus cubo causa suus.',
-        id: '7b00e164-d545-4f73-b0b5-8e792796e4b4',
+        id: 'a4cc1a0d-d828-44a7-972d-b4b88efa43a8',
         metadata: [
             new Shared\CrmMetadata(
                 extraData: [
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '1912edcb-dea2-41f6-b110-d3bd2ba2541d',
+                id: '524b2f4f-57b3-4dc2-9d28-cfd317d8d4af',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tandem',
@@ -379,7 +379,7 @@ $request = new Operations\UpdateCrmDealRequest(
             'sol',
             'odit',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-11-02T21:24:30.993Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-11-03T16:03:38.828Z'),
         wonReason: 'Libero soleo cetera unus caterva.',
     ),
     connectionId: '<id>',

@@ -47,7 +47,7 @@ class Audit
     /**
      * Create an audit
      *
-     * Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Returns the created QmsAudit.
+     * Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAudit.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateQmsAuditRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateQmsAuditResponse
@@ -247,7 +247,7 @@ class Audit
     /**
      * Update an audit
      *
-     * Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+     * Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchQmsAuditRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchQmsAuditResponse
@@ -317,7 +317,7 @@ class Audit
     /**
      * Update an audit
      *
-     * Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+     * Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateQmsAuditRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateQmsAuditResponse

@@ -47,7 +47,7 @@ class Crm
     /**
      * Create a company
      *
-     * Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Returns the created CrmCompany.
+     * Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmCompany.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCrmCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCrmCompanyResponse
@@ -117,7 +117,7 @@ class Crm
     /**
      * Create a contact
      *
-     * Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Returns the created CrmContact.
+     * Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmContact.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCrmContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCrmContactResponse
@@ -187,7 +187,7 @@ class Crm
     /**
      * Create a deal
      *
-     * Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Returns the created CrmDeal.
+     * Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmDeal.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCrmDealRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCrmDealResponse
@@ -257,7 +257,7 @@ class Crm
     /**
      * Create an event
      *
-     * Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Returns the created CrmEvent.
+     * Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCrmEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCrmEventResponse
@@ -327,7 +327,7 @@ class Crm
     /**
      * Create a lead
      *
-     * Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the provider's API. Returns the created CrmLead.
+     * Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmLead.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCrmLeadRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCrmLeadResponse
@@ -397,7 +397,7 @@ class Crm
     /**
      * Create a pipeline
      *
-     * Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Returns the created CrmPipeline.
+     * Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmPipeline.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCrmPipelineRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCrmPipelineResponse
@@ -1312,7 +1312,7 @@ class Crm
     /**
      * Update a company
      *
-     * Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+     * Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCrmCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCrmCompanyResponse
@@ -1382,7 +1382,7 @@ class Crm
     /**
      * Update a contact
      *
-     * Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+     * Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCrmContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCrmContactResponse
@@ -1452,7 +1452,7 @@ class Crm
     /**
      * Update a deal
      *
-     * Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+     * Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCrmDealRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCrmDealResponse
@@ -1522,7 +1522,7 @@ class Crm
     /**
      * Update an event
      *
-     * Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+     * Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCrmEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCrmEventResponse
@@ -1592,7 +1592,7 @@ class Crm
     /**
      * Update a lead
      *
-     * Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body.
+     * Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCrmLeadRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCrmLeadResponse
@@ -1662,7 +1662,7 @@ class Crm
     /**
      * Update a pipeline
      *
-     * Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+     * Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCrmPipelineRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCrmPipelineResponse
@@ -2104,7 +2104,7 @@ class Crm
     /**
      * Update a company
      *
-     * Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+     * Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCrmCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCrmCompanyResponse
@@ -2174,7 +2174,7 @@ class Crm
     /**
      * Update a contact
      *
-     * Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+     * Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCrmContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCrmContactResponse
@@ -2244,7 +2244,7 @@ class Crm
     /**
      * Update a deal
      *
-     * Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+     * Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCrmDealRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCrmDealResponse
@@ -2314,7 +2314,7 @@ class Crm
     /**
      * Update an event
      *
-     * Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+     * Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCrmEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCrmEventResponse
@@ -2384,7 +2384,7 @@ class Crm
     /**
      * Update a lead
      *
-     * Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body.
+     * Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCrmLeadRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCrmLeadResponse
@@ -2454,7 +2454,7 @@ class Crm
     /**
      * Update a pipeline
      *
-     * Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+     * Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCrmPipelineRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCrmPipelineResponse

@@ -21,7 +21,7 @@
 
 ## createPrintingFile
 
-Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider's API. Returns the created PrintingFile.
+Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingFile.
 
 ### Example Usage
 
@@ -47,7 +47,7 @@ $request = new Operations\CreatePrintingFileRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-22T04:25:39.825Z'),
         dpi: 300,
         height: 5400,
-        id: '5ac33ea0-29d2-42d9-a376-165d799a32b4',
+        id: 'da34305d-fe32-427e-8c90-fca3bfe610ec',
         metadata: [],
         mimeType: 'image/jpeg',
         name: 'blond-ecliptic.jpg',
@@ -88,7 +88,7 @@ if ($response->printingFile !== null) {
 
 ## createPrintingOrder
 
-Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Returns the created PrintingOrder.
+Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingOrder.
 
 ### Example Usage
 
@@ -114,7 +114,7 @@ $request = new Operations\CreatePrintingOrderRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-14T11:16:15.147Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '51d97d04-1aec-48df-a906-b16737af9573',
+        id: '79574080-a8b4-43df-809e-a3375cc12541',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -164,7 +164,7 @@ $request = new Operations\CreatePrintingOrderRequest(
         subtotalAmount: 62.78,
         taxAmount: 5.02,
         totalAmount: 72.49,
-        updatedAt: Utils\Utils::parseDateTime('2025-02-04T19:23:35.246Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-02-06T00:46:58.103Z'),
     ),
     connectionId: '<id>',
 );
@@ -196,7 +196,7 @@ if ($response->printingOrder !== null) {
 
 ## createPrintingQuote
 
-Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Returns the created PrintingQuote.
+Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingQuote.
 
 ### Example Usage
 
@@ -222,7 +222,7 @@ $request = new Operations\CreatePrintingQuoteRequest(
         createdAt: Utils\Utils::parseDateTime('2019-01-02T03:42:06.944Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '7c1dd924-fe2c-4795-83f3-806f1c7d7681',
+        id: 'a304ac0b-3775-4c10-9025-0b0693fb324a',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -726,7 +726,7 @@ if ($response->printingTemplates !== null) {
 
 ## patchPrintingOrder
 
-Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -752,7 +752,7 @@ $request = new Operations\PatchPrintingOrderRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-14T11:16:15.147Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '7f920ebd-c2f1-487a-a058-f810a4cbf9b6',
+        id: '11f33510-031f-48d5-8cf9-1117f6fd2cb9',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -802,7 +802,7 @@ $request = new Operations\PatchPrintingOrderRequest(
         subtotalAmount: 62.78,
         taxAmount: 5.02,
         totalAmount: 72.49,
-        updatedAt: Utils\Utils::parseDateTime('2025-02-04T19:23:35.254Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-02-06T00:46:58.111Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -886,7 +886,7 @@ if ($response->statusCode === 200) {
 
 ## updatePrintingOrder
 
-Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -912,7 +912,7 @@ $request = new Operations\UpdatePrintingOrderRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-14T11:16:15.147Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '7f920ebd-c2f1-487a-a058-f810a4cbf9b6',
+        id: '11f33510-031f-48d5-8cf9-1117f6fd2cb9',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -962,7 +962,7 @@ $request = new Operations\UpdatePrintingOrderRequest(
         subtotalAmount: 62.78,
         taxAmount: 5.02,
         totalAmount: 72.49,
-        updatedAt: Utils\Utils::parseDateTime('2025-02-04T19:23:35.254Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-02-06T00:46:58.111Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

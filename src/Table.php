@@ -47,7 +47,7 @@ class Table
     /**
      * Create a table
      *
-     * Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are mapped to the provider's API. Returns the created DatastoreTable.
+     * Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreTable.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDatastoreTableRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDatastoreTableResponse
@@ -377,7 +377,7 @@ class Table
     /**
      * Update a table
      *
-     * Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body.
+     * Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchDatastoreTableRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchDatastoreTableResponse
@@ -509,7 +509,7 @@ class Table
     /**
      * Update a table
      *
-     * Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body.
+     * Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateDatastoreTableRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateDatastoreTableResponse

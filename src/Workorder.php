@@ -47,7 +47,7 @@ class Workorder
     /**
      * Create a workorder
      *
-     * Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Returns the created PropertyWorkorder.
+     * Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyWorkorder.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePropertyWorkorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePropertyWorkorderResponse
@@ -247,7 +247,7 @@ class Workorder
     /**
      * Update a workorder
      *
-     * Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+     * Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPropertyWorkorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPropertyWorkorderResponse
@@ -379,7 +379,7 @@ class Workorder
     /**
      * Update a workorder
      *
-     * Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+     * Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePropertyWorkorderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePropertyWorkorderResponse

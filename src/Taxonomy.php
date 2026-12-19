@@ -47,7 +47,7 @@ class Taxonomy
     /**
      * Create a taxonomy
      *
-     * Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxonomy.
+     * Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxonomy.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisTaxonomyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisTaxonomyResponse
@@ -312,7 +312,7 @@ class Taxonomy
     /**
      * Update a taxonomy
      *
-     * Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+     * Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisTaxonomyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisTaxonomyResponse
@@ -444,7 +444,7 @@ class Taxonomy
     /**
      * Update a taxonomy
      *
-     * Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+     * Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisTaxonomyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisTaxonomyResponse

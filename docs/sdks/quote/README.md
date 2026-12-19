@@ -15,7 +15,7 @@
 
 ## createAccountingQuote
 
-Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Returns the created AccountingQuote.
+Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingQuote.
 
 ### Example Usage
 
@@ -67,7 +67,7 @@ if ($response->accountingQuote !== null) {
 
 ## createPrintingQuote
 
-Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Returns the created PrintingQuote.
+Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingQuote.
 
 ### Example Usage
 
@@ -93,7 +93,7 @@ $request = new Operations\CreatePrintingQuoteRequest(
         createdAt: Utils\Utils::parseDateTime('2019-01-02T03:42:06.944Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '7c1dd924-fe2c-4795-83f3-806f1c7d7681',
+        id: 'a304ac0b-3775-4c10-9025-0b0693fb324a',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -193,7 +193,7 @@ if ($response->printingQuote !== null) {
 
 ## createPropertyQuote
 
-Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Returns the created PropertyQuote.
+Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyQuote.
 
 ### Example Usage
 
@@ -221,9 +221,9 @@ $request = new Operations\CreatePropertyQuoteRequest(
         createdAt: Utils\Utils::parseDateTime('2020-12-18T19:14:11.415Z'),
         currency: 'USD',
         depositAmount: 594.54,
-        endAt: Utils\Utils::parseDateTime('2026-12-31'),
+        endAt: Utils\Utils::parseDateTime('2027-01-02'),
         guests: 2,
-        id: 'ed10fdf3-8cb0-44ba-b89a-8151402f10bd',
+        id: 'e39358a2-1c0c-4921-bdaf-407401265ac3',
         lineItems: [
             new Shared\PropertyLineitem(
                 amount: 1665,
@@ -245,7 +245,7 @@ $request = new Operations\CreatePropertyQuoteRequest(
                 type: Shared\PropertyLineitemType::Tax,
             ),
         ],
-        startAt: Utils\Utils::parseDateTime('2026-12-22'),
+        startAt: Utils\Utils::parseDateTime('2026-12-24'),
         totalAmount: 1981.8,
     ),
     connectionId: '<id>',
@@ -379,7 +379,7 @@ if ($response->accountingQuotes !== null) {
 
 ## patchAccountingQuote
 
-Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -483,7 +483,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingQuote
 
-Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 

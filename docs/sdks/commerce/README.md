@@ -60,7 +60,7 @@
 
 ## createCommerceCollection
 
-Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Returns the created CommerceCollection.
+Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
 
 ### Example Usage
 
@@ -85,7 +85,7 @@ $request = new Operations\CreateCommerceCollectionRequest(
     commerceCollection: new Shared\CommerceCollection(
         createdAt: Utils\Utils::parseDateTime('2023-07-14T00:42:54.742Z'),
         description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-        id: 'fc1f36e2-1d75-477e-9f46-66ee11fbd74e',
+        id: 'c3c3f3a2-3565-4838-93f8-a8e6467a2823',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -94,10 +94,10 @@ $request = new Operations\CreateCommerceCollectionRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Armarium amiculum amet defendo.',
                 height: 759,
-                id: '494ab7d6-ba48-4cf5-9ae6-9d65e207eb3d',
+                id: 'ce68625c-0cad-4cbd-92d8-3f14818325cf',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '019f2ebc-3572-4335-9e06-f55c276ec2db',
+                        id: 'aa4765b1-0a62-403d-a106-3bd282b63bad',
                         slug: 'cernuus',
                         value: 'torrens',
                     ),
@@ -110,7 +110,7 @@ $request = new Operations\CreateCommerceCollectionRequest(
         ],
         metadata: [
             new Shared\CommerceMetadata(
-                id: '611fed58-5f3c-42b0-babc-7847f45bdde7',
+                id: '2028535d-b60e-44af-a309-2266bfcc4531',
                 slug: 'velit',
                 value: 'aureus',
             ),
@@ -124,7 +124,7 @@ $request = new Operations\CreateCommerceCollectionRequest(
             'comparo',
         ],
         type: Shared\CommerceCollectionType::Collection,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-13T03:12:42.530Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-14T03:51:25.731Z'),
     ),
     connectionId: '<id>',
 );
@@ -156,7 +156,7 @@ if ($response->commerceCollection !== null) {
 
 ## createCommerceInventory
 
-Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Returns the created CommerceInventory.
+Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceInventory.
 
 ### Example Usage
 
@@ -180,9 +180,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateCommerceInventoryRequest(
     commerceInventory: new Shared\CommerceInventory(
         available: 337,
-        id: 'cf19b816-abbf-4f99-ada0-2bdd83463d8f',
+        id: 'ec2cfb0c-b8df-40d2-814c-56e172fedfcb',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2026-01-05T07:20:25.878Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-01-06T22:14:20.866Z'),
     ),
     connectionId: '<id>',
 );
@@ -214,7 +214,7 @@ if ($response->commerceInventory !== null) {
 
 ## createCommerceItem
 
-Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Returns the created CommerceItem.
+Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItem.
 
 ### Example Usage
 
@@ -242,7 +242,7 @@ $request = new Operations\CreateCommerceItemRequest(
         description: 'Abeo surculus custodia ventus solio.',
         duration: 104,
         globalCode: '978-0-85270-680-0',
-        id: '2a3c1977-72eb-4e99-a13c-b1c6bf5f9a66',
+        id: 'b9e02c83-3123-4e15-b315-974f3106d621',
         isActive: false,
         isFeatured: false,
         isTaxable: true,
@@ -251,10 +251,10 @@ $request = new Operations\CreateCommerceItemRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Eveniet acies.',
                 height: 876,
-                id: '55b0d650-a973-4ade-a269-02dd37b01eb3',
+                id: 'ef023fb2-28bc-4d2b-8a4f-42a31d9e42a1',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'c7006d6a-0620-4843-bb16-864a746a5574',
+                        id: '01c961c8-ba08-4193-a31c-d7f6be887db2',
                         slug: 'candidus',
                         value: 'doloremque',
                     ),
@@ -267,10 +267,10 @@ $request = new Operations\CreateCommerceItemRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Comedo.',
                 height: 651,
-                id: '13fe60ce-7914-4580-961c-acc0613f8bc5',
+                id: '87713d84-ec7a-45af-b92f-d56f711bf732',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'd42facb8-0024-48a1-aa9b-6c2dce871853',
+                        id: 'f0b3b016-d96e-4673-bf6a-46403288f808',
                         slug: 'bis',
                         value: 'somniculosus',
                     ),
@@ -287,7 +287,7 @@ $request = new Operations\CreateCommerceItemRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: 'fa37f7e4-fa6f-4918-80cb-155a934ea33a',
+                id: 'ff22763c-c22c-4659-bcc4-a5743b47022e',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'abstergo',
@@ -310,7 +310,7 @@ $request = new Operations\CreateCommerceItemRequest(
         ],
         totalStock: 682,
         type: 'SERVICE',
-        updatedAt: Utils\Utils::parseDateTime('2022-05-11T11:09:47.912Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-12T05:46:41.710Z'),
         vendorName: 'Rohan - Pouros',
         weight: 37,
         weightUnit: Shared\WeightUnit::Oz,
@@ -345,7 +345,7 @@ if ($response->commerceItem !== null) {
 
 ## createCommerceItemvariant
 
-Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body; they are mapped to the provider's API. Returns the created CommerceItemvariant.
+Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItemvariant.
 
 ### Example Usage
 
@@ -372,7 +372,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
         createdAt: Utils\Utils::parseDateTime('2022-01-20T13:49:12.968Z'),
         description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
         height: 54,
-        id: '4f8aae9f-d589-4ade-a732-56687fbeeab1',
+        id: 'ca1ef382-1b27-4217-9110-940dc86d9c8b',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -381,10 +381,10 @@ $request = new Operations\CreateCommerceItemvariantRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Calcar delibero cursim summisse.',
                 height: 961,
-                id: 'a1bba876-55ac-4f14-941f-1808b9fbf5ab',
+                id: 'c3147dfe-aed9-4400-959d-cce76cd7c3d7',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'f82fba62-404f-4881-a2d8-4da8afc1f128',
+                        id: 'a29ba2d1-66fa-4233-a575-7aeb598ab411',
                         slug: 'illo',
                         value: 'quia',
                     ),
@@ -401,7 +401,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: '3597cb60-7106-49b2-9669-e3e76f7cfb73',
+                id: 'a4297cff-460e-43f0-909c-b6a80a0da83a',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'colligo',
@@ -410,7 +410,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
         name: 'Table',
         options: [
             new Shared\CommerceItemOption(
-                id: 'd9c6cb7e-342d-429c-a9b5-f886a6071f6b',
+                id: '2ccd8b15-f78a-4c9d-8073-be5695f78970',
                 name: 'Color',
                 position: 1,
                 values: [
@@ -418,7 +418,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
                 ],
             ),
             new Shared\CommerceItemOption(
-                id: '6bbd3e80-98bb-4d62-b29c-db6c8e81e1c4',
+                id: 'c1598e4f-2fd7-45de-aec9-f391c946d191',
                 name: 'Size',
                 position: 2,
                 values: [
@@ -441,7 +441,7 @@ $request = new Operations\CreateCommerceItemvariantRequest(
             'labore',
         ],
         totalStock: 436,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-28T05:51:30.869Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-29T23:51:50.986Z'),
         weight: 46,
         weightUnit: Shared\CommerceItemvariantWeightUnit::Oz,
         width: 40,
@@ -476,7 +476,7 @@ if ($response->commerceItemvariant !== null) {
 
 ## createCommerceLocation
 
-Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Returns the created CommerceLocation.
+Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceLocation.
 
 ### Example Usage
 
@@ -511,7 +511,7 @@ $request = new Operations\CreateCommerceLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2022-12-29T04:15:21.195Z'),
         currency: 'WST',
         description: 'Vulgaris cruciamentum hic numquam tutamen.',
-        id: '59be2f88-4549-4479-ae52-4d47a7a775a5',
+        id: 'fb6e8a15-28e1-4e5d-9fee-2523a5bbc197',
         imageUrl: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
         isActive: false,
         languageLocale: 'cibus',
@@ -522,10 +522,10 @@ $request = new Operations\CreateCommerceLocationRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Amoveo cinis demulceo tutamen.',
                 height: 283,
-                id: 'ff944cd4-90a0-48b9-88d8-aa12267b4c3b',
+                id: '631f301a-d8aa-4406-9404-8c4d7ed41f64',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '05ab96a1-7016-4175-9d5f-d8ba382c9e97',
+                        id: 'eb890206-d7f2-40f1-ae4b-fc3d9f4f0256',
                         slug: 'taedium',
                         value: 'censura',
                     ),
@@ -551,7 +551,7 @@ $request = new Operations\CreateCommerceLocationRequest(
                 type: Shared\CommerceTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-05-10T08:01:23.362Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-11T00:37:23.035Z'),
         webUrl: 'https://formal-declaration.info/',
     ),
     connectionId: '<id>',
@@ -584,7 +584,7 @@ if ($response->commerceLocation !== null) {
 
 ## createCommerceReservation
 
-Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Returns the created CommerceReservation.
+Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReservation.
 
 ### Example Usage
 
@@ -612,13 +612,13 @@ $request = new Operations\CreateCommerceReservationRequest(
         guestEmail: 'alford.schiller@icloud.com',
         guestName: 'Alford Schiller',
         guestPhone: '(849) 626-2062',
-        id: '99492ece-5fea-4cc7-9889-6464e303a258',
+        id: 'ae50c740-cca2-464a-91bc-dc039bc858af',
         metadata: [],
         notes: 'Despecto stultus calculus.',
         size: 10,
         startAt: Utils\Utils::parseDateTime('2021-12-18T00:40:25.125Z'),
         status: Shared\CommerceReservationStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-01-16T06:37:01.276Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-01-16T17:06:46.158Z'),
         url: 'https://wee-tuba.biz/',
     ),
     connectionId: '<id>',
@@ -651,7 +651,7 @@ if ($response->commerceReservation !== null) {
 
 ## createCommerceReview
 
-Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Returns the created CommerceReview.
+Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReview.
 
 ### Example Usage
 
@@ -682,7 +682,7 @@ $request = new Operations\CreateCommerceReviewRequest(
         content: 'Vix taedium thymum adipiscor amicitia.',
         createdAt: Utils\Utils::parseDateTime('2019-12-12T18:10:22.988Z'),
         helpfulVotes: 66,
-        id: 'fe22ea98-0d00-475d-9ea4-cace48949ebf',
+        id: '5138c49a-8981-46a9-b96b-2ae7efdeb5e2',
         isFeatured: false,
         isPublic: true,
         isVerified: false,
@@ -690,10 +690,10 @@ $request = new Operations\CreateCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Teneo.',
                 height: 749,
-                id: 'eedc7b74-566e-4ea2-a6c8-06fd6b591b11',
+                id: '0922fba6-9ace-4137-8388-55d188143d14',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'b40dd3db-5be7-4011-b87e-6bb255c18b3e',
+                        id: 'eca99328-9bef-48b8-baf7-5374a54057ca',
                         slug: 'numquam',
                         value: 'bos',
                     ),
@@ -706,10 +706,10 @@ $request = new Operations\CreateCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Ratione vulticulus arbitro ultio pauci.',
                 height: 957,
-                id: '8e744458-3a89-4d3c-907c-d4b96adb0b37',
+                id: '8c41e455-9272-4d63-b9cd-469ef36058da',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '676e4a9b-b738-4fcf-89a3-341e5851cb67',
+                        id: '941134bc-08df-4e77-a4e3-58f5f397cf17',
                         slug: 'timidus',
                         value: 'sol',
                     ),
@@ -725,7 +725,7 @@ $request = new Operations\CreateCommerceReviewRequest(
         status: Shared\CommerceReviewStatus::Approved,
         title: 'Auxilium.',
         unhelpfulVotes: 88,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-07T15:27:31.173Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-09T07:31:49.198Z'),
         url: 'https://whispered-hawk.name',
         verifiedPurchase: true,
     ),
@@ -759,7 +759,7 @@ if ($response->commerceReview !== null) {
 
 ## createCommerceSaleschannel
 
-Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Returns the created CommerceSaleschannel.
+Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceSaleschannel.
 
 ### Example Usage
 
@@ -785,11 +785,11 @@ $request = new Operations\CreateCommerceSaleschannelRequest(
         collections: [],
         createdAt: Utils\Utils::parseDateTime('2021-12-12T06:19:55.421Z'),
         description: 'Solus speciosus caveo aegrus.',
-        id: '20e1d6cc-9df0-4255-a4f0-12e801fbf866',
+        id: '1369bc0c-3127-40d4-8333-65ed744bbfe3',
         isActive: false,
         metadata: [],
         slug: 'dapifer-utroque-denuncio',
-        updatedAt: Utils\Utils::parseDateTime('2025-03-05T16:48:05.416Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-06T23:54:15.689Z'),
     ),
     connectionId: '<id>',
 );
@@ -1881,7 +1881,7 @@ if ($response->commerceTables !== null) {
 
 ## patchCommerceCollection
 
-Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1906,7 +1906,7 @@ $request = new Operations\PatchCommerceCollectionRequest(
     commerceCollection: new Shared\CommerceCollection(
         createdAt: Utils\Utils::parseDateTime('2023-07-14T00:42:54.742Z'),
         description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-        id: 'ad6e42af-fea6-481c-8c86-def7e29ef0ef',
+        id: 'e514cf4a-f2e5-43c0-b5ec-25956e0b2889',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -1915,10 +1915,10 @@ $request = new Operations\PatchCommerceCollectionRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Armarium amiculum amet defendo.',
                 height: 759,
-                id: 'ad855379-9f36-4c23-bd38-818059db0d8a',
+                id: '29a25bd0-0a39-4b01-bca4-c8e416353358',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '06b5cb84-a7d8-4174-af58-4696442767b2',
+                        id: '84ecb9fd-d7c7-4031-8690-07baf220241c',
                         slug: 'cernuus',
                         value: 'torrens',
                     ),
@@ -1931,7 +1931,7 @@ $request = new Operations\PatchCommerceCollectionRequest(
         ],
         metadata: [
             new Shared\CommerceMetadata(
-                id: 'b29615cd-c9f5-41fd-a7b3-e54981d40b4a',
+                id: '2df7a9cb-1ad2-4c32-987b-dbda05b5d09d',
                 slug: 'velit',
                 value: 'aureus',
             ),
@@ -1945,7 +1945,7 @@ $request = new Operations\PatchCommerceCollectionRequest(
             'comparo',
         ],
         type: Shared\CommerceCollectionType::Collection,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-13T03:12:42.534Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-14T03:51:25.738Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1978,7 +1978,7 @@ if ($response->commerceCollection !== null) {
 
 ## patchCommerceInventory
 
-Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2002,9 +2002,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchCommerceInventoryRequest(
     commerceInventory: new Shared\CommerceInventory(
         available: 337,
-        id: '7a5092c1-ace3-4a85-927a-a6ef859fc01c',
+        id: '5281cd26-46c8-4149-810b-50c4150ba08b',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2026-01-05T07:20:25.881Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-01-06T22:14:20.870Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2037,7 +2037,7 @@ if ($response->commerceInventory !== null) {
 
 ## patchCommerceItem
 
-Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2065,7 +2065,7 @@ $request = new Operations\PatchCommerceItemRequest(
         description: 'Abeo surculus custodia ventus solio.',
         duration: 104,
         globalCode: '978-0-85270-680-0',
-        id: '4e98cfd3-3285-4da0-ae5f-50600f3a90e1',
+        id: 'd2da04a8-93e7-42a4-9825-64cbcd9e4099',
         isActive: false,
         isFeatured: false,
         isTaxable: true,
@@ -2074,10 +2074,10 @@ $request = new Operations\PatchCommerceItemRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Eveniet acies.',
                 height: 876,
-                id: '874a432f-fc41-47d1-b14e-aae3cea625c0',
+                id: '169e1bfe-ef2c-4b9e-bd9b-d7046a39f702',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'de3df2af-3778-4196-812f-1eba3ff05fc9',
+                        id: '4e9f7f2d-8945-40c1-b773-c6c87cd78dbf',
                         slug: 'candidus',
                         value: 'doloremque',
                     ),
@@ -2090,10 +2090,10 @@ $request = new Operations\PatchCommerceItemRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Comedo.',
                 height: 651,
-                id: '49396d15-929d-4f3a-bd11-d4dc24d913b6',
+                id: 'c2256c97-a226-4bed-a769-34a736213107',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'ead62cb0-a5ef-438b-a6fa-8f799824a3f4',
+                        id: '86b1bcc4-67b5-4a31-b118-45e5e7ab2a7e',
                         slug: 'bis',
                         value: 'somniculosus',
                     ),
@@ -2110,7 +2110,7 @@ $request = new Operations\PatchCommerceItemRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: '197d1af3-3ffd-4251-8ef7-d72a693e03e3',
+                id: '2bf177b1-83ec-4c64-affa-479fcca8beff',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'abstergo',
@@ -2133,7 +2133,7 @@ $request = new Operations\PatchCommerceItemRequest(
         ],
         totalStock: 682,
         type: 'SERVICE',
-        updatedAt: Utils\Utils::parseDateTime('2022-05-11T11:09:47.918Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-12T05:46:41.715Z'),
         vendorName: 'Rohan - Pouros',
         weight: 37,
         weightUnit: Shared\WeightUnit::Oz,
@@ -2169,7 +2169,7 @@ if ($response->commerceItem !== null) {
 
 ## patchCommerceItemvariant
 
-Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body.
+Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2196,7 +2196,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
         createdAt: Utils\Utils::parseDateTime('2022-01-20T13:49:12.968Z'),
         description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
         height: 54,
-        id: '6c3229b6-caef-428a-9772-8cdd6b12ad05',
+        id: '55f1d99e-ceb0-4ac7-b974-70d24234a918',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -2205,10 +2205,10 @@ $request = new Operations\PatchCommerceItemvariantRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Calcar delibero cursim summisse.',
                 height: 961,
-                id: '5e04ac7b-5e0c-446e-9ab6-d6dc2ac17fa4',
+                id: '5307797d-1f08-4ae3-a048-f15acee7238d',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '727bdca9-0ea1-4501-b661-e83a8d61ccd4',
+                        id: '3a701aac-d2b9-4e64-a3cf-e3ec95be9297',
                         slug: 'illo',
                         value: 'quia',
                     ),
@@ -2225,7 +2225,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: '98dc62d6-2235-4f4d-b188-a4d6f05ab24e',
+                id: '0978f611-20e7-49bd-aad9-7c60dbea11c4',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'colligo',
@@ -2234,7 +2234,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
         name: 'Table',
         options: [
             new Shared\CommerceItemOption(
-                id: '061aa105-c37f-40fe-ae23-c8ea32d89a22',
+                id: '3cabd1df-ce6b-4417-84f4-65fa304a2073',
                 name: 'Color',
                 position: 1,
                 values: [
@@ -2242,7 +2242,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
                 ],
             ),
             new Shared\CommerceItemOption(
-                id: '8ab5c8d9-9a52-4c96-8617-950dbd96ff45',
+                id: '91892e5f-e247-49c3-bec5-b34bf58774a3',
                 name: 'Size',
                 position: 2,
                 values: [
@@ -2265,7 +2265,7 @@ $request = new Operations\PatchCommerceItemvariantRequest(
             'labore',
         ],
         totalStock: 436,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-28T05:51:30.881Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-29T23:51:50.999Z'),
         weight: 46,
         weightUnit: Shared\CommerceItemvariantWeightUnit::Oz,
         width: 40,
@@ -2301,7 +2301,7 @@ if ($response->commerceItemvariant !== null) {
 
 ## patchCommerceLocation
 
-Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2336,7 +2336,7 @@ $request = new Operations\PatchCommerceLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2022-12-29T04:15:21.195Z'),
         currency: 'WST',
         description: 'Vulgaris cruciamentum hic numquam tutamen.',
-        id: '925b8a55-2bdc-4847-a26d-cd853daef8e4',
+        id: 'e040e1f0-82bc-4fd6-b663-1719c2ad6793',
         imageUrl: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
         isActive: false,
         languageLocale: 'cibus',
@@ -2347,10 +2347,10 @@ $request = new Operations\PatchCommerceLocationRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Amoveo cinis demulceo tutamen.',
                 height: 283,
-                id: 'b7b7b6d0-0a50-4ecf-b6cf-4346443c8472',
+                id: '8c688a31-5e91-4a6e-88df-a1bd440a22fe',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '41f0cf8a-14c3-44ce-9431-99640bb2c078',
+                        id: 'c939aa0a-86cd-43e5-8022-b7efa768cbcb',
                         slug: 'taedium',
                         value: 'censura',
                     ),
@@ -2376,7 +2376,7 @@ $request = new Operations\PatchCommerceLocationRequest(
                 type: Shared\CommerceTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-05-10T08:01:23.367Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-11T00:37:23.040Z'),
         webUrl: 'https://formal-declaration.info/',
     ),
     connectionId: '<id>',
@@ -2410,7 +2410,7 @@ if ($response->commerceLocation !== null) {
 
 ## patchCommerceReservation
 
-Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2438,13 +2438,13 @@ $request = new Operations\PatchCommerceReservationRequest(
         guestEmail: 'alford.schiller@icloud.com',
         guestName: 'Alford Schiller',
         guestPhone: '(849) 626-2062',
-        id: '14741b2c-057d-4437-a66d-45f1926974b2',
+        id: 'c82e33bb-c92c-48f1-a2d5-cce965c8b5f6',
         metadata: [],
         notes: 'Despecto stultus calculus.',
         size: 10,
         startAt: Utils\Utils::parseDateTime('2021-12-18T00:40:25.125Z'),
         status: Shared\CommerceReservationStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-01-16T06:37:01.277Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-01-16T17:06:46.159Z'),
         url: 'https://wee-tuba.biz/',
     ),
     connectionId: '<id>',
@@ -2478,7 +2478,7 @@ if ($response->commerceReservation !== null) {
 
 ## patchCommerceReview
 
-Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2509,7 +2509,7 @@ $request = new Operations\PatchCommerceReviewRequest(
         content: 'Vix taedium thymum adipiscor amicitia.',
         createdAt: Utils\Utils::parseDateTime('2019-12-12T18:10:22.988Z'),
         helpfulVotes: 66,
-        id: '9b951159-c93b-4e13-97a5-350e936037b5',
+        id: '30df3d4a-ef59-49dd-b0b4-2069355e0401',
         isFeatured: false,
         isPublic: true,
         isVerified: false,
@@ -2517,10 +2517,10 @@ $request = new Operations\PatchCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Teneo.',
                 height: 749,
-                id: '1e2249dc-584d-4e67-b209-8e047258229b',
+                id: '57833813-3d76-4664-a00a-176a886d6aaf',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'af85aeab-a2c3-43ae-b99e-2a68a1437921',
+                        id: 'ec56c8f9-2891-4f83-8294-7c58e989c742',
                         slug: 'numquam',
                         value: 'bos',
                     ),
@@ -2533,10 +2533,10 @@ $request = new Operations\PatchCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Ratione vulticulus arbitro ultio pauci.',
                 height: 957,
-                id: '7df1dee6-19c4-4c39-a0b7-ffb51b39f0ef',
+                id: '812c39d9-4e1e-45c4-bab3-46dfcde0dcfb',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '1502a9ac-a10f-472e-8876-e80dce1552d1',
+                        id: '4c590c66-5a6e-47ef-bd1f-2a25a726f1e1',
                         slug: 'timidus',
                         value: 'sol',
                     ),
@@ -2552,7 +2552,7 @@ $request = new Operations\PatchCommerceReviewRequest(
         status: Shared\CommerceReviewStatus::Approved,
         title: 'Auxilium.',
         unhelpfulVotes: 88,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-07T15:27:31.188Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-09T07:31:49.214Z'),
         url: 'https://whispered-hawk.name',
         verifiedPurchase: true,
     ),
@@ -2587,7 +2587,7 @@ if ($response->commerceReview !== null) {
 
 ## patchCommerceSaleschannel
 
-Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2613,11 +2613,11 @@ $request = new Operations\PatchCommerceSaleschannelRequest(
         collections: [],
         createdAt: Utils\Utils::parseDateTime('2021-12-12T06:19:55.421Z'),
         description: 'Solus speciosus caveo aegrus.',
-        id: '7d5e0f74-3683-4736-9f70-d1c450a3c616',
+        id: '814f6007-1d60-4c7b-a176-0359a30fbd1e',
         isActive: false,
         metadata: [],
         slug: 'dapifer-utroque-denuncio',
-        updatedAt: Utils\Utils::parseDateTime('2025-03-05T16:48:05.418Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-06T23:54:15.692Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3058,7 +3058,7 @@ if ($response->statusCode === 200) {
 
 ## updateCommerceCollection
 
-Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3083,7 +3083,7 @@ $request = new Operations\UpdateCommerceCollectionRequest(
     commerceCollection: new Shared\CommerceCollection(
         createdAt: Utils\Utils::parseDateTime('2023-07-14T00:42:54.742Z'),
         description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-        id: 'ad6e42af-fea6-481c-8c86-def7e29ef0ef',
+        id: 'e514cf4a-f2e5-43c0-b5ec-25956e0b2889',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -3092,10 +3092,10 @@ $request = new Operations\UpdateCommerceCollectionRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Armarium amiculum amet defendo.',
                 height: 759,
-                id: 'ad855379-9f36-4c23-bd38-818059db0d8a',
+                id: '29a25bd0-0a39-4b01-bca4-c8e416353358',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '06b5cb84-a7d8-4174-af58-4696442767b2',
+                        id: '84ecb9fd-d7c7-4031-8690-07baf220241c',
                         slug: 'cernuus',
                         value: 'torrens',
                     ),
@@ -3108,7 +3108,7 @@ $request = new Operations\UpdateCommerceCollectionRequest(
         ],
         metadata: [
             new Shared\CommerceMetadata(
-                id: 'b29615cd-c9f5-41fd-a7b3-e54981d40b4a',
+                id: '2df7a9cb-1ad2-4c32-987b-dbda05b5d09d',
                 slug: 'velit',
                 value: 'aureus',
             ),
@@ -3122,7 +3122,7 @@ $request = new Operations\UpdateCommerceCollectionRequest(
             'comparo',
         ],
         type: Shared\CommerceCollectionType::Collection,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-13T03:12:42.534Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-14T03:51:25.738Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3155,7 +3155,7 @@ if ($response->commerceCollection !== null) {
 
 ## updateCommerceInventory
 
-Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3179,9 +3179,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateCommerceInventoryRequest(
     commerceInventory: new Shared\CommerceInventory(
         available: 337,
-        id: '7a5092c1-ace3-4a85-927a-a6ef859fc01c',
+        id: '5281cd26-46c8-4149-810b-50c4150ba08b',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2026-01-05T07:20:25.881Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-01-06T22:14:20.870Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3214,7 +3214,7 @@ if ($response->commerceInventory !== null) {
 
 ## updateCommerceItem
 
-Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3242,7 +3242,7 @@ $request = new Operations\UpdateCommerceItemRequest(
         description: 'Abeo surculus custodia ventus solio.',
         duration: 104,
         globalCode: '978-0-85270-680-0',
-        id: '4e98cfd3-3285-4da0-ae5f-50600f3a90e1',
+        id: 'd2da04a8-93e7-42a4-9825-64cbcd9e4099',
         isActive: false,
         isFeatured: false,
         isTaxable: true,
@@ -3251,10 +3251,10 @@ $request = new Operations\UpdateCommerceItemRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Eveniet acies.',
                 height: 876,
-                id: '874a432f-fc41-47d1-b14e-aae3cea625c0',
+                id: '169e1bfe-ef2c-4b9e-bd9b-d7046a39f702',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'de3df2af-3778-4196-812f-1eba3ff05fc9',
+                        id: '4e9f7f2d-8945-40c1-b773-c6c87cd78dbf',
                         slug: 'candidus',
                         value: 'doloremque',
                     ),
@@ -3267,10 +3267,10 @@ $request = new Operations\UpdateCommerceItemRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Comedo.',
                 height: 651,
-                id: '49396d15-929d-4f3a-bd11-d4dc24d913b6',
+                id: 'c2256c97-a226-4bed-a769-34a736213107',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'ead62cb0-a5ef-438b-a6fa-8f799824a3f4',
+                        id: '86b1bcc4-67b5-4a31-b118-45e5e7ab2a7e',
                         slug: 'bis',
                         value: 'somniculosus',
                     ),
@@ -3287,7 +3287,7 @@ $request = new Operations\UpdateCommerceItemRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: '197d1af3-3ffd-4251-8ef7-d72a693e03e3',
+                id: '2bf177b1-83ec-4c64-affa-479fcca8beff',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'abstergo',
@@ -3310,7 +3310,7 @@ $request = new Operations\UpdateCommerceItemRequest(
         ],
         totalStock: 682,
         type: 'SERVICE',
-        updatedAt: Utils\Utils::parseDateTime('2022-05-11T11:09:47.918Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-12T05:46:41.715Z'),
         vendorName: 'Rohan - Pouros',
         weight: 37,
         weightUnit: Shared\WeightUnit::Oz,
@@ -3346,7 +3346,7 @@ if ($response->commerceItem !== null) {
 
 ## updateCommerceItemvariant
 
-Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body.
+Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3373,7 +3373,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
         createdAt: Utils\Utils::parseDateTime('2022-01-20T13:49:12.968Z'),
         description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
         height: 54,
-        id: '6c3229b6-caef-428a-9772-8cdd6b12ad05',
+        id: '55f1d99e-ceb0-4ac7-b974-70d24234a918',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -3382,10 +3382,10 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Calcar delibero cursim summisse.',
                 height: 961,
-                id: '5e04ac7b-5e0c-446e-9ab6-d6dc2ac17fa4',
+                id: '5307797d-1f08-4ae3-a048-f15acee7238d',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '727bdca9-0ea1-4501-b661-e83a8d61ccd4',
+                        id: '3a701aac-d2b9-4e64-a3cf-e3ec95be9297',
                         slug: 'illo',
                         value: 'quia',
                     ),
@@ -3402,7 +3402,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: '98dc62d6-2235-4f4d-b188-a4d6f05ab24e',
+                id: '0978f611-20e7-49bd-aad9-7c60dbea11c4',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'colligo',
@@ -3411,7 +3411,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
         name: 'Table',
         options: [
             new Shared\CommerceItemOption(
-                id: '061aa105-c37f-40fe-ae23-c8ea32d89a22',
+                id: '3cabd1df-ce6b-4417-84f4-65fa304a2073',
                 name: 'Color',
                 position: 1,
                 values: [
@@ -3419,7 +3419,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
                 ],
             ),
             new Shared\CommerceItemOption(
-                id: '8ab5c8d9-9a52-4c96-8617-950dbd96ff45',
+                id: '91892e5f-e247-49c3-bec5-b34bf58774a3',
                 name: 'Size',
                 position: 2,
                 values: [
@@ -3442,7 +3442,7 @@ $request = new Operations\UpdateCommerceItemvariantRequest(
             'labore',
         ],
         totalStock: 436,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-28T05:51:30.881Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-29T23:51:50.999Z'),
         weight: 46,
         weightUnit: Shared\CommerceItemvariantWeightUnit::Oz,
         width: 40,
@@ -3478,7 +3478,7 @@ if ($response->commerceItemvariant !== null) {
 
 ## updateCommerceLocation
 
-Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3513,7 +3513,7 @@ $request = new Operations\UpdateCommerceLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2022-12-29T04:15:21.195Z'),
         currency: 'WST',
         description: 'Vulgaris cruciamentum hic numquam tutamen.',
-        id: '925b8a55-2bdc-4847-a26d-cd853daef8e4',
+        id: 'e040e1f0-82bc-4fd6-b663-1719c2ad6793',
         imageUrl: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
         isActive: false,
         languageLocale: 'cibus',
@@ -3524,10 +3524,10 @@ $request = new Operations\UpdateCommerceLocationRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Amoveo cinis demulceo tutamen.',
                 height: 283,
-                id: 'b7b7b6d0-0a50-4ecf-b6cf-4346443c8472',
+                id: '8c688a31-5e91-4a6e-88df-a1bd440a22fe',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '41f0cf8a-14c3-44ce-9431-99640bb2c078',
+                        id: 'c939aa0a-86cd-43e5-8022-b7efa768cbcb',
                         slug: 'taedium',
                         value: 'censura',
                     ),
@@ -3553,7 +3553,7 @@ $request = new Operations\UpdateCommerceLocationRequest(
                 type: Shared\CommerceTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2024-05-10T08:01:23.367Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-11T00:37:23.040Z'),
         webUrl: 'https://formal-declaration.info/',
     ),
     connectionId: '<id>',
@@ -3587,7 +3587,7 @@ if ($response->commerceLocation !== null) {
 
 ## updateCommerceReservation
 
-Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3615,13 +3615,13 @@ $request = new Operations\UpdateCommerceReservationRequest(
         guestEmail: 'alford.schiller@icloud.com',
         guestName: 'Alford Schiller',
         guestPhone: '(849) 626-2062',
-        id: '14741b2c-057d-4437-a66d-45f1926974b2',
+        id: 'c82e33bb-c92c-48f1-a2d5-cce965c8b5f6',
         metadata: [],
         notes: 'Despecto stultus calculus.',
         size: 10,
         startAt: Utils\Utils::parseDateTime('2021-12-18T00:40:25.125Z'),
         status: Shared\CommerceReservationStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-01-16T06:37:01.277Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-01-16T17:06:46.159Z'),
         url: 'https://wee-tuba.biz/',
     ),
     connectionId: '<id>',
@@ -3655,7 +3655,7 @@ if ($response->commerceReservation !== null) {
 
 ## updateCommerceReview
 
-Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3686,7 +3686,7 @@ $request = new Operations\UpdateCommerceReviewRequest(
         content: 'Vix taedium thymum adipiscor amicitia.',
         createdAt: Utils\Utils::parseDateTime('2019-12-12T18:10:22.988Z'),
         helpfulVotes: 66,
-        id: '9b951159-c93b-4e13-97a5-350e936037b5',
+        id: '30df3d4a-ef59-49dd-b0b4-2069355e0401',
         isFeatured: false,
         isPublic: true,
         isVerified: false,
@@ -3694,10 +3694,10 @@ $request = new Operations\UpdateCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Teneo.',
                 height: 749,
-                id: '1e2249dc-584d-4e67-b209-8e047258229b',
+                id: '57833813-3d76-4664-a00a-176a886d6aaf',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'af85aeab-a2c3-43ae-b99e-2a68a1437921',
+                        id: 'ec56c8f9-2891-4f83-8294-7c58e989c742',
                         slug: 'numquam',
                         value: 'bos',
                     ),
@@ -3710,10 +3710,10 @@ $request = new Operations\UpdateCommerceReviewRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Ratione vulticulus arbitro ultio pauci.',
                 height: 957,
-                id: '7df1dee6-19c4-4c39-a0b7-ffb51b39f0ef',
+                id: '812c39d9-4e1e-45c4-bab3-46dfcde0dcfb',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '1502a9ac-a10f-472e-8876-e80dce1552d1',
+                        id: '4c590c66-5a6e-47ef-bd1f-2a25a726f1e1',
                         slug: 'timidus',
                         value: 'sol',
                     ),
@@ -3729,7 +3729,7 @@ $request = new Operations\UpdateCommerceReviewRequest(
         status: Shared\CommerceReviewStatus::Approved,
         title: 'Auxilium.',
         unhelpfulVotes: 88,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-07T15:27:31.188Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-09T07:31:49.214Z'),
         url: 'https://whispered-hawk.name',
         verifiedPurchase: true,
     ),
@@ -3764,7 +3764,7 @@ if ($response->commerceReview !== null) {
 
 ## updateCommerceSaleschannel
 
-Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3790,11 +3790,11 @@ $request = new Operations\UpdateCommerceSaleschannelRequest(
         collections: [],
         createdAt: Utils\Utils::parseDateTime('2021-12-12T06:19:55.421Z'),
         description: 'Solus speciosus caveo aegrus.',
-        id: '7d5e0f74-3683-4736-9f70-d1c450a3c616',
+        id: '814f6007-1d60-4c7b-a176-0359a30fbd1e',
         isActive: false,
         metadata: [],
         slug: 'dapifer-utroque-denuncio',
-        updatedAt: Utils\Utils::parseDateTime('2025-03-05T16:48:05.418Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-06T23:54:15.692Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

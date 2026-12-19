@@ -47,7 +47,7 @@ class Analytics
     /**
      * Create an event
      *
-     * Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsEvent.
+     * Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsEvent.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAnalyticsEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAnalyticsEventResponse
@@ -117,7 +117,7 @@ class Analytics
     /**
      * Create a property
      *
-     * Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsProperty.
+     * Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsProperty.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAnalyticsPropertyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAnalyticsPropertyResponse
@@ -187,7 +187,7 @@ class Analytics
     /**
      * Create a visitor
      *
-     * Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsVisitor.
+     * Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsVisitor.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAnalyticsVisitorRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAnalyticsVisitorResponse
@@ -842,7 +842,7 @@ class Analytics
     /**
      * Update a property
      *
-     * Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+     * Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAnalyticsPropertyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAnalyticsPropertyResponse
@@ -912,7 +912,7 @@ class Analytics
     /**
      * Update a visitor
      *
-     * Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+     * Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAnalyticsVisitorRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAnalyticsVisitorResponse
@@ -1106,7 +1106,7 @@ class Analytics
     /**
      * Update a property
      *
-     * Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+     * Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAnalyticsPropertyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAnalyticsPropertyResponse
@@ -1176,7 +1176,7 @@ class Analytics
     /**
      * Update a visitor
      *
-     * Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+     * Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAnalyticsVisitorRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAnalyticsVisitorResponse

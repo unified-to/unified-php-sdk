@@ -12,7 +12,7 @@ namespace Unified\Unified_to\Models\Shared;
 class GenaiAnswer
 {
     /**
-     * The id of the genai_prompt question that this answers.
+     * The id of the genai_decision question that this answers.
      *
      * @var string $id
      */

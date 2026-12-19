@@ -47,7 +47,7 @@ class Attendance
     /**
      * Create an attendance
      *
-     * Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Returns the created HrisAttendance.
+     * Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisAttendance.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisAttendanceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisAttendanceResponse
@@ -247,7 +247,7 @@ class Attendance
     /**
      * Update an attendance
      *
-     * Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+     * Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisAttendanceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisAttendanceResponse
@@ -379,7 +379,7 @@ class Attendance
     /**
      * Update an attendance
      *
-     * Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+     * Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisAttendanceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisAttendanceResponse

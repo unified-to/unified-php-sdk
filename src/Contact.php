@@ -47,7 +47,7 @@ class Contact
     /**
      * Create a contact
      *
-     * Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Returns the created AccountingContact.
+     * Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingContact.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingContactResponse
@@ -117,7 +117,7 @@ class Contact
     /**
      * Create a contact
      *
-     * Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Returns the created CrmContact.
+     * Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmContact.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCrmContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCrmContactResponse
@@ -187,7 +187,7 @@ class Contact
     /**
      * Create a contact
      *
-     * Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Returns the created UcContact.
+     * Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcContact.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateUcContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateUcContactResponse
@@ -647,7 +647,7 @@ class Contact
     /**
      * Update a contact
      *
-     * Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+     * Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingContactResponse
@@ -717,7 +717,7 @@ class Contact
     /**
      * Update a contact
      *
-     * Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+     * Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCrmContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCrmContactResponse
@@ -787,7 +787,7 @@ class Contact
     /**
      * Update a contact
      *
-     * Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+     * Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchUcContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchUcContactResponse
@@ -1043,7 +1043,7 @@ class Contact
     /**
      * Update a contact
      *
-     * Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+     * Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingContactResponse
@@ -1113,7 +1113,7 @@ class Contact
     /**
      * Update a contact
      *
-     * Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+     * Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCrmContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCrmContactResponse
@@ -1183,7 +1183,7 @@ class Contact
     /**
      * Update a contact
      *
-     * Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+     * Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateUcContactRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateUcContactResponse

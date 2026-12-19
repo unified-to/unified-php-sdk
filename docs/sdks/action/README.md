@@ -12,7 +12,7 @@
 
 ## createQmsAction
 
-Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Returns the created QmsAction.
+Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAction.
 
 ### Example Usage
 
@@ -40,7 +40,7 @@ $request = new Operations\CreateQmsActionRequest(
         description: 'Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.',
         dueAt: Utils\Utils::parseDateTime('2022-04-25T11:37:43.155Z'),
         fileIds: [],
-        id: '28c8c76a-61b5-4996-889d-6574a1b7a071',
+        id: 'e7d79ce4-9ef9-4768-9518-7805424615bc',
         issueIds: [],
         lifecycleState: 'Cancelled',
         metadata: [],
@@ -51,7 +51,7 @@ $request = new Operations\CreateQmsActionRequest(
         rootCause: 'Worn tooling',
         status: Shared\QmsActionStatus::Cancelled,
         type: Shared\QmsActionType::Corrective,
-        updatedAt: Utils\Utils::parseDateTime('2025-03-09T18:27:39.953Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-11T00:50:30.101Z'),
         url: 'https://scientific-kiss.biz',
     ),
     connectionId: '<id>',
@@ -185,7 +185,7 @@ if ($response->qmsActions !== null) {
 
 ## patchQmsAction
 
-Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -213,7 +213,7 @@ $request = new Operations\PatchQmsActionRequest(
         description: 'Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.',
         dueAt: Utils\Utils::parseDateTime('2022-04-25T11:37:43.155Z'),
         fileIds: [],
-        id: '13e600c5-dd60-4998-9ac9-0c2b6e19a9a8',
+        id: 'a614b8f0-8fab-4fcd-8685-41fcb3d2d98c',
         issueIds: [],
         lifecycleState: 'Cancelled',
         metadata: [],
@@ -224,7 +224,7 @@ $request = new Operations\PatchQmsActionRequest(
         rootCause: 'Worn tooling',
         status: Shared\QmsActionStatus::Cancelled,
         type: Shared\QmsActionType::Corrective,
-        updatedAt: Utils\Utils::parseDateTime('2025-03-09T18:27:39.958Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-11T00:50:30.107Z'),
         url: 'https://scientific-kiss.biz',
     ),
     connectionId: '<id>',
@@ -258,7 +258,7 @@ if ($response->qmsAction !== null) {
 
 ## updateQmsAction
 
-Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -286,7 +286,7 @@ $request = new Operations\UpdateQmsActionRequest(
         description: 'Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.',
         dueAt: Utils\Utils::parseDateTime('2022-04-25T11:37:43.155Z'),
         fileIds: [],
-        id: '13e600c5-dd60-4998-9ac9-0c2b6e19a9a8',
+        id: 'a614b8f0-8fab-4fcd-8685-41fcb3d2d98c',
         issueIds: [],
         lifecycleState: 'Cancelled',
         metadata: [],
@@ -297,7 +297,7 @@ $request = new Operations\UpdateQmsActionRequest(
         rootCause: 'Worn tooling',
         status: Shared\QmsActionStatus::Cancelled,
         type: Shared\QmsActionType::Corrective,
-        updatedAt: Utils\Utils::parseDateTime('2025-03-09T18:27:39.958Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-11T00:50:30.107Z'),
         url: 'https://scientific-kiss.biz',
     ),
     connectionId: '<id>',

@@ -13,7 +13,7 @@
 
 ## createAnalyticsVisitor
 
-Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsVisitor.
+Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsVisitor.
 
 ### Example Usage
 
@@ -39,13 +39,13 @@ $request = new Operations\CreateAnalyticsVisitorRequest(
         createdAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
         email: 'madisen.jenkins@icloud.com',
         firstSeenAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
-        id: '4a861048-4f39-4073-8b52-b8d4910ac0ad',
-        lastSeenAt: Utils\Utils::parseDateTime('2025-02-21T18:18:40.966Z'),
+        id: 'a0b14b9d-11e4-4ed4-9773-ea6d15ae3f81',
+        lastSeenAt: Utils\Utils::parseDateTime('2025-02-23T05:26:25.182Z'),
         metadata: [
             'segment' => new Shared\PropertyAnalyticsVisitorMetadata(),
         ],
         totalEvents: 2916,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-14T05:24:44.605Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-15T19:58:49.144Z'),
     ),
     connectionId: '<id>',
 );
@@ -178,7 +178,7 @@ if ($response->analyticsVisitors !== null) {
 
 ## patchAnalyticsVisitor
 
-Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -204,13 +204,13 @@ $request = new Operations\PatchAnalyticsVisitorRequest(
         createdAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
         email: 'madisen.jenkins@icloud.com',
         firstSeenAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
-        id: 'add70d4d-59c8-42d0-8ead-4a7b978a6a79',
-        lastSeenAt: Utils\Utils::parseDateTime('2025-02-21T18:18:40.970Z'),
+        id: 'e3308552-9b64-4d81-b6b4-43e5da1fe540',
+        lastSeenAt: Utils\Utils::parseDateTime('2025-02-23T05:26:25.188Z'),
         metadata: [
             'segment' => new Shared\PropertyAnalyticsVisitorMetadata(),
         ],
         totalEvents: 2916,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-14T05:24:44.609Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-15T19:58:49.151Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -294,7 +294,7 @@ if ($response->statusCode === 200) {
 
 ## updateAnalyticsVisitor
 
-Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -320,13 +320,13 @@ $request = new Operations\UpdateAnalyticsVisitorRequest(
         createdAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
         email: 'madisen.jenkins@icloud.com',
         firstSeenAt: Utils\Utils::parseDateTime('2020-04-16T20:29:48.281Z'),
-        id: 'add70d4d-59c8-42d0-8ead-4a7b978a6a79',
-        lastSeenAt: Utils\Utils::parseDateTime('2025-02-21T18:18:40.970Z'),
+        id: 'e3308552-9b64-4d81-b6b4-43e5da1fe540',
+        lastSeenAt: Utils\Utils::parseDateTime('2025-02-23T05:26:25.188Z'),
         metadata: [
             'segment' => new Shared\PropertyAnalyticsVisitorMetadata(),
         ],
         totalEvents: 2916,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-14T05:24:44.609Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-15T19:58:49.151Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -47,7 +47,7 @@ class Bankaccount
     /**
      * Create a bankaccount
      *
-     * Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Returns the created HrisBankaccount.
+     * Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBankaccount.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisBankaccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisBankaccountResponse
@@ -247,7 +247,7 @@ class Bankaccount
     /**
      * Update a bankaccount
      *
-     * Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+     * Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisBankaccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisBankaccountResponse
@@ -379,7 +379,7 @@ class Bankaccount
     /**
      * Update a bankaccount
      *
-     * Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+     * Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisBankaccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisBankaccountResponse

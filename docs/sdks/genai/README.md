@@ -5,6 +5,7 @@
 ### Available Operations
 
 * [createGenaiAgent](#creategenaiagent) - Create an agent
+* [createGenaiDecision](#creategenaidecision) - Create a decision
 * [createGenaiEmbedding](#creategenaiembedding) - Create an embedding
 * [createGenaiMemory](#creategenaimemory) - Create a memory
 * [createGenaiOrganization](#creategenaiorganization) - Create an organization
@@ -38,7 +39,7 @@
 
 ## createGenaiAgent
 
-Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Returns the created GenaiAgent.
+Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiAgent.
 
 ### Example Usage
 
@@ -63,11 +64,11 @@ $request = new Operations\CreateGenaiAgentRequest(
     genaiAgent: new Shared\GenaiAgent(
         createdAt: Utils\Utils::parseDateTime('2020-12-18T02:23:33.723Z'),
         description: 'Sperno despecto.',
-        id: 'ea4a17a4-1e6e-43ab-acba-b19e37c3fd86',
+        id: '2d3165d2-9a50-4bba-9afb-79a4e2522d0f',
         instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
         isActive: false,
         name: 'testimonial suddenly',
-        updatedAt: Utils\Utils::parseDateTime('2025-12-01T12:24:01.012Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-03T04:17:24.965Z'),
     ),
     connectionId: '<id>',
 );
@@ -97,9 +98,127 @@ if ($response->genaiAgent !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## createGenaiDecision
+
+Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiDecision.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createGenaiDecision" method="post" path="/genai/{connection_id}/decision" example="genai_decision" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\CreateGenaiDecisionRequest(
+    genaiDecision: new Shared\GenaiDecision(
+        answers: [
+            new Shared\GenaiAnswer(
+                confidence: 0.7631093072704971,
+                id: 'o0ysSc4S',
+                probabilities: [
+                    new Shared\GenaiAnswerProbability(
+                        option: 'qui',
+                        probability: 0.1041784395929426,
+                    ),
+                    new Shared\GenaiAnswerProbability(
+                        option: 'advenio',
+                        probability: 0.020018219016492367,
+                    ),
+                ],
+                score: 0.19052154896780849,
+                type: Shared\GenaiAnswerType::Score,
+                value: 'conor',
+            ),
+            new Shared\GenaiAnswer(
+                confidence: 0.8946057627908885,
+                id: 'clBft6dQ',
+                probabilities: [
+                    new Shared\GenaiAnswerProbability(
+                        option: 'comitatus',
+                        probability: 0.7115685022436082,
+                    ),
+                ],
+                score: 0.9313188439700752,
+                type: Shared\GenaiAnswerType::Choice,
+                value: 'spoliatio',
+            ),
+        ],
+        messages: [
+            new Shared\GenaiContent(
+                content: 'Aequitas voluptas carpo perferendis voluptates tamisium expedita urbanus.',
+                images: [],
+                role: Shared\Role::User,
+            ),
+            new Shared\GenaiContent(
+                content: 'Summisse temptatio vicissitudo alius patria tot perspiciatis triduana agnitio.',
+                images: [],
+                role: Shared\Role::System,
+            ),
+        ],
+        questions: [
+            new Shared\GenaiQuestion(
+                id: 'x3Rd3fyG',
+                instructions: 'Suggero dedico sumo theatrum conitor tres aestivus defendo damnatio terminatio.',
+                options: [
+                    'vulgo',
+                    'caterva',
+                ],
+                type: Shared\GenaiQuestionType::Boolean,
+            ),
+            new Shared\GenaiQuestion(
+                id: 'MXDj653v',
+                instructions: 'Voluptatem centum unde cervus defessus allatus amitto summisse.',
+                options: [
+                    'vita',
+                    'sursum',
+                ],
+                type: Shared\GenaiQuestionType::Boolean,
+            ),
+        ],
+        tokensUsed: 325,
+    ),
+    connectionId: '<id>',
+);
+
+$response = $sdk->genai->createGenaiDecision(
+    request: $request
+);
+
+if ($response->genaiDecision !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `$request`                                                                                     | [Operations\CreateGenaiDecisionRequest](../../Models/Operations/CreateGenaiDecisionRequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+
+### Response
+
+**[?Operations\CreateGenaiDecisionResponse](../../Models/Operations/CreateGenaiDecisionResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## createGenaiEmbedding
 
-Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Returns the created GenaiEmbedding.
+Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiEmbedding.
 
 ### Example Usage
 
@@ -129,7 +248,7 @@ $request = new Operations\CreateGenaiEmbeddingRequest(
         dimension: 423,
         embeddings: 'Venia tutis cernuus viscus officiis utilis porro utique.',
         encodingFormat: Shared\EncodingFormat::Float,
-        id: 'd59a1702-5193-4028-a920-83d62cd30c42',
+        id: 'c547d38e-42c9-4f32-a8ef-00ee24d9e9df',
         maxTokens: 223,
         tokensUsed: 836,
         type: 'classification',
@@ -164,7 +283,7 @@ if ($response->genaiEmbedding !== null) {
 
 ## createGenaiMemory
 
-Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Returns the created GenaiMemory.
+Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiMemory.
 
 ### Example Usage
 
@@ -189,7 +308,7 @@ $request = new Operations\CreateGenaiMemoryRequest(
     genaiMemory: new Shared\GenaiMemory(
         content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
         createdAt: Utils\Utils::parseDateTime('2021-10-22T04:14:41.668Z'),
-        id: '729fb0fc-0ca9-4dfc-8efc-9766246f8cfe',
+        id: '339579bf-ce9e-44b3-b362-ab8bf47aa49e',
         metadata: [
             new Shared\GenaiMetadata(
                 extraData: [
@@ -204,7 +323,7 @@ $request = new Operations\CreateGenaiMemoryRequest(
         ],
         name: 'tabella.md',
         type: Shared\GenaiMemoryType::Memory,
-        updatedAt: Utils\Utils::parseDateTime('2023-05-13T02:04:03.509Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-05-13T16:38:14.525Z'),
         userIdentifier: '70613433-847d-4db6-a8ea-96a2d7513dad',
     ),
     connectionId: '<id>',
@@ -237,7 +356,7 @@ if ($response->genaiMemory !== null) {
 
 ## createGenaiOrganization
 
-Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Returns the created GenaiOrganization.
+Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiOrganization.
 
 ### Example Usage
 
@@ -262,10 +381,10 @@ $request = new Operations\CreateGenaiOrganizationRequest(
     genaiOrganization: new Shared\GenaiOrganization(
         createdAt: Utils\Utils::parseDateTime('2020-10-27T16:03:47.122Z'),
         description: 'Subito teneo arbor.',
-        id: '2e0fd099-570f-4b4d-9e7a-19061210cd76',
+        id: '4c11d067-9a79-4baa-9363-8ed5f6c5a323',
         isActive: false,
         name: 'yum yuck',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-16T20:20:34.763Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-17T14:29:00.295Z'),
     ),
     connectionId: '<id>',
 );
@@ -297,7 +416,7 @@ if ($response->genaiOrganization !== null) {
 
 ## createGenaiPrompt
 
-Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Returns the created GenaiPrompt.
+Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiPrompt.
 
 ### Example Usage
 
@@ -319,27 +438,8 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateGenaiPromptRequest(
     genaiPrompt: new Shared\GenaiPrompt(
-        answers: [
-            new Shared\GenaiAnswer(
-                confidence: 0.5384309098590165,
-                id: 'DiYHdUlr',
-                probabilities: [
-                    new Shared\GenaiAnswerProbability(
-                        option: 'ulterius',
-                        probability: 0.05683182482607663,
-                    ),
-                    new Shared\GenaiAnswerProbability(
-                        option: 'spiculum',
-                        probability: 0.1404057613108307,
-                    ),
-                ],
-                score: 0.05974147981032729,
-                type: Shared\GenaiAnswerType::Choice,
-                value: 'vilicus',
-            ),
-        ],
-        hasThread: false,
-        id: 'lGiOgAB6MLc1sMVUZnBJtXQG',
+        hasThread: true,
+        id: '9SIZCOoV6IURtvsgsUyLAAaM',
         maxTokens: 0.4677782787475735,
         mcpAuthorizationToken: '45c837a2-ed2d-458f-b4bc-782f4a6b065b',
         mcpDeferredTools: [],
@@ -354,38 +454,6 @@ $request = new Operations\CreateGenaiPromptRequest(
                 content: 'Circumvenio una demitto ventito chirographum culpo vos cohibeo complectus speciosus.',
                 images: [],
                 role: Shared\Role::System,
-            ),
-        ],
-        questions: [
-            new Shared\GenaiQuestion(
-                id: '9SIZCOoV',
-                instructions: 'Supellex verbera universe.',
-                options: [
-                    'dens',
-                    'doloribus',
-                    'degusto',
-                ],
-                type: Shared\GenaiQuestionType::Boolean,
-            ),
-            new Shared\GenaiQuestion(
-                id: 'gsUyLAAa',
-                instructions: 'Amplexus abundans caelestis patrocinor vulgivagus condico adduco tego apostolus.',
-                options: [
-                    'decretum',
-                    'vesica',
-                    'amet',
-                ],
-                type: Shared\GenaiQuestionType::Choice,
-            ),
-            new Shared\GenaiQuestion(
-                id: 'Dwh6TeZp',
-                instructions: 'Capio somnus pauper summisse veniam comes.',
-                options: [
-                    'depulso',
-                    'deficio',
-                    'sustineo',
-                ],
-                type: Shared\GenaiQuestionType::Boolean,
             ),
         ],
         responses: [
@@ -424,7 +492,7 @@ if ($response->genaiPrompt !== null) {
 
 ## createGenaiTask
 
-Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Returns the created GenaiTask.
+Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiTask.
 
 ### Example Usage
 
@@ -447,10 +515,10 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateGenaiTaskRequest(
     genaiTask: new Shared\GenaiTask(
-        completedAt: Utils\Utils::parseDateTime('2025-11-17T05:11:56.289Z'),
+        completedAt: Utils\Utils::parseDateTime('2025-11-18T20:58:49.067Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-25T20:19:33.247Z'),
         filesChanged: 19,
-        id: '30d4f260-b460-46f7-a8d8-9a80f8a03ee9',
+        id: '38efeb32-5869-424c-8b34-e1a083350b90',
         instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
         linesAdded: 244,
         linesDeleted: 118,
@@ -465,12 +533,12 @@ $request = new Operations\CreateGenaiTaskRequest(
         pullrequestUrl: 'https://github.com/felicity.rowe61/eek-save/pull/383',
         repoUrl: 'https://github.com/felicity.rowe61/eek-save',
         sourceBranchIdentifier: 'main',
-        startedAt: Utils\Utils::parseDateTime('2024-06-24T09:42:00.066Z'),
+        startedAt: Utils\Utils::parseDateTime('2024-06-25T14:29:14.792Z'),
         status: Shared\GenaiTaskStatus::Blocked,
         summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
         targetBranchIdentifier: 'agent/eek-save',
         tokensUsed: 2165,
-        updatedAt: Utils\Utils::parseDateTime('2023-03-20T12:57:43.722Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-21T07:48:32.947Z'),
         webUrl: 'https://monstrous-honesty.net',
     ),
     connectionId: '<id>',
@@ -1109,7 +1177,7 @@ if ($response->genaiTasks !== null) {
 
 ## patchGenaiAgent
 
-Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1134,11 +1202,11 @@ $request = new Operations\PatchGenaiAgentRequest(
     genaiAgent: new Shared\GenaiAgent(
         createdAt: Utils\Utils::parseDateTime('2020-12-18T02:23:33.723Z'),
         description: 'Sperno despecto.',
-        id: '1cf03614-8c50-4d0d-825e-baa2f7511be0',
+        id: 'ac9002b7-7100-4e1c-8321-c8e1d45a20f9',
         instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
         isActive: false,
         name: 'testimonial suddenly',
-        updatedAt: Utils\Utils::parseDateTime('2025-12-01T12:24:01.014Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-03T04:17:24.967Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1171,7 +1239,7 @@ if ($response->genaiAgent !== null) {
 
 ## patchGenaiMemory
 
-Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1196,7 +1264,7 @@ $request = new Operations\PatchGenaiMemoryRequest(
     genaiMemory: new Shared\GenaiMemory(
         content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
         createdAt: Utils\Utils::parseDateTime('2021-10-22T04:14:41.668Z'),
-        id: '990aebc5-9be1-4947-9ab2-a4979f5c65b4',
+        id: 'b9dc0647-e0da-4c75-80cb-b0c679f384e3',
         metadata: [
             new Shared\GenaiMetadata(
                 extraData: [
@@ -1211,7 +1279,7 @@ $request = new Operations\PatchGenaiMemoryRequest(
         ],
         name: 'tabella.md',
         type: Shared\GenaiMemoryType::Memory,
-        updatedAt: Utils\Utils::parseDateTime('2023-05-13T02:04:03.511Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-05-13T16:38:14.527Z'),
         userIdentifier: '70613433-847d-4db6-a8ea-96a2d7513dad',
     ),
     connectionId: '<id>',
@@ -1245,7 +1313,7 @@ if ($response->genaiMemory !== null) {
 
 ## patchGenaiOrganization
 
-Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1270,10 +1338,10 @@ $request = new Operations\PatchGenaiOrganizationRequest(
     genaiOrganization: new Shared\GenaiOrganization(
         createdAt: Utils\Utils::parseDateTime('2020-10-27T16:03:47.122Z'),
         description: 'Subito teneo arbor.',
-        id: '375498e0-49c0-4d1c-a49e-e40310c5f458',
+        id: 'd7d708c5-5841-4436-b51a-4fff96fe43ba',
         isActive: false,
         name: 'yum yuck',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-16T20:20:34.764Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-17T14:29:00.295Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1306,7 +1374,7 @@ if ($response->genaiOrganization !== null) {
 
 ## patchGenaiTask
 
-Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1329,10 +1397,10 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchGenaiTaskRequest(
     genaiTask: new Shared\GenaiTask(
-        completedAt: Utils\Utils::parseDateTime('2025-11-17T05:11:56.296Z'),
+        completedAt: Utils\Utils::parseDateTime('2025-11-18T20:58:49.072Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-25T20:19:33.247Z'),
         filesChanged: 19,
-        id: '8a4c185a-c72b-46d7-b162-3dae24b88ab1',
+        id: 'b3123ea0-95cf-423b-953c-89149129124e',
         instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
         linesAdded: 244,
         linesDeleted: 118,
@@ -1347,12 +1415,12 @@ $request = new Operations\PatchGenaiTaskRequest(
         pullrequestUrl: 'https://github.com/felicity.rowe61/eek-save/pull/383',
         repoUrl: 'https://github.com/felicity.rowe61/eek-save',
         sourceBranchIdentifier: 'main',
-        startedAt: Utils\Utils::parseDateTime('2024-06-24T09:42:00.071Z'),
+        startedAt: Utils\Utils::parseDateTime('2024-06-25T14:29:14.796Z'),
         status: Shared\GenaiTaskStatus::Blocked,
         summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
         targetBranchIdentifier: 'agent/eek-save',
         tokensUsed: 2165,
-        updatedAt: Utils\Utils::parseDateTime('2023-03-20T12:57:43.725Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-21T07:48:32.949Z'),
         webUrl: 'https://monstrous-honesty.net',
     ),
     connectionId: '<id>',
@@ -1641,7 +1709,7 @@ if ($response->statusCode === 200) {
 
 ## updateGenaiAgent
 
-Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1666,11 +1734,11 @@ $request = new Operations\UpdateGenaiAgentRequest(
     genaiAgent: new Shared\GenaiAgent(
         createdAt: Utils\Utils::parseDateTime('2020-12-18T02:23:33.723Z'),
         description: 'Sperno despecto.',
-        id: '1cf03614-8c50-4d0d-825e-baa2f7511be0',
+        id: 'ac9002b7-7100-4e1c-8321-c8e1d45a20f9',
         instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
         isActive: false,
         name: 'testimonial suddenly',
-        updatedAt: Utils\Utils::parseDateTime('2025-12-01T12:24:01.014Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-03T04:17:24.967Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1703,7 +1771,7 @@ if ($response->genaiAgent !== null) {
 
 ## updateGenaiMemory
 
-Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1728,7 +1796,7 @@ $request = new Operations\UpdateGenaiMemoryRequest(
     genaiMemory: new Shared\GenaiMemory(
         content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
         createdAt: Utils\Utils::parseDateTime('2021-10-22T04:14:41.668Z'),
-        id: '990aebc5-9be1-4947-9ab2-a4979f5c65b4',
+        id: 'b9dc0647-e0da-4c75-80cb-b0c679f384e3',
         metadata: [
             new Shared\GenaiMetadata(
                 extraData: [
@@ -1743,7 +1811,7 @@ $request = new Operations\UpdateGenaiMemoryRequest(
         ],
         name: 'tabella.md',
         type: Shared\GenaiMemoryType::Memory,
-        updatedAt: Utils\Utils::parseDateTime('2023-05-13T02:04:03.511Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-05-13T16:38:14.527Z'),
         userIdentifier: '70613433-847d-4db6-a8ea-96a2d7513dad',
     ),
     connectionId: '<id>',
@@ -1777,7 +1845,7 @@ if ($response->genaiMemory !== null) {
 
 ## updateGenaiOrganization
 
-Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1802,10 +1870,10 @@ $request = new Operations\UpdateGenaiOrganizationRequest(
     genaiOrganization: new Shared\GenaiOrganization(
         createdAt: Utils\Utils::parseDateTime('2020-10-27T16:03:47.122Z'),
         description: 'Subito teneo arbor.',
-        id: '375498e0-49c0-4d1c-a49e-e40310c5f458',
+        id: 'd7d708c5-5841-4436-b51a-4fff96fe43ba',
         isActive: false,
         name: 'yum yuck',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-16T20:20:34.764Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-17T14:29:00.295Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1838,7 +1906,7 @@ if ($response->genaiOrganization !== null) {
 
 ## updateGenaiTask
 
-Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1861,10 +1929,10 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateGenaiTaskRequest(
     genaiTask: new Shared\GenaiTask(
-        completedAt: Utils\Utils::parseDateTime('2025-11-17T05:11:56.296Z'),
+        completedAt: Utils\Utils::parseDateTime('2025-11-18T20:58:49.072Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-25T20:19:33.247Z'),
         filesChanged: 19,
-        id: '8a4c185a-c72b-46d7-b162-3dae24b88ab1',
+        id: 'b3123ea0-95cf-423b-953c-89149129124e',
         instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
         linesAdded: 244,
         linesDeleted: 118,
@@ -1879,12 +1947,12 @@ $request = new Operations\UpdateGenaiTaskRequest(
         pullrequestUrl: 'https://github.com/felicity.rowe61/eek-save/pull/383',
         repoUrl: 'https://github.com/felicity.rowe61/eek-save',
         sourceBranchIdentifier: 'main',
-        startedAt: Utils\Utils::parseDateTime('2024-06-24T09:42:00.071Z'),
+        startedAt: Utils\Utils::parseDateTime('2024-06-25T14:29:14.796Z'),
         status: Shared\GenaiTaskStatus::Blocked,
         summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
         targetBranchIdentifier: 'agent/eek-save',
         tokensUsed: 2165,
-        updatedAt: Utils\Utils::parseDateTime('2023-03-20T12:57:43.725Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-03-21T07:48:32.949Z'),
         webUrl: 'https://monstrous-honesty.net',
     ),
     connectionId: '<id>',

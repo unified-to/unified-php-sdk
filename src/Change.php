@@ -47,7 +47,7 @@ class Change
     /**
      * Create a change
      *
-     * Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Returns the created PlmChange.
+     * Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmChange.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePlmChangeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePlmChangeResponse
@@ -377,7 +377,7 @@ class Change
     /**
      * Update a change
      *
-     * Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+     * Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPlmChangeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPlmChangeResponse
@@ -447,7 +447,7 @@ class Change
     /**
      * Update a change
      *
-     * Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+     * Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePlmChangeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePlmChangeResponse

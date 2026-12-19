@@ -47,7 +47,7 @@ class Memory
     /**
      * Create a memory
      *
-     * Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Returns the created GenaiMemory.
+     * Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiMemory.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateGenaiMemoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateGenaiMemoryResponse
@@ -247,7 +247,7 @@ class Memory
     /**
      * Update a memory
      *
-     * Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+     * Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchGenaiMemoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchGenaiMemoryResponse
@@ -379,7 +379,7 @@ class Memory
     /**
      * Update a memory
      *
-     * Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+     * Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateGenaiMemoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateGenaiMemoryResponse

@@ -17,7 +17,7 @@
 
 ## createComputeTemplate
 
-Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Returns the created ComputeTemplate.
+Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeTemplate.
 
 ### Example Usage
 
@@ -46,10 +46,10 @@ $request = new Operations\CreateComputeTemplateRequest(
         dockerfile: 'FROM ubuntu:24.04\nRUN apt-get update',
         gpuCount: 2,
         gpuModel: Shared\ComputeTemplateGpuModel::NvidiaGh200,
-        id: '2ddfa0b8-532b-47f7-aa36-aca5727dcb74',
+        id: '09a8a2f5-4b71-49ad-b326-6aff52244b67',
         image: 'jaunty-tarragon/demum:5.2',
         isPublic: false,
-        lastUsedAt: Utils\Utils::parseDateTime('2026-05-10T19:28:57.983Z'),
+        lastUsedAt: Utils\Utils::parseDateTime('2026-05-12T12:07:45.791Z'),
         memoryMb: 8192,
         metadata: [],
         name: 'online-matrix',
@@ -57,7 +57,7 @@ $request = new Operations\CreateComputeTemplateRequest(
             8080,
         ],
         status: Shared\ComputeTemplateStatus::Other,
-        updatedAt: Utils\Utils::parseDateTime('2025-03-15T12:08:39.071Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-16T14:11:15.459Z'),
     ),
     connectionId: '<id>',
 );
@@ -392,7 +392,7 @@ if ($response->signingTemplates !== null) {
 
 ## patchComputeTemplate
 
-Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -421,10 +421,10 @@ $request = new Operations\PatchComputeTemplateRequest(
         dockerfile: 'FROM ubuntu:24.04\nRUN apt-get update',
         gpuCount: 2,
         gpuModel: Shared\ComputeTemplateGpuModel::NvidiaGh200,
-        id: 'cc8a25ca-9aed-4db4-8918-fb60866012a7',
+        id: '9fce7058-17a6-49af-baa9-c864657c5828',
         image: 'jaunty-tarragon/demum:5.2',
         isPublic: false,
-        lastUsedAt: Utils\Utils::parseDateTime('2026-05-10T19:28:57.988Z'),
+        lastUsedAt: Utils\Utils::parseDateTime('2026-05-12T12:07:45.798Z'),
         memoryMb: 8192,
         metadata: [],
         name: 'online-matrix',
@@ -432,7 +432,7 @@ $request = new Operations\PatchComputeTemplateRequest(
             8080,
         ],
         status: Shared\ComputeTemplateStatus::Other,
-        updatedAt: Utils\Utils::parseDateTime('2025-03-15T12:08:39.074Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-16T14:11:15.463Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -516,7 +516,7 @@ if ($response->statusCode === 200) {
 
 ## updateComputeTemplate
 
-Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -545,10 +545,10 @@ $request = new Operations\UpdateComputeTemplateRequest(
         dockerfile: 'FROM ubuntu:24.04\nRUN apt-get update',
         gpuCount: 2,
         gpuModel: Shared\ComputeTemplateGpuModel::NvidiaGh200,
-        id: 'cc8a25ca-9aed-4db4-8918-fb60866012a7',
+        id: '9fce7058-17a6-49af-baa9-c864657c5828',
         image: 'jaunty-tarragon/demum:5.2',
         isPublic: false,
-        lastUsedAt: Utils\Utils::parseDateTime('2026-05-10T19:28:57.988Z'),
+        lastUsedAt: Utils\Utils::parseDateTime('2026-05-12T12:07:45.798Z'),
         memoryMb: 8192,
         metadata: [],
         name: 'online-matrix',
@@ -556,7 +556,7 @@ $request = new Operations\UpdateComputeTemplateRequest(
             8080,
         ],
         status: Shared\ComputeTemplateStatus::Other,
-        updatedAt: Utils\Utils::parseDateTime('2025-03-15T12:08:39.074Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-16T14:11:15.463Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

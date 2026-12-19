@@ -47,7 +47,7 @@ class Matter
     /**
      * Create a matter
      *
-     * Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Returns the created LegalMatter.
+     * Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalMatter.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLegalMatterRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLegalMatterResponse
@@ -247,7 +247,7 @@ class Matter
     /**
      * Update a matter
      *
-     * Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+     * Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLegalMatterRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLegalMatterResponse
@@ -379,7 +379,7 @@ class Matter
     /**
      * Update a matter
      *
-     * Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+     * Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLegalMatterRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLegalMatterResponse

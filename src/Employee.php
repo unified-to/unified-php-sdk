@@ -47,7 +47,7 @@ class Employee
     /**
      * Create an employee
      *
-     * Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Returns the created HrisEmployee.
+     * Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEmployee.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisEmployeeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisEmployeeResponse
@@ -247,7 +247,7 @@ class Employee
     /**
      * Update an employee
      *
-     * Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+     * Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisEmployeeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisEmployeeResponse
@@ -379,7 +379,7 @@ class Employee
     /**
      * Update an employee
      *
-     * Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+     * Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisEmployeeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisEmployeeResponse

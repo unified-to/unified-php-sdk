@@ -19,7 +19,7 @@
 
 ## createCalendarLink
 
-Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Returns the created CalendarLink.
+Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarLink.
 
 ### Example Usage
 
@@ -44,13 +44,13 @@ $request = new Operations\CreateCalendarLinkRequest(
         createdAt: '2023-03-07T13:34:11.959Z',
         description: 'Vito confero utilis.',
         duration: 74,
-        id: '3d11e0dd-0b93-41b3-b58d-4023f6bca369',
+        id: '2c20769c-ab90-47bf-88dc-75f11a556c5d',
         isActive: true,
         metadata: [],
         name: 'Animus anser.',
         priceAmount: 44,
         priceCurrency: 'USD',
-        updatedAt: '2024-03-31T15:21:15.942Z',
+        updatedAt: '2024-04-01T04:59:48.166Z',
         url: 'https://whirlwind-entry.name',
     ),
     connectionId: '<id>',
@@ -83,7 +83,7 @@ if ($response->calendarLink !== null) {
 
 ## createPaymentLink
 
-Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Returns the created PaymentLink.
+Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentLink.
 
 ### Example Usage
 
@@ -113,13 +113,13 @@ $request = new Operations\CreatePaymentLinkRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
         currency: 'CAD',
         description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-        id: 'bbd0463c-05c1-440b-bf82-43b59a720a79',
+        id: 'b2528322-ff7f-4525-bc61-69ec8b8f6885',
         isActive: true,
         isChargeableNow: true,
         lineitems: [
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '56439d4a-9d82-48a4-a535-95edbf3e3fa3',
+                id: 'c58c8bfb-d3b9-48e0-b013-eda901d4f4ca',
                 itemDescription: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
                 itemName: 'Electronic Metal Tuna',
                 taxAmount: 0,
@@ -131,7 +131,7 @@ $request = new Operations\CreatePaymentLinkRequest(
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
                 discountAmount: 424.32,
-                id: '5dbe94d1-4753-41a9-9bea-87bbda5aa3fc',
+                id: '8564e58a-8d38-4fa0-8702-055676b8c608',
                 itemDescription: 'Soft Computer designed with Bronze for junior performance',
                 itemName: 'Rustic Concrete Shoes',
                 notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -143,7 +143,7 @@ $request = new Operations\CreatePaymentLinkRequest(
             ),
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '2cdb7f9d-05f9-480f-bfaa-019bec0a0c37',
+                id: 'f425a1cb-1def-4ce2-8967-90e5973e5686',
                 itemDescription: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
                 itemName: 'Intelligent Marble Keyboard',
                 notes: 'Damnatio aut bene.',
@@ -156,8 +156,8 @@ $request = new Operations\CreatePaymentLinkRequest(
         ],
         metadata: [],
         successUrl: 'https://finished-retention.com',
-        updatedAt: Utils\Utils::parseDateTime('2024-04-27T20:59:51.651Z'),
-        url: 'https://pay.example.com/bbd0463c-05c1-440b-bf82-43b59a720a79',
+        updatedAt: Utils\Utils::parseDateTime('2024-04-28T09:16:05.188Z'),
+        url: 'https://pay.example.com/b2528322-ff7f-4525-bc61-69ec8b8f6885',
     ),
     connectionId: '<id>',
 );
@@ -391,7 +391,7 @@ if ($response->paymentLinks !== null) {
 
 ## patchCalendarLink
 
-Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -416,13 +416,13 @@ $request = new Operations\PatchCalendarLinkRequest(
         createdAt: '2023-03-07T13:34:11.959Z',
         description: 'Vito confero utilis.',
         duration: 74,
-        id: 'a9e6783b-6706-4634-81be-618c7f2a7a0d',
+        id: '44a42f97-0bbd-4f26-a769-a4c4612d5380',
         isActive: true,
         metadata: [],
         name: 'Animus anser.',
         priceAmount: 44,
         priceCurrency: 'USD',
-        updatedAt: '2024-03-31T15:21:15.943Z',
+        updatedAt: '2024-04-01T04:59:48.168Z',
         url: 'https://whirlwind-entry.name',
     ),
     connectionId: '<id>',
@@ -456,7 +456,7 @@ if ($response->calendarLink !== null) {
 
 ## patchPaymentLink
 
-Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -486,13 +486,13 @@ $request = new Operations\PatchPaymentLinkRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
         currency: 'CAD',
         description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-        id: '2549c0f9-adff-4da8-9428-9b5c95c76199',
+        id: '14183744-d6f3-4249-8f15-ff8802c51e64',
         isActive: true,
         isChargeableNow: true,
         lineitems: [
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: 'bb7e5290-0daf-4b6c-b48e-15dbb59e813b',
+                id: 'e3e99e4e-eed2-4737-88e8-ea8c16ce95c6',
                 itemDescription: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
                 itemName: 'Electronic Metal Tuna',
                 taxAmount: 0,
@@ -504,7 +504,7 @@ $request = new Operations\PatchPaymentLinkRequest(
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
                 discountAmount: 424.32,
-                id: '6b45c540-9b9a-4973-b50c-00abae11ec9e',
+                id: '0f8bab76-0653-4220-b6ea-21fdc820fc2d',
                 itemDescription: 'Soft Computer designed with Bronze for junior performance',
                 itemName: 'Rustic Concrete Shoes',
                 notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -516,7 +516,7 @@ $request = new Operations\PatchPaymentLinkRequest(
             ),
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '73ea1b83-7a4d-488b-95dc-432746643ec1',
+                id: 'acf7e3f3-b846-445c-a6f7-40024a531fca',
                 itemDescription: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
                 itemName: 'Intelligent Marble Keyboard',
                 notes: 'Damnatio aut bene.',
@@ -529,8 +529,8 @@ $request = new Operations\PatchPaymentLinkRequest(
         ],
         metadata: [],
         successUrl: 'https://finished-retention.com',
-        updatedAt: Utils\Utils::parseDateTime('2024-04-27T20:59:51.653Z'),
-        url: 'https://pay.example.com/2549c0f9-adff-4da8-9428-9b5c95c76199',
+        updatedAt: Utils\Utils::parseDateTime('2024-04-28T09:16:05.190Z'),
+        url: 'https://pay.example.com/14183744-d6f3-4249-8f15-ff8802c51e64',
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -665,7 +665,7 @@ if ($response->statusCode === 200) {
 
 ## updateCalendarLink
 
-Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -690,13 +690,13 @@ $request = new Operations\UpdateCalendarLinkRequest(
         createdAt: '2023-03-07T13:34:11.959Z',
         description: 'Vito confero utilis.',
         duration: 74,
-        id: 'a9e6783b-6706-4634-81be-618c7f2a7a0d',
+        id: '44a42f97-0bbd-4f26-a769-a4c4612d5380',
         isActive: true,
         metadata: [],
         name: 'Animus anser.',
         priceAmount: 44,
         priceCurrency: 'USD',
-        updatedAt: '2024-03-31T15:21:15.943Z',
+        updatedAt: '2024-04-01T04:59:48.168Z',
         url: 'https://whirlwind-entry.name',
     ),
     connectionId: '<id>',
@@ -730,7 +730,7 @@ if ($response->calendarLink !== null) {
 
 ## updatePaymentLink
 
-Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -760,13 +760,13 @@ $request = new Operations\UpdatePaymentLinkRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
         currency: 'CAD',
         description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-        id: '2549c0f9-adff-4da8-9428-9b5c95c76199',
+        id: '14183744-d6f3-4249-8f15-ff8802c51e64',
         isActive: true,
         isChargeableNow: true,
         lineitems: [
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: 'bb7e5290-0daf-4b6c-b48e-15dbb59e813b',
+                id: 'e3e99e4e-eed2-4737-88e8-ea8c16ce95c6',
                 itemDescription: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
                 itemName: 'Electronic Metal Tuna',
                 taxAmount: 0,
@@ -778,7 +778,7 @@ $request = new Operations\UpdatePaymentLinkRequest(
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
                 discountAmount: 424.32,
-                id: '6b45c540-9b9a-4973-b50c-00abae11ec9e',
+                id: '0f8bab76-0653-4220-b6ea-21fdc820fc2d',
                 itemDescription: 'Soft Computer designed with Bronze for junior performance',
                 itemName: 'Rustic Concrete Shoes',
                 notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -790,7 +790,7 @@ $request = new Operations\UpdatePaymentLinkRequest(
             ),
             new Shared\PaymentLineitem(
                 createdAt: Utils\Utils::parseDateTime('2023-06-04T16:11:45.685Z'),
-                id: '73ea1b83-7a4d-488b-95dc-432746643ec1',
+                id: 'acf7e3f3-b846-445c-a6f7-40024a531fca',
                 itemDescription: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
                 itemName: 'Intelligent Marble Keyboard',
                 notes: 'Damnatio aut bene.',
@@ -803,8 +803,8 @@ $request = new Operations\UpdatePaymentLinkRequest(
         ],
         metadata: [],
         successUrl: 'https://finished-retention.com',
-        updatedAt: Utils\Utils::parseDateTime('2024-04-27T20:59:51.653Z'),
-        url: 'https://pay.example.com/2549c0f9-adff-4da8-9428-9b5c95c76199',
+        updatedAt: Utils\Utils::parseDateTime('2024-04-28T09:16:05.190Z'),
+        url: 'https://pay.example.com/14183744-d6f3-4249-8f15-ff8802c51e64',
     ),
     connectionId: '<id>',
     id: '<id>',

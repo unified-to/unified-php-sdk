@@ -47,7 +47,7 @@ class Earning
     /**
      * Create an earning
      *
-     * Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Returns the created HrisEarning.
+     * Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEarning.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisEarningRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisEarningResponse
@@ -247,7 +247,7 @@ class Earning
     /**
      * Update an earning
      *
-     * Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+     * Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisEarningRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisEarningResponse
@@ -379,7 +379,7 @@ class Earning
     /**
      * Update an earning
      *
-     * Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+     * Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisEarningRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisEarningResponse

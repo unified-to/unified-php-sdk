@@ -13,7 +13,7 @@
 
 ## createLegalPracticearea
 
-Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Returns the created LegalPracticearea.
+Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalPracticearea.
 
 ### Example Usage
 
@@ -38,11 +38,11 @@ $request = new Operations\CreateLegalPracticeareaRequest(
     legalPracticearea: new Shared\LegalPracticearea(
         code: 'TLV',
         createdAt: Utils\Utils::parseDateTime('2023-01-28T21:00:26.264Z'),
-        id: 'f2308277-359e-4d1a-9c77-a4a2e341bbb0',
+        id: 'b6902728-cf02-4af1-8e44-24510788751a',
         metadata: [],
         name: 'advanced Law',
         type: Shared\LegalPracticeareaType::Education,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-06T03:07:51.952Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-07T12:32:13.113Z'),
     ),
     connectionId: '<id>',
 );
@@ -175,7 +175,7 @@ if ($response->legalPracticeareas !== null) {
 
 ## patchLegalPracticearea
 
-Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -200,11 +200,11 @@ $request = new Operations\PatchLegalPracticeareaRequest(
     legalPracticearea: new Shared\LegalPracticearea(
         code: 'TLV',
         createdAt: Utils\Utils::parseDateTime('2023-01-28T21:00:26.264Z'),
-        id: 'd4bf059a-fb1e-415d-835e-aa21f708b0a7',
+        id: '35044be0-f380-46cc-a545-071299572899',
         metadata: [],
         name: 'advanced Law',
         type: Shared\LegalPracticeareaType::Education,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-06T03:07:51.955Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-07T12:32:13.118Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -288,7 +288,7 @@ if ($response->statusCode === 200) {
 
 ## updateLegalPracticearea
 
-Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -313,11 +313,11 @@ $request = new Operations\UpdateLegalPracticeareaRequest(
     legalPracticearea: new Shared\LegalPracticearea(
         code: 'TLV',
         createdAt: Utils\Utils::parseDateTime('2023-01-28T21:00:26.264Z'),
-        id: 'd4bf059a-fb1e-415d-835e-aa21f708b0a7',
+        id: '35044be0-f380-46cc-a545-071299572899',
         metadata: [],
         name: 'advanced Law',
         type: Shared\LegalPracticeareaType::Education,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-06T03:07:51.955Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-07T12:32:13.118Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

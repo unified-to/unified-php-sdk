@@ -13,7 +13,7 @@
 
 ## createHrisTimeoff
 
-Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeoff.
+Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeoff.
 
 ### Example Usage
 
@@ -36,7 +36,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateHrisTimeoffRequest(
     hrisTimeoff: new Shared\HrisTimeoff(
-        approvedAt: Utils\Utils::parseDateTime('2022-02-27T16:52:30.949Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-02-27T20:32:18.053Z'),
         attachments: [
             new Shared\HrisAttachment(
                 contentType: 'application/pdf',
@@ -50,16 +50,16 @@ $request = new Operations\CreateHrisTimeoffRequest(
         createdAt: Utils\Utils::parseDateTime('2021-10-06T18:00:20.615Z'),
         duration: 4,
         durationType: Shared\DurationType::Day,
-        endAt: Utils\Utils::parseDateTime('2025-02-03T05:09:28.156Z'),
-        id: 'a9e75706-08bb-49dd-a590-612eca74d97e',
+        endAt: Utils\Utils::parseDateTime('2025-02-04T12:05:13.323Z'),
+        id: '00588d04-62fc-49a2-b25f-da7f0d303f2b',
         isPaid: true,
         metadata: [],
         originalType: 'blandior ventus',
         reason: 'tam',
-        startAt: Utils\Utils::parseDateTime('2023-09-26T09:59:27.736Z'),
+        startAt: Utils\Utils::parseDateTime('2023-09-27T04:18:14.241Z'),
         status: Shared\HrisTimeoffStatus::Denied,
         type: Shared\HrisTimeoffType::InLieu,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-21T11:01:14.276Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T18:20:30.453Z'),
         userId: '<id>',
     ),
     connectionId: '<id>',
@@ -193,7 +193,7 @@ if ($response->hrisTimeoffs !== null) {
 
 ## patchHrisTimeoff
 
-Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -216,7 +216,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchHrisTimeoffRequest(
     hrisTimeoff: new Shared\HrisTimeoff(
-        approvedAt: Utils\Utils::parseDateTime('2022-02-27T16:52:30.949Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-02-27T20:32:18.054Z'),
         attachments: [
             new Shared\HrisAttachment(
                 contentType: 'application/pdf',
@@ -230,16 +230,16 @@ $request = new Operations\PatchHrisTimeoffRequest(
         createdAt: Utils\Utils::parseDateTime('2021-10-06T18:00:20.615Z'),
         duration: 4,
         durationType: Shared\DurationType::Day,
-        endAt: Utils\Utils::parseDateTime('2025-02-03T05:09:28.160Z'),
-        id: '92648245-0e61-4b9d-ab29-1c1121c15bb6',
+        endAt: Utils\Utils::parseDateTime('2025-02-04T12:05:13.327Z'),
+        id: 'f53e6e79-5d61-4e02-b631-aa58f143c43e',
         isPaid: true,
         metadata: [],
         originalType: 'blandior ventus',
         reason: 'tam',
-        startAt: Utils\Utils::parseDateTime('2023-09-26T09:59:27.739Z'),
+        startAt: Utils\Utils::parseDateTime('2023-09-27T04:18:14.243Z'),
         status: Shared\HrisTimeoffStatus::Denied,
         type: Shared\HrisTimeoffType::InLieu,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-21T11:01:14.277Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T18:20:30.454Z'),
         userId: '<id>',
     ),
     connectionId: '<id>',
@@ -324,7 +324,7 @@ if ($response->statusCode === 200) {
 
 ## updateHrisTimeoff
 
-Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -347,7 +347,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateHrisTimeoffRequest(
     hrisTimeoff: new Shared\HrisTimeoff(
-        approvedAt: Utils\Utils::parseDateTime('2022-02-27T16:52:30.949Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-02-27T20:32:18.054Z'),
         attachments: [
             new Shared\HrisAttachment(
                 contentType: 'application/pdf',
@@ -361,16 +361,16 @@ $request = new Operations\UpdateHrisTimeoffRequest(
         createdAt: Utils\Utils::parseDateTime('2021-10-06T18:00:20.615Z'),
         duration: 4,
         durationType: Shared\DurationType::Day,
-        endAt: Utils\Utils::parseDateTime('2025-02-03T05:09:28.160Z'),
-        id: '92648245-0e61-4b9d-ab29-1c1121c15bb6',
+        endAt: Utils\Utils::parseDateTime('2025-02-04T12:05:13.327Z'),
+        id: 'f53e6e79-5d61-4e02-b631-aa58f143c43e',
         isPaid: true,
         metadata: [],
         originalType: 'blandior ventus',
         reason: 'tam',
-        startAt: Utils\Utils::parseDateTime('2023-09-26T09:59:27.739Z'),
+        startAt: Utils\Utils::parseDateTime('2023-09-27T04:18:14.243Z'),
         status: Shared\HrisTimeoffStatus::Denied,
         type: Shared\HrisTimeoffType::InLieu,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-21T11:01:14.277Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T18:20:30.454Z'),
         userId: '<id>',
     ),
     connectionId: '<id>',

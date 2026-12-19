@@ -13,7 +13,7 @@
 
 ## createHrisTimeshift
 
-Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeshift.
+Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeshift.
 
 ### Example Usage
 
@@ -36,7 +36,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-10T19:41:35.784Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-11T15:48:58.420Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -48,13 +48,13 @@ $request = new Operations\CreateHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-22T12:17:27.887Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-24T12:08:06.144Z'),
         hours: 6,
-        id: '4fbb0e2a-7473-4cd2-93bf-08cc92c215ab',
+        id: 'e8a010e3-7bce-4a24-896f-b7d1e28d9099',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-13T10:47:25.406Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-17T12:24:44.345Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-14T13:25:35.327Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-18T01:38:17.314Z'),
     ),
     connectionId: '<id>',
 );
@@ -187,7 +187,7 @@ if ($response->hrisTimeshifts !== null) {
 
 ## patchHrisTimeshift
 
-Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -210,7 +210,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-10T19:41:35.787Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-11T15:48:58.424Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -222,13 +222,13 @@ $request = new Operations\PatchHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-22T12:17:27.896Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-24T12:08:06.153Z'),
         hours: 6,
-        id: '158fa083-8241-4670-8f15-2e0788abeff1',
+        id: 'f46bd5e4-1aeb-46f8-bf81-487821e2d303',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-13T10:47:25.411Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-17T12:24:44.347Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-14T13:25:35.332Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-18T01:38:17.316Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -312,7 +312,7 @@ if ($response->statusCode === 200) {
 
 ## updateHrisTimeshift
 
-Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -335,7 +335,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-10T19:41:35.787Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-11T15:48:58.424Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -347,13 +347,13 @@ $request = new Operations\UpdateHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-22T12:17:27.896Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-24T12:08:06.153Z'),
         hours: 6,
-        id: '158fa083-8241-4670-8f15-2e0788abeff1',
+        id: 'f46bd5e4-1aeb-46f8-bf81-487821e2d303',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-13T10:47:25.411Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-17T12:24:44.347Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-14T13:25:35.332Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-18T01:38:17.316Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

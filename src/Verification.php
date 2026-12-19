@@ -47,7 +47,7 @@ class Verification
     /**
      * Create a request
      *
-     * Creates a VerificationRequest. Provide the unified VerificationRequest fields in the request body; they are mapped to the provider's API. Returns the created VerificationRequest.
+     * Creates a VerificationRequest. Provide the unified VerificationRequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created VerificationRequest.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateVerificationRequestRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateVerificationRequestResponse
@@ -377,7 +377,7 @@ class Verification
     /**
      * Update a request
      *
-     * Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body.
+     * Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchVerificationRequestRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchVerificationRequestResponse
@@ -509,7 +509,7 @@ class Verification
     /**
      * Update a request
      *
-     * Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body.
+     * Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateVerificationRequestRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateVerificationRequestResponse

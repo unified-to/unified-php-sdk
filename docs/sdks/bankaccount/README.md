@@ -13,7 +13,7 @@
 
 ## createHrisBankaccount
 
-Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Returns the created HrisBankaccount.
+Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBankaccount.
 
 ### Example Usage
 
@@ -44,7 +44,7 @@ $request = new Operations\CreateHrisBankaccountRequest(
         createdAt: Utils\Utils::parseDateTime('2019-11-16T16:43:45.976Z'),
         currency: 'USD',
         holderName: 'Rafaela Romaguera',
-        id: 'c52af7a1-7b42-44e5-9f94-b12e608250ee',
+        id: 'bd2753e2-7c11-448c-952f-32e5b0fdce52',
         isPrimary: true,
         metadata: [],
         name: 'Rafaela Romaguera - Checking',
@@ -52,7 +52,7 @@ $request = new Operations\CreateHrisBankaccountRequest(
         routingNumber: '021172195',
         splitAmount: 98,
         splitType: Shared\SplitType::Percentage,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-16T11:53:21.977Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-18T03:04:14.446Z'),
     ),
     connectionId: '<id>',
 );
@@ -185,7 +185,7 @@ if ($response->hrisBankaccounts !== null) {
 
 ## patchHrisBankaccount
 
-Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -216,7 +216,7 @@ $request = new Operations\PatchHrisBankaccountRequest(
         createdAt: Utils\Utils::parseDateTime('2019-11-16T16:43:45.976Z'),
         currency: 'USD',
         holderName: 'Rafaela Romaguera',
-        id: '89d5158c-2fa8-4023-b22b-c8b55317b1af',
+        id: '9ae07963-4561-4448-9ca6-6a3b1b87171a',
         isPrimary: true,
         metadata: [],
         name: 'Rafaela Romaguera - Checking',
@@ -224,7 +224,7 @@ $request = new Operations\PatchHrisBankaccountRequest(
         routingNumber: '021172195',
         splitAmount: 98,
         splitType: Shared\SplitType::Percentage,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-16T11:53:21.984Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-18T03:04:14.452Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -308,7 +308,7 @@ if ($response->statusCode === 200) {
 
 ## updateHrisBankaccount
 
-Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -339,7 +339,7 @@ $request = new Operations\UpdateHrisBankaccountRequest(
         createdAt: Utils\Utils::parseDateTime('2019-11-16T16:43:45.976Z'),
         currency: 'USD',
         holderName: 'Rafaela Romaguera',
-        id: '89d5158c-2fa8-4023-b22b-c8b55317b1af',
+        id: '9ae07963-4561-4448-9ca6-6a3b1b87171a',
         isPrimary: true,
         metadata: [],
         name: 'Rafaela Romaguera - Checking',
@@ -347,7 +347,7 @@ $request = new Operations\UpdateHrisBankaccountRequest(
         routingNumber: '021172195',
         splitAmount: 98,
         splitType: Shared\SplitType::Percentage,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-16T11:53:21.984Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-18T03:04:14.452Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

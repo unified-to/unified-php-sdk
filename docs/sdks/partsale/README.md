@@ -12,7 +12,7 @@
 
 ## createDmsPartsale
 
-Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Returns the created DmsPartsale.
+Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPartsale.
 
 ### Example Usage
 
@@ -40,10 +40,10 @@ $request = new Operations\CreateDmsPartsaleRequest(
         currency: 'USD',
         discountAmount: 0,
         freightAmount: 0,
-        id: '7384ba17-8c44-4d09-914c-f920dc2d0372',
+        id: '0b998ad0-da63-4572-8892-d4896d95505b',
         lines: [
             new Shared\DmsPartline(
-                id: '1f50fa05-192b-47a1-8200-d70d067dfdce',
+                id: '4d0f5888-a2da-4017-8b5a-aec69559dfd2',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 5,
                 quantityOrdered: 5,
@@ -51,7 +51,7 @@ $request = new Operations\CreateDmsPartsaleRequest(
                 unitPriceAmount: 98.29,
             ),
             new Shared\DmsPartline(
-                id: '5702027f-0645-4982-a3c7-cb666e930ba2',
+                id: 'd66aaa1a-fb9f-4e45-80e4-a437bd1413fa',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 2,
                 quantityOrdered: 2,
@@ -59,7 +59,7 @@ $request = new Operations\CreateDmsPartsaleRequest(
                 unitPriceAmount: 120.45,
             ),
             new Shared\DmsPartline(
-                id: '5b5cc1ee-c327-4f14-a3c1-f86c5504506c',
+                id: '8bc71386-a6f8-4582-afb0-8367170fe479',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 3,
                 quantityOrdered: 3,
@@ -75,7 +75,7 @@ $request = new Operations\CreateDmsPartsaleRequest(
         taxAmount: 68.73,
         totalAmount: 1050.62,
         type: Shared\DmsPartsaleType::Sale,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-05T01:05:53.186Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-06T17:01:00.230Z'),
     ),
     connectionId: '<id>',
 );
@@ -208,7 +208,7 @@ if ($response->dmsPartsales !== null) {
 
 ## patchDmsPartsale
 
-Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -236,10 +236,10 @@ $request = new Operations\PatchDmsPartsaleRequest(
         currency: 'USD',
         discountAmount: 0,
         freightAmount: 0,
-        id: '9d6edf85-a489-4aca-94c2-0cb6a863f251',
+        id: 'c1a239c9-87f0-49a1-9406-83a3c3d6a305',
         lines: [
             new Shared\DmsPartline(
-                id: '140e6ac3-4119-4b31-ae62-b2c6dd6dc2d3',
+                id: '8a09fe1f-d779-45c2-bf7e-e89f030f688c',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 5,
                 quantityOrdered: 5,
@@ -247,7 +247,7 @@ $request = new Operations\PatchDmsPartsaleRequest(
                 unitPriceAmount: 98.29,
             ),
             new Shared\DmsPartline(
-                id: '8d086b9f-48b0-42c8-add9-aa8cd7f711fa',
+                id: '92fc879a-f791-42ad-a911-557b1fd84fb0',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 2,
                 quantityOrdered: 2,
@@ -255,7 +255,7 @@ $request = new Operations\PatchDmsPartsaleRequest(
                 unitPriceAmount: 120.45,
             ),
             new Shared\DmsPartline(
-                id: '65b2c59a-c9c2-42a7-8251-3827596a47ba',
+                id: '10d181c8-26e7-435d-baed-877e44643d48',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 3,
                 quantityOrdered: 3,
@@ -271,7 +271,7 @@ $request = new Operations\PatchDmsPartsaleRequest(
         taxAmount: 68.73,
         totalAmount: 1050.62,
         type: Shared\DmsPartsaleType::Sale,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-05T01:05:53.196Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-06T17:01:00.244Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -304,7 +304,7 @@ if ($response->dmsPartsale !== null) {
 
 ## updateDmsPartsale
 
-Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -332,10 +332,10 @@ $request = new Operations\UpdateDmsPartsaleRequest(
         currency: 'USD',
         discountAmount: 0,
         freightAmount: 0,
-        id: '9d6edf85-a489-4aca-94c2-0cb6a863f251',
+        id: 'c1a239c9-87f0-49a1-9406-83a3c3d6a305',
         lines: [
             new Shared\DmsPartline(
-                id: '140e6ac3-4119-4b31-ae62-b2c6dd6dc2d3',
+                id: '8a09fe1f-d779-45c2-bf7e-e89f030f688c',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 5,
                 quantityOrdered: 5,
@@ -343,7 +343,7 @@ $request = new Operations\UpdateDmsPartsaleRequest(
                 unitPriceAmount: 98.29,
             ),
             new Shared\DmsPartline(
-                id: '8d086b9f-48b0-42c8-add9-aa8cd7f711fa',
+                id: '92fc879a-f791-42ad-a911-557b1fd84fb0',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 2,
                 quantityOrdered: 2,
@@ -351,7 +351,7 @@ $request = new Operations\UpdateDmsPartsaleRequest(
                 unitPriceAmount: 120.45,
             ),
             new Shared\DmsPartline(
-                id: '65b2c59a-c9c2-42a7-8251-3827596a47ba',
+                id: '10d181c8-26e7-435d-baed-877e44643d48',
                 payType: Shared\DmsPartlinePayType::Customer,
                 quantity: 3,
                 quantityOrdered: 3,
@@ -367,7 +367,7 @@ $request = new Operations\UpdateDmsPartsaleRequest(
         taxAmount: 68.73,
         totalAmount: 1050.62,
         type: Shared\DmsPartsaleType::Sale,
-        updatedAt: Utils\Utils::parseDateTime('2026-05-05T01:05:53.196Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-05-06T17:01:00.244Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -47,7 +47,7 @@ class Company
     /**
      * Create a company
      *
-     * Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Returns the created AtsCompany.
+     * Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCompany.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsCompanyResponse
@@ -117,7 +117,7 @@ class Company
     /**
      * Create a company
      *
-     * Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Returns the created CrmCompany.
+     * Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmCompany.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCrmCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCrmCompanyResponse
@@ -187,7 +187,7 @@ class Company
     /**
      * Create a company
      *
-     * Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Returns the created HrisCompany.
+     * Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisCompany.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisCompanyResponse
@@ -710,7 +710,7 @@ class Company
     /**
      * Update a company
      *
-     * Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+     * Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsCompanyResponse
@@ -780,7 +780,7 @@ class Company
     /**
      * Update a company
      *
-     * Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+     * Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCrmCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCrmCompanyResponse
@@ -850,7 +850,7 @@ class Company
     /**
      * Update a company
      *
-     * Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+     * Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisCompanyResponse
@@ -1171,7 +1171,7 @@ class Company
     /**
      * Update a company
      *
-     * Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+     * Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsCompanyResponse
@@ -1241,7 +1241,7 @@ class Company
     /**
      * Update a company
      *
-     * Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+     * Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCrmCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCrmCompanyResponse
@@ -1311,7 +1311,7 @@ class Company
     /**
      * Update a company
      *
-     * Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+     * Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisCompanyResponse

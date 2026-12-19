@@ -13,7 +13,7 @@
 
 ## createCrmLead
 
-Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the provider's API. Returns the created CrmLead.
+Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmLead.
 
 ### Example Usage
 
@@ -53,7 +53,7 @@ $request = new Operations\CreateCrmLeadRequest(
             ),
         ],
         firstName: 'Robbie',
-        id: '66b252f1-5424-4ff7-abb4-1fed0304901b',
+        id: '6a276d57-8db7-43d5-8c4e-d9609d1dd1d5',
         isActive: true,
         lastName: 'Wiegand',
         linkUrls: [
@@ -65,7 +65,7 @@ $request = new Operations\CreateCrmLeadRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: '76c9c2db-0b4a-43e5-a7bc-abf13556be05',
+                id: 'cabc2f0d-67b2-4db3-9ca6-a56f4a08928c',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tripudio',
@@ -89,7 +89,7 @@ $request = new Operations\CreateCrmLeadRequest(
             ),
         ],
         title: 'Future Response Specialist',
-        updatedAt: Utils\Utils::parseDateTime('2020-05-22T17:58:21.738Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-05-22T22:04:58.394Z'),
     ),
     connectionId: '<id>',
 );
@@ -222,7 +222,7 @@ if ($response->crmLeads !== null) {
 
 ## patchCrmLead
 
-Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body.
+Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -262,7 +262,7 @@ $request = new Operations\PatchCrmLeadRequest(
             ),
         ],
         firstName: 'Robbie',
-        id: '7bda39fc-dec6-4821-b0f6-c5a5f9b136c8',
+        id: '87b88812-26dc-4117-a2be-3c75bf4cea2c',
         isActive: true,
         lastName: 'Wiegand',
         linkUrls: [
@@ -274,7 +274,7 @@ $request = new Operations\PatchCrmLeadRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'b9cb9786-4e3e-48a7-b163-d8fe59cc9f63',
+                id: '5758ab07-3362-4899-8806-3c6038a1da63',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tripudio',
@@ -298,7 +298,7 @@ $request = new Operations\PatchCrmLeadRequest(
             ),
         ],
         title: 'Future Response Specialist',
-        updatedAt: Utils\Utils::parseDateTime('2020-05-22T17:58:21.739Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-05-22T22:04:58.395Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -382,7 +382,7 @@ if ($response->statusCode === 200) {
 
 ## updateCrmLead
 
-Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body.
+Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -422,7 +422,7 @@ $request = new Operations\UpdateCrmLeadRequest(
             ),
         ],
         firstName: 'Robbie',
-        id: '7bda39fc-dec6-4821-b0f6-c5a5f9b136c8',
+        id: '87b88812-26dc-4117-a2be-3c75bf4cea2c',
         isActive: true,
         lastName: 'Wiegand',
         linkUrls: [
@@ -434,7 +434,7 @@ $request = new Operations\UpdateCrmLeadRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CrmMetadataFormat::Text,
-                id: 'b9cb9786-4e3e-48a7-b163-d8fe59cc9f63',
+                id: '5758ab07-3362-4899-8806-3c6038a1da63',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'tripudio',
@@ -458,7 +458,7 @@ $request = new Operations\UpdateCrmLeadRequest(
             ),
         ],
         title: 'Future Response Specialist',
-        updatedAt: Utils\Utils::parseDateTime('2020-05-22T17:58:21.739Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-05-22T22:04:58.395Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

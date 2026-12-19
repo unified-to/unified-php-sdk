@@ -318,6 +318,8 @@ class UnifiedTo
 
     public Agent $agent;
 
+    public Decision $decision;
+
     public Embedding $embedding;
 
     public Memory $memory;
@@ -709,6 +711,7 @@ class UnifiedTo
         $this->submission = new Submission($this->sdkConfiguration);
         $this->genai = new Genai($this->sdkConfiguration);
         $this->agent = new Agent($this->sdkConfiguration);
+        $this->decision = new Decision($this->sdkConfiguration);
         $this->embedding = new Embedding($this->sdkConfiguration);
         $this->memory = new Memory($this->sdkConfiguration);
         $this->model = new Model($this->sdkConfiguration);

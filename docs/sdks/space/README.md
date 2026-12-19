@@ -13,7 +13,7 @@
 
 ## createKmsSpace
 
-Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the provider's API. Returns the created KmsSpace.
+Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsSpace.
 
 ### Example Usage
 
@@ -38,11 +38,11 @@ $request = new Operations\CreateKmsSpaceRequest(
     kmsSpace: new Shared\KmsSpace(
         createdAt: Utils\Utils::parseDateTime('2022-10-31T00:56:54.246Z'),
         description: 'Ante statua defluo virga autem.',
-        id: 'd0a7769b-775f-4852-85af-167d18ebcc13',
+        id: '83b58a90-ed26-4f23-88f4-50bf4b47e214',
         isActive: false,
         metadata: [],
         name: 'remark',
-        updatedAt: Utils\Utils::parseDateTime('2026-02-13T07:59:42.443Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-14T22:27:19.751Z'),
     ),
     connectionId: '<id>',
 );
@@ -175,7 +175,7 @@ if ($response->kmsSpaces !== null) {
 
 ## patchKmsSpace
 
-Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body.
+Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -200,11 +200,11 @@ $request = new Operations\PatchKmsSpaceRequest(
     kmsSpace: new Shared\KmsSpace(
         createdAt: Utils\Utils::parseDateTime('2022-10-31T00:56:54.246Z'),
         description: 'Ante statua defluo virga autem.',
-        id: '45adee11-8586-4665-b7aa-85f9b6e5f008',
+        id: 'd94aff5e-f2dc-4a61-98c8-3758eb0cfd9f',
         isActive: false,
         metadata: [],
         name: 'remark',
-        updatedAt: Utils\Utils::parseDateTime('2026-02-13T07:59:42.446Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-14T22:27:19.757Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -288,7 +288,7 @@ if ($response->statusCode === 200) {
 
 ## updateKmsSpace
 
-Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body.
+Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -313,11 +313,11 @@ $request = new Operations\UpdateKmsSpaceRequest(
     kmsSpace: new Shared\KmsSpace(
         createdAt: Utils\Utils::parseDateTime('2022-10-31T00:56:54.246Z'),
         description: 'Ante statua defluo virga autem.',
-        id: '45adee11-8586-4665-b7aa-85f9b6e5f008',
+        id: 'd94aff5e-f2dc-4a61-98c8-3758eb0cfd9f',
         isActive: false,
         metadata: [],
         name: 'remark',
-        updatedAt: Utils\Utils::parseDateTime('2026-02-13T07:59:42.446Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-14T22:27:19.757Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

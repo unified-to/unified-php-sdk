@@ -13,7 +13,7 @@
 
 ## createComputeService
 
-Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Returns the created ComputeService.
+Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeService.
 
 ### Example Usage
 
@@ -39,7 +39,7 @@ $request = new Operations\CreateComputeServiceRequest(
         branch: 'main',
         buildCommand: 'npm run build',
         createdAt: Utils\Utils::parseDateTime('2023-10-04T02:06:29.391Z'),
-        id: '0093ecee-dfbb-47fc-b8f2-7f97d49bce0a',
+        id: '3a686003-1923-4e00-bdfa-18c631f7bbad',
         instanceCount: 6,
         maxInstanceCount: 6,
         metadata: [],
@@ -50,7 +50,7 @@ $request = new Operations\CreateComputeServiceRequest(
         runtime: 'python',
         status: Shared\ComputeServiceStatus::Suspended,
         type: Shared\ComputeServiceType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2025-05-02T18:25:01.449Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T18:12:54.157Z'),
         url: 'https://infatuated-operating.warlike-publication.name',
     ),
     connectionId: '<id>',
@@ -184,7 +184,7 @@ if ($response->computeServices !== null) {
 
 ## patchComputeService
 
-Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -210,7 +210,7 @@ $request = new Operations\PatchComputeServiceRequest(
         branch: 'main',
         buildCommand: 'npm run build',
         createdAt: Utils\Utils::parseDateTime('2023-10-04T02:06:29.391Z'),
-        id: 'abda3db5-1bee-416d-b0a6-27fc3e041304',
+        id: '7227b4a0-80df-448c-85c2-a764df16a4cd',
         instanceCount: 6,
         maxInstanceCount: 6,
         metadata: [],
@@ -221,7 +221,7 @@ $request = new Operations\PatchComputeServiceRequest(
         runtime: 'python',
         status: Shared\ComputeServiceStatus::Suspended,
         type: Shared\ComputeServiceType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2025-05-02T18:25:01.453Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T18:12:54.162Z'),
         url: 'https://infatuated-operating.warlike-publication.name',
     ),
     connectionId: '<id>',
@@ -306,7 +306,7 @@ if ($response->statusCode === 200) {
 
 ## updateComputeService
 
-Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -332,7 +332,7 @@ $request = new Operations\UpdateComputeServiceRequest(
         branch: 'main',
         buildCommand: 'npm run build',
         createdAt: Utils\Utils::parseDateTime('2023-10-04T02:06:29.391Z'),
-        id: 'abda3db5-1bee-416d-b0a6-27fc3e041304',
+        id: '7227b4a0-80df-448c-85c2-a764df16a4cd',
         instanceCount: 6,
         maxInstanceCount: 6,
         metadata: [],
@@ -343,7 +343,7 @@ $request = new Operations\UpdateComputeServiceRequest(
         runtime: 'python',
         status: Shared\ComputeServiceStatus::Suspended,
         type: Shared\ComputeServiceType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2025-05-02T18:25:01.453Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T18:12:54.162Z'),
         url: 'https://infatuated-operating.warlike-publication.name',
     ),
     connectionId: '<id>',

@@ -27,7 +27,7 @@
 
 ## createQmsAction
 
-Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Returns the created QmsAction.
+Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAction.
 
 ### Example Usage
 
@@ -55,7 +55,7 @@ $request = new Operations\CreateQmsActionRequest(
         description: 'Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.',
         dueAt: Utils\Utils::parseDateTime('2022-04-25T11:37:43.155Z'),
         fileIds: [],
-        id: '28c8c76a-61b5-4996-889d-6574a1b7a071',
+        id: 'e7d79ce4-9ef9-4768-9518-7805424615bc',
         issueIds: [],
         lifecycleState: 'Cancelled',
         metadata: [],
@@ -66,7 +66,7 @@ $request = new Operations\CreateQmsActionRequest(
         rootCause: 'Worn tooling',
         status: Shared\QmsActionStatus::Cancelled,
         type: Shared\QmsActionType::Corrective,
-        updatedAt: Utils\Utils::parseDateTime('2025-03-09T18:27:39.953Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-11T00:50:30.101Z'),
         url: 'https://scientific-kiss.biz',
     ),
     connectionId: '<id>',
@@ -99,7 +99,7 @@ if ($response->qmsAction !== null) {
 
 ## createQmsAudit
 
-Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Returns the created QmsAudit.
+Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAudit.
 
 ### Example Usage
 
@@ -123,9 +123,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateQmsAuditRequest(
     qmsAudit: new Shared\QmsAudit(
         createdAt: Utils\Utils::parseDateTime('2021-02-20T23:02:37.667Z'),
-        endAt: Utils\Utils::parseDateTime('2026-04-25T19:22:13.234Z'),
+        endAt: Utils\Utils::parseDateTime('2026-04-27T14:18:18.645Z'),
         fileIds: [],
-        id: '8de889f8-2be8-4a31-b97b-747c6874d7a3',
+        id: 'a014aae7-b3b1-40ba-9198-c9febe8c1924',
         issueIds: [],
         lifecycleState: 'In Review',
         metadata: [],
@@ -134,10 +134,10 @@ $request = new Operations\CreateQmsAuditRequest(
         scheduledAt: Utils\Utils::parseDateTime('2021-02-20T23:02:37.667Z'),
         scope: 'Calibration',
         standard: 'ISO 9001:2015',
-        startAt: Utils\Utils::parseDateTime('2023-02-05T03:28:08.560Z'),
+        startAt: Utils\Utils::parseDateTime('2023-02-05T19:41:39.747Z'),
         status: Shared\QmsAuditStatus::InReview,
         type: Shared\QmsAuditType::Certification,
-        updatedAt: Utils\Utils::parseDateTime('2024-02-25T16:10:51.184Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-02-26T17:09:53.787Z'),
         url: 'https://mushy-obesity.name/',
     ),
     connectionId: '<id>',
@@ -170,7 +170,7 @@ if ($response->qmsAudit !== null) {
 
 ## createQmsInspection
 
-Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Returns the created QmsInspection.
+Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsInspection.
 
 ### Example Usage
 
@@ -224,8 +224,8 @@ $request = new Operations\CreateQmsInspectionRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2020-04-18T21:23:54.000Z'),
         fileIds: [],
-        id: '6ae157f3-68f3-40e4-b077-1b462195bb74',
-        inspectedAt: Utils\Utils::parseDateTime('2021-02-11T10:03:53.126Z'),
+        id: '962e18bc-e74e-49e9-b7e2-bb7343e2b185',
+        inspectedAt: Utils\Utils::parseDateTime('2021-02-11T15:59:17.423Z'),
         issueIds: [],
         lifecycleState: 'Complete',
         metadata: [],
@@ -240,7 +240,7 @@ $request = new Operations\CreateQmsInspectionRequest(
         status: Shared\QmsInspectionStatus::Closed,
         supplierName: 'Lehner Inc',
         type: Shared\QmsInspectionType::Source,
-        updatedAt: Utils\Utils::parseDateTime('2026-06-08T00:36:05.594Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-09T21:04:13.198Z'),
         url: 'https://willing-petal.name/',
     ),
     connectionId: '<id>',
@@ -273,7 +273,7 @@ if ($response->qmsInspection !== null) {
 
 ## createQmsIssue
 
-Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Returns the created QmsIssue.
+Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsIssue.
 
 ### Example Usage
 
@@ -308,20 +308,20 @@ $request = new Operations\CreateQmsIssueRequest(
         changeIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-06-10T05:10:42.904Z'),
         description: 'Contabesco convoco uxor avaritia volaticus dens casso.',
-        dueAt: Utils\Utils::parseDateTime('2024-08-09T03:31:30.107Z'),
+        dueAt: Utils\Utils::parseDateTime('2024-08-10T10:09:33.981Z'),
         fileIds: [],
-        id: '35f9c885-df10-4327-b568-4ea86ba042d2',
+        id: '24a94a59-9be6-4f71-b30c-dd5310ca19ec',
         lifecycleState: 'In Progress',
         metadata: [],
         name: 'Labeling error on individual',
         number: 'CMP-5154',
-        openedAt: Utils\Utils::parseDateTime('2024-07-29T22:09:40.078Z'),
+        openedAt: Utils\Utils::parseDateTime('2024-07-31T04:47:43.952Z'),
         originalType: 'Customer Complaint',
         severity: Shared\Severity::Medium,
         source: Shared\QmsIssueSource::Customer,
         status: Shared\QmsIssueStatus::InProgress,
         type: Shared\QmsIssueType::Complaint,
-        updatedAt: Utils\Utils::parseDateTime('2021-03-17T01:54:41.605Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-03-17T07:35:12.078Z'),
         url: 'https://edible-vicinity.com/',
     ),
     connectionId: '<id>',
@@ -758,7 +758,7 @@ if ($response->qmsIssues !== null) {
 
 ## patchQmsAction
 
-Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -786,7 +786,7 @@ $request = new Operations\PatchQmsActionRequest(
         description: 'Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.',
         dueAt: Utils\Utils::parseDateTime('2022-04-25T11:37:43.155Z'),
         fileIds: [],
-        id: '13e600c5-dd60-4998-9ac9-0c2b6e19a9a8',
+        id: 'a614b8f0-8fab-4fcd-8685-41fcb3d2d98c',
         issueIds: [],
         lifecycleState: 'Cancelled',
         metadata: [],
@@ -797,7 +797,7 @@ $request = new Operations\PatchQmsActionRequest(
         rootCause: 'Worn tooling',
         status: Shared\QmsActionStatus::Cancelled,
         type: Shared\QmsActionType::Corrective,
-        updatedAt: Utils\Utils::parseDateTime('2025-03-09T18:27:39.958Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-11T00:50:30.107Z'),
         url: 'https://scientific-kiss.biz',
     ),
     connectionId: '<id>',
@@ -831,7 +831,7 @@ if ($response->qmsAction !== null) {
 
 ## patchQmsAudit
 
-Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -855,9 +855,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchQmsAuditRequest(
     qmsAudit: new Shared\QmsAudit(
         createdAt: Utils\Utils::parseDateTime('2021-02-20T23:02:37.667Z'),
-        endAt: Utils\Utils::parseDateTime('2026-04-25T19:22:13.243Z'),
+        endAt: Utils\Utils::parseDateTime('2026-04-27T14:18:18.651Z'),
         fileIds: [],
-        id: '63515631-895e-455d-bccd-6e9112d68d35',
+        id: '18c4dac6-e242-49e4-9f8d-a2124e935ac3',
         issueIds: [],
         lifecycleState: 'In Review',
         metadata: [],
@@ -866,10 +866,10 @@ $request = new Operations\PatchQmsAuditRequest(
         scheduledAt: Utils\Utils::parseDateTime('2021-02-20T23:02:37.667Z'),
         scope: 'Calibration',
         standard: 'ISO 9001:2015',
-        startAt: Utils\Utils::parseDateTime('2023-02-05T03:28:08.563Z'),
+        startAt: Utils\Utils::parseDateTime('2023-02-05T19:41:39.749Z'),
         status: Shared\QmsAuditStatus::InReview,
         type: Shared\QmsAuditType::Certification,
-        updatedAt: Utils\Utils::parseDateTime('2024-02-25T16:10:51.190Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-02-26T17:09:53.791Z'),
         url: 'https://mushy-obesity.name/',
     ),
     connectionId: '<id>',
@@ -903,7 +903,7 @@ if ($response->qmsAudit !== null) {
 
 ## patchQmsInspection
 
-Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -957,8 +957,8 @@ $request = new Operations\PatchQmsInspectionRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2020-04-18T21:23:54.000Z'),
         fileIds: [],
-        id: '6087b77a-92c0-4af8-a318-3172521014bd',
-        inspectedAt: Utils\Utils::parseDateTime('2021-02-11T10:03:53.127Z'),
+        id: 'c2a03d98-2bee-41aa-8b68-633d4966e944',
+        inspectedAt: Utils\Utils::parseDateTime('2021-02-11T15:59:17.424Z'),
         issueIds: [],
         lifecycleState: 'Complete',
         metadata: [],
@@ -973,7 +973,7 @@ $request = new Operations\PatchQmsInspectionRequest(
         status: Shared\QmsInspectionStatus::Closed,
         supplierName: 'Lehner Inc',
         type: Shared\QmsInspectionType::Source,
-        updatedAt: Utils\Utils::parseDateTime('2026-06-08T00:36:05.602Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-09T21:04:13.206Z'),
         url: 'https://willing-petal.name/',
     ),
     connectionId: '<id>',
@@ -1007,7 +1007,7 @@ if ($response->qmsInspection !== null) {
 
 ## patchQmsIssue
 
-Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1042,20 +1042,20 @@ $request = new Operations\PatchQmsIssueRequest(
         changeIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-06-10T05:10:42.904Z'),
         description: 'Contabesco convoco uxor avaritia volaticus dens casso.',
-        dueAt: Utils\Utils::parseDateTime('2024-08-09T03:31:30.113Z'),
+        dueAt: Utils\Utils::parseDateTime('2024-08-10T10:09:33.987Z'),
         fileIds: [],
-        id: 'd61f546c-4690-46ee-95bd-ecb974a52de6',
+        id: '8e0a3069-c4a3-4245-a9c4-c786af2b6be2',
         lifecycleState: 'In Progress',
         metadata: [],
         name: 'Labeling error on individual',
         number: 'CMP-5154',
-        openedAt: Utils\Utils::parseDateTime('2024-07-29T22:09:40.084Z'),
+        openedAt: Utils\Utils::parseDateTime('2024-07-31T04:47:43.958Z'),
         originalType: 'Customer Complaint',
         severity: Shared\Severity::Medium,
         source: Shared\QmsIssueSource::Customer,
         status: Shared\QmsIssueStatus::InProgress,
         type: Shared\QmsIssueType::Complaint,
-        updatedAt: Utils\Utils::parseDateTime('2021-03-17T01:54:41.606Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-03-17T07:35:12.080Z'),
         url: 'https://edible-vicinity.com/',
     ),
     connectionId: '<id>',
@@ -1089,7 +1089,7 @@ if ($response->qmsIssue !== null) {
 
 ## updateQmsAction
 
-Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1117,7 +1117,7 @@ $request = new Operations\UpdateQmsActionRequest(
         description: 'Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.',
         dueAt: Utils\Utils::parseDateTime('2022-04-25T11:37:43.155Z'),
         fileIds: [],
-        id: '13e600c5-dd60-4998-9ac9-0c2b6e19a9a8',
+        id: 'a614b8f0-8fab-4fcd-8685-41fcb3d2d98c',
         issueIds: [],
         lifecycleState: 'Cancelled',
         metadata: [],
@@ -1128,7 +1128,7 @@ $request = new Operations\UpdateQmsActionRequest(
         rootCause: 'Worn tooling',
         status: Shared\QmsActionStatus::Cancelled,
         type: Shared\QmsActionType::Corrective,
-        updatedAt: Utils\Utils::parseDateTime('2025-03-09T18:27:39.958Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-03-11T00:50:30.107Z'),
         url: 'https://scientific-kiss.biz',
     ),
     connectionId: '<id>',
@@ -1162,7 +1162,7 @@ if ($response->qmsAction !== null) {
 
 ## updateQmsAudit
 
-Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1186,9 +1186,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateQmsAuditRequest(
     qmsAudit: new Shared\QmsAudit(
         createdAt: Utils\Utils::parseDateTime('2021-02-20T23:02:37.667Z'),
-        endAt: Utils\Utils::parseDateTime('2026-04-25T19:22:13.243Z'),
+        endAt: Utils\Utils::parseDateTime('2026-04-27T14:18:18.651Z'),
         fileIds: [],
-        id: '63515631-895e-455d-bccd-6e9112d68d35',
+        id: '18c4dac6-e242-49e4-9f8d-a2124e935ac3',
         issueIds: [],
         lifecycleState: 'In Review',
         metadata: [],
@@ -1197,10 +1197,10 @@ $request = new Operations\UpdateQmsAuditRequest(
         scheduledAt: Utils\Utils::parseDateTime('2021-02-20T23:02:37.667Z'),
         scope: 'Calibration',
         standard: 'ISO 9001:2015',
-        startAt: Utils\Utils::parseDateTime('2023-02-05T03:28:08.563Z'),
+        startAt: Utils\Utils::parseDateTime('2023-02-05T19:41:39.749Z'),
         status: Shared\QmsAuditStatus::InReview,
         type: Shared\QmsAuditType::Certification,
-        updatedAt: Utils\Utils::parseDateTime('2024-02-25T16:10:51.190Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-02-26T17:09:53.791Z'),
         url: 'https://mushy-obesity.name/',
     ),
     connectionId: '<id>',
@@ -1234,7 +1234,7 @@ if ($response->qmsAudit !== null) {
 
 ## updateQmsInspection
 
-Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1288,8 +1288,8 @@ $request = new Operations\UpdateQmsInspectionRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2020-04-18T21:23:54.000Z'),
         fileIds: [],
-        id: '6087b77a-92c0-4af8-a318-3172521014bd',
-        inspectedAt: Utils\Utils::parseDateTime('2021-02-11T10:03:53.127Z'),
+        id: 'c2a03d98-2bee-41aa-8b68-633d4966e944',
+        inspectedAt: Utils\Utils::parseDateTime('2021-02-11T15:59:17.424Z'),
         issueIds: [],
         lifecycleState: 'Complete',
         metadata: [],
@@ -1304,7 +1304,7 @@ $request = new Operations\UpdateQmsInspectionRequest(
         status: Shared\QmsInspectionStatus::Closed,
         supplierName: 'Lehner Inc',
         type: Shared\QmsInspectionType::Source,
-        updatedAt: Utils\Utils::parseDateTime('2026-06-08T00:36:05.602Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-09T21:04:13.206Z'),
         url: 'https://willing-petal.name/',
     ),
     connectionId: '<id>',
@@ -1338,7 +1338,7 @@ if ($response->qmsInspection !== null) {
 
 ## updateQmsIssue
 
-Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1373,20 +1373,20 @@ $request = new Operations\UpdateQmsIssueRequest(
         changeIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-06-10T05:10:42.904Z'),
         description: 'Contabesco convoco uxor avaritia volaticus dens casso.',
-        dueAt: Utils\Utils::parseDateTime('2024-08-09T03:31:30.113Z'),
+        dueAt: Utils\Utils::parseDateTime('2024-08-10T10:09:33.987Z'),
         fileIds: [],
-        id: 'd61f546c-4690-46ee-95bd-ecb974a52de6',
+        id: '8e0a3069-c4a3-4245-a9c4-c786af2b6be2',
         lifecycleState: 'In Progress',
         metadata: [],
         name: 'Labeling error on individual',
         number: 'CMP-5154',
-        openedAt: Utils\Utils::parseDateTime('2024-07-29T22:09:40.084Z'),
+        openedAt: Utils\Utils::parseDateTime('2024-07-31T04:47:43.958Z'),
         originalType: 'Customer Complaint',
         severity: Shared\Severity::Medium,
         source: Shared\QmsIssueSource::Customer,
         status: Shared\QmsIssueStatus::InProgress,
         type: Shared\QmsIssueType::Complaint,
-        updatedAt: Utils\Utils::parseDateTime('2021-03-17T01:54:41.606Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-03-17T07:35:12.080Z'),
         url: 'https://edible-vicinity.com/',
     ),
     connectionId: '<id>',

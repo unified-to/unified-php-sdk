@@ -8,7 +8,7 @@
 
 ## createAdsAudiencemember
 
-Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Returns the created AdsAudiencemember.
+Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudiencemember.
 
 ### Example Usage
 
@@ -33,7 +33,7 @@ $request = new Operations\CreateAdsAudiencememberRequest(
     adsAudiencemember: new Shared\AdsAudiencemember(
         action: Shared\Action::Add,
         createdAt: Utils\Utils::parseDateTime('2021-05-06T13:32:24.653Z'),
-        id: '11f77a3d-3f0e-436f-a0ec-7bb56df05fc6',
+        id: '18bcc98d-42d0-4db0-9f41-79cff24fa4ff',
         isHashed: false,
         memberCount: 4,
         members: [
@@ -87,7 +87,7 @@ $request = new Operations\CreateAdsAudiencememberRequest(
             ),
         ],
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2025-07-04T19:11:39.216Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-06T06:59:19.052Z'),
     ),
     connectionId: '<id>',
 );

@@ -109,7 +109,7 @@
 
 ## createHrisAttendance
 
-Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Returns the created HrisAttendance.
+Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisAttendance.
 
 ### Example Usage
 
@@ -140,32 +140,32 @@ $request = new Operations\CreateHrisAttendanceRequest(
             region: 'Vermont',
             regionCode: 'MI',
         ),
-        approvedAt: Utils\Utils::parseDateTime('2021-09-20T18:45:50.857Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-09-20T19:46:33.780Z'),
         breaks: [
             new Shared\HrisAttendanceBreak(
                 durationMinutes: 51,
-                endAt: Utils\Utils::parseDateTime('2024-03-13T02:35:14.914Z'),
-                id: 'd63d8e54-9a23-4238-b4b6-54ef68203d23',
+                endAt: Utils\Utils::parseDateTime('2024-03-14T01:56:27.090Z'),
+                id: '3d8c2d8c-da4f-4d66-8551-55e2acb3bc14',
                 isPaid: false,
                 name: 'Lunch',
-                startAt: Utils\Utils::parseDateTime('2023-11-23T06:50:21.429Z'),
+                startAt: Utils\Utils::parseDateTime('2023-11-24T03:27:17.206Z'),
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2021-08-10T19:43:18.452Z'),
         currency: 'EUR',
         declaredTipsAmount: 54,
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2024-05-22T22:40:53.700Z'),
+        endAt: Utils\Utils::parseDateTime('2024-05-23T23:47:06.024Z'),
         hourlyRate: 16,
         hours: 10,
-        id: '72b821f1-3b19-4ff4-90ce-ad01549630af',
+        id: '9a93865c-ee7d-4be4-9d3d-ab0c557db47d',
         jobName: 'Human Accountability Administrator',
         metadata: [],
         nonCashTipsAmount: 167,
-        startAt: Utils\Utils::parseDateTime('2021-11-13T19:23:09.253Z'),
+        startAt: Utils\Utils::parseDateTime('2021-11-13T21:43:57.151Z'),
         status: Shared\HrisAttendanceStatus::Open,
         timezone: 'Africa/Ouagadougou',
-        updatedAt: Utils\Utils::parseDateTime('2022-01-24T17:51:17.476Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-24T21:58:43.260Z'),
     ),
     connectionId: '<id>',
 );
@@ -197,7 +197,7 @@ if ($response->hrisAttendance !== null) {
 
 ## createHrisBankaccount
 
-Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Returns the created HrisBankaccount.
+Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBankaccount.
 
 ### Example Usage
 
@@ -228,7 +228,7 @@ $request = new Operations\CreateHrisBankaccountRequest(
         createdAt: Utils\Utils::parseDateTime('2019-11-16T16:43:45.976Z'),
         currency: 'USD',
         holderName: 'Rafaela Romaguera',
-        id: 'c52af7a1-7b42-44e5-9f94-b12e608250ee',
+        id: 'bd2753e2-7c11-448c-952f-32e5b0fdce52',
         isPrimary: true,
         metadata: [],
         name: 'Rafaela Romaguera - Checking',
@@ -236,7 +236,7 @@ $request = new Operations\CreateHrisBankaccountRequest(
         routingNumber: '021172195',
         splitAmount: 98,
         splitType: Shared\SplitType::Percentage,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-16T11:53:21.977Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-18T03:04:14.446Z'),
     ),
     connectionId: '<id>',
 );
@@ -268,7 +268,7 @@ if ($response->hrisBankaccount !== null) {
 
 ## createHrisBenefit
 
-Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Returns the created HrisBenefit.
+Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBenefit.
 
 ### Example Usage
 
@@ -300,13 +300,13 @@ $request = new Operations\CreateHrisBenefitRequest(
         employerContributionMaxAmount: 179093,
         employerContributionType: Shared\EmployerContributionType::Percentage,
         frequency: Shared\HrisBenefitFrequency::Month,
-        id: 'be2e4272-5291-4171-b21d-fd7f9c62eb02',
+        id: 'bfe7c8b2-10fc-437d-8ff5-01c1e71169c1',
         isActive: false,
         metadata: [],
         name: 'Unbranded Wooden Keyboard',
         tax: Shared\Tax::PreTax,
         type: Shared\HrisBenefitType::EmployerTaxContribution,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-08T16:34:52.992Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-10T06:48:42.496Z'),
     ),
     connectionId: '<id>',
 );
@@ -338,7 +338,7 @@ if ($response->hrisBenefit !== null) {
 
 ## createHrisCompany
 
-Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Returns the created HrisCompany.
+Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisCompany.
 
 ### Example Usage
 
@@ -370,11 +370,11 @@ $request = new Operations\CreateHrisCompanyRequest(
             regionCode: 'DE',
         ),
         createdAt: Utils\Utils::parseDateTime('2021-05-02T22:27:38.970Z'),
-        id: 'e98586b5-0045-416b-9e5f-4c2bb66b3c13',
+        id: '689f9f3d-0143-4cb1-bdbf-7389e7dca6dc',
         legalName: 'Robel LLC LLC',
         metadata: [],
         name: 'Robel LLC',
-        updatedAt: Utils\Utils::parseDateTime('2026-12-04T07:03:50.996Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-06T07:02:37.070Z'),
     ),
     connectionId: '<id>',
 );
@@ -406,7 +406,7 @@ if ($response->hrisCompany !== null) {
 
 ## createHrisDeduction
 
-Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Returns the created HrisDeduction.
+Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDeduction.
 
 ### Example Usage
 
@@ -436,15 +436,15 @@ $request = new Operations\CreateHrisDeductionRequest(
         employerType: Shared\EmployerType::Percentage,
         frequency: Shared\HrisDeductionFrequency::OneTime,
         garnishmentType: Shared\GarnishmentType::ChildSupport,
-        id: 'd7cf7d7c-26ff-4101-b904-1ad97c4152ab',
+        id: '1bdf3773-9d31-44fa-aacb-f9c2baa18b1c',
         isActive: true,
         loanIdentifier: '9M6VMN15',
         maxAmount: 21794,
         metadata: [],
         notes: 'Tepidus colligo.',
-        startAt: Utils\Utils::parseDateTime('2025-04-27T16:31:39.640Z'),
+        startAt: Utils\Utils::parseDateTime('2025-04-29T05:17:00.235Z'),
         type: Shared\HrisDeductionType::Fixed,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-26T08:03:09.328Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-27T13:45:11.363Z'),
     ),
     connectionId: '<id>',
 );
@@ -476,7 +476,7 @@ if ($response->hrisDeduction !== null) {
 
 ## createHrisDevice
 
-Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Returns the created HrisDevice.
+Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDevice.
 
 ### Example Usage
 
@@ -507,7 +507,7 @@ $request = new Operations\CreateHrisDeviceRequest(
         hasHdEncrypted: true,
         hasPasswordManager: true,
         hasScreenlock: false,
-        id: 'f28c7cfe-3780-4d6c-b428-8d2de4808f6b',
+        id: '0079be99-1e1f-421b-b4f5-39ba75dfea74',
         isMissing: false,
         manufacturer: 'Erdman - Huels',
         metadata: [],
@@ -515,7 +515,7 @@ $request = new Operations\CreateHrisDeviceRequest(
         name: 'nedra-laptop',
         os: 'program',
         osVersion: '4.14.16',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-09T20:02:19.995Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-10T22:45:36.190Z'),
         version: '2.15.16',
     ),
     connectionId: '<id>',
@@ -548,7 +548,7 @@ if ($response->hrisDevice !== null) {
 
 ## createHrisDocument
 
-Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Returns the created HrisDocument.
+Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDocument.
 
 ### Example Usage
 
@@ -574,10 +574,10 @@ $request = new Operations\CreateHrisDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-27T11:47:26.086Z'),
         documentUrl: 'https://important-puppet.biz/',
         filename: 'soupy_traditionalism.map',
-        id: '928d4c84-8495-4529-85e2-845ebea3c0d2',
+        id: '2e33258f-2f69-4bf9-a61e-3cebf81871ae',
         metadata: [],
         type: Shared\HrisDocumentType::Policy,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-22T21:18:08.105Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-24T09:09:08.224Z'),
     ),
     connectionId: '<id>',
 );
@@ -609,7 +609,7 @@ if ($response->hrisDocument !== null) {
 
 ## createHrisEarning
 
-Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Returns the created HrisEarning.
+Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEarning.
 
 ### Example Usage
 
@@ -636,12 +636,12 @@ $request = new Operations\CreateHrisEarningRequest(
         createdAt: Utils\Utils::parseDateTime('2019-01-26T12:44:52.326Z'),
         currency: 'USD',
         frequency: Shared\HrisEarningFrequency::Semimonthly,
-        id: '7b99b1be-2eac-4da1-b733-e330dc48369b',
+        id: '8f6f59a0-0fd2-4e46-83dd-fe8b50d76c4a',
         metadata: [],
         notes: 'Beatae degusto decipio volo sum.',
-        startAt: Utils\Utils::parseDateTime('2022-08-20T05:24:33.665Z'),
+        startAt: Utils\Utils::parseDateTime('2022-08-21T03:13:07.211Z'),
         status: Shared\HrisEarningStatus::Ended,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-16T11:39:58.647Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-16T18:07:58.070Z'),
     ),
     connectionId: '<id>',
 );
@@ -673,7 +673,7 @@ if ($response->hrisEarning !== null) {
 
 ## createHrisEmployee
 
-Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Returns the created HrisEmployee.
+Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEmployee.
 
 ### Example Usage
 
@@ -734,7 +734,7 @@ $request = new Operations\CreateHrisEmployeeRequest(
         gender: Shared\HrisEmployeeGender::Trans,
         hasMfa: false,
         hiredAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        id: '59aea28f-c439-4c11-8039-6df28e44c52c',
+        id: '0cf3d9e3-96a6-408e-a471-882d5d0afd9c',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
         isI9Verified: false,
         jobLevel: 'Intermediate',
@@ -748,7 +748,7 @@ $request = new Operations\CreateHrisEmployeeRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\HrisMetadataFormat::Text,
-                id: 'b8e0e38d-06b8-4328-a4c9-e76d8b0cbaab',
+                id: '2e6e1127-f39b-42bb-a01e-b9a81d619d7e',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'abundans',
@@ -785,7 +785,7 @@ $request = new Operations\CreateHrisEmployeeRequest(
         timeoffDaysUsed: 11,
         timezone: 'America/Nome',
         title: 'Corporate Functionality Executive',
-        updatedAt: Utils\Utils::parseDateTime('2023-11-30T15:08:12.628Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-01T19:08:13.166Z'),
     ),
     connectionId: '<id>',
 );
@@ -817,7 +817,7 @@ if ($response->hrisEmployee !== null) {
 
 ## createHrisGroup
 
-Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Returns the created HrisGroup.
+Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisGroup.
 
 ### Example Usage
 
@@ -842,12 +842,12 @@ $request = new Operations\CreateHrisGroupRequest(
     hrisGroup: new Shared\HrisGroup(
         createdAt: Utils\Utils::parseDateTime('2023-11-01T13:13:40.714Z'),
         description: 'Umbra comptus temporibus.',
-        id: '3f5e2545-e3c1-4cb1-9df7-a24ad13c8bf5',
+        id: '2ad1f055-a9ac-4161-8923-166332cff1a1',
         isActive: false,
         metadata: [],
         name: 'Computers',
         type: Shared\HrisGroupType::Branch,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-09T22:56:05.439Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-11T16:26:40.619Z'),
     ),
     connectionId: '<id>',
 );
@@ -879,7 +879,7 @@ if ($response->hrisGroup !== null) {
 
 ## createHrisJob
 
-Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Returns the created HrisJob.
+Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisJob.
 
 ### Example Usage
 
@@ -906,11 +906,11 @@ $request = new Operations\CreateHrisJobRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-28T01:13:19.491Z'),
         description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
         employmentType: Shared\HrisJobEmploymentType::Freelance,
-        id: '3c882125-3d5f-4a68-83c8-032e4078551e',
+        id: '40b0fb32-2cd9-4f96-ad04-8baf6191cbf9',
         isActive: false,
         metadata: [],
         name: 'Customer Security Assistant',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-20T17:13:37.986Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-21T11:26:45.182Z'),
     ),
     connectionId: '<id>',
 );
@@ -942,7 +942,7 @@ if ($response->hrisJob !== null) {
 
 ## createHrisLocation
 
-Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Returns the created HrisLocation.
+Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisLocation.
 
 ### Example Usage
 
@@ -977,7 +977,7 @@ $request = new Operations\CreateHrisLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2021-07-18T10:32:01.414Z'),
         currency: 'ALL',
         description: 'Accendo sophismata verus.',
-        id: '57cd12e9-f047-4d91-86da-095b67e32d13',
+        id: '77a30c04-b87c-4858-ab2a-9f3cb276c966',
         isActive: false,
         isHq: true,
         languageLocale: 'it',
@@ -998,7 +998,7 @@ $request = new Operations\CreateHrisLocationRequest(
             ),
         ],
         timezone: 'America/Toronto',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-11T22:38:13.895Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-12T16:18:00.298Z'),
     ),
     connectionId: '<id>',
 );
@@ -1030,7 +1030,7 @@ if ($response->hrisLocation !== null) {
 
 ## createHrisTaxonomy
 
-Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxonomy.
+Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxonomy.
 
 ### Example Usage
 
@@ -1060,13 +1060,13 @@ $request = new Operations\CreateHrisTaxonomyRequest(
         createdAt: Utils\Utils::parseDateTime('2022-06-23T02:10:00.789Z'),
         description: 'Ea commodo turbo.',
         domain: 'Music',
-        id: '67cc73b4-892e-4d12-bd04-ea894b8d7abf',
+        id: '610ce0f1-c8d3-4e4f-882e-96d5b5cd67f2',
         isActive: false,
         metadata: [],
         name: 'Chief Accountability Representative',
         subcategory: 'Granite',
         type: Shared\HrisTaxonomyType::Knowledge,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-10T13:37:37.648Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-11T00:00:59.817Z'),
         url: 'https://happy-go-lucky-devastation.com',
     ),
     connectionId: '<id>',
@@ -1099,7 +1099,7 @@ if ($response->hrisTaxonomy !== null) {
 
 ## createHrisTaxwithholding
 
-Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxwithholding.
 
 ### Example Usage
 
@@ -1129,7 +1129,7 @@ $request = new Operations\CreateHrisTaxwithholdingRequest(
         extraWithholdingAmount: 10,
         filingStatus: Shared\FilingStatus::QualifyingSurvivor,
         form: Shared\Form::StateForm,
-        id: '01eb08fe-1a98-49ae-afcd-d686e37909a9',
+        id: '577420f9-59f8-4f9c-b01e-e8900e243cb1',
         isExempt: false,
         isResident: true,
         jurisdiction: 'MI',
@@ -1137,7 +1137,7 @@ $request = new Operations\CreateHrisTaxwithholdingRequest(
         metadata: [],
         overrideAmount: 19,
         overrideType: Shared\OverrideType::FixedAmount,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-27T08:49:59.740Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-29T07:34:12.783Z'),
     ),
     connectionId: '<id>',
 );
@@ -1169,7 +1169,7 @@ if ($response->hrisTaxwithholding !== null) {
 
 ## createHrisTimeoff
 
-Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeoff.
+Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeoff.
 
 ### Example Usage
 
@@ -1192,7 +1192,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateHrisTimeoffRequest(
     hrisTimeoff: new Shared\HrisTimeoff(
-        approvedAt: Utils\Utils::parseDateTime('2022-02-27T16:52:30.949Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-02-27T20:32:18.053Z'),
         attachments: [
             new Shared\HrisAttachment(
                 contentType: 'application/pdf',
@@ -1206,16 +1206,16 @@ $request = new Operations\CreateHrisTimeoffRequest(
         createdAt: Utils\Utils::parseDateTime('2021-10-06T18:00:20.615Z'),
         duration: 4,
         durationType: Shared\DurationType::Day,
-        endAt: Utils\Utils::parseDateTime('2025-02-03T05:09:28.156Z'),
-        id: 'a9e75706-08bb-49dd-a590-612eca74d97e',
+        endAt: Utils\Utils::parseDateTime('2025-02-04T12:05:13.323Z'),
+        id: '00588d04-62fc-49a2-b25f-da7f0d303f2b',
         isPaid: true,
         metadata: [],
         originalType: 'blandior ventus',
         reason: 'tam',
-        startAt: Utils\Utils::parseDateTime('2023-09-26T09:59:27.736Z'),
+        startAt: Utils\Utils::parseDateTime('2023-09-27T04:18:14.241Z'),
         status: Shared\HrisTimeoffStatus::Denied,
         type: Shared\HrisTimeoffType::InLieu,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-21T11:01:14.276Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T18:20:30.453Z'),
         userId: '<id>',
     ),
     connectionId: '<id>',
@@ -1248,7 +1248,7 @@ if ($response->hrisTimeoff !== null) {
 
 ## createHrisTimeshift
 
-Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeshift.
+Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeshift.
 
 ### Example Usage
 
@@ -1271,7 +1271,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-10T19:41:35.784Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-11T15:48:58.420Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -1283,13 +1283,13 @@ $request = new Operations\CreateHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-22T12:17:27.887Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-24T12:08:06.144Z'),
         hours: 6,
-        id: '4fbb0e2a-7473-4cd2-93bf-08cc92c215ab',
+        id: 'e8a010e3-7bce-4a24-896f-b7d1e28d9099',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-13T10:47:25.406Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-17T12:24:44.345Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-14T13:25:35.327Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-18T01:38:17.314Z'),
     ),
     connectionId: '<id>',
 );
@@ -3240,7 +3240,7 @@ if ($response->hrisTimeshifts !== null) {
 
 ## patchHrisAttendance
 
-Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3271,32 +3271,32 @@ $request = new Operations\PatchHrisAttendanceRequest(
             region: 'Vermont',
             regionCode: 'MI',
         ),
-        approvedAt: Utils\Utils::parseDateTime('2021-09-20T18:45:50.857Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-09-20T19:46:33.780Z'),
         breaks: [
             new Shared\HrisAttendanceBreak(
                 durationMinutes: 51,
-                endAt: Utils\Utils::parseDateTime('2024-03-13T02:35:14.918Z'),
-                id: 'aacded06-bb11-4d71-96b9-e5cf0c8e8a6b',
+                endAt: Utils\Utils::parseDateTime('2024-03-14T01:56:27.095Z'),
+                id: '90753278-6630-4382-8843-170009a1bf33',
                 isPaid: false,
                 name: 'Lunch',
-                startAt: Utils\Utils::parseDateTime('2023-11-23T06:50:21.432Z'),
+                startAt: Utils\Utils::parseDateTime('2023-11-24T03:27:17.210Z'),
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2021-08-10T19:43:18.452Z'),
         currency: 'EUR',
         declaredTipsAmount: 54,
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2024-05-22T22:40:53.704Z'),
+        endAt: Utils\Utils::parseDateTime('2024-05-23T23:47:06.029Z'),
         hourlyRate: 16,
         hours: 10,
-        id: '10d6f681-745d-419c-a7b5-bec88178935b',
+        id: 'a1f8de9d-f5f4-4718-8fe1-bf2524bebbe0',
         jobName: 'Human Accountability Administrator',
         metadata: [],
         nonCashTipsAmount: 167,
-        startAt: Utils\Utils::parseDateTime('2021-11-13T19:23:09.253Z'),
+        startAt: Utils\Utils::parseDateTime('2021-11-13T21:43:57.151Z'),
         status: Shared\HrisAttendanceStatus::Open,
         timezone: 'Africa/Ouagadougou',
-        updatedAt: Utils\Utils::parseDateTime('2022-01-24T17:51:17.476Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-24T21:58:43.261Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3329,7 +3329,7 @@ if ($response->hrisAttendance !== null) {
 
 ## patchHrisBankaccount
 
-Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3360,7 +3360,7 @@ $request = new Operations\PatchHrisBankaccountRequest(
         createdAt: Utils\Utils::parseDateTime('2019-11-16T16:43:45.976Z'),
         currency: 'USD',
         holderName: 'Rafaela Romaguera',
-        id: '89d5158c-2fa8-4023-b22b-c8b55317b1af',
+        id: '9ae07963-4561-4448-9ca6-6a3b1b87171a',
         isPrimary: true,
         metadata: [],
         name: 'Rafaela Romaguera - Checking',
@@ -3368,7 +3368,7 @@ $request = new Operations\PatchHrisBankaccountRequest(
         routingNumber: '021172195',
         splitAmount: 98,
         splitType: Shared\SplitType::Percentage,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-16T11:53:21.984Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-18T03:04:14.452Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3401,7 +3401,7 @@ if ($response->hrisBankaccount !== null) {
 
 ## patchHrisBenefit
 
-Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3433,13 +3433,13 @@ $request = new Operations\PatchHrisBenefitRequest(
         employerContributionMaxAmount: 179093,
         employerContributionType: Shared\EmployerContributionType::Percentage,
         frequency: Shared\HrisBenefitFrequency::Month,
-        id: '4bb86a17-c92f-4568-9598-e6ea6ef97697',
+        id: 'd08b0686-8c29-4f18-8bec-337e2c8d798f',
         isActive: false,
         metadata: [],
         name: 'Unbranded Wooden Keyboard',
         tax: Shared\Tax::PreTax,
         type: Shared\HrisBenefitType::EmployerTaxContribution,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-08T16:34:52.998Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-10T06:48:42.504Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3472,7 +3472,7 @@ if ($response->hrisBenefit !== null) {
 
 ## patchHrisCompany
 
-Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3504,11 +3504,11 @@ $request = new Operations\PatchHrisCompanyRequest(
             regionCode: 'DE',
         ),
         createdAt: Utils\Utils::parseDateTime('2021-05-02T22:27:38.970Z'),
-        id: 'afebea7d-dbc3-4f0b-930b-da2ad4dd24da',
+        id: '0b77830c-6279-4579-949e-c940ef9bd8aa',
         legalName: 'Robel LLC LLC',
         metadata: [],
         name: 'Robel LLC',
-        updatedAt: Utils\Utils::parseDateTime('2026-12-04T07:03:51.002Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-06T07:02:37.076Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3541,7 +3541,7 @@ if ($response->hrisCompany !== null) {
 
 ## patchHrisDeduction
 
-Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3571,15 +3571,15 @@ $request = new Operations\PatchHrisDeductionRequest(
         employerType: Shared\EmployerType::Percentage,
         frequency: Shared\HrisDeductionFrequency::OneTime,
         garnishmentType: Shared\GarnishmentType::ChildSupport,
-        id: 'ec79b7ee-9a1b-4b62-b7f0-bbe3a7ce3149',
+        id: '21ecb9e5-968b-48f1-8a7d-b120dae09511',
         isActive: true,
         loanIdentifier: '9M6VMN15',
         maxAmount: 21794,
         metadata: [],
         notes: 'Tepidus colligo.',
-        startAt: Utils\Utils::parseDateTime('2025-04-27T16:31:39.645Z'),
+        startAt: Utils\Utils::parseDateTime('2025-04-29T05:17:00.241Z'),
         type: Shared\HrisDeductionType::Fixed,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-26T08:03:09.332Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-27T13:45:11.368Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3612,7 +3612,7 @@ if ($response->hrisDeduction !== null) {
 
 ## patchHrisDevice
 
-Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3643,7 +3643,7 @@ $request = new Operations\PatchHrisDeviceRequest(
         hasHdEncrypted: true,
         hasPasswordManager: true,
         hasScreenlock: false,
-        id: '92f844f5-eda5-457f-8636-e9cc83f29083',
+        id: 'da81da7a-db4b-4a2d-b561-9b43fc261d12',
         isMissing: false,
         manufacturer: 'Erdman - Huels',
         metadata: [],
@@ -3651,7 +3651,7 @@ $request = new Operations\PatchHrisDeviceRequest(
         name: 'nedra-laptop',
         os: 'program',
         osVersion: '4.14.16',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-09T20:02:19.999Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-10T22:45:36.193Z'),
         version: '2.15.16',
     ),
     connectionId: '<id>',
@@ -3685,7 +3685,7 @@ if ($response->hrisDevice !== null) {
 
 ## patchHrisDocument
 
-Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3711,10 +3711,10 @@ $request = new Operations\PatchHrisDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-27T11:47:26.086Z'),
         documentUrl: 'https://important-puppet.biz/',
         filename: 'soupy_traditionalism.map',
-        id: '91d370d6-cceb-4d2a-8c78-13633542b6a7',
+        id: 'cd6cc84d-a6e4-4674-bfd7-cf6fa7eb9751',
         metadata: [],
         type: Shared\HrisDocumentType::Policy,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-22T21:18:08.109Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-24T09:09:08.230Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3747,7 +3747,7 @@ if ($response->hrisDocument !== null) {
 
 ## patchHrisEarning
 
-Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3774,12 +3774,12 @@ $request = new Operations\PatchHrisEarningRequest(
         createdAt: Utils\Utils::parseDateTime('2019-01-26T12:44:52.326Z'),
         currency: 'USD',
         frequency: Shared\HrisEarningFrequency::Semimonthly,
-        id: '5db7149f-fb58-404b-a4ec-54bf3706c423',
+        id: '4c22e959-efed-4a0d-b06b-ae36e032e64c',
         metadata: [],
         notes: 'Beatae degusto decipio volo sum.',
-        startAt: Utils\Utils::parseDateTime('2022-08-20T05:24:33.668Z'),
+        startAt: Utils\Utils::parseDateTime('2022-08-21T03:13:07.214Z'),
         status: Shared\HrisEarningStatus::Ended,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-16T11:39:58.648Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-16T18:07:58.071Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3812,7 +3812,7 @@ if ($response->hrisEarning !== null) {
 
 ## patchHrisEmployee
 
-Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3873,7 +3873,7 @@ $request = new Operations\PatchHrisEmployeeRequest(
         gender: Shared\HrisEmployeeGender::Trans,
         hasMfa: false,
         hiredAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        id: 'a63a5985-8cfe-4c87-9624-d105dced1c9d',
+        id: 'ab52ad38-a8a3-4161-a630-37fb347e86f1',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
         isI9Verified: false,
         jobLevel: 'Intermediate',
@@ -3887,7 +3887,7 @@ $request = new Operations\PatchHrisEmployeeRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\HrisMetadataFormat::Text,
-                id: '4965b8fe-bd93-4999-884d-b52ff78fe343',
+                id: 'ea93c0c2-1bc0-4282-a354-b00e9778b461',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'abundans',
@@ -3924,7 +3924,7 @@ $request = new Operations\PatchHrisEmployeeRequest(
         timeoffDaysUsed: 11,
         timezone: 'America/Nome',
         title: 'Corporate Functionality Executive',
-        updatedAt: Utils\Utils::parseDateTime('2023-11-30T15:08:12.663Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-01T19:08:13.191Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -3957,7 +3957,7 @@ if ($response->hrisEmployee !== null) {
 
 ## patchHrisGroup
 
-Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3982,12 +3982,12 @@ $request = new Operations\PatchHrisGroupRequest(
     hrisGroup: new Shared\HrisGroup(
         createdAt: Utils\Utils::parseDateTime('2023-11-01T13:13:40.714Z'),
         description: 'Umbra comptus temporibus.',
-        id: '0fb3a024-3286-4365-93f0-2cf24663f9bf',
+        id: '65f39f7e-26a0-4ef6-8ba9-8eb71080f0e0',
         isActive: false,
         metadata: [],
         name: 'Computers',
         type: Shared\HrisGroupType::Branch,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-09T22:56:05.443Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-11T16:26:40.624Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4020,7 +4020,7 @@ if ($response->hrisGroup !== null) {
 
 ## patchHrisJob
 
-Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4047,11 +4047,11 @@ $request = new Operations\PatchHrisJobRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-28T01:13:19.491Z'),
         description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
         employmentType: Shared\HrisJobEmploymentType::Freelance,
-        id: '59c463e8-ed90-4505-9af4-c98ed225dee9',
+        id: '83c73224-148f-41e9-b20b-86c06db8bc3e',
         isActive: false,
         metadata: [],
         name: 'Customer Security Assistant',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-20T17:13:38.008Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-21T11:26:45.205Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4084,7 +4084,7 @@ if ($response->hrisJob !== null) {
 
 ## patchHrisLocation
 
-Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4119,7 +4119,7 @@ $request = new Operations\PatchHrisLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2021-07-18T10:32:01.414Z'),
         currency: 'ALL',
         description: 'Accendo sophismata verus.',
-        id: '4957e0b8-7bbe-4983-9ed4-16085ff3b63f',
+        id: '32599b6a-4890-48ef-b955-0cf473e6c361',
         isActive: false,
         isHq: true,
         languageLocale: 'it',
@@ -4140,7 +4140,7 @@ $request = new Operations\PatchHrisLocationRequest(
             ),
         ],
         timezone: 'America/Toronto',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-11T22:38:13.897Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-12T16:18:00.301Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4173,7 +4173,7 @@ if ($response->hrisLocation !== null) {
 
 ## patchHrisTaxonomy
 
-Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4203,13 +4203,13 @@ $request = new Operations\PatchHrisTaxonomyRequest(
         createdAt: Utils\Utils::parseDateTime('2022-06-23T02:10:00.789Z'),
         description: 'Ea commodo turbo.',
         domain: 'Music',
-        id: '9a403a8e-c4df-4f84-81a5-4fe1b415e791',
+        id: '73b03c00-e3a4-4f56-b242-ace3106e8434',
         isActive: false,
         metadata: [],
         name: 'Chief Accountability Representative',
         subcategory: 'Granite',
         type: Shared\HrisTaxonomyType::Knowledge,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-10T13:37:37.650Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-11T00:00:59.819Z'),
         url: 'https://happy-go-lucky-devastation.com',
     ),
     connectionId: '<id>',
@@ -4243,7 +4243,7 @@ if ($response->hrisTaxonomy !== null) {
 
 ## patchHrisTaxwithholding
 
-Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4273,7 +4273,7 @@ $request = new Operations\PatchHrisTaxwithholdingRequest(
         extraWithholdingAmount: 10,
         filingStatus: Shared\FilingStatus::QualifyingSurvivor,
         form: Shared\Form::StateForm,
-        id: '0347da96-688b-4026-91d9-d646b3de5614',
+        id: '6db1b33a-eaec-451c-aec0-fa9e383cbdc4',
         isExempt: false,
         isResident: true,
         jurisdiction: 'MI',
@@ -4281,7 +4281,7 @@ $request = new Operations\PatchHrisTaxwithholdingRequest(
         metadata: [],
         overrideAmount: 19,
         overrideType: Shared\OverrideType::FixedAmount,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-27T08:49:59.749Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-29T07:34:12.792Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -4314,7 +4314,7 @@ if ($response->hrisTaxwithholding !== null) {
 
 ## patchHrisTimeoff
 
-Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4337,7 +4337,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchHrisTimeoffRequest(
     hrisTimeoff: new Shared\HrisTimeoff(
-        approvedAt: Utils\Utils::parseDateTime('2022-02-27T16:52:30.949Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-02-27T20:32:18.054Z'),
         attachments: [
             new Shared\HrisAttachment(
                 contentType: 'application/pdf',
@@ -4351,16 +4351,16 @@ $request = new Operations\PatchHrisTimeoffRequest(
         createdAt: Utils\Utils::parseDateTime('2021-10-06T18:00:20.615Z'),
         duration: 4,
         durationType: Shared\DurationType::Day,
-        endAt: Utils\Utils::parseDateTime('2025-02-03T05:09:28.160Z'),
-        id: '92648245-0e61-4b9d-ab29-1c1121c15bb6',
+        endAt: Utils\Utils::parseDateTime('2025-02-04T12:05:13.327Z'),
+        id: 'f53e6e79-5d61-4e02-b631-aa58f143c43e',
         isPaid: true,
         metadata: [],
         originalType: 'blandior ventus',
         reason: 'tam',
-        startAt: Utils\Utils::parseDateTime('2023-09-26T09:59:27.739Z'),
+        startAt: Utils\Utils::parseDateTime('2023-09-27T04:18:14.243Z'),
         status: Shared\HrisTimeoffStatus::Denied,
         type: Shared\HrisTimeoffType::InLieu,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-21T11:01:14.277Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T18:20:30.454Z'),
         userId: '<id>',
     ),
     connectionId: '<id>',
@@ -4394,7 +4394,7 @@ if ($response->hrisTimeoff !== null) {
 
 ## patchHrisTimeshift
 
-Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4417,7 +4417,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-10T19:41:35.787Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-11T15:48:58.424Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -4429,13 +4429,13 @@ $request = new Operations\PatchHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-22T12:17:27.896Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-24T12:08:06.153Z'),
         hours: 6,
-        id: '158fa083-8241-4670-8f15-2e0788abeff1',
+        id: 'f46bd5e4-1aeb-46f8-bf81-487821e2d303',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-13T10:47:25.411Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-17T12:24:44.347Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-14T13:25:35.332Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-18T01:38:17.316Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5284,7 +5284,7 @@ if ($response->statusCode === 200) {
 
 ## updateHrisAttendance
 
-Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5315,32 +5315,32 @@ $request = new Operations\UpdateHrisAttendanceRequest(
             region: 'Vermont',
             regionCode: 'MI',
         ),
-        approvedAt: Utils\Utils::parseDateTime('2021-09-20T18:45:50.857Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-09-20T19:46:33.780Z'),
         breaks: [
             new Shared\HrisAttendanceBreak(
                 durationMinutes: 51,
-                endAt: Utils\Utils::parseDateTime('2024-03-13T02:35:14.918Z'),
-                id: 'aacded06-bb11-4d71-96b9-e5cf0c8e8a6b',
+                endAt: Utils\Utils::parseDateTime('2024-03-14T01:56:27.095Z'),
+                id: '90753278-6630-4382-8843-170009a1bf33',
                 isPaid: false,
                 name: 'Lunch',
-                startAt: Utils\Utils::parseDateTime('2023-11-23T06:50:21.432Z'),
+                startAt: Utils\Utils::parseDateTime('2023-11-24T03:27:17.210Z'),
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2021-08-10T19:43:18.452Z'),
         currency: 'EUR',
         declaredTipsAmount: 54,
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2024-05-22T22:40:53.704Z'),
+        endAt: Utils\Utils::parseDateTime('2024-05-23T23:47:06.029Z'),
         hourlyRate: 16,
         hours: 10,
-        id: '10d6f681-745d-419c-a7b5-bec88178935b',
+        id: 'a1f8de9d-f5f4-4718-8fe1-bf2524bebbe0',
         jobName: 'Human Accountability Administrator',
         metadata: [],
         nonCashTipsAmount: 167,
-        startAt: Utils\Utils::parseDateTime('2021-11-13T19:23:09.253Z'),
+        startAt: Utils\Utils::parseDateTime('2021-11-13T21:43:57.151Z'),
         status: Shared\HrisAttendanceStatus::Open,
         timezone: 'Africa/Ouagadougou',
-        updatedAt: Utils\Utils::parseDateTime('2022-01-24T17:51:17.476Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-24T21:58:43.261Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5373,7 +5373,7 @@ if ($response->hrisAttendance !== null) {
 
 ## updateHrisBankaccount
 
-Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5404,7 +5404,7 @@ $request = new Operations\UpdateHrisBankaccountRequest(
         createdAt: Utils\Utils::parseDateTime('2019-11-16T16:43:45.976Z'),
         currency: 'USD',
         holderName: 'Rafaela Romaguera',
-        id: '89d5158c-2fa8-4023-b22b-c8b55317b1af',
+        id: '9ae07963-4561-4448-9ca6-6a3b1b87171a',
         isPrimary: true,
         metadata: [],
         name: 'Rafaela Romaguera - Checking',
@@ -5412,7 +5412,7 @@ $request = new Operations\UpdateHrisBankaccountRequest(
         routingNumber: '021172195',
         splitAmount: 98,
         splitType: Shared\SplitType::Percentage,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-16T11:53:21.984Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-18T03:04:14.452Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5445,7 +5445,7 @@ if ($response->hrisBankaccount !== null) {
 
 ## updateHrisBenefit
 
-Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5477,13 +5477,13 @@ $request = new Operations\UpdateHrisBenefitRequest(
         employerContributionMaxAmount: 179093,
         employerContributionType: Shared\EmployerContributionType::Percentage,
         frequency: Shared\HrisBenefitFrequency::Month,
-        id: '4bb86a17-c92f-4568-9598-e6ea6ef97697',
+        id: 'd08b0686-8c29-4f18-8bec-337e2c8d798f',
         isActive: false,
         metadata: [],
         name: 'Unbranded Wooden Keyboard',
         tax: Shared\Tax::PreTax,
         type: Shared\HrisBenefitType::EmployerTaxContribution,
-        updatedAt: Utils\Utils::parseDateTime('2025-08-08T16:34:52.998Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-10T06:48:42.504Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5516,7 +5516,7 @@ if ($response->hrisBenefit !== null) {
 
 ## updateHrisCompany
 
-Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5548,11 +5548,11 @@ $request = new Operations\UpdateHrisCompanyRequest(
             regionCode: 'DE',
         ),
         createdAt: Utils\Utils::parseDateTime('2021-05-02T22:27:38.970Z'),
-        id: 'afebea7d-dbc3-4f0b-930b-da2ad4dd24da',
+        id: '0b77830c-6279-4579-949e-c940ef9bd8aa',
         legalName: 'Robel LLC LLC',
         metadata: [],
         name: 'Robel LLC',
-        updatedAt: Utils\Utils::parseDateTime('2026-12-04T07:03:51.002Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-06T07:02:37.076Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5585,7 +5585,7 @@ if ($response->hrisCompany !== null) {
 
 ## updateHrisDeduction
 
-Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5615,15 +5615,15 @@ $request = new Operations\UpdateHrisDeductionRequest(
         employerType: Shared\EmployerType::Percentage,
         frequency: Shared\HrisDeductionFrequency::OneTime,
         garnishmentType: Shared\GarnishmentType::ChildSupport,
-        id: 'ec79b7ee-9a1b-4b62-b7f0-bbe3a7ce3149',
+        id: '21ecb9e5-968b-48f1-8a7d-b120dae09511',
         isActive: true,
         loanIdentifier: '9M6VMN15',
         maxAmount: 21794,
         metadata: [],
         notes: 'Tepidus colligo.',
-        startAt: Utils\Utils::parseDateTime('2025-04-27T16:31:39.645Z'),
+        startAt: Utils\Utils::parseDateTime('2025-04-29T05:17:00.241Z'),
         type: Shared\HrisDeductionType::Fixed,
-        updatedAt: Utils\Utils::parseDateTime('2024-04-26T08:03:09.332Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-04-27T13:45:11.368Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5656,7 +5656,7 @@ if ($response->hrisDeduction !== null) {
 
 ## updateHrisDevice
 
-Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5687,7 +5687,7 @@ $request = new Operations\UpdateHrisDeviceRequest(
         hasHdEncrypted: true,
         hasPasswordManager: true,
         hasScreenlock: false,
-        id: '92f844f5-eda5-457f-8636-e9cc83f29083',
+        id: 'da81da7a-db4b-4a2d-b561-9b43fc261d12',
         isMissing: false,
         manufacturer: 'Erdman - Huels',
         metadata: [],
@@ -5695,7 +5695,7 @@ $request = new Operations\UpdateHrisDeviceRequest(
         name: 'nedra-laptop',
         os: 'program',
         osVersion: '4.14.16',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-09T20:02:19.999Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-10T22:45:36.193Z'),
         version: '2.15.16',
     ),
     connectionId: '<id>',
@@ -5729,7 +5729,7 @@ if ($response->hrisDevice !== null) {
 
 ## updateHrisDocument
 
-Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5755,10 +5755,10 @@ $request = new Operations\UpdateHrisDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-27T11:47:26.086Z'),
         documentUrl: 'https://important-puppet.biz/',
         filename: 'soupy_traditionalism.map',
-        id: '91d370d6-cceb-4d2a-8c78-13633542b6a7',
+        id: 'cd6cc84d-a6e4-4674-bfd7-cf6fa7eb9751',
         metadata: [],
         type: Shared\HrisDocumentType::Policy,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-22T21:18:08.109Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-24T09:09:08.230Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5791,7 +5791,7 @@ if ($response->hrisDocument !== null) {
 
 ## updateHrisEarning
 
-Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5818,12 +5818,12 @@ $request = new Operations\UpdateHrisEarningRequest(
         createdAt: Utils\Utils::parseDateTime('2019-01-26T12:44:52.326Z'),
         currency: 'USD',
         frequency: Shared\HrisEarningFrequency::Semimonthly,
-        id: '5db7149f-fb58-404b-a4ec-54bf3706c423',
+        id: '4c22e959-efed-4a0d-b06b-ae36e032e64c',
         metadata: [],
         notes: 'Beatae degusto decipio volo sum.',
-        startAt: Utils\Utils::parseDateTime('2022-08-20T05:24:33.668Z'),
+        startAt: Utils\Utils::parseDateTime('2022-08-21T03:13:07.214Z'),
         status: Shared\HrisEarningStatus::Ended,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-16T11:39:58.648Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-16T18:07:58.071Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -5856,7 +5856,7 @@ if ($response->hrisEarning !== null) {
 
 ## updateHrisEmployee
 
-Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5917,7 +5917,7 @@ $request = new Operations\UpdateHrisEmployeeRequest(
         gender: Shared\HrisEmployeeGender::Trans,
         hasMfa: false,
         hiredAt: Utils\Utils::parseDateTime('2019-09-16T15:08:53.262Z'),
-        id: 'a63a5985-8cfe-4c87-9624-d105dced1c9d',
+        id: 'ab52ad38-a8a3-4161-a630-37fb347e86f1',
         imageUrl: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
         isI9Verified: false,
         jobLevel: 'Intermediate',
@@ -5931,7 +5931,7 @@ $request = new Operations\UpdateHrisEmployeeRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\HrisMetadataFormat::Text,
-                id: '4965b8fe-bd93-4999-884d-b52ff78fe343',
+                id: 'ea93c0c2-1bc0-4282-a354-b00e9778b461',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'abundans',
@@ -5968,7 +5968,7 @@ $request = new Operations\UpdateHrisEmployeeRequest(
         timeoffDaysUsed: 11,
         timezone: 'America/Nome',
         title: 'Corporate Functionality Executive',
-        updatedAt: Utils\Utils::parseDateTime('2023-11-30T15:08:12.663Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-01T19:08:13.191Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -6001,7 +6001,7 @@ if ($response->hrisEmployee !== null) {
 
 ## updateHrisGroup
 
-Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6026,12 +6026,12 @@ $request = new Operations\UpdateHrisGroupRequest(
     hrisGroup: new Shared\HrisGroup(
         createdAt: Utils\Utils::parseDateTime('2023-11-01T13:13:40.714Z'),
         description: 'Umbra comptus temporibus.',
-        id: '0fb3a024-3286-4365-93f0-2cf24663f9bf',
+        id: '65f39f7e-26a0-4ef6-8ba9-8eb71080f0e0',
         isActive: false,
         metadata: [],
         name: 'Computers',
         type: Shared\HrisGroupType::Branch,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-09T22:56:05.443Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-11T16:26:40.624Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -6064,7 +6064,7 @@ if ($response->hrisGroup !== null) {
 
 ## updateHrisJob
 
-Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6091,11 +6091,11 @@ $request = new Operations\UpdateHrisJobRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-28T01:13:19.491Z'),
         description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
         employmentType: Shared\HrisJobEmploymentType::Freelance,
-        id: '59c463e8-ed90-4505-9af4-c98ed225dee9',
+        id: '83c73224-148f-41e9-b20b-86c06db8bc3e',
         isActive: false,
         metadata: [],
         name: 'Customer Security Assistant',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-20T17:13:38.008Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-21T11:26:45.205Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -6128,7 +6128,7 @@ if ($response->hrisJob !== null) {
 
 ## updateHrisLocation
 
-Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6163,7 +6163,7 @@ $request = new Operations\UpdateHrisLocationRequest(
         createdAt: Utils\Utils::parseDateTime('2021-07-18T10:32:01.414Z'),
         currency: 'ALL',
         description: 'Accendo sophismata verus.',
-        id: '4957e0b8-7bbe-4983-9ed4-16085ff3b63f',
+        id: '32599b6a-4890-48ef-b955-0cf473e6c361',
         isActive: false,
         isHq: true,
         languageLocale: 'it',
@@ -6184,7 +6184,7 @@ $request = new Operations\UpdateHrisLocationRequest(
             ),
         ],
         timezone: 'America/Toronto',
-        updatedAt: Utils\Utils::parseDateTime('2023-07-11T22:38:13.897Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-12T16:18:00.301Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -6217,7 +6217,7 @@ if ($response->hrisLocation !== null) {
 
 ## updateHrisTaxonomy
 
-Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6247,13 +6247,13 @@ $request = new Operations\UpdateHrisTaxonomyRequest(
         createdAt: Utils\Utils::parseDateTime('2022-06-23T02:10:00.789Z'),
         description: 'Ea commodo turbo.',
         domain: 'Music',
-        id: '9a403a8e-c4df-4f84-81a5-4fe1b415e791',
+        id: '73b03c00-e3a4-4f56-b242-ace3106e8434',
         isActive: false,
         metadata: [],
         name: 'Chief Accountability Representative',
         subcategory: 'Granite',
         type: Shared\HrisTaxonomyType::Knowledge,
-        updatedAt: Utils\Utils::parseDateTime('2023-06-10T13:37:37.650Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-11T00:00:59.819Z'),
         url: 'https://happy-go-lucky-devastation.com',
     ),
     connectionId: '<id>',
@@ -6287,7 +6287,7 @@ if ($response->hrisTaxonomy !== null) {
 
 ## updateHrisTaxwithholding
 
-Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6317,7 +6317,7 @@ $request = new Operations\UpdateHrisTaxwithholdingRequest(
         extraWithholdingAmount: 10,
         filingStatus: Shared\FilingStatus::QualifyingSurvivor,
         form: Shared\Form::StateForm,
-        id: '0347da96-688b-4026-91d9-d646b3de5614',
+        id: '6db1b33a-eaec-451c-aec0-fa9e383cbdc4',
         isExempt: false,
         isResident: true,
         jurisdiction: 'MI',
@@ -6325,7 +6325,7 @@ $request = new Operations\UpdateHrisTaxwithholdingRequest(
         metadata: [],
         overrideAmount: 19,
         overrideType: Shared\OverrideType::FixedAmount,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-27T08:49:59.749Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-29T07:34:12.792Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -6358,7 +6358,7 @@ if ($response->hrisTaxwithholding !== null) {
 
 ## updateHrisTimeoff
 
-Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6381,7 +6381,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateHrisTimeoffRequest(
     hrisTimeoff: new Shared\HrisTimeoff(
-        approvedAt: Utils\Utils::parseDateTime('2022-02-27T16:52:30.949Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-02-27T20:32:18.054Z'),
         attachments: [
             new Shared\HrisAttachment(
                 contentType: 'application/pdf',
@@ -6395,16 +6395,16 @@ $request = new Operations\UpdateHrisTimeoffRequest(
         createdAt: Utils\Utils::parseDateTime('2021-10-06T18:00:20.615Z'),
         duration: 4,
         durationType: Shared\DurationType::Day,
-        endAt: Utils\Utils::parseDateTime('2025-02-03T05:09:28.160Z'),
-        id: '92648245-0e61-4b9d-ab29-1c1121c15bb6',
+        endAt: Utils\Utils::parseDateTime('2025-02-04T12:05:13.327Z'),
+        id: 'f53e6e79-5d61-4e02-b631-aa58f143c43e',
         isPaid: true,
         metadata: [],
         originalType: 'blandior ventus',
         reason: 'tam',
-        startAt: Utils\Utils::parseDateTime('2023-09-26T09:59:27.739Z'),
+        startAt: Utils\Utils::parseDateTime('2023-09-27T04:18:14.243Z'),
         status: Shared\HrisTimeoffStatus::Denied,
         type: Shared\HrisTimeoffType::InLieu,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-21T11:01:14.277Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T18:20:30.454Z'),
         userId: '<id>',
     ),
     connectionId: '<id>',
@@ -6438,7 +6438,7 @@ if ($response->hrisTimeoff !== null) {
 
 ## updateHrisTimeshift
 
-Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -6461,7 +6461,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateHrisTimeshiftRequest(
     hrisTimeshift: new Shared\HrisTimeshift(
-        approvedAt: Utils\Utils::parseDateTime('2022-08-10T19:41:35.787Z'),
+        approvedAt: Utils\Utils::parseDateTime('2022-08-11T15:48:58.424Z'),
         compensation: [
             new Shared\HrisCompensation(
                 amount: 76761,
@@ -6473,13 +6473,13 @@ $request = new Operations\UpdateHrisTimeshiftRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2019-07-01T23:53:15.738Z'),
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2026-11-22T12:17:27.896Z'),
+        endAt: Utils\Utils::parseDateTime('2026-11-24T12:08:06.153Z'),
         hours: 6,
-        id: '158fa083-8241-4670-8f15-2e0788abeff1',
+        id: 'f46bd5e4-1aeb-46f8-bf81-487821e2d303',
         isApproved: false,
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-08-13T10:47:25.411Z'),
-        updatedAt: Utils\Utils::parseDateTime('2021-07-17T12:24:44.347Z'),
+        startAt: Utils\Utils::parseDateTime('2023-08-14T13:25:35.332Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-07-18T01:38:17.316Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

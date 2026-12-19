@@ -33,7 +33,7 @@
 
 ## createAtsDocument
 
-Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Returns the created AtsDocument.
+Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsDocument.
 
 ### Example Usage
 
@@ -59,10 +59,10 @@ $request = new Operations\CreateAtsDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2021-08-20T08:00:27.437Z'),
         documentUrl: 'https://thin-video.org/',
         filename: 'reggie_langosh_resume.pdf',
-        id: '7505fbbf-43c5-451a-9fa7-25e6405f1198',
+        id: '96827015-0d11-4bb1-adfa-cc40fbd272d6',
         metadata: [],
         type: Shared\AtsDocumentType::CoverLetter,
-        updatedAt: Utils\Utils::parseDateTime('2022-12-21T12:11:43.266Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-12-22T00:18:53.067Z'),
     ),
     connectionId: '<id>',
 );
@@ -94,7 +94,7 @@ if ($response->atsDocument !== null) {
 
 ## createHealthcareDocument
 
-Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Returns the created HealthcareDocument.
+Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareDocument.
 
 ### Example Usage
 
@@ -128,7 +128,7 @@ $request = new Operations\CreateHealthcareDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2023-07-16T04:00:25.853Z'),
         documentUrl: 'https://noxious-abacus.biz/',
         filename: 'quip.eot',
-        id: 'b9036308-98fa-411b-afaa-faebfe668a9c',
+        id: '110c25e0-0919-4619-a1d7-71f4029bb7d0',
         isAiGenerated: false,
         isDraft: false,
         metadata: [],
@@ -136,7 +136,7 @@ $request = new Operations\CreateHealthcareDocumentRequest(
         name: 'History and physical',
         status: Shared\HealthcareDocumentStatus::Superseded,
         type: Shared\HealthcareDocumentType::ConsultationNote,
-        updatedAt: Utils\Utils::parseDateTime('2025-01-21T01:30:04.244Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-01-21T22:56:09.056Z'),
     ),
     connectionId: '<id>',
 );
@@ -168,7 +168,7 @@ if ($response->healthcareDocument !== null) {
 
 ## createHrisDocument
 
-Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Returns the created HrisDocument.
+Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDocument.
 
 ### Example Usage
 
@@ -194,10 +194,10 @@ $request = new Operations\CreateHrisDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-27T11:47:26.086Z'),
         documentUrl: 'https://important-puppet.biz/',
         filename: 'soupy_traditionalism.map',
-        id: '928d4c84-8495-4529-85e2-845ebea3c0d2',
+        id: '2e33258f-2f69-4bf9-a61e-3cebf81871ae',
         metadata: [],
         type: Shared\HrisDocumentType::Policy,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-22T21:18:08.105Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-24T09:09:08.224Z'),
     ),
     connectionId: '<id>',
 );
@@ -229,7 +229,7 @@ if ($response->hrisDocument !== null) {
 
 ## createPlmDocument
 
-Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Returns the created PlmDocument.
+Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmDocument.
 
 ### Example Usage
 
@@ -254,9 +254,9 @@ $request = new Operations\CreatePlmDocumentRequest(
     plmDocument: new Shared\PlmDocument(
         createdAt: Utils\Utils::parseDateTime('2020-10-16T01:44:30.293Z'),
         fileIds: [],
-        id: '65e5d1c1-809a-48fb-a240-64aebe001a5d',
+        id: '1dfb08f6-4743-47d3-8733-39de1f92db9a',
         lifecycleState: 'Under Review',
-        masterIdentifier: '631e759d-861d-4525-9196-15ae772e3460',
+        masterIdentifier: '1bac6a4d-22a2-4875-9339-2a07aba92849',
         metadata: [],
         name: 'Procedure going',
         number: 'DOC-086886',
@@ -264,7 +264,7 @@ $request = new Operations\CreatePlmDocumentRequest(
         revision: 'C',
         status: Shared\PlmDocumentStatus::InReview,
         type: Shared\PlmDocumentType::Procedure,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-10T02:42:48.499Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-12T01:32:12.350Z'),
         url: 'https://young-corporation.name',
     ),
     connectionId: '<id>',
@@ -297,7 +297,7 @@ if ($response->plmDocument !== null) {
 
 ## createSigningDocument
 
-Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Returns the created SigningDocument.
+Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
 
 ### Example Usage
 
@@ -323,12 +323,12 @@ $request = new Operations\CreateSigningDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2021-05-02T09:35:23.679Z'),
         description: 'Unus ventosus caries vito spiritus patria ver.',
         expiresAt: Utils\Utils::parseDateTime('2021-06-04T01:21:34.949Z'),
-        id: '23869ab3-a6cd-4e4d-8001-ebc2a909dd8d',
+        id: 'fb156697-50f6-4a0b-83e3-f235ba10000a',
         metadata: [],
         name: 'Friesen, Casper and Blanda NDA',
-        sentAt: Utils\Utils::parseDateTime('2022-07-11T13:39:46.346Z'),
+        sentAt: Utils\Utils::parseDateTime('2022-07-11T23:53:17.906Z'),
         status: Shared\SigningDocumentStatus::Draft,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-18T02:54:06.383Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T17:11:46.589Z'),
     ),
     connectionId: '<id>',
 );
@@ -865,7 +865,7 @@ if ($response->signingDocuments !== null) {
 
 ## patchAtsDocument
 
-Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -891,10 +891,10 @@ $request = new Operations\PatchAtsDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2021-08-20T08:00:27.437Z'),
         documentUrl: 'https://thin-video.org/',
         filename: 'reggie_langosh_resume.pdf',
-        id: 'b0c445c6-2b22-455a-ad41-306bccf38d6a',
+        id: '516fa5a5-35e4-4e52-9822-f71cf417511e',
         metadata: [],
         type: Shared\AtsDocumentType::CoverLetter,
-        updatedAt: Utils\Utils::parseDateTime('2022-12-21T12:11:43.267Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-12-22T00:18:53.069Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -927,7 +927,7 @@ if ($response->atsDocument !== null) {
 
 ## patchHrisDocument
 
-Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -953,10 +953,10 @@ $request = new Operations\PatchHrisDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-27T11:47:26.086Z'),
         documentUrl: 'https://important-puppet.biz/',
         filename: 'soupy_traditionalism.map',
-        id: '91d370d6-cceb-4d2a-8c78-13633542b6a7',
+        id: 'cd6cc84d-a6e4-4674-bfd7-cf6fa7eb9751',
         metadata: [],
         type: Shared\HrisDocumentType::Policy,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-22T21:18:08.109Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-24T09:09:08.230Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -989,7 +989,7 @@ if ($response->hrisDocument !== null) {
 
 ## patchPlmDocument
 
-Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1014,9 +1014,9 @@ $request = new Operations\PatchPlmDocumentRequest(
     plmDocument: new Shared\PlmDocument(
         createdAt: Utils\Utils::parseDateTime('2020-10-16T01:44:30.293Z'),
         fileIds: [],
-        id: '55d8206b-dd17-4194-8a15-ddd4953f3e52',
+        id: 'e508e294-9bda-4ce6-8064-2552937efdc3',
         lifecycleState: 'Under Review',
-        masterIdentifier: 'bda67ce3-7a0c-45f6-8a6b-40351548a09c',
+        masterIdentifier: '87069310-ced3-4175-a735-221c6b2d9cb8',
         metadata: [],
         name: 'Procedure going',
         number: 'DOC-086886',
@@ -1024,7 +1024,7 @@ $request = new Operations\PatchPlmDocumentRequest(
         revision: 'C',
         status: Shared\PlmDocumentStatus::InReview,
         type: Shared\PlmDocumentType::Procedure,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-10T02:42:48.505Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-12T01:32:12.356Z'),
         url: 'https://young-corporation.name',
     ),
     connectionId: '<id>',
@@ -1058,7 +1058,7 @@ if ($response->plmDocument !== null) {
 
 ## patchSigningDocument
 
-Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1084,12 +1084,12 @@ $request = new Operations\PatchSigningDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2021-05-02T09:35:23.679Z'),
         description: 'Unus ventosus caries vito spiritus patria ver.',
         expiresAt: Utils\Utils::parseDateTime('2021-06-04T01:21:34.949Z'),
-        id: 'e290bcdb-4af0-4846-b1e3-de1f18e075a4',
+        id: 'bee7dc8f-a33e-48c4-901a-a97163b6765f',
         metadata: [],
         name: 'Friesen, Casper and Blanda NDA',
-        sentAt: Utils\Utils::parseDateTime('2022-07-11T13:39:46.347Z'),
+        sentAt: Utils\Utils::parseDateTime('2022-07-11T23:53:17.908Z'),
         status: Shared\SigningDocumentStatus::Draft,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-18T02:54:06.387Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T17:11:46.594Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1275,7 +1275,7 @@ if ($response->statusCode === 200) {
 
 ## updateAtsDocument
 
-Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1301,10 +1301,10 @@ $request = new Operations\UpdateAtsDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2021-08-20T08:00:27.437Z'),
         documentUrl: 'https://thin-video.org/',
         filename: 'reggie_langosh_resume.pdf',
-        id: 'b0c445c6-2b22-455a-ad41-306bccf38d6a',
+        id: '516fa5a5-35e4-4e52-9822-f71cf417511e',
         metadata: [],
         type: Shared\AtsDocumentType::CoverLetter,
-        updatedAt: Utils\Utils::parseDateTime('2022-12-21T12:11:43.267Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-12-22T00:18:53.069Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1337,7 +1337,7 @@ if ($response->atsDocument !== null) {
 
 ## updateHrisDocument
 
-Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1363,10 +1363,10 @@ $request = new Operations\UpdateHrisDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-27T11:47:26.086Z'),
         documentUrl: 'https://important-puppet.biz/',
         filename: 'soupy_traditionalism.map',
-        id: '91d370d6-cceb-4d2a-8c78-13633542b6a7',
+        id: 'cd6cc84d-a6e4-4674-bfd7-cf6fa7eb9751',
         metadata: [],
         type: Shared\HrisDocumentType::Policy,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-22T21:18:08.109Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-24T09:09:08.230Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1399,7 +1399,7 @@ if ($response->hrisDocument !== null) {
 
 ## updatePlmDocument
 
-Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1424,9 +1424,9 @@ $request = new Operations\UpdatePlmDocumentRequest(
     plmDocument: new Shared\PlmDocument(
         createdAt: Utils\Utils::parseDateTime('2020-10-16T01:44:30.293Z'),
         fileIds: [],
-        id: '55d8206b-dd17-4194-8a15-ddd4953f3e52',
+        id: 'e508e294-9bda-4ce6-8064-2552937efdc3',
         lifecycleState: 'Under Review',
-        masterIdentifier: 'bda67ce3-7a0c-45f6-8a6b-40351548a09c',
+        masterIdentifier: '87069310-ced3-4175-a735-221c6b2d9cb8',
         metadata: [],
         name: 'Procedure going',
         number: 'DOC-086886',
@@ -1434,7 +1434,7 @@ $request = new Operations\UpdatePlmDocumentRequest(
         revision: 'C',
         status: Shared\PlmDocumentStatus::InReview,
         type: Shared\PlmDocumentType::Procedure,
-        updatedAt: Utils\Utils::parseDateTime('2026-10-10T02:42:48.505Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-10-12T01:32:12.356Z'),
         url: 'https://young-corporation.name',
     ),
     connectionId: '<id>',
@@ -1468,7 +1468,7 @@ if ($response->plmDocument !== null) {
 
 ## updateSigningDocument
 
-Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1494,12 +1494,12 @@ $request = new Operations\UpdateSigningDocumentRequest(
         createdAt: Utils\Utils::parseDateTime('2021-05-02T09:35:23.679Z'),
         description: 'Unus ventosus caries vito spiritus patria ver.',
         expiresAt: Utils\Utils::parseDateTime('2021-06-04T01:21:34.949Z'),
-        id: 'e290bcdb-4af0-4846-b1e3-de1f18e075a4',
+        id: 'bee7dc8f-a33e-48c4-901a-a97163b6765f',
         metadata: [],
         name: 'Friesen, Casper and Blanda NDA',
-        sentAt: Utils\Utils::parseDateTime('2022-07-11T13:39:46.347Z'),
+        sentAt: Utils\Utils::parseDateTime('2022-07-11T23:53:17.908Z'),
         status: Shared\SigningDocumentStatus::Draft,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-18T02:54:06.387Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-19T17:11:46.594Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

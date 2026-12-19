@@ -47,7 +47,7 @@ class Payment
     /**
      * Create a link
      *
-     * Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Returns the created PaymentLink.
+     * Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentLink.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePaymentLinkRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePaymentLinkResponse
@@ -117,7 +117,7 @@ class Payment
     /**
      * Create a payment
      *
-     * Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider's API. Returns the created PaymentPayment.
+     * Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentPayment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePaymentPaymentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePaymentPaymentResponse
@@ -187,7 +187,7 @@ class Payment
     /**
      * Create a subscription
      *
-     * Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Returns the created PaymentSubscription.
+     * Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentSubscription.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePaymentSubscriptionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePaymentSubscriptionResponse
@@ -257,7 +257,7 @@ class Payment
     /**
      * Create a payment
      *
-     * Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+     * Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyPayment.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePropertyPaymentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePropertyPaymentResponse
@@ -1107,7 +1107,7 @@ class Payment
     /**
      * Update a link
      *
-     * Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+     * Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPaymentLinkRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPaymentLinkResponse
@@ -1177,7 +1177,7 @@ class Payment
     /**
      * Update a payment
      *
-     * Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body.
+     * Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPaymentPaymentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPaymentPaymentResponse
@@ -1247,7 +1247,7 @@ class Payment
     /**
      * Update a subscription
      *
-     * Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+     * Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPaymentSubscriptionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPaymentSubscriptionResponse
@@ -1317,7 +1317,7 @@ class Payment
     /**
      * Update a payment
      *
-     * Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+     * Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPropertyPaymentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPropertyPaymentResponse
@@ -1635,7 +1635,7 @@ class Payment
     /**
      * Update a link
      *
-     * Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+     * Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePaymentLinkRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePaymentLinkResponse
@@ -1705,7 +1705,7 @@ class Payment
     /**
      * Update a payment
      *
-     * Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body.
+     * Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePaymentPaymentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePaymentPaymentResponse
@@ -1775,7 +1775,7 @@ class Payment
     /**
      * Update a subscription
      *
-     * Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+     * Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePaymentSubscriptionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePaymentSubscriptionResponse
@@ -1845,7 +1845,7 @@ class Payment
     /**
      * Update a payment
      *
-     * Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+     * Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePropertyPaymentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePropertyPaymentResponse

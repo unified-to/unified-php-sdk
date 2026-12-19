@@ -21,7 +21,7 @@
 
 ## createMessagingChannel
 
-Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they are mapped to the provider's API. Returns the created MessagingChannel.
+Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MessagingChannel.
 
 ### Example Usage
 
@@ -47,13 +47,13 @@ $request = new Operations\CreateMessagingChannelRequest(
         createdAt: Utils\Utils::parseDateTime('2023-10-05T02:09:22.795Z'),
         description: 'Triduana tenuis.',
         hasSubchannels: true,
-        id: 'c0462355-bcff-4b7a-a836-f280126474a4',
+        id: '11d52c5e-ad29-42bb-82c5-3449897bf3f1',
         isActive: false,
         isPrivate: true,
         members: [],
         metadata: [],
         name: 'tutis',
-        updatedAt: Utils\Utils::parseDateTime('2026-07-09T17:36:34.465Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-11T11:16:08.993Z'),
         webUrl: 'https://blue-intent.biz',
     ),
     connectionId: '<id>',
@@ -86,7 +86,7 @@ if ($response->messagingChannel !== null) {
 
 ## createMessagingMessage
 
-Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they are mapped to the provider's API. Returns the created MessagingMessage.
+Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MessagingMessage.
 
 ### Example Usage
 
@@ -111,17 +111,17 @@ $request = new Operations\CreateMessagingMessageRequest(
     messagingMessage: new Shared\MessagingMessage(
         attachments: [
             new Shared\MessagingAttachment(
-                contentIdentifier: 'f2bcc645-3e50-4946-a499-4500c12fc8f6',
+                contentIdentifier: 'edebd314-4e7f-465d-9a86-d8774152a24d',
                 contentType: 'coaegresco',
                 downloadUrl: 'https://rotating-advertisement.org',
                 filename: 'super',
-                messageId: '17492421-db44-43a5-9389-98d953c6f3ec',
+                messageId: '4804bf37-54c7-4b3c-8fcd-9b4bee60139f',
                 size: 327,
             ),
         ],
         buttons: [
             new Shared\MessagingButton(
-                id: '2d2f124a-b47e-4591-a665-df06140e4711',
+                id: '59e7e766-2cf7-4fd1-ae0d-7545ba7f4e06',
                 text: 'comparo',
             ),
         ],
@@ -129,7 +129,7 @@ $request = new Operations\CreateMessagingMessageRequest(
         destinationMembers: [],
         hasChildren: true,
         hiddenMembers: [],
-        id: '17492421-db44-43a5-9389-98d953c6f3ec',
+        id: '4804bf37-54c7-4b3c-8fcd-9b4bee60139f',
         isUnread: false,
         mentionedMembers: [],
         message: 'Sum utique aliquid.',
@@ -138,7 +138,7 @@ $request = new Operations\CreateMessagingMessageRequest(
         metadata: [],
         reactions: [],
         subject: 'Summisse in.',
-        updatedAt: Utils\Utils::parseDateTime('2023-08-05T12:50:47.495Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-06T04:58:52.551Z'),
         webUrl: 'https://grumpy-kit.net',
     ),
     connectionId: '<id>',
@@ -373,7 +373,7 @@ if ($response->messagingMessages !== null) {
 
 ## patchMessagingChannel
 
-Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body.
+Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -399,13 +399,13 @@ $request = new Operations\PatchMessagingChannelRequest(
         createdAt: Utils\Utils::parseDateTime('2023-10-05T02:09:22.795Z'),
         description: 'Triduana tenuis.',
         hasSubchannels: true,
-        id: '68acf6c4-350e-455a-90a4-c8f439e2b7c5',
+        id: '8c5e05c2-e1ed-45e4-8a40-4e07b8a991c4',
         isActive: false,
         isPrivate: true,
         members: [],
         metadata: [],
         name: 'tutis',
-        updatedAt: Utils\Utils::parseDateTime('2026-07-09T17:36:34.470Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-11T11:16:08.997Z'),
         webUrl: 'https://blue-intent.biz',
     ),
     connectionId: '<id>',
@@ -439,7 +439,7 @@ if ($response->messagingChannel !== null) {
 
 ## patchMessagingEvent
 
-Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -467,7 +467,7 @@ $request = new Operations\PatchMessagingEventRequest(
             name: '',
         ),
         createdAt: Utils\Utils::parseDateTime('2019-05-30T19:44:46.461Z'),
-        id: 'af78431e-5c5e-4b29-a9ed-9ea276dc9f3f',
+        id: '5785c6b1-b95d-4c2d-a8b6-f7fbd3eaebf0',
         isReplacingOriginal: false,
         metadata: [],
         type: Shared\MessagingEventType::ButtonClick,
@@ -503,7 +503,7 @@ if ($response->messagingEvent !== null) {
 
 ## patchMessagingMessage
 
-Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body.
+Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -528,17 +528,17 @@ $request = new Operations\PatchMessagingMessageRequest(
     messagingMessage: new Shared\MessagingMessage(
         attachments: [
             new Shared\MessagingAttachment(
-                contentIdentifier: '889df2a3-1ef9-4b20-ac0f-50426e136add',
+                contentIdentifier: 'dbd2d1dd-d924-4607-bd42-79ea740976ba',
                 contentType: 'coaegresco',
                 downloadUrl: 'https://rotating-advertisement.org',
                 filename: 'super',
-                messageId: 'c2005115-6924-4851-bd37-97dfd9bf2bd3',
+                messageId: 'cf835d62-2f9a-4426-859e-58aa01db28b2',
                 size: 327,
             ),
         ],
         buttons: [
             new Shared\MessagingButton(
-                id: 'a8801f0b-6955-499d-bde8-2163db965bb2',
+                id: '896a1e35-92dd-4822-bd5b-adcf5c6d911a',
                 text: 'comparo',
             ),
         ],
@@ -546,7 +546,7 @@ $request = new Operations\PatchMessagingMessageRequest(
         destinationMembers: [],
         hasChildren: true,
         hiddenMembers: [],
-        id: 'c2005115-6924-4851-bd37-97dfd9bf2bd3',
+        id: 'cf835d62-2f9a-4426-859e-58aa01db28b2',
         isUnread: false,
         mentionedMembers: [],
         message: 'Sum utique aliquid.',
@@ -555,7 +555,7 @@ $request = new Operations\PatchMessagingMessageRequest(
         metadata: [],
         reactions: [],
         subject: 'Summisse in.',
-        updatedAt: Utils\Utils::parseDateTime('2023-08-05T12:50:47.501Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-06T04:58:52.555Z'),
         webUrl: 'https://grumpy-kit.net',
     ),
     connectionId: '<id>',
@@ -691,7 +691,7 @@ if ($response->statusCode === 200) {
 
 ## updateMessagingChannel
 
-Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body.
+Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -717,13 +717,13 @@ $request = new Operations\UpdateMessagingChannelRequest(
         createdAt: Utils\Utils::parseDateTime('2023-10-05T02:09:22.795Z'),
         description: 'Triduana tenuis.',
         hasSubchannels: true,
-        id: '68acf6c4-350e-455a-90a4-c8f439e2b7c5',
+        id: '8c5e05c2-e1ed-45e4-8a40-4e07b8a991c4',
         isActive: false,
         isPrivate: true,
         members: [],
         metadata: [],
         name: 'tutis',
-        updatedAt: Utils\Utils::parseDateTime('2026-07-09T17:36:34.470Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-11T11:16:08.997Z'),
         webUrl: 'https://blue-intent.biz',
     ),
     connectionId: '<id>',
@@ -757,7 +757,7 @@ if ($response->messagingChannel !== null) {
 
 ## updateMessagingEvent
 
-Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -785,7 +785,7 @@ $request = new Operations\UpdateMessagingEventRequest(
             name: '',
         ),
         createdAt: Utils\Utils::parseDateTime('2019-05-30T19:44:46.461Z'),
-        id: 'af78431e-5c5e-4b29-a9ed-9ea276dc9f3f',
+        id: '5785c6b1-b95d-4c2d-a8b6-f7fbd3eaebf0',
         isReplacingOriginal: false,
         metadata: [],
         type: Shared\MessagingEventType::ButtonClick,
@@ -821,7 +821,7 @@ if ($response->messagingEvent !== null) {
 
 ## updateMessagingMessage
 
-Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body.
+Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -846,17 +846,17 @@ $request = new Operations\UpdateMessagingMessageRequest(
     messagingMessage: new Shared\MessagingMessage(
         attachments: [
             new Shared\MessagingAttachment(
-                contentIdentifier: '889df2a3-1ef9-4b20-ac0f-50426e136add',
+                contentIdentifier: 'dbd2d1dd-d924-4607-bd42-79ea740976ba',
                 contentType: 'coaegresco',
                 downloadUrl: 'https://rotating-advertisement.org',
                 filename: 'super',
-                messageId: 'c2005115-6924-4851-bd37-97dfd9bf2bd3',
+                messageId: 'cf835d62-2f9a-4426-859e-58aa01db28b2',
                 size: 327,
             ),
         ],
         buttons: [
             new Shared\MessagingButton(
-                id: 'a8801f0b-6955-499d-bde8-2163db965bb2',
+                id: '896a1e35-92dd-4822-bd5b-adcf5c6d911a',
                 text: 'comparo',
             ),
         ],
@@ -864,7 +864,7 @@ $request = new Operations\UpdateMessagingMessageRequest(
         destinationMembers: [],
         hasChildren: true,
         hiddenMembers: [],
-        id: 'c2005115-6924-4851-bd37-97dfd9bf2bd3',
+        id: 'cf835d62-2f9a-4426-859e-58aa01db28b2',
         isUnread: false,
         mentionedMembers: [],
         message: 'Sum utique aliquid.',
@@ -873,7 +873,7 @@ $request = new Operations\UpdateMessagingMessageRequest(
         metadata: [],
         reactions: [],
         subject: 'Summisse in.',
-        updatedAt: Utils\Utils::parseDateTime('2023-08-05T12:50:47.501Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-06T04:58:52.555Z'),
         webUrl: 'https://grumpy-kit.net',
     ),
     connectionId: '<id>',

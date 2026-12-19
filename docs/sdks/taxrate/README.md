@@ -13,7 +13,7 @@
 
 ## createAccountingTaxrate
 
-Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Returns the created AccountingTaxrate.
+Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTaxrate.
 
 ### Example Usage
 
@@ -47,7 +47,7 @@ $request = new Operations\CreateAccountingTaxrateRequest(
         createdAt: Utils\Utils::parseDateTime('2020-01-04T10:37:56.894Z'),
         description: 'Exempt (0%)',
         effectiveRate: 0,
-        id: '73c13dbb-8927-4613-9350-a019d4cf583b',
+        id: 'fc0c7deb-c10e-43e5-9028-5d7f2a762488',
         isActive: false,
         isCompound: false,
         metadata: [],
@@ -56,7 +56,7 @@ $request = new Operations\CreateAccountingTaxrateRequest(
         region: 'FL',
         totalRate: 0,
         type: Shared\AccountingTaxrateType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-14T03:04:30.172Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-14T03:50:55.647Z'),
     ),
     connectionId: '<id>',
 );
@@ -189,7 +189,7 @@ if ($response->accountingTaxrates !== null) {
 
 ## patchAccountingTaxrate
 
-Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -223,7 +223,7 @@ $request = new Operations\PatchAccountingTaxrateRequest(
         createdAt: Utils\Utils::parseDateTime('2020-01-04T10:37:56.894Z'),
         description: 'Exempt (0%)',
         effectiveRate: 0,
-        id: '91c001be-f742-4df8-86ba-8b59d14c9c22',
+        id: '762249da-35a6-4f32-8fe5-fba142931953',
         isActive: false,
         isCompound: false,
         metadata: [],
@@ -232,7 +232,7 @@ $request = new Operations\PatchAccountingTaxrateRequest(
         region: 'FL',
         totalRate: 0,
         type: Shared\AccountingTaxrateType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-14T03:04:30.173Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-14T03:50:55.647Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -316,7 +316,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingTaxrate
 
-Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -350,7 +350,7 @@ $request = new Operations\UpdateAccountingTaxrateRequest(
         createdAt: Utils\Utils::parseDateTime('2020-01-04T10:37:56.894Z'),
         description: 'Exempt (0%)',
         effectiveRate: 0,
-        id: '91c001be-f742-4df8-86ba-8b59d14c9c22',
+        id: '762249da-35a6-4f32-8fe5-fba142931953',
         isActive: false,
         isCompound: false,
         metadata: [],
@@ -359,7 +359,7 @@ $request = new Operations\UpdateAccountingTaxrateRequest(
         region: 'FL',
         totalRate: 0,
         type: Shared\AccountingTaxrateType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2020-02-14T03:04:30.173Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-02-14T03:50:55.647Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

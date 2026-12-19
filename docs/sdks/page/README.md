@@ -13,7 +13,7 @@
 
 ## createKmsPage
 
-Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Returns the created KmsPage.
+Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsPage.
 
 ### Example Usage
 
@@ -39,12 +39,12 @@ $request = new Operations\CreateKmsPageRequest(
         createdAt: Utils\Utils::parseDateTime('2019-05-20T18:06:50.749Z'),
         downloadUrl: 'https://rusty-amnesty.name/',
         hasChildren: true,
-        id: 'b5977d03-5eb8-4b10-8a81-cbf2844415f1',
+        id: '86d816ff-f77f-4570-b6d9-dc1d410348a9',
         isActive: true,
         metadata: [],
         title: 'unbearably phooey validity',
         type: Shared\KmsPageType::Html,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-27T05:24:43.681Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-28T22:58:37.551Z'),
         webUrl: 'https://spiffy-bend.org/',
     ),
     connectionId: '<id>',
@@ -178,7 +178,7 @@ if ($response->kmsPages !== null) {
 
 ## patchKmsPage
 
-Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -204,12 +204,12 @@ $request = new Operations\PatchKmsPageRequest(
         createdAt: Utils\Utils::parseDateTime('2019-05-20T18:06:50.749Z'),
         downloadUrl: 'https://rusty-amnesty.name/',
         hasChildren: true,
-        id: 'ef8dce56-f9e1-4862-aee4-3b0e614aaf78',
+        id: '26fb7322-d827-46fd-951b-61bbe63ba245',
         isActive: true,
         metadata: [],
         title: 'unbearably phooey validity',
         type: Shared\KmsPageType::Html,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-27T05:24:43.685Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-28T22:58:37.559Z'),
         webUrl: 'https://spiffy-bend.org/',
     ),
     connectionId: '<id>',
@@ -294,7 +294,7 @@ if ($response->statusCode === 200) {
 
 ## updateKmsPage
 
-Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -320,12 +320,12 @@ $request = new Operations\UpdateKmsPageRequest(
         createdAt: Utils\Utils::parseDateTime('2019-05-20T18:06:50.749Z'),
         downloadUrl: 'https://rusty-amnesty.name/',
         hasChildren: true,
-        id: 'ef8dce56-f9e1-4862-aee4-3b0e614aaf78',
+        id: '26fb7322-d827-46fd-951b-61bbe63ba245',
         isActive: true,
         metadata: [],
         title: 'unbearably phooey validity',
         type: Shared\KmsPageType::Html,
-        updatedAt: Utils\Utils::parseDateTime('2025-11-27T05:24:43.685Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-11-28T22:58:37.559Z'),
         webUrl: 'https://spiffy-bend.org/',
     ),
     connectionId: '<id>',

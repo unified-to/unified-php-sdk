@@ -47,7 +47,7 @@ class Review
     /**
      * Create a review
      *
-     * Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Returns the created CommerceReview.
+     * Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReview.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCommerceReviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCommerceReviewResponse
@@ -637,7 +637,7 @@ class Review
     /**
      * Update a review
      *
-     * Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+     * Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCommerceReviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCommerceReviewResponse
@@ -707,7 +707,7 @@ class Review
     /**
      * Update a review
      *
-     * Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+     * Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPropertyReviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPropertyReviewResponse
@@ -777,7 +777,7 @@ class Review
     /**
      * Update a review
      *
-     * Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+     * Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchSocialReviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchSocialReviewResponse
@@ -909,7 +909,7 @@ class Review
     /**
      * Update a review
      *
-     * Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+     * Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCommerceReviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCommerceReviewResponse
@@ -979,7 +979,7 @@ class Review
     /**
      * Update a review
      *
-     * Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+     * Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePropertyReviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePropertyReviewResponse
@@ -1049,7 +1049,7 @@ class Review
     /**
      * Update a review
      *
-     * Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+     * Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateSocialReviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateSocialReviewResponse

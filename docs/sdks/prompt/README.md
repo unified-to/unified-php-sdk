@@ -8,7 +8,7 @@
 
 ## createGenaiPrompt
 
-Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Returns the created GenaiPrompt.
+Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiPrompt.
 
 ### Example Usage
 
@@ -30,27 +30,8 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateGenaiPromptRequest(
     genaiPrompt: new Shared\GenaiPrompt(
-        answers: [
-            new Shared\GenaiAnswer(
-                confidence: 0.5384309098590165,
-                id: 'DiYHdUlr',
-                probabilities: [
-                    new Shared\GenaiAnswerProbability(
-                        option: 'ulterius',
-                        probability: 0.05683182482607663,
-                    ),
-                    new Shared\GenaiAnswerProbability(
-                        option: 'spiculum',
-                        probability: 0.1404057613108307,
-                    ),
-                ],
-                score: 0.05974147981032729,
-                type: Shared\GenaiAnswerType::Choice,
-                value: 'vilicus',
-            ),
-        ],
-        hasThread: false,
-        id: 'lGiOgAB6MLc1sMVUZnBJtXQG',
+        hasThread: true,
+        id: '9SIZCOoV6IURtvsgsUyLAAaM',
         maxTokens: 0.4677782787475735,
         mcpAuthorizationToken: '45c837a2-ed2d-458f-b4bc-782f4a6b065b',
         mcpDeferredTools: [],
@@ -65,38 +46,6 @@ $request = new Operations\CreateGenaiPromptRequest(
                 content: 'Circumvenio una demitto ventito chirographum culpo vos cohibeo complectus speciosus.',
                 images: [],
                 role: Shared\Role::System,
-            ),
-        ],
-        questions: [
-            new Shared\GenaiQuestion(
-                id: '9SIZCOoV',
-                instructions: 'Supellex verbera universe.',
-                options: [
-                    'dens',
-                    'doloribus',
-                    'degusto',
-                ],
-                type: Shared\GenaiQuestionType::Boolean,
-            ),
-            new Shared\GenaiQuestion(
-                id: 'gsUyLAAa',
-                instructions: 'Amplexus abundans caelestis patrocinor vulgivagus condico adduco tego apostolus.',
-                options: [
-                    'decretum',
-                    'vesica',
-                    'amet',
-                ],
-                type: Shared\GenaiQuestionType::Choice,
-            ),
-            new Shared\GenaiQuestion(
-                id: 'Dwh6TeZp',
-                instructions: 'Capio somnus pauper summisse veniam comes.',
-                options: [
-                    'depulso',
-                    'deficio',
-                    'sustineo',
-                ],
-                type: Shared\GenaiQuestionType::Boolean,
             ),
         ],
         responses: [

@@ -13,7 +13,7 @@
 
 ## createAdsInsertionorder
 
-Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they are mapped to the provider's API. Returns the created AdsInsertionorder.
+Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsInsertionorder.
 
 ### Example Usage
 
@@ -37,11 +37,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAdsInsertionorderRequest(
     adsInsertionorder: new Shared\AdsInsertionorder(
         createdAt: Utils\Utils::parseDateTime('2021-04-10T06:57:36.611Z'),
-        id: '656d30b9-1b6f-46b1-a010-bf651150e5cd',
+        id: '37b7bbb9-0a7a-4d78-882b-069dc8b5e59d',
         metadata: [],
         name: 'Barton, Gorczany and Marks',
         status: Shared\AdsInsertionorderStatus::Unspecified,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-29T08:20:14.643Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-29T08:46:49.568Z'),
     ),
     connectionId: '<id>',
 );
@@ -174,7 +174,7 @@ if ($response->adsInsertionorders !== null) {
 
 ## patchAdsInsertionorder
 
-Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body.
+Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -198,11 +198,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAdsInsertionorderRequest(
     adsInsertionorder: new Shared\AdsInsertionorder(
         createdAt: Utils\Utils::parseDateTime('2021-04-10T06:57:36.611Z'),
-        id: '46c28f8d-9b50-45e4-805e-d49b4847e373',
+        id: 'c5b7b66f-32a4-4799-8ee1-f89d24a09f9a',
         metadata: [],
         name: 'Barton, Gorczany and Marks',
         status: Shared\AdsInsertionorderStatus::Unspecified,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-29T08:20:14.644Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-29T08:46:49.568Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -286,7 +286,7 @@ if ($response->statusCode === 200) {
 
 ## updateAdsInsertionorder
 
-Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body.
+Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -310,11 +310,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAdsInsertionorderRequest(
     adsInsertionorder: new Shared\AdsInsertionorder(
         createdAt: Utils\Utils::parseDateTime('2021-04-10T06:57:36.611Z'),
-        id: '46c28f8d-9b50-45e4-805e-d49b4847e373',
+        id: 'c5b7b66f-32a4-4799-8ee1-f89d24a09f9a',
         metadata: [],
         name: 'Barton, Gorczany and Marks',
         status: Shared\AdsInsertionorderStatus::Unspecified,
-        updatedAt: Utils\Utils::parseDateTime('2021-04-29T08:20:14.644Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-29T08:46:49.568Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

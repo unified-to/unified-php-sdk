@@ -18,7 +18,7 @@
 
 ## createDmsPart
 
-Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Returns the created DmsPart.
+Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPart.
 
 ### Example Usage
 
@@ -49,8 +49,8 @@ $request = new Operations\CreateDmsPartRequest(
         createdAt: Utils\Utils::parseDateTime('2020-07-02T08:18:03.858Z'),
         currency: 'USD',
         description: 'Cabin filter',
-        id: '6865e0b3-ae34-4053-8886-d82f2580559f',
-        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T09:59:50.121Z'),
+        id: '94f988d0-b3bb-4ffe-a61d-993f9de5360d',
+        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T12:57:59.860Z'),
         listPriceAmount: 39.61,
         manufacturerCode: 'TOY',
         maxStockQuantity: 21,
@@ -63,7 +63,7 @@ $request = new Operations\CreateDmsPartRequest(
         quantityOnOrder: 14,
         sourceCode: '30',
         tradePriceAmount: 29.05,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-03T20:42:02.373Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-04T22:16:34.785Z'),
     ),
     connectionId: '<id>',
 );
@@ -95,7 +95,7 @@ if ($response->dmsPart !== null) {
 
 ## createPlmPart
 
-Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Returns the created PlmPart.
+Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmPart.
 
 ### Example Usage
 
@@ -122,10 +122,10 @@ $request = new Operations\CreatePlmPartRequest(
         description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
         documentIds: [],
         fileIds: [],
-        id: 'e7424bbd-1a61-47b8-a246-4865b7d88bad',
+        id: '5141d268-3ba2-4b6b-ac22-bf6b2b5fcd0d',
         isAssembly: false,
         lifecycleState: 'Design',
-        masterIdentifier: '0cc43e9d-6e0e-4261-84a5-c9c237bdd1d4',
+        masterIdentifier: '1bb3b705-2626-4515-ba4c-4619152f7723',
         metadata: [],
         name: 'speedy PCB',
         number: 'PRT-009154',
@@ -135,7 +135,7 @@ $request = new Operations\CreatePlmPartRequest(
         status: Shared\PlmPartStatus::InWork,
         type: Shared\PlmPartType::Software,
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2021-04-21T02:39:00.765Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-21T15:22:04.453Z'),
         url: 'https://digital-pop.com',
     ),
     connectionId: '<id>',
@@ -370,7 +370,7 @@ if ($response->plmParts !== null) {
 
 ## patchDmsPart
 
-Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -401,8 +401,8 @@ $request = new Operations\PatchDmsPartRequest(
         createdAt: Utils\Utils::parseDateTime('2020-07-02T08:18:03.858Z'),
         currency: 'USD',
         description: 'Cabin filter',
-        id: '394de525-e2dc-4575-880b-2a6237276a95',
-        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T09:59:50.121Z'),
+        id: '8b3b7cf1-ab2f-4411-b903-e7b03ca8572e',
+        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T12:57:59.860Z'),
         listPriceAmount: 39.61,
         manufacturerCode: 'TOY',
         maxStockQuantity: 21,
@@ -415,7 +415,7 @@ $request = new Operations\PatchDmsPartRequest(
         quantityOnOrder: 14,
         sourceCode: '30',
         tradePriceAmount: 29.05,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-03T20:42:02.376Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-04T22:16:34.789Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -448,7 +448,7 @@ if ($response->dmsPart !== null) {
 
 ## patchPlmPart
 
-Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -475,10 +475,10 @@ $request = new Operations\PatchPlmPartRequest(
         description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
         documentIds: [],
         fileIds: [],
-        id: '5e4102a7-22e1-4faf-a5ab-eecccbca2c9d',
+        id: '51697e1a-65c6-4775-a9cb-27f7aa093cee',
         isAssembly: false,
         lifecycleState: 'Design',
-        masterIdentifier: '1f7dffcd-4bd2-438b-b31e-9d2758a78532',
+        masterIdentifier: '35148e90-b084-4699-8b34-c31d4f76cf73',
         metadata: [],
         name: 'speedy PCB',
         number: 'PRT-009154',
@@ -488,7 +488,7 @@ $request = new Operations\PatchPlmPartRequest(
         status: Shared\PlmPartStatus::InWork,
         type: Shared\PlmPartType::Software,
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2021-04-21T02:39:00.766Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-21T15:22:04.455Z'),
         url: 'https://digital-pop.com',
     ),
     connectionId: '<id>',
@@ -573,7 +573,7 @@ if ($response->statusCode === 200) {
 
 ## updateDmsPart
 
-Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -604,8 +604,8 @@ $request = new Operations\UpdateDmsPartRequest(
         createdAt: Utils\Utils::parseDateTime('2020-07-02T08:18:03.858Z'),
         currency: 'USD',
         description: 'Cabin filter',
-        id: '394de525-e2dc-4575-880b-2a6237276a95',
-        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T09:59:50.121Z'),
+        id: '8b3b7cf1-ab2f-4411-b903-e7b03ca8572e',
+        lastSoldAt: Utils\Utils::parseDateTime('2020-11-24T12:57:59.860Z'),
         listPriceAmount: 39.61,
         manufacturerCode: 'TOY',
         maxStockQuantity: 21,
@@ -618,7 +618,7 @@ $request = new Operations\UpdateDmsPartRequest(
         quantityOnOrder: 14,
         sourceCode: '30',
         tradePriceAmount: 29.05,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-03T20:42:02.376Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-04T22:16:34.789Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -651,7 +651,7 @@ if ($response->dmsPart !== null) {
 
 ## updatePlmPart
 
-Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -678,10 +678,10 @@ $request = new Operations\UpdatePlmPartRequest(
         description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
         documentIds: [],
         fileIds: [],
-        id: '5e4102a7-22e1-4faf-a5ab-eecccbca2c9d',
+        id: '51697e1a-65c6-4775-a9cb-27f7aa093cee',
         isAssembly: false,
         lifecycleState: 'Design',
-        masterIdentifier: '1f7dffcd-4bd2-438b-b31e-9d2758a78532',
+        masterIdentifier: '35148e90-b084-4699-8b34-c31d4f76cf73',
         metadata: [],
         name: 'speedy PCB',
         number: 'PRT-009154',
@@ -691,7 +691,7 @@ $request = new Operations\UpdatePlmPartRequest(
         status: Shared\PlmPartStatus::InWork,
         type: Shared\PlmPartType::Software,
         unitOfMeasure: 'EA',
-        updatedAt: Utils\Utils::parseDateTime('2021-04-21T02:39:00.766Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-04-21T15:22:04.455Z'),
         url: 'https://digital-pop.com',
     ),
     connectionId: '<id>',

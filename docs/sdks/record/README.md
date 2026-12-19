@@ -13,7 +13,7 @@
 
 ## createDatastoreRecord
 
-Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are mapped to the provider's API. Returns the created DatastoreRecord.
+Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreRecord.
 
 ### Example Usage
 
@@ -40,10 +40,10 @@ $request = new Operations\CreateDatastoreRecordRequest(
         fields: [
 
         ],
-        id: '5b3275f4-4d9c-4cd3-a249-931ac7f3f7ab',
+        id: 'e6b30658-5726-435a-9a40-de634817da54',
         metadata: [],
         rowNumber: 33,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-09T10:14:30.420Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-10T16:09:16.318Z'),
     ),
     connectionId: '<id>',
 );
@@ -176,7 +176,7 @@ if ($response->datastoreRecords !== null) {
 
 ## patchDatastoreRecord
 
-Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body.
+Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -203,10 +203,10 @@ $request = new Operations\PatchDatastoreRecordRequest(
         fields: [
 
         ],
-        id: '16fd6bb8-225b-4d54-b170-dd3fb07e494d',
+        id: '808b9903-a57d-414f-8887-c78cec8aa775',
         metadata: [],
         rowNumber: 33,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-09T10:14:30.423Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-10T16:09:16.323Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -290,7 +290,7 @@ if ($response->statusCode === 200) {
 
 ## updateDatastoreRecord
 
-Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body.
+Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -317,10 +317,10 @@ $request = new Operations\UpdateDatastoreRecordRequest(
         fields: [
 
         ],
-        id: '16fd6bb8-225b-4d54-b170-dd3fb07e494d',
+        id: '808b9903-a57d-414f-8887-c78cec8aa775',
         metadata: [],
         rowNumber: 33,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-09T10:14:30.423Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-10T16:09:16.323Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

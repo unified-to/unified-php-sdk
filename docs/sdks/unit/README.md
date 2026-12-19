@@ -13,7 +13,7 @@
 
 ## createPropertyUnit
 
-Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Returns the created PropertyUnit.
+Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyUnit.
 
 ### Example Usage
 
@@ -47,7 +47,7 @@ $request = new Operations\CreatePropertyUnitRequest(
         currency: 'USD',
         description: 'Conqueror optio vix fuga voveo.',
         floor: '2',
-        id: '4adf75e8-184b-41c7-ab05-bdb5d710ae04',
+        id: 'e00836f0-2399-456a-8a56-d96b138aa30a',
         imageUrls: [],
         isAvailable: false,
         marketRentAmount: 3829,
@@ -55,7 +55,7 @@ $request = new Operations\CreatePropertyUnitRequest(
         name: '1946',
         squareFeet: 598,
         status: Shared\PropertyUnitStatus::Unavailable,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-21T20:26:49.148Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-23T13:46:28.368Z'),
     ),
     connectionId: '<id>',
 );
@@ -188,7 +188,7 @@ if ($response->propertyUnits !== null) {
 
 ## patchPropertyUnit
 
-Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -222,7 +222,7 @@ $request = new Operations\PatchPropertyUnitRequest(
         currency: 'USD',
         description: 'Conqueror optio vix fuga voveo.',
         floor: '2',
-        id: '5b21f522-0309-4287-89a3-a1a1eddfcb8f',
+        id: 'a4d466bd-74d2-418e-a5f3-e99d0eddf637',
         imageUrls: [],
         isAvailable: false,
         marketRentAmount: 3829,
@@ -230,7 +230,7 @@ $request = new Operations\PatchPropertyUnitRequest(
         name: '1946',
         squareFeet: 598,
         status: Shared\PropertyUnitStatus::Unavailable,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-21T20:26:49.155Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-23T13:46:28.377Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -314,7 +314,7 @@ if ($response->statusCode === 200) {
 
 ## updatePropertyUnit
 
-Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -348,7 +348,7 @@ $request = new Operations\UpdatePropertyUnitRequest(
         currency: 'USD',
         description: 'Conqueror optio vix fuga voveo.',
         floor: '2',
-        id: '5b21f522-0309-4287-89a3-a1a1eddfcb8f',
+        id: 'a4d466bd-74d2-418e-a5f3-e99d0eddf637',
         imageUrls: [],
         isAvailable: false,
         marketRentAmount: 3829,
@@ -356,7 +356,7 @@ $request = new Operations\UpdatePropertyUnitRequest(
         name: '1946',
         squareFeet: 598,
         status: Shared\PropertyUnitStatus::Unavailable,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-21T20:26:49.155Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-23T13:46:28.377Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

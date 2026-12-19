@@ -47,7 +47,7 @@ class Repo
     /**
      * Create a branch
      *
-     * Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Returns the created RepoBranch.
+     * Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoBranch.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateRepoBranchRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateRepoBranchResponse
@@ -117,7 +117,7 @@ class Repo
     /**
      * Create a commit
      *
-     * Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Returns the created RepoCommit.
+     * Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoCommit.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateRepoCommitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateRepoCommitResponse
@@ -187,7 +187,7 @@ class Repo
     /**
      * Create an organization
      *
-     * Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Returns the created RepoOrganization.
+     * Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoOrganization.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateRepoOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateRepoOrganizationResponse
@@ -257,7 +257,7 @@ class Repo
     /**
      * Create a pullrequest
      *
-     * Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Returns the created RepoPullrequest.
+     * Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoPullrequest.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateRepoPullrequestRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateRepoPullrequestResponse
@@ -327,7 +327,7 @@ class Repo
     /**
      * Create a repository
      *
-     * Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Returns the created RepoRepository.
+     * Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoRepository.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateRepoRepositoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateRepoRepositoryResponse
@@ -1047,7 +1047,7 @@ class Repo
     /**
      * Update a branch
      *
-     * Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+     * Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchRepoBranchRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchRepoBranchResponse
@@ -1117,7 +1117,7 @@ class Repo
     /**
      * Update a commit
      *
-     * Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+     * Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchRepoCommitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchRepoCommitResponse
@@ -1187,7 +1187,7 @@ class Repo
     /**
      * Update an organization
      *
-     * Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+     * Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchRepoOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchRepoOrganizationResponse
@@ -1257,7 +1257,7 @@ class Repo
     /**
      * Update a pullrequest
      *
-     * Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+     * Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchRepoPullrequestRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchRepoPullrequestResponse
@@ -1327,7 +1327,7 @@ class Repo
     /**
      * Update a repository
      *
-     * Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+     * Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchRepoRepositoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchRepoRepositoryResponse
@@ -1707,7 +1707,7 @@ class Repo
     /**
      * Update a branch
      *
-     * Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+     * Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateRepoBranchRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateRepoBranchResponse
@@ -1777,7 +1777,7 @@ class Repo
     /**
      * Update a commit
      *
-     * Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+     * Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateRepoCommitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateRepoCommitResponse
@@ -1847,7 +1847,7 @@ class Repo
     /**
      * Update an organization
      *
-     * Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+     * Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateRepoOrganizationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateRepoOrganizationResponse
@@ -1917,7 +1917,7 @@ class Repo
     /**
      * Update a pullrequest
      *
-     * Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+     * Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateRepoPullrequestRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateRepoPullrequestResponse
@@ -1987,7 +1987,7 @@ class Repo
     /**
      * Update a repository
      *
-     * Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+     * Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateRepoRepositoryRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateRepoRepositoryResponse

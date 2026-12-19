@@ -13,7 +13,7 @@
 
 ## createAdsAd
 
-Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Returns the created AdsAd.
+Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAd.
 
 ### Example Usage
 
@@ -44,11 +44,11 @@ $request = new Operations\CreateAdsAdRequest(
         description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
         effectiveStatus: Shared\EffectiveStatus::Removed,
         finalUrl: 'https://tight-horde.biz',
-        id: 'e129e188-c817-434e-8516-eb137e247883',
+        id: '468ebf4f-6890-4d1e-b580-c3cd152494e2',
         metadata: [],
         name: 'Rau, Runolfsson and Leannon',
         status: Shared\AdsAdStatus::Archived,
-        updatedAt: Utils\Utils::parseDateTime('2024-07-11T19:11:36.149Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-07-12T14:52:54.098Z'),
     ),
     connectionId: '<id>',
 );
@@ -181,7 +181,7 @@ if ($response->adsAds !== null) {
 
 ## patchAdsAd
 
-Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -212,11 +212,11 @@ $request = new Operations\PatchAdsAdRequest(
         description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
         effectiveStatus: Shared\EffectiveStatus::Removed,
         finalUrl: 'https://tight-horde.biz',
-        id: '830c900d-da1c-45a3-8a94-c67928bd1924',
+        id: '781fcda0-0ac8-4cf6-9b15-145e5f4546ca',
         metadata: [],
         name: 'Rau, Runolfsson and Leannon',
         status: Shared\AdsAdStatus::Archived,
-        updatedAt: Utils\Utils::parseDateTime('2024-07-11T19:11:36.154Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-07-12T14:52:54.105Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -300,7 +300,7 @@ if ($response->statusCode === 200) {
 
 ## updateAdsAd
 
-Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -331,11 +331,11 @@ $request = new Operations\UpdateAdsAdRequest(
         description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
         effectiveStatus: Shared\EffectiveStatus::Removed,
         finalUrl: 'https://tight-horde.biz',
-        id: '830c900d-da1c-45a3-8a94-c67928bd1924',
+        id: '781fcda0-0ac8-4cf6-9b15-145e5f4546ca',
         metadata: [],
         name: 'Rau, Runolfsson and Leannon',
         status: Shared\AdsAdStatus::Archived,
-        updatedAt: Utils\Utils::parseDateTime('2024-07-11T19:11:36.154Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-07-12T14:52:54.105Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

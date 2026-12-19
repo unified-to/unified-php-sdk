@@ -13,7 +13,7 @@
 
 ## createAccountingAccount
 
-Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingAccount.
+Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingAccount.
 
 ### Example Usage
 
@@ -41,7 +41,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: 'da0e21ad-8aad-4d11-bbe0-914c084e848d',
+        id: '2aa6723a-d41e-40fd-a7f6-ddd19bd53417',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -54,7 +54,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-21T09:12:01.217Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-21T21:28:20.465Z'),
     ),
     connectionId: '<id>',
 );
@@ -187,7 +187,7 @@ if ($response->accountingAccounts !== null) {
 
 ## patchAccountingAccount
 
-Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -215,7 +215,7 @@ $request = new Operations\PatchAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8f6b9204-d43c-4220-9725-99b3a1cbc5f6',
+        id: '720d433b-27d0-4bb0-aa44-9e98514050bc',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -228,7 +228,7 @@ $request = new Operations\PatchAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-21T09:12:01.219Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-21T21:28:20.466Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -312,7 +312,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingAccount
 
-Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -340,7 +340,7 @@ $request = new Operations\UpdateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8f6b9204-d43c-4220-9725-99b3a1cbc5f6',
+        id: '720d433b-27d0-4bb0-aa44-9e98514050bc',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -353,7 +353,7 @@ $request = new Operations\UpdateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-21T09:12:01.219Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-21T21:28:20.466Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

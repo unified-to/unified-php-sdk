@@ -47,7 +47,7 @@ class Bill
     /**
      * Create a bill
      *
-     * Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Returns the created AccountingBill.
+     * Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBill.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingBillRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingBillResponse
@@ -247,7 +247,7 @@ class Bill
     /**
      * Update a bill
      *
-     * Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+     * Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingBillRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingBillResponse
@@ -379,7 +379,7 @@ class Bill
     /**
      * Update a bill
      *
-     * Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+     * Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingBillRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingBillResponse

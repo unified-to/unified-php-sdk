@@ -12,7 +12,7 @@
 
 ## createDmsOpcode
 
-Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Returns the created DmsOpcode.
+Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsOpcode.
 
 ### Example Usage
 
@@ -42,7 +42,7 @@ $request = new Operations\CreateDmsOpcodeRequest(
         description: 'Oil and filter change',
         estimatedHours: 3.2,
         flatRateHours: 3.5,
-        id: '29363da6-e770-4ba7-bb50-c8f41b639187',
+        id: '4270a98b-e460-4d00-be8c-8679479e5069',
         isActive: true,
         laborRateAmount: 216,
         metadata: [],
@@ -51,7 +51,7 @@ $request = new Operations\CreateDmsOpcodeRequest(
         payType: Shared\DmsOpcodePayType::Customer,
         skillCode: 'A',
         type: Shared\DmsOpcodeType::Labor,
-        updatedAt: Utils\Utils::parseDateTime('2021-11-06T09:38:44.582Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-11-06T16:17:04.616Z'),
     ),
     connectionId: '<id>',
 );
@@ -184,7 +184,7 @@ if ($response->dmsOpcodes !== null) {
 
 ## patchDmsOpcode
 
-Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -214,7 +214,7 @@ $request = new Operations\PatchDmsOpcodeRequest(
         description: 'Oil and filter change',
         estimatedHours: 3.2,
         flatRateHours: 3.5,
-        id: '07737c45-2ce2-4368-8224-a27193af2ca9',
+        id: '5e20f17a-1434-40be-9187-cd02f63dbbd5',
         isActive: true,
         laborRateAmount: 216,
         metadata: [],
@@ -223,7 +223,7 @@ $request = new Operations\PatchDmsOpcodeRequest(
         payType: Shared\DmsOpcodePayType::Customer,
         skillCode: 'A',
         type: Shared\DmsOpcodeType::Labor,
-        updatedAt: Utils\Utils::parseDateTime('2021-11-06T09:38:44.583Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-11-06T16:17:04.617Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -256,7 +256,7 @@ if ($response->dmsOpcode !== null) {
 
 ## updateDmsOpcode
 
-Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -286,7 +286,7 @@ $request = new Operations\UpdateDmsOpcodeRequest(
         description: 'Oil and filter change',
         estimatedHours: 3.2,
         flatRateHours: 3.5,
-        id: '07737c45-2ce2-4368-8224-a27193af2ca9',
+        id: '5e20f17a-1434-40be-9187-cd02f63dbbd5',
         isActive: true,
         laborRateAmount: 216,
         metadata: [],
@@ -295,7 +295,7 @@ $request = new Operations\UpdateDmsOpcodeRequest(
         payType: Shared\DmsOpcodePayType::Customer,
         skillCode: 'A',
         type: Shared\DmsOpcodeType::Labor,
-        updatedAt: Utils\Utils::parseDateTime('2021-11-06T09:38:44.583Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-11-06T16:17:04.617Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

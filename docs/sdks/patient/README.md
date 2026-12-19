@@ -16,7 +16,7 @@
 
 ## createHealthcarePatient
 
-Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Returns the created HealthcarePatient.
+Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcarePatient.
 
 ### Example Usage
 
@@ -46,7 +46,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-15',
+        birthdate: '1942-01-17',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -69,7 +69,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: '9ed82582-0d97-46d8-8720-8bc004c0f77d',
+        id: '8beadb0a-0792-4a1b-9ee8-11d3c85b92a5',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -89,7 +89,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-15T07:44:50.648Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-17T05:04:11.439Z'),
     ),
     connectionId: '<id>',
 );
@@ -425,7 +425,7 @@ if ($response->healthcarePatients !== null) {
 
 ## patchHealthcarePatient
 
-Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -455,7 +455,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-15',
+        birthdate: '1942-01-17',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -478,7 +478,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: 'b5fbd3ed-f384-4bdb-b9e6-67e606661c13',
+        id: '074f9703-f9bc-4a5f-ae77-3cc2674c494b',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -498,7 +498,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-15T07:44:50.663Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-17T05:04:11.456Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -531,7 +531,7 @@ if ($response->healthcarePatient !== null) {
 
 ## updateHealthcarePatient
 
-Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -561,7 +561,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
             postalCode: '99263-6004',
             region: 'New Jersey',
         ),
-        birthdate: '1942-01-15',
+        birthdate: '1942-01-17',
         contacts: [
             new Shared\HealthcarePatientContact(
                 emails: [],
@@ -584,7 +584,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: 'b5fbd3ed-f384-4bdb-b9e6-67e606661c13',
+        id: '074f9703-f9bc-4a5f-ae77-3cc2674c494b',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -604,7 +604,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-15T07:44:50.663Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-17T05:04:11.456Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

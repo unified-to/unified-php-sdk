@@ -47,7 +47,7 @@ class Domain
     /**
      * Create a domain
      *
-     * Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Returns the created ComputeDomain.
+     * Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDomain.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateComputeDomainRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateComputeDomainResponse
@@ -247,7 +247,7 @@ class Domain
     /**
      * Update a domain
      *
-     * Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+     * Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchComputeDomainRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchComputeDomainResponse
@@ -379,7 +379,7 @@ class Domain
     /**
      * Update a domain
      *
-     * Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+     * Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateComputeDomainRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateComputeDomainResponse

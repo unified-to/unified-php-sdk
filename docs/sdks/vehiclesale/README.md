@@ -12,7 +12,7 @@
 
 ## createDmsVehiclesale
 
-Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider's API. Returns the created DmsVehiclesale.
+Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehiclesale.
 
 ### Example Usage
 
@@ -54,7 +54,7 @@ $request = new Operations\CreateDmsVehiclesaleRequest(
         ],
         finance: new Shared\PropertyDmsVehiclesaleFinance(
             financedAmount: 0,
-            firstPaymentAt: Utils\Utils::parseDateTime('2022-08-23T13:56:14.636Z'),
+            firstPaymentAt: Utils\Utils::parseDateTime('2022-08-24T07:06:53.858Z'),
             interestRate: 6.68,
             lenderName: 'Mueller, Yundt and Murray Financial',
             paymentAmount: 339,
@@ -62,7 +62,7 @@ $request = new Operations\CreateDmsVehiclesaleRequest(
             termMonths: 72,
         ),
         financeType: Shared\FinanceType::Finance,
-        id: 'afb262c3-22f1-45fe-b7b8-6a35100e81e9',
+        id: '949e21fd-e10a-4492-bdf1-91934485b681',
         metadata: [],
         number: 'D84591',
         products: [
@@ -87,7 +87,7 @@ $request = new Operations\CreateDmsVehiclesaleRequest(
             ),
         ],
         rebateAmount: 500,
-        soldAt: Utils\Utils::parseDateTime('2022-08-21T22:40:40.349Z'),
+        soldAt: Utils\Utils::parseDateTime('2022-08-22T15:51:19.571Z'),
         source: 'Website',
         status: Shared\DmsVehiclesaleStatus::Sold,
         taxAmount: 0,
@@ -101,7 +101,7 @@ $request = new Operations\CreateDmsVehiclesaleRequest(
         totalAmount: 7891,
         tradeIns: [],
         type: Shared\DmsVehiclesaleType::Retail,
-        updatedAt: Utils\Utils::parseDateTime('2025-05-02T00:29:42.769Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T13:04:01.165Z'),
         vehicles: [],
     ),
     connectionId: '<id>',
@@ -235,7 +235,7 @@ if ($response->dmsVehiclesales !== null) {
 
 ## patchDmsVehiclesale
 
-Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body.
+Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -277,7 +277,7 @@ $request = new Operations\PatchDmsVehiclesaleRequest(
         ],
         finance: new Shared\PropertyDmsVehiclesaleFinance(
             financedAmount: 0,
-            firstPaymentAt: Utils\Utils::parseDateTime('2022-08-23T13:56:14.644Z'),
+            firstPaymentAt: Utils\Utils::parseDateTime('2022-08-24T07:06:53.866Z'),
             interestRate: 6.68,
             lenderName: 'Mueller, Yundt and Murray Financial',
             paymentAmount: 339,
@@ -285,7 +285,7 @@ $request = new Operations\PatchDmsVehiclesaleRequest(
             termMonths: 72,
         ),
         financeType: Shared\FinanceType::Finance,
-        id: 'b3ef23da-58ba-4c35-b5ac-83aff2d3281f',
+        id: 'f0f05e06-eda4-480c-8069-ee99d7f0fdd7',
         metadata: [],
         number: 'D84591',
         products: [
@@ -310,7 +310,7 @@ $request = new Operations\PatchDmsVehiclesaleRequest(
             ),
         ],
         rebateAmount: 500,
-        soldAt: Utils\Utils::parseDateTime('2022-08-21T22:40:40.357Z'),
+        soldAt: Utils\Utils::parseDateTime('2022-08-22T15:51:19.579Z'),
         source: 'Website',
         status: Shared\DmsVehiclesaleStatus::Sold,
         taxAmount: 0,
@@ -324,7 +324,7 @@ $request = new Operations\PatchDmsVehiclesaleRequest(
         totalAmount: 7891,
         tradeIns: [],
         type: Shared\DmsVehiclesaleType::Retail,
-        updatedAt: Utils\Utils::parseDateTime('2025-05-02T00:29:42.785Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T13:04:01.183Z'),
         vehicles: [],
     ),
     connectionId: '<id>',
@@ -358,7 +358,7 @@ if ($response->dmsVehiclesale !== null) {
 
 ## updateDmsVehiclesale
 
-Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body.
+Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -400,7 +400,7 @@ $request = new Operations\UpdateDmsVehiclesaleRequest(
         ],
         finance: new Shared\PropertyDmsVehiclesaleFinance(
             financedAmount: 0,
-            firstPaymentAt: Utils\Utils::parseDateTime('2022-08-23T13:56:14.644Z'),
+            firstPaymentAt: Utils\Utils::parseDateTime('2022-08-24T07:06:53.866Z'),
             interestRate: 6.68,
             lenderName: 'Mueller, Yundt and Murray Financial',
             paymentAmount: 339,
@@ -408,7 +408,7 @@ $request = new Operations\UpdateDmsVehiclesaleRequest(
             termMonths: 72,
         ),
         financeType: Shared\FinanceType::Finance,
-        id: 'b3ef23da-58ba-4c35-b5ac-83aff2d3281f',
+        id: 'f0f05e06-eda4-480c-8069-ee99d7f0fdd7',
         metadata: [],
         number: 'D84591',
         products: [
@@ -433,7 +433,7 @@ $request = new Operations\UpdateDmsVehiclesaleRequest(
             ),
         ],
         rebateAmount: 500,
-        soldAt: Utils\Utils::parseDateTime('2022-08-21T22:40:40.357Z'),
+        soldAt: Utils\Utils::parseDateTime('2022-08-22T15:51:19.579Z'),
         source: 'Website',
         status: Shared\DmsVehiclesaleStatus::Sold,
         taxAmount: 0,
@@ -447,7 +447,7 @@ $request = new Operations\UpdateDmsVehiclesaleRequest(
         totalAmount: 7891,
         tradeIns: [],
         type: Shared\DmsVehiclesaleType::Retail,
-        updatedAt: Utils\Utils::parseDateTime('2025-05-02T00:29:42.785Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-05-03T13:04:01.183Z'),
         vehicles: [],
     ),
     connectionId: '<id>',

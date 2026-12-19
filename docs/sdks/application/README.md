@@ -13,7 +13,7 @@
 
 ## createAtsApplication
 
-Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Returns the created AtsApplication.
+Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsApplication.
 
 ### Example Usage
 
@@ -37,17 +37,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAtsApplicationRequest(
     atsApplication: new Shared\AtsApplication(
         answers: [],
-        appliedAt: Utils\Utils::parseDateTime('2025-11-05T17:40:26.422Z'),
+        appliedAt: Utils\Utils::parseDateTime('2025-11-07T00:59:45.916Z'),
         createdAt: Utils\Utils::parseDateTime('2023-10-17T07:19:48.787Z'),
-        hiredAt: Utils\Utils::parseDateTime('2026-06-30T09:11:40.730Z'),
-        id: '13a29828-f587-4a61-a808-35b36d1c0839',
+        hiredAt: Utils\Utils::parseDateTime('2026-07-02T02:23:38.672Z'),
+        id: 'bb5b7fa0-69fd-4c2b-9c63-c2c11d6d8a2c',
         metadata: [
             new Shared\AtsMetadata(
                 extraData: [
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '2fe4b1ea-b4a7-4b1d-8450-42dad58416d3',
+                id: '40b6fa24-1f41-4b0b-92a7-160be6cac201',
                 namespace: 'application',
                 slug: 'arguo',
                 value: 'Defessus occaecati adflicto caecus claustrum annus addo.',
@@ -56,12 +56,12 @@ $request = new Operations\CreateAtsApplicationRequest(
         offers: [],
         originalStatus: 'caput',
         originalSubstatus: 'admiratio',
-        rejectedAt: Utils\Utils::parseDateTime('2026-12-07T00:29:15.363Z'),
+        rejectedAt: Utils\Utils::parseDateTime('2026-12-09T00:21:00.335Z'),
         rejectedReason: 'Talio credo vomica allatus stella.',
         source: 'alii',
         status: Shared\AtsApplicationStatus::Reviewing,
         summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-        updatedAt: Utils\Utils::parseDateTime('2026-12-14T05:13:58.347Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-16T05:23:44.846Z'),
     ),
     connectionId: '<id>',
 );
@@ -194,7 +194,7 @@ if ($response->atsApplications !== null) {
 
 ## patchAtsApplication
 
-Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -218,17 +218,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAtsApplicationRequest(
     atsApplication: new Shared\AtsApplication(
         answers: [],
-        appliedAt: Utils\Utils::parseDateTime('2025-11-05T17:40:26.430Z'),
+        appliedAt: Utils\Utils::parseDateTime('2025-11-07T00:59:45.923Z'),
         createdAt: Utils\Utils::parseDateTime('2023-10-17T07:19:48.787Z'),
-        hiredAt: Utils\Utils::parseDateTime('2026-06-30T09:11:40.741Z'),
-        id: '3604bf27-74b8-4c87-89ac-061756378df8',
+        hiredAt: Utils\Utils::parseDateTime('2026-07-02T02:23:38.682Z'),
+        id: '3800ded8-adc6-4ec1-8aa6-750f1993dea1',
         metadata: [
             new Shared\AtsMetadata(
                 extraData: [
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '0cceff92-8e96-442f-8171-6d2a49a0e860',
+                id: '5121b5ef-98ea-4ea5-b881-5d7052372f23',
                 namespace: 'application',
                 slug: 'arguo',
                 value: 'Defessus occaecati adflicto caecus claustrum annus addo.',
@@ -237,12 +237,12 @@ $request = new Operations\PatchAtsApplicationRequest(
         offers: [],
         originalStatus: 'caput',
         originalSubstatus: 'admiratio',
-        rejectedAt: Utils\Utils::parseDateTime('2026-12-07T00:29:15.375Z'),
+        rejectedAt: Utils\Utils::parseDateTime('2026-12-09T00:21:00.346Z'),
         rejectedReason: 'Talio credo vomica allatus stella.',
         source: 'alii',
         status: Shared\AtsApplicationStatus::Reviewing,
         summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-        updatedAt: Utils\Utils::parseDateTime('2026-12-14T05:13:58.359Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-16T05:23:44.857Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -326,7 +326,7 @@ if ($response->statusCode === 200) {
 
 ## updateAtsApplication
 
-Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -350,17 +350,17 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAtsApplicationRequest(
     atsApplication: new Shared\AtsApplication(
         answers: [],
-        appliedAt: Utils\Utils::parseDateTime('2025-11-05T17:40:26.430Z'),
+        appliedAt: Utils\Utils::parseDateTime('2025-11-07T00:59:45.923Z'),
         createdAt: Utils\Utils::parseDateTime('2023-10-17T07:19:48.787Z'),
-        hiredAt: Utils\Utils::parseDateTime('2026-06-30T09:11:40.741Z'),
-        id: '3604bf27-74b8-4c87-89ac-061756378df8',
+        hiredAt: Utils\Utils::parseDateTime('2026-07-02T02:23:38.682Z'),
+        id: '3800ded8-adc6-4ec1-8aa6-750f1993dea1',
         metadata: [
             new Shared\AtsMetadata(
                 extraData: [
 
                 ],
                 format: Shared\AtsMetadataFormat::Text,
-                id: '0cceff92-8e96-442f-8171-6d2a49a0e860',
+                id: '5121b5ef-98ea-4ea5-b881-5d7052372f23',
                 namespace: 'application',
                 slug: 'arguo',
                 value: 'Defessus occaecati adflicto caecus claustrum annus addo.',
@@ -369,12 +369,12 @@ $request = new Operations\UpdateAtsApplicationRequest(
         offers: [],
         originalStatus: 'caput',
         originalSubstatus: 'admiratio',
-        rejectedAt: Utils\Utils::parseDateTime('2026-12-07T00:29:15.375Z'),
+        rejectedAt: Utils\Utils::parseDateTime('2026-12-09T00:21:00.346Z'),
         rejectedReason: 'Talio credo vomica allatus stella.',
         source: 'alii',
         status: Shared\AtsApplicationStatus::Reviewing,
         summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-        updatedAt: Utils\Utils::parseDateTime('2026-12-14T05:13:58.359Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-12-16T05:23:44.857Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

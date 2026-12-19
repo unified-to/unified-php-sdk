@@ -241,6 +241,7 @@
 | `dmsVehiclesaleRead`                 | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `dmsVehiclesaleWrite`                | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `enrichCompanyRead`                  | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
+| `enrichLocationRead`                 | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `enrichPersonRead`                   | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `formsFormRead`                      | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `formsFormWrite`                     | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
@@ -248,6 +249,8 @@
 | `formsSubmissionWrite`               | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `genaiAgentRead`                     | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `genaiAgentWrite`                    | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
+| `genaiDecisionRead`                  | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
+| `genaiDecisionWrite`                 | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `genaiEmbeddingRead`                 | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `genaiEmbeddingWrite`                | *?string*                            | :heavy_minus_sign:                   | N/A                                  |
 | `genaiMemoryRead`                    | *?string*                            | :heavy_minus_sign:                   | N/A                                  |

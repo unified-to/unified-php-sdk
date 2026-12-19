@@ -47,7 +47,7 @@ class Storage
     /**
      * Create a file
      *
-     * Creates a StorageFile. Provide the unified StorageFile fields in the request body; they are mapped to the provider's API. Returns the created StorageFile.
+     * Creates a StorageFile. Provide the unified StorageFile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created StorageFile.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateStorageFileRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateStorageFileResponse
@@ -247,7 +247,7 @@ class Storage
     /**
      * Update a file
      *
-     * Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body.
+     * Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchStorageFileRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchStorageFileResponse
@@ -379,7 +379,7 @@ class Storage
     /**
      * Update a file
      *
-     * Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body.
+     * Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateStorageFileRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateStorageFileResponse

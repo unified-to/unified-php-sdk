@@ -13,7 +13,7 @@
 
 ## createAffiliatePartner
 
-Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Returns the created AffiliatePartner.
+Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliatePartner.
 
 ### Example Usage
 
@@ -40,7 +40,7 @@ $request = new Operations\CreateAffiliatePartnerRequest(
         createdAt: Utils\Utils::parseDateTime('2020-05-07T10:20:02.883Z'),
         description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
         hasCollaborated: false,
-        id: '4ed04b6a-1ec2-4fb6-860a-b2e92a751c47',
+        id: '127e5422-55c8-487e-8bc7-dc480ac2cd57',
         metadata: [],
         metrics: [
             new Shared\AffiliateMetric(
@@ -63,7 +63,7 @@ $request = new Operations\CreateAffiliatePartnerRequest(
         ],
         name: 'Harry Schumm',
         region: 'VN',
-        updatedAt: Utils\Utils::parseDateTime('2024-08-31T22:30:26.974Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-02T06:02:55.943Z'),
         username: 'harry.grant',
     ),
     connectionId: '<id>',
@@ -197,7 +197,7 @@ if ($response->affiliatePartners !== null) {
 
 ## patchAffiliatePartner
 
-Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -224,7 +224,7 @@ $request = new Operations\PatchAffiliatePartnerRequest(
         createdAt: Utils\Utils::parseDateTime('2020-05-07T10:20:02.883Z'),
         description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
         hasCollaborated: false,
-        id: '96b026ec-1e0b-4b61-ba6e-8c4ccce0f41f',
+        id: '51d16c21-7cdb-44df-bb2b-442985581d2a',
         metadata: [],
         metrics: [
             new Shared\AffiliateMetric(
@@ -247,7 +247,7 @@ $request = new Operations\PatchAffiliatePartnerRequest(
         ],
         name: 'Harry Schumm',
         region: 'VN',
-        updatedAt: Utils\Utils::parseDateTime('2024-08-31T22:30:26.978Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-02T06:02:55.947Z'),
         username: 'harry.grant',
     ),
     connectionId: '<id>',
@@ -332,7 +332,7 @@ if ($response->statusCode === 200) {
 
 ## updateAffiliatePartner
 
-Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -359,7 +359,7 @@ $request = new Operations\UpdateAffiliatePartnerRequest(
         createdAt: Utils\Utils::parseDateTime('2020-05-07T10:20:02.883Z'),
         description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
         hasCollaborated: false,
-        id: '96b026ec-1e0b-4b61-ba6e-8c4ccce0f41f',
+        id: '51d16c21-7cdb-44df-bb2b-442985581d2a',
         metadata: [],
         metrics: [
             new Shared\AffiliateMetric(
@@ -382,7 +382,7 @@ $request = new Operations\UpdateAffiliatePartnerRequest(
         ],
         name: 'Harry Schumm',
         region: 'VN',
-        updatedAt: Utils\Utils::parseDateTime('2024-08-31T22:30:26.978Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-02T06:02:55.947Z'),
         username: 'harry.grant',
     ),
     connectionId: '<id>',

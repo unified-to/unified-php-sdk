@@ -13,7 +13,7 @@
 
 ## createLmsContent
 
-Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Returns the created LmsContent.
+Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsContent.
 
 ### Example Usage
 
@@ -43,7 +43,7 @@ $request = new Operations\CreateLmsContentRequest(
         description: 'Adflicto despecto suppellex socius cresco.',
         difficulty: 'Beginner',
         durationMinutes: 19,
-        id: '9b397ffa-cc85-4a75-ae87-e075fbd573d0',
+        id: 'b0d141a3-412c-45f9-be1d-746e3e98196c',
         instructors: [],
         isActive: true,
         languages: [
@@ -103,7 +103,7 @@ $request = new Operations\CreateLmsContentRequest(
         metadata: [],
         name: 'laboriosam',
         providerName: 'Mraz - Keeling',
-        publishedAt: Utils\Utils::parseDateTime('2022-09-20T23:11:09.103Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-09-21T14:11:22.703Z'),
         shortDescription: 'Videlicet pauci.',
         skills: [
             'soleo',
@@ -118,7 +118,7 @@ $request = new Operations\CreateLmsContentRequest(
         tags: [
             'audio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-10-22T16:46:22.751Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-23T08:27:31.843Z'),
     ),
     connectionId: '<id>',
 );
@@ -251,7 +251,7 @@ if ($response->lmsContents !== null) {
 
 ## patchLmsContent
 
-Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -281,7 +281,7 @@ $request = new Operations\PatchLmsContentRequest(
         description: 'Adflicto despecto suppellex socius cresco.',
         difficulty: 'Beginner',
         durationMinutes: 19,
-        id: '3266a929-dbec-4ec9-97c7-92d680c09387',
+        id: '1bc2d88f-5b3c-4fb6-91c3-58810b2e8a0a',
         instructors: [],
         isActive: true,
         languages: [
@@ -341,7 +341,7 @@ $request = new Operations\PatchLmsContentRequest(
         metadata: [],
         name: 'laboriosam',
         providerName: 'Mraz - Keeling',
-        publishedAt: Utils\Utils::parseDateTime('2022-09-20T23:11:09.107Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-09-21T14:11:22.708Z'),
         shortDescription: 'Videlicet pauci.',
         skills: [
             'soleo',
@@ -356,7 +356,7 @@ $request = new Operations\PatchLmsContentRequest(
         tags: [
             'audio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-10-22T16:46:22.756Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-23T08:27:31.849Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -440,7 +440,7 @@ if ($response->statusCode === 200) {
 
 ## updateLmsContent
 
-Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -470,7 +470,7 @@ $request = new Operations\UpdateLmsContentRequest(
         description: 'Adflicto despecto suppellex socius cresco.',
         difficulty: 'Beginner',
         durationMinutes: 19,
-        id: '3266a929-dbec-4ec9-97c7-92d680c09387',
+        id: '1bc2d88f-5b3c-4fb6-91c3-58810b2e8a0a',
         instructors: [],
         isActive: true,
         languages: [
@@ -530,7 +530,7 @@ $request = new Operations\UpdateLmsContentRequest(
         metadata: [],
         name: 'laboriosam',
         providerName: 'Mraz - Keeling',
-        publishedAt: Utils\Utils::parseDateTime('2022-09-20T23:11:09.107Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-09-21T14:11:22.708Z'),
         shortDescription: 'Videlicet pauci.',
         skills: [
             'soleo',
@@ -545,7 +545,7 @@ $request = new Operations\UpdateLmsContentRequest(
         tags: [
             'audio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-10-22T16:46:22.756Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-23T08:27:31.849Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

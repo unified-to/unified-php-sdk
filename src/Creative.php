@@ -47,7 +47,7 @@ class Creative
     /**
      * Create a creative
      *
-     * Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Returns the created AdsCreative.
+     * Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCreative.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAdsCreativeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAdsCreativeResponse
@@ -247,7 +247,7 @@ class Creative
     /**
      * Update a creative
      *
-     * Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
+     * Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAdsCreativeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAdsCreativeResponse
@@ -379,7 +379,7 @@ class Creative
     /**
      * Update a creative
      *
-     * Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
+     * Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAdsCreativeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAdsCreativeResponse

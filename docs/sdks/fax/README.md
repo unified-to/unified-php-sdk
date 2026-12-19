@@ -11,7 +11,7 @@
 
 ## createUcFax
 
-Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Returns the created UcFax.
+Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcFax.
 
 ### Example Usage
 
@@ -38,14 +38,14 @@ $request = new Operations\CreateUcFaxRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-25T13:37:51.431Z'),
         currency: 'USD',
         fromTelephone: '+15108540908',
-        id: 'b5faae32-9a2a-46a3-87e1-84f644c17515',
+        id: '72ee6a08-0eed-435c-a482-b0aecd5cff1d',
         mediaUrl: 'https://pitiful-stranger.net/',
         metadata: [],
         pages: 10,
         status: Shared\UcFaxStatus::Delivered,
         toTelephone: '+13999866972',
         type: Shared\UcFaxType::Inbound,
-        updatedAt: Utils\Utils::parseDateTime('2023-04-20T10:50:00.412Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-20T16:28:33.724Z'),
     ),
     connectionId: '<id>',
 );

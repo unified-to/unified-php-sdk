@@ -47,7 +47,7 @@ class Timeshift
     /**
      * Create a timeshift
      *
-     * Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeshift.
+     * Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeshift.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisTimeshiftRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisTimeshiftResponse
@@ -247,7 +247,7 @@ class Timeshift
     /**
      * Update a timeshift
      *
-     * Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+     * Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisTimeshiftRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisTimeshiftResponse
@@ -379,7 +379,7 @@ class Timeshift
     /**
      * Update a timeshift
      *
-     * Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+     * Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisTimeshiftRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisTimeshiftResponse

@@ -13,7 +13,7 @@
 
 ## createAccountingSalesorder
 
-Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingSalesorder.
+Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingSalesorder.
 
 ### Example Usage
 
@@ -47,13 +47,13 @@ $request = new Operations\CreateAccountingSalesorderRequest(
             regionCode: 'MT',
         ),
         categoryIds: [],
-        closedAt: Utils\Utils::parseDateTime('2023-04-08T16:47:39.860Z'),
+        closedAt: Utils\Utils::parseDateTime('2023-04-09T04:47:42.690Z'),
         createdAt: Utils\Utils::parseDateTime('2022-01-17T16:11:50.310Z'),
         currency: 'USD',
         discountAmount: 0,
         fees: [],
         fulfillmentType: Shared\FulfillmentType::Other,
-        id: '436a8fc8-6b5a-4a79-be4c-7232c7af0420',
+        id: 'eab6bf68-d694-4b53-8ed8-2570a3ccfcc0',
         lineitems: [],
         metadata: [],
         orderNumber: '832663',
@@ -76,7 +76,7 @@ $request = new Operations\CreateAccountingSalesorderRequest(
         taxAmount: 0,
         tipAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-04-08T16:47:39.860Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-09T04:47:42.690Z'),
     ),
     connectionId: '<id>',
 );
@@ -209,7 +209,7 @@ if ($response->accountingSalesorders !== null) {
 
 ## patchAccountingSalesorder
 
-Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -243,13 +243,13 @@ $request = new Operations\PatchAccountingSalesorderRequest(
             regionCode: 'MT',
         ),
         categoryIds: [],
-        closedAt: Utils\Utils::parseDateTime('2023-04-08T16:47:39.866Z'),
+        closedAt: Utils\Utils::parseDateTime('2023-04-09T04:47:42.696Z'),
         createdAt: Utils\Utils::parseDateTime('2022-01-17T16:11:50.310Z'),
         currency: 'USD',
         discountAmount: 0,
         fees: [],
         fulfillmentType: Shared\FulfillmentType::Other,
-        id: '445d6d0a-05bc-4994-9114-cff89f7851c7',
+        id: '44d50acf-e69c-4b21-bccf-934047ded0b5',
         lineitems: [],
         metadata: [],
         orderNumber: '832663',
@@ -272,7 +272,7 @@ $request = new Operations\PatchAccountingSalesorderRequest(
         taxAmount: 0,
         tipAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-04-08T16:47:39.866Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-09T04:47:42.696Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -356,7 +356,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingSalesorder
 
-Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -390,13 +390,13 @@ $request = new Operations\UpdateAccountingSalesorderRequest(
             regionCode: 'MT',
         ),
         categoryIds: [],
-        closedAt: Utils\Utils::parseDateTime('2023-04-08T16:47:39.866Z'),
+        closedAt: Utils\Utils::parseDateTime('2023-04-09T04:47:42.696Z'),
         createdAt: Utils\Utils::parseDateTime('2022-01-17T16:11:50.310Z'),
         currency: 'USD',
         discountAmount: 0,
         fees: [],
         fulfillmentType: Shared\FulfillmentType::Other,
-        id: '445d6d0a-05bc-4994-9114-cff89f7851c7',
+        id: '44d50acf-e69c-4b21-bccf-934047ded0b5',
         lineitems: [],
         metadata: [],
         orderNumber: '832663',
@@ -419,7 +419,7 @@ $request = new Operations\UpdateAccountingSalesorderRequest(
         taxAmount: 0,
         tipAmount: 0,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2023-04-08T16:47:39.866Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-09T04:47:42.696Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

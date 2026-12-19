@@ -13,7 +13,7 @@
 
 ## createLmsCourse
 
-Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Returns the created LmsCourse.
+Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCourse.
 
 ### Example Usage
 
@@ -44,7 +44,7 @@ $request = new Operations\CreateLmsCourseRequest(
         currency: 'DZD',
         description: 'Aut.',
         durationMinutes: 148,
-        id: 'b3980240-71fa-452f-81d8-ab4e63f570bd',
+        id: '848166d7-2836-4d0a-8ccd-f41865b19dbc',
         instructors: [],
         isActive: true,
         isPrivate: false,
@@ -71,14 +71,14 @@ $request = new Operations\CreateLmsCourseRequest(
         name: 'vinco',
         priceAmount: 84,
         providerName: 'Roberts Group',
-        publishedAt: Utils\Utils::parseDateTime('2022-11-06T22:17:47.339Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-11-06T23:17:21.085Z'),
         skills: [
             'aveho',
             'via',
         ],
         students: [],
         timeEstimateMinutes: 100,
-        updatedAt: Utils\Utils::parseDateTime('2023-02-14T15:23:46.395Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-14T19:31:48.038Z'),
     ),
     connectionId: '<id>',
 );
@@ -211,7 +211,7 @@ if ($response->lmsCourses !== null) {
 
 ## patchLmsCourse
 
-Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -242,7 +242,7 @@ $request = new Operations\PatchLmsCourseRequest(
         currency: 'DZD',
         description: 'Aut.',
         durationMinutes: 148,
-        id: '035e0c46-1f45-41eb-8555-9d4f822ea7a5',
+        id: 'b7e8623c-7a1d-4973-808d-e059229f3acb',
         instructors: [],
         isActive: true,
         isPrivate: false,
@@ -269,14 +269,14 @@ $request = new Operations\PatchLmsCourseRequest(
         name: 'vinco',
         priceAmount: 84,
         providerName: 'Roberts Group',
-        publishedAt: Utils\Utils::parseDateTime('2022-11-06T22:17:47.339Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-11-06T23:17:21.086Z'),
         skills: [
             'aveho',
             'via',
         ],
         students: [],
         timeEstimateMinutes: 100,
-        updatedAt: Utils\Utils::parseDateTime('2023-02-14T15:23:46.396Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-14T19:31:48.039Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -360,7 +360,7 @@ if ($response->statusCode === 200) {
 
 ## updateLmsCourse
 
-Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -391,7 +391,7 @@ $request = new Operations\UpdateLmsCourseRequest(
         currency: 'DZD',
         description: 'Aut.',
         durationMinutes: 148,
-        id: '035e0c46-1f45-41eb-8555-9d4f822ea7a5',
+        id: 'b7e8623c-7a1d-4973-808d-e059229f3acb',
         instructors: [],
         isActive: true,
         isPrivate: false,
@@ -418,14 +418,14 @@ $request = new Operations\UpdateLmsCourseRequest(
         name: 'vinco',
         priceAmount: 84,
         providerName: 'Roberts Group',
-        publishedAt: Utils\Utils::parseDateTime('2022-11-06T22:17:47.339Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-11-06T23:17:21.086Z'),
         skills: [
             'aveho',
             'via',
         ],
         students: [],
         timeEstimateMinutes: 100,
-        updatedAt: Utils\Utils::parseDateTime('2023-02-14T15:23:46.396Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-14T19:31:48.039Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

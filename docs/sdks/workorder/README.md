@@ -13,7 +13,7 @@
 
 ## createPropertyWorkorder
 
-Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Returns the created PropertyWorkorder.
+Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyWorkorder.
 
 ### Example Usage
 
@@ -37,20 +37,20 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreatePropertyWorkorderRequest(
     propertyWorkorder: new Shared\PropertyWorkorder(
         category: 'General',
-        completedAt: Utils\Utils::parseDateTime('2021-12-14T17:37:31.600Z'),
+        completedAt: Utils\Utils::parseDateTime('2021-12-15T06:20:52.557Z'),
         costAmount: 1363,
         createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
         currency: 'USD',
         description: 'Substantia confido accommodo verumtamen valetudo numquam.',
         dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
-        id: '16fa5d61-c485-4426-8377-7cc07bd23938',
+        id: '2ebafa37-6e70-42bb-82d7-f6a86512874d',
         isEntryPermitted: false,
         metadata: [],
         name: 'Broken dishwasher',
         priority: Shared\Priority::High,
         scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
         status: Shared\PropertyWorkorderStatus::Completed,
-        updatedAt: Utils\Utils::parseDateTime('2020-11-28T16:04:13.828Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-11-28T21:22:55.866Z'),
     ),
     connectionId: '<id>',
 );
@@ -183,7 +183,7 @@ if ($response->propertyWorkorders !== null) {
 
 ## patchPropertyWorkorder
 
-Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -207,20 +207,20 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchPropertyWorkorderRequest(
     propertyWorkorder: new Shared\PropertyWorkorder(
         category: 'General',
-        completedAt: Utils\Utils::parseDateTime('2021-12-14T17:37:31.601Z'),
+        completedAt: Utils\Utils::parseDateTime('2021-12-15T06:20:52.559Z'),
         costAmount: 1363,
         createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
         currency: 'USD',
         description: 'Substantia confido accommodo verumtamen valetudo numquam.',
         dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
-        id: '2a644d91-777c-4d3f-b412-b0d781d7f9b2',
+        id: 'df6a3c5f-fc28-4bb6-ae81-7428fb2fc8de',
         isEntryPermitted: false,
         metadata: [],
         name: 'Broken dishwasher',
         priority: Shared\Priority::High,
         scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
         status: Shared\PropertyWorkorderStatus::Completed,
-        updatedAt: Utils\Utils::parseDateTime('2020-11-28T16:04:13.828Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-11-28T21:22:55.866Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -304,7 +304,7 @@ if ($response->statusCode === 200) {
 
 ## updatePropertyWorkorder
 
-Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -328,20 +328,20 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdatePropertyWorkorderRequest(
     propertyWorkorder: new Shared\PropertyWorkorder(
         category: 'General',
-        completedAt: Utils\Utils::parseDateTime('2021-12-14T17:37:31.601Z'),
+        completedAt: Utils\Utils::parseDateTime('2021-12-15T06:20:52.559Z'),
         costAmount: 1363,
         createdAt: Utils\Utils::parseDateTime('2020-02-29T13:01:14.602Z'),
         currency: 'USD',
         description: 'Substantia confido accommodo verumtamen valetudo numquam.',
         dueAt: Utils\Utils::parseDateTime('2024-01-05T21:50:39.334Z'),
-        id: '2a644d91-777c-4d3f-b412-b0d781d7f9b2',
+        id: 'df6a3c5f-fc28-4bb6-ae81-7428fb2fc8de',
         isEntryPermitted: false,
         metadata: [],
         name: 'Broken dishwasher',
         priority: Shared\Priority::High,
         scheduledAt: Utils\Utils::parseDateTime('2024-01-02T03:43:37.840Z'),
         status: Shared\PropertyWorkorderStatus::Completed,
-        updatedAt: Utils\Utils::parseDateTime('2020-11-28T16:04:13.828Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-11-28T21:22:55.866Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

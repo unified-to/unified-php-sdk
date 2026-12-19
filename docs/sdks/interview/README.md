@@ -13,7 +13,7 @@
 
 ## createAtsInterview
 
-Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Returns the created AtsInterview.
+Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsInterview.
 
 ### Example Usage
 
@@ -38,13 +38,13 @@ $request = new Operations\CreateAtsInterviewRequest(
     atsInterview: new Shared\AtsInterview(
         createdAt: Utils\Utils::parseDateTime('2021-11-28T03:14:47.774Z'),
         endAt: Utils\Utils::parseDateTime('2021-12-08T06:33:19.583Z'),
-        id: 'd830050f-381a-456b-bf76-eb6a7a843157',
+        id: 'a5f779bb-31c3-4be1-881c-66543ea7f6d8',
         location: '9604 S Pine Street',
         meetingUrl: 'https://gummy-battle.name/',
         metadata: [],
         startAt: Utils\Utils::parseDateTime('2021-12-08T06:03:19.583Z'),
         status: Shared\AtsInterviewStatus::Scheduled,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-14T20:49:01.288Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-15T14:45:42.971Z'),
     ),
     connectionId: '<id>',
 );
@@ -177,7 +177,7 @@ if ($response->atsInterviews !== null) {
 
 ## patchAtsInterview
 
-Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -202,13 +202,13 @@ $request = new Operations\PatchAtsInterviewRequest(
     atsInterview: new Shared\AtsInterview(
         createdAt: Utils\Utils::parseDateTime('2021-11-28T03:14:47.774Z'),
         endAt: Utils\Utils::parseDateTime('2021-12-08T06:33:19.583Z'),
-        id: 'bea30f77-8ae3-4b6a-a529-12281f00edd8',
+        id: 'c4f7110f-10f7-43a5-b3f2-41156f9f92ab',
         location: '9604 S Pine Street',
         meetingUrl: 'https://gummy-battle.name/',
         metadata: [],
         startAt: Utils\Utils::parseDateTime('2021-12-08T06:03:19.583Z'),
         status: Shared\AtsInterviewStatus::Scheduled,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-14T20:49:01.290Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-15T14:45:42.972Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -292,7 +292,7 @@ if ($response->statusCode === 200) {
 
 ## updateAtsInterview
 
-Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -317,13 +317,13 @@ $request = new Operations\UpdateAtsInterviewRequest(
     atsInterview: new Shared\AtsInterview(
         createdAt: Utils\Utils::parseDateTime('2021-11-28T03:14:47.774Z'),
         endAt: Utils\Utils::parseDateTime('2021-12-08T06:33:19.583Z'),
-        id: 'bea30f77-8ae3-4b6a-a529-12281f00edd8',
+        id: 'c4f7110f-10f7-43a5-b3f2-41156f9f92ab',
         location: '9604 S Pine Street',
         meetingUrl: 'https://gummy-battle.name/',
         metadata: [],
         startAt: Utils\Utils::parseDateTime('2021-12-08T06:03:19.583Z'),
         status: Shared\AtsInterviewStatus::Scheduled,
-        updatedAt: Utils\Utils::parseDateTime('2023-10-14T20:49:01.290Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-10-15T14:45:42.972Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

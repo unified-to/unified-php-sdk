@@ -13,7 +13,7 @@
 
 ## createLmsStudent
 
-Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Returns the created LmsStudent.
+Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsStudent.
 
 ### Example Usage
 
@@ -49,7 +49,7 @@ $request = new Operations\CreateLmsStudentRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Lazaro',
-        id: '1794e296-7ecf-4557-984b-108e11a2d75e',
+        id: '9026add9-0fcf-4336-956d-10e5b4813f4e',
         imageUrl: 'https://avatars.githubusercontent.com/u/3245424',
         lastName: 'Zulauf-Schowalter',
         metadata: [],
@@ -68,7 +68,7 @@ $request = new Operations\CreateLmsStudentRequest(
                 type: Shared\LmsTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-07-20T15:31:39.193Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T08:11:53.811Z'),
     ),
     connectionId: '<id>',
 );
@@ -201,7 +201,7 @@ if ($response->lmsStudents !== null) {
 
 ## patchLmsStudent
 
-Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -237,7 +237,7 @@ $request = new Operations\PatchLmsStudentRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Lazaro',
-        id: 'cdc0c351-2207-4f87-b41b-56817fc4de92',
+        id: 'acb7f9d4-b851-4b4e-a645-f925281bdba9',
         imageUrl: 'https://avatars.githubusercontent.com/u/3245424',
         lastName: 'Zulauf-Schowalter',
         metadata: [],
@@ -256,7 +256,7 @@ $request = new Operations\PatchLmsStudentRequest(
                 type: Shared\LmsTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-07-20T15:31:39.196Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T08:11:53.814Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -340,7 +340,7 @@ if ($response->statusCode === 200) {
 
 ## updateLmsStudent
 
-Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -376,7 +376,7 @@ $request = new Operations\UpdateLmsStudentRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Lazaro',
-        id: 'cdc0c351-2207-4f87-b41b-56817fc4de92',
+        id: 'acb7f9d4-b851-4b4e-a645-f925281bdba9',
         imageUrl: 'https://avatars.githubusercontent.com/u/3245424',
         lastName: 'Zulauf-Schowalter',
         metadata: [],
@@ -395,7 +395,7 @@ $request = new Operations\UpdateLmsStudentRequest(
                 type: Shared\LmsTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-07-20T15:31:39.196Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T08:11:53.814Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

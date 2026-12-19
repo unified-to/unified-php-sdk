@@ -47,7 +47,7 @@ class Forms
     /**
      * Create a form
      *
-     * Creates a FormsForm. Provide the unified FormsForm fields in the request body; they are mapped to the provider's API. Returns the created FormsForm.
+     * Creates a FormsForm. Provide the unified FormsForm fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created FormsForm.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateFormsFormRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateFormsFormResponse
@@ -377,7 +377,7 @@ class Forms
     /**
      * Update a form
      *
-     * Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body.
+     * Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchFormsFormRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchFormsFormResponse
@@ -509,7 +509,7 @@ class Forms
     /**
      * Update a form
      *
-     * Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body.
+     * Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateFormsFormRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateFormsFormResponse

@@ -47,7 +47,7 @@ class Activity
     /**
      * Create an activity
      *
-     * Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Returns the created AtsActivity.
+     * Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsActivity.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsActivityRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsActivityResponse
@@ -117,7 +117,7 @@ class Activity
     /**
      * Create an activity
      *
-     * Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Returns the created LmsActivity.
+     * Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsActivity.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLmsActivityRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLmsActivityResponse
@@ -577,7 +577,7 @@ class Activity
     /**
      * Update an activity
      *
-     * Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+     * Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsActivityRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsActivityResponse
@@ -647,7 +647,7 @@ class Activity
     /**
      * Update an activity
      *
-     * Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+     * Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLmsActivityRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLmsActivityResponse
@@ -841,7 +841,7 @@ class Activity
     /**
      * Update an activity
      *
-     * Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+     * Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsActivityRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsActivityResponse
@@ -911,7 +911,7 @@ class Activity
     /**
      * Update an activity
      *
-     * Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+     * Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLmsActivityRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLmsActivityResponse

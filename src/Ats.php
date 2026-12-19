@@ -47,7 +47,7 @@ class Ats
     /**
      * Create an activity
      *
-     * Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Returns the created AtsActivity.
+     * Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsActivity.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsActivityRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsActivityResponse
@@ -117,7 +117,7 @@ class Ats
     /**
      * Create an application
      *
-     * Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Returns the created AtsApplication.
+     * Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsApplication.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsApplicationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsApplicationResponse
@@ -187,7 +187,7 @@ class Ats
     /**
      * Create a candidate
      *
-     * Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Returns the created AtsCandidate.
+     * Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCandidate.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsCandidateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsCandidateResponse
@@ -257,7 +257,7 @@ class Ats
     /**
      * Create a company
      *
-     * Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Returns the created AtsCompany.
+     * Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCompany.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsCompanyResponse
@@ -327,7 +327,7 @@ class Ats
     /**
      * Create a document
      *
-     * Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Returns the created AtsDocument.
+     * Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsDocument.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsDocumentResponse
@@ -397,7 +397,7 @@ class Ats
     /**
      * Create an interview
      *
-     * Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Returns the created AtsInterview.
+     * Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsInterview.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsInterviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsInterviewResponse
@@ -467,7 +467,7 @@ class Ats
     /**
      * Create a job
      *
-     * Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Returns the created AtsJob.
+     * Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsJob.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsJobRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsJobResponse
@@ -537,7 +537,7 @@ class Ats
     /**
      * Create a scorecard
      *
-     * Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Returns the created AtsScorecard.
+     * Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsScorecard.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsScorecardRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsScorecardResponse
@@ -1777,7 +1777,7 @@ class Ats
     /**
      * Update an activity
      *
-     * Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+     * Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsActivityRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsActivityResponse
@@ -1847,7 +1847,7 @@ class Ats
     /**
      * Update an application
      *
-     * Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+     * Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsApplicationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsApplicationResponse
@@ -1917,7 +1917,7 @@ class Ats
     /**
      * Update a candidate
      *
-     * Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+     * Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsCandidateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsCandidateResponse
@@ -1987,7 +1987,7 @@ class Ats
     /**
      * Update a company
      *
-     * Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+     * Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsCompanyResponse
@@ -2057,7 +2057,7 @@ class Ats
     /**
      * Update a document
      *
-     * Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+     * Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsDocumentResponse
@@ -2127,7 +2127,7 @@ class Ats
     /**
      * Update an interview
      *
-     * Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+     * Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsInterviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsInterviewResponse
@@ -2197,7 +2197,7 @@ class Ats
     /**
      * Update a job
      *
-     * Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+     * Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsJobRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsJobResponse
@@ -2267,7 +2267,7 @@ class Ats
     /**
      * Update a scorecard
      *
-     * Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+     * Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsScorecardRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsScorecardResponse
@@ -2833,7 +2833,7 @@ class Ats
     /**
      * Update an activity
      *
-     * Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+     * Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsActivityRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsActivityResponse
@@ -2903,7 +2903,7 @@ class Ats
     /**
      * Update an application
      *
-     * Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+     * Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsApplicationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsApplicationResponse
@@ -2973,7 +2973,7 @@ class Ats
     /**
      * Update a candidate
      *
-     * Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+     * Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsCandidateRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsCandidateResponse
@@ -3043,7 +3043,7 @@ class Ats
     /**
      * Update a company
      *
-     * Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+     * Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsCompanyResponse
@@ -3113,7 +3113,7 @@ class Ats
     /**
      * Update a document
      *
-     * Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+     * Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsDocumentResponse
@@ -3183,7 +3183,7 @@ class Ats
     /**
      * Update an interview
      *
-     * Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+     * Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsInterviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsInterviewResponse
@@ -3253,7 +3253,7 @@ class Ats
     /**
      * Update a job
      *
-     * Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+     * Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsJobRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsJobResponse
@@ -3323,7 +3323,7 @@ class Ats
     /**
      * Update a scorecard
      *
-     * Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+     * Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsScorecardRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsScorecardResponse

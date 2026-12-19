@@ -27,7 +27,7 @@
 
 ## createAdsGroup
 
-Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Returns the created AdsGroup.
+Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsGroup.
 
 ### Example Usage
 
@@ -57,16 +57,16 @@ $request = new Operations\CreateAdsGroupRequest(
         createdAt: Utils\Utils::parseDateTime('2019-08-29T17:59:41.045Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsGroupEffectiveStatus::Paused,
-        endAt: Utils\Utils::parseDateTime('2026-08-18T10:54:03.011Z'),
+        endAt: Utils\Utils::parseDateTime('2026-08-20T08:59:45.441Z'),
         finalUrl: 'https://extra-large-fort.info',
-        id: '6f3908f5-3937-4b01-8ac5-cf19c680e9fc',
+        id: 'a946ccf9-85c8-42e1-9499-9a2b33b3fa95',
         languageLocale: 'fr-FR',
         metadata: [],
         name: 'Shanahan, Schumm and Emard',
-        startAt: Utils\Utils::parseDateTime('2026-03-01T00:45:16.643Z'),
+        startAt: Utils\Utils::parseDateTime('2026-03-02T19:45:50.019Z'),
         status: Shared\AdsGroupStatus::Processing,
         targeting: new Shared\PropertyAdsGroupTargeting(),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-01T14:58:54.959Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-02T07:02:26.111Z'),
     ),
     connectionId: '<id>',
 );
@@ -98,7 +98,7 @@ if ($response->adsGroup !== null) {
 
 ## createHrisGroup
 
-Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Returns the created HrisGroup.
+Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisGroup.
 
 ### Example Usage
 
@@ -123,12 +123,12 @@ $request = new Operations\CreateHrisGroupRequest(
     hrisGroup: new Shared\HrisGroup(
         createdAt: Utils\Utils::parseDateTime('2023-11-01T13:13:40.714Z'),
         description: 'Umbra comptus temporibus.',
-        id: '3f5e2545-e3c1-4cb1-9df7-a24ad13c8bf5',
+        id: '2ad1f055-a9ac-4161-8923-166332cff1a1',
         isActive: false,
         metadata: [],
         name: 'Computers',
         type: Shared\HrisGroupType::Branch,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-09T22:56:05.439Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-11T16:26:40.619Z'),
     ),
     connectionId: '<id>',
 );
@@ -618,7 +618,7 @@ if ($response->scimGroups !== null) {
 
 ## patchAdsGroup
 
-Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -648,16 +648,16 @@ $request = new Operations\PatchAdsGroupRequest(
         createdAt: Utils\Utils::parseDateTime('2019-08-29T17:59:41.045Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsGroupEffectiveStatus::Paused,
-        endAt: Utils\Utils::parseDateTime('2026-08-18T10:54:03.085Z'),
+        endAt: Utils\Utils::parseDateTime('2026-08-20T08:59:45.519Z'),
         finalUrl: 'https://extra-large-fort.info',
-        id: 'c0bbc820-bd46-40ee-9b1d-75690bc3d0d8',
+        id: '518ff0b0-e9b7-4164-9390-de93cfc7ada0',
         languageLocale: 'fr-FR',
         metadata: [],
         name: 'Shanahan, Schumm and Emard',
-        startAt: Utils\Utils::parseDateTime('2026-03-01T00:45:16.711Z'),
+        startAt: Utils\Utils::parseDateTime('2026-03-02T19:45:50.092Z'),
         status: Shared\AdsGroupStatus::Processing,
         targeting: new Shared\PropertyAdsGroupTargeting(),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-01T14:58:54.985Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-02T07:02:26.138Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -690,7 +690,7 @@ if ($response->adsGroup !== null) {
 
 ## patchHrisGroup
 
-Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -715,12 +715,12 @@ $request = new Operations\PatchHrisGroupRequest(
     hrisGroup: new Shared\HrisGroup(
         createdAt: Utils\Utils::parseDateTime('2023-11-01T13:13:40.714Z'),
         description: 'Umbra comptus temporibus.',
-        id: '0fb3a024-3286-4365-93f0-2cf24663f9bf',
+        id: '65f39f7e-26a0-4ef6-8ba9-8eb71080f0e0',
         isActive: false,
         metadata: [],
         name: 'Computers',
         type: Shared\HrisGroupType::Branch,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-09T22:56:05.443Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-11T16:26:40.624Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -961,7 +961,7 @@ if ($response->statusCode === 200) {
 
 ## updateAdsGroup
 
-Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -991,16 +991,16 @@ $request = new Operations\UpdateAdsGroupRequest(
         createdAt: Utils\Utils::parseDateTime('2019-08-29T17:59:41.045Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsGroupEffectiveStatus::Paused,
-        endAt: Utils\Utils::parseDateTime('2026-08-18T10:54:03.085Z'),
+        endAt: Utils\Utils::parseDateTime('2026-08-20T08:59:45.519Z'),
         finalUrl: 'https://extra-large-fort.info',
-        id: 'c0bbc820-bd46-40ee-9b1d-75690bc3d0d8',
+        id: '518ff0b0-e9b7-4164-9390-de93cfc7ada0',
         languageLocale: 'fr-FR',
         metadata: [],
         name: 'Shanahan, Schumm and Emard',
-        startAt: Utils\Utils::parseDateTime('2026-03-01T00:45:16.711Z'),
+        startAt: Utils\Utils::parseDateTime('2026-03-02T19:45:50.092Z'),
         status: Shared\AdsGroupStatus::Processing,
         targeting: new Shared\PropertyAdsGroupTargeting(),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-01T14:58:54.985Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-02T07:02:26.138Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1033,7 +1033,7 @@ if ($response->adsGroup !== null) {
 
 ## updateHrisGroup
 
-Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1058,12 +1058,12 @@ $request = new Operations\UpdateHrisGroupRequest(
     hrisGroup: new Shared\HrisGroup(
         createdAt: Utils\Utils::parseDateTime('2023-11-01T13:13:40.714Z'),
         description: 'Umbra comptus temporibus.',
-        id: '0fb3a024-3286-4365-93f0-2cf24663f9bf',
+        id: '65f39f7e-26a0-4ef6-8ba9-8eb71080f0e0',
         isActive: false,
         metadata: [],
         name: 'Computers',
         type: Shared\HrisGroupType::Branch,
-        updatedAt: Utils\Utils::parseDateTime('2026-07-09T22:56:05.443Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-11T16:26:40.624Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -47,7 +47,7 @@ class ClassT
     /**
      * Create a class
      *
-     * Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Returns the created LmsClass.
+     * Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsClass.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLmsClassRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLmsClassResponse
@@ -247,7 +247,7 @@ class ClassT
     /**
      * Update a class
      *
-     * Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+     * Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLmsClassRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLmsClassResponse
@@ -379,7 +379,7 @@ class ClassT
     /**
      * Update a class
      *
-     * Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+     * Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLmsClassRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLmsClassResponse

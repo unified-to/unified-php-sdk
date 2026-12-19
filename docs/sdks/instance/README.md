@@ -13,7 +13,7 @@
 
 ## createComputeInstance
 
-Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Returns the created ComputeInstance.
+Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeInstance.
 
 ### Example Usage
 
@@ -54,7 +54,7 @@ $request = new Operations\CreateComputeInstanceRequest(
         ],
         gpuCount: 0,
         hasInternetAccess: true,
-        id: 'd58b6792-642e-4c26-ad78-4ec67d23ebf7',
+        id: '41170d8f-cd94-4800-803d-f8d5f41944b4',
         image: 'ubuntu:24.04',
         market: Shared\Market::Spot,
         memoryMb: 2048,
@@ -69,11 +69,11 @@ $request = new Operations\CreateComputeInstanceRequest(
             port: 22,
             username: 'root',
         ),
-        startedAt: Utils\Utils::parseDateTime('2025-04-27T16:18:21.183Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-04-28T21:43:19.077Z'),
         status: Shared\ComputeInstanceStatus::Error,
         statusReason: 'Alioqui reiciendis arca.',
         type: Shared\ComputeInstanceType::Baremetal,
-        updatedAt: Utils\Utils::parseDateTime('2025-07-24T03:57:01.113Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-25T12:07:27.917Z'),
     ),
     connectionId: '<id>',
 );
@@ -206,7 +206,7 @@ if ($response->computeInstances !== null) {
 
 ## patchComputeInstance
 
-Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -247,7 +247,7 @@ $request = new Operations\PatchComputeInstanceRequest(
         ],
         gpuCount: 0,
         hasInternetAccess: true,
-        id: '4c351e60-a0de-4597-a25e-978f941a0a70',
+        id: 'ee26acad-e3ec-476a-a040-a2c98ebce25f',
         image: 'ubuntu:24.04',
         market: Shared\Market::Spot,
         memoryMb: 2048,
@@ -262,11 +262,11 @@ $request = new Operations\PatchComputeInstanceRequest(
             port: 22,
             username: 'root',
         ),
-        startedAt: Utils\Utils::parseDateTime('2025-04-27T16:18:21.192Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-04-28T21:43:19.087Z'),
         status: Shared\ComputeInstanceStatus::Error,
         statusReason: 'Alioqui reiciendis arca.',
         type: Shared\ComputeInstanceType::Baremetal,
-        updatedAt: Utils\Utils::parseDateTime('2025-07-24T03:57:01.123Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-25T12:07:27.928Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -350,7 +350,7 @@ if ($response->statusCode === 200) {
 
 ## updateComputeInstance
 
-Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -391,7 +391,7 @@ $request = new Operations\UpdateComputeInstanceRequest(
         ],
         gpuCount: 0,
         hasInternetAccess: true,
-        id: '4c351e60-a0de-4597-a25e-978f941a0a70',
+        id: 'ee26acad-e3ec-476a-a040-a2c98ebce25f',
         image: 'ubuntu:24.04',
         market: Shared\Market::Spot,
         memoryMb: 2048,
@@ -406,11 +406,11 @@ $request = new Operations\UpdateComputeInstanceRequest(
             port: 22,
             username: 'root',
         ),
-        startedAt: Utils\Utils::parseDateTime('2025-04-27T16:18:21.192Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-04-28T21:43:19.087Z'),
         status: Shared\ComputeInstanceStatus::Error,
         statusReason: 'Alioqui reiciendis arca.',
         type: Shared\ComputeInstanceType::Baremetal,
-        updatedAt: Utils\Utils::parseDateTime('2025-07-24T03:57:01.123Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-07-25T12:07:27.928Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

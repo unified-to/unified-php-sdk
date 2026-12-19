@@ -47,7 +47,7 @@ class Lease
     /**
      * Create a lease
      *
-     * Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Returns the created PropertyLease.
+     * Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyLease.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePropertyLeaseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePropertyLeaseResponse
@@ -247,7 +247,7 @@ class Lease
     /**
      * Update a lease
      *
-     * Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+     * Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPropertyLeaseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPropertyLeaseResponse
@@ -379,7 +379,7 @@ class Lease
     /**
      * Update a lease
      *
-     * Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+     * Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePropertyLeaseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePropertyLeaseResponse

@@ -47,7 +47,7 @@ class Lms
     /**
      * Create an activity
      *
-     * Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Returns the created LmsActivity.
+     * Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsActivity.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLmsActivityRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLmsActivityResponse
@@ -117,7 +117,7 @@ class Lms
     /**
      * Create a class
      *
-     * Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Returns the created LmsClass.
+     * Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsClass.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLmsClassRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLmsClassResponse
@@ -187,7 +187,7 @@ class Lms
     /**
      * Create a collection
      *
-     * Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Returns the created LmsCollection.
+     * Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCollection.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLmsCollectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLmsCollectionResponse
@@ -257,7 +257,7 @@ class Lms
     /**
      * Create a content
      *
-     * Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Returns the created LmsContent.
+     * Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsContent.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLmsContentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLmsContentResponse
@@ -327,7 +327,7 @@ class Lms
     /**
      * Create a course
      *
-     * Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Returns the created LmsCourse.
+     * Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCourse.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLmsCourseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLmsCourseResponse
@@ -397,7 +397,7 @@ class Lms
     /**
      * Create an instructor
      *
-     * Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Returns the created LmsInstructor.
+     * Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsInstructor.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLmsInstructorRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLmsInstructorResponse
@@ -467,7 +467,7 @@ class Lms
     /**
      * Create a student
      *
-     * Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Returns the created LmsStudent.
+     * Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsStudent.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLmsStudentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLmsStudentResponse
@@ -1447,7 +1447,7 @@ class Lms
     /**
      * Update an activity
      *
-     * Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+     * Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLmsActivityRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLmsActivityResponse
@@ -1517,7 +1517,7 @@ class Lms
     /**
      * Update a class
      *
-     * Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+     * Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLmsClassRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLmsClassResponse
@@ -1587,7 +1587,7 @@ class Lms
     /**
      * Update a collection
      *
-     * Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+     * Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLmsCollectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLmsCollectionResponse
@@ -1657,7 +1657,7 @@ class Lms
     /**
      * Update a content
      *
-     * Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+     * Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLmsContentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLmsContentResponse
@@ -1727,7 +1727,7 @@ class Lms
     /**
      * Update a course
      *
-     * Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+     * Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLmsCourseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLmsCourseResponse
@@ -1797,7 +1797,7 @@ class Lms
     /**
      * Update an instructor
      *
-     * Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+     * Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLmsInstructorRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLmsInstructorResponse
@@ -1867,7 +1867,7 @@ class Lms
     /**
      * Update a student
      *
-     * Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+     * Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLmsStudentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLmsStudentResponse
@@ -2371,7 +2371,7 @@ class Lms
     /**
      * Update an activity
      *
-     * Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+     * Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLmsActivityRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLmsActivityResponse
@@ -2441,7 +2441,7 @@ class Lms
     /**
      * Update a class
      *
-     * Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+     * Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLmsClassRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLmsClassResponse
@@ -2511,7 +2511,7 @@ class Lms
     /**
      * Update a collection
      *
-     * Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+     * Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLmsCollectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLmsCollectionResponse
@@ -2581,7 +2581,7 @@ class Lms
     /**
      * Update a content
      *
-     * Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+     * Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLmsContentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLmsContentResponse
@@ -2651,7 +2651,7 @@ class Lms
     /**
      * Update a course
      *
-     * Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+     * Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLmsCourseRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLmsCourseResponse
@@ -2721,7 +2721,7 @@ class Lms
     /**
      * Update an instructor
      *
-     * Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+     * Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLmsInstructorRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLmsInstructorResponse
@@ -2791,7 +2791,7 @@ class Lms
     /**
      * Update a student
      *
-     * Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+     * Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLmsStudentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLmsStudentResponse

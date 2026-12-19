@@ -15,7 +15,7 @@
 
 ## createVerificationRequest
 
-Creates a VerificationRequest. Provide the unified VerificationRequest fields in the request body; they are mapped to the provider's API. Returns the created VerificationRequest.
+Creates a VerificationRequest. Provide the unified VerificationRequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created VerificationRequest.
 
 ### Example Usage
 
@@ -39,7 +39,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateVerificationRequestRequest(
     verificationRequest: new Shared\VerificationRequest(
         createdAt: Utils\Utils::parseDateTime('2023-11-20T08:17:29.950Z'),
-        id: '77f435b0-16a7-4cc1-a37f-4f849e6ba60b',
+        id: 'f585dfc6-9cf7-466f-8326-7e908b77427c',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -49,7 +49,7 @@ $request = new Operations\CreateVerificationRequestRequest(
         responseDownloadUrls: [],
         responseSource: 'Centralized value-added infrastructure',
         responseStatus: Shared\VerificationRequestResponseStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-29T06:25:04.800Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-29T08:05:30.533Z'),
     ),
     connectionId: '<id>',
 );
@@ -283,7 +283,7 @@ if ($response->verificationRequests !== null) {
 
 ## patchVerificationRequest
 
-Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body.
+Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -307,7 +307,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchVerificationRequestRequest(
     verificationRequest: new Shared\VerificationRequest(
         createdAt: Utils\Utils::parseDateTime('2023-11-20T08:17:29.950Z'),
-        id: 'd386808d-2517-4865-915b-770b1738b993',
+        id: '41429484-64c9-4833-9775-a4ea27e7c3bd',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -317,7 +317,7 @@ $request = new Operations\PatchVerificationRequestRequest(
         responseDownloadUrls: [],
         responseSource: 'Centralized value-added infrastructure',
         responseStatus: Shared\VerificationRequestResponseStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-29T06:25:04.801Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-29T08:05:30.533Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -401,7 +401,7 @@ if ($response->statusCode === 200) {
 
 ## updateVerificationRequest
 
-Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body.
+Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -425,7 +425,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateVerificationRequestRequest(
     verificationRequest: new Shared\VerificationRequest(
         createdAt: Utils\Utils::parseDateTime('2023-11-20T08:17:29.950Z'),
-        id: 'd386808d-2517-4865-915b-770b1738b993',
+        id: '41429484-64c9-4833-9775-a4ea27e7c3bd',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -435,7 +435,7 @@ $request = new Operations\UpdateVerificationRequestRequest(
         responseDownloadUrls: [],
         responseSource: 'Centralized value-added infrastructure',
         responseStatus: Shared\VerificationRequestResponseStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-29T06:25:04.801Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-29T08:05:30.533Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

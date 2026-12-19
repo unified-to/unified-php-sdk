@@ -47,7 +47,7 @@ class Hris
     /**
      * Create an attendance
      *
-     * Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Returns the created HrisAttendance.
+     * Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisAttendance.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisAttendanceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisAttendanceResponse
@@ -117,7 +117,7 @@ class Hris
     /**
      * Create a bankaccount
      *
-     * Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Returns the created HrisBankaccount.
+     * Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBankaccount.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisBankaccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisBankaccountResponse
@@ -187,7 +187,7 @@ class Hris
     /**
      * Create a benefit
      *
-     * Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Returns the created HrisBenefit.
+     * Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBenefit.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisBenefitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisBenefitResponse
@@ -257,7 +257,7 @@ class Hris
     /**
      * Create a company
      *
-     * Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Returns the created HrisCompany.
+     * Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisCompany.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisCompanyResponse
@@ -327,7 +327,7 @@ class Hris
     /**
      * Create a deduction
      *
-     * Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Returns the created HrisDeduction.
+     * Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDeduction.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisDeductionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisDeductionResponse
@@ -397,7 +397,7 @@ class Hris
     /**
      * Create a device
      *
-     * Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Returns the created HrisDevice.
+     * Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDevice.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisDeviceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisDeviceResponse
@@ -467,7 +467,7 @@ class Hris
     /**
      * Create a document
      *
-     * Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Returns the created HrisDocument.
+     * Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDocument.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisDocumentResponse
@@ -537,7 +537,7 @@ class Hris
     /**
      * Create an earning
      *
-     * Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Returns the created HrisEarning.
+     * Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEarning.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisEarningRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisEarningResponse
@@ -607,7 +607,7 @@ class Hris
     /**
      * Create an employee
      *
-     * Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Returns the created HrisEmployee.
+     * Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEmployee.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisEmployeeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisEmployeeResponse
@@ -677,7 +677,7 @@ class Hris
     /**
      * Create a group
      *
-     * Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Returns the created HrisGroup.
+     * Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisGroup.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisGroupRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisGroupResponse
@@ -747,7 +747,7 @@ class Hris
     /**
      * Create a job
      *
-     * Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Returns the created HrisJob.
+     * Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisJob.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisJobRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisJobResponse
@@ -817,7 +817,7 @@ class Hris
     /**
      * Create a location
      *
-     * Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Returns the created HrisLocation.
+     * Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisLocation.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisLocationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisLocationResponse
@@ -887,7 +887,7 @@ class Hris
     /**
      * Create a taxonomy
      *
-     * Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxonomy.
+     * Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxonomy.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisTaxonomyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisTaxonomyResponse
@@ -957,7 +957,7 @@ class Hris
     /**
      * Create a taxwithholding
      *
-     * Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+     * Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxwithholding.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisTaxwithholdingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisTaxwithholdingResponse
@@ -1027,7 +1027,7 @@ class Hris
     /**
      * Create a timeoff
      *
-     * Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeoff.
+     * Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeoff.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisTimeoffRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisTimeoffResponse
@@ -1097,7 +1097,7 @@ class Hris
     /**
      * Create a timeshift
      *
-     * Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeshift.
+     * Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeshift.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisTimeshiftRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisTimeshiftResponse
@@ -3637,7 +3637,7 @@ class Hris
     /**
      * Update an attendance
      *
-     * Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+     * Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisAttendanceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisAttendanceResponse
@@ -3707,7 +3707,7 @@ class Hris
     /**
      * Update a bankaccount
      *
-     * Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+     * Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisBankaccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisBankaccountResponse
@@ -3777,7 +3777,7 @@ class Hris
     /**
      * Update a benefit
      *
-     * Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+     * Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisBenefitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisBenefitResponse
@@ -3847,7 +3847,7 @@ class Hris
     /**
      * Update a company
      *
-     * Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+     * Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisCompanyResponse
@@ -3917,7 +3917,7 @@ class Hris
     /**
      * Update a deduction
      *
-     * Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+     * Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisDeductionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisDeductionResponse
@@ -3987,7 +3987,7 @@ class Hris
     /**
      * Update a device
      *
-     * Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+     * Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisDeviceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisDeviceResponse
@@ -4057,7 +4057,7 @@ class Hris
     /**
      * Update a document
      *
-     * Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+     * Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisDocumentResponse
@@ -4127,7 +4127,7 @@ class Hris
     /**
      * Update an earning
      *
-     * Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+     * Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisEarningRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisEarningResponse
@@ -4197,7 +4197,7 @@ class Hris
     /**
      * Update an employee
      *
-     * Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+     * Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisEmployeeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisEmployeeResponse
@@ -4267,7 +4267,7 @@ class Hris
     /**
      * Update a group
      *
-     * Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+     * Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisGroupRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisGroupResponse
@@ -4337,7 +4337,7 @@ class Hris
     /**
      * Update a job
      *
-     * Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+     * Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisJobRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisJobResponse
@@ -4407,7 +4407,7 @@ class Hris
     /**
      * Update a location
      *
-     * Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+     * Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisLocationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisLocationResponse
@@ -4477,7 +4477,7 @@ class Hris
     /**
      * Update a taxonomy
      *
-     * Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+     * Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisTaxonomyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisTaxonomyResponse
@@ -4547,7 +4547,7 @@ class Hris
     /**
      * Update a taxwithholding
      *
-     * Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+     * Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisTaxwithholdingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisTaxwithholdingResponse
@@ -4617,7 +4617,7 @@ class Hris
     /**
      * Update a timeoff
      *
-     * Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+     * Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisTimeoffRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisTimeoffResponse
@@ -4687,7 +4687,7 @@ class Hris
     /**
      * Update a timeshift
      *
-     * Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+     * Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisTimeshiftRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisTimeshiftResponse
@@ -5749,7 +5749,7 @@ class Hris
     /**
      * Update an attendance
      *
-     * Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+     * Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisAttendanceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisAttendanceResponse
@@ -5819,7 +5819,7 @@ class Hris
     /**
      * Update a bankaccount
      *
-     * Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+     * Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisBankaccountRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisBankaccountResponse
@@ -5889,7 +5889,7 @@ class Hris
     /**
      * Update a benefit
      *
-     * Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+     * Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisBenefitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisBenefitResponse
@@ -5959,7 +5959,7 @@ class Hris
     /**
      * Update a company
      *
-     * Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+     * Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisCompanyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisCompanyResponse
@@ -6029,7 +6029,7 @@ class Hris
     /**
      * Update a deduction
      *
-     * Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+     * Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisDeductionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisDeductionResponse
@@ -6099,7 +6099,7 @@ class Hris
     /**
      * Update a device
      *
-     * Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+     * Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisDeviceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisDeviceResponse
@@ -6169,7 +6169,7 @@ class Hris
     /**
      * Update a document
      *
-     * Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+     * Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisDocumentResponse
@@ -6239,7 +6239,7 @@ class Hris
     /**
      * Update an earning
      *
-     * Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+     * Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisEarningRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisEarningResponse
@@ -6309,7 +6309,7 @@ class Hris
     /**
      * Update an employee
      *
-     * Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+     * Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisEmployeeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisEmployeeResponse
@@ -6379,7 +6379,7 @@ class Hris
     /**
      * Update a group
      *
-     * Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+     * Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisGroupRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisGroupResponse
@@ -6449,7 +6449,7 @@ class Hris
     /**
      * Update a job
      *
-     * Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+     * Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisJobRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisJobResponse
@@ -6519,7 +6519,7 @@ class Hris
     /**
      * Update a location
      *
-     * Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+     * Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisLocationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisLocationResponse
@@ -6589,7 +6589,7 @@ class Hris
     /**
      * Update a taxonomy
      *
-     * Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+     * Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisTaxonomyRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisTaxonomyResponse
@@ -6659,7 +6659,7 @@ class Hris
     /**
      * Update a taxwithholding
      *
-     * Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+     * Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisTaxwithholdingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisTaxwithholdingResponse
@@ -6729,7 +6729,7 @@ class Hris
     /**
      * Update a timeoff
      *
-     * Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+     * Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisTimeoffRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisTimeoffResponse
@@ -6799,7 +6799,7 @@ class Hris
     /**
      * Update a timeshift
      *
-     * Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+     * Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisTimeshiftRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisTimeshiftResponse

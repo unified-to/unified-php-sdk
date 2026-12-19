@@ -13,7 +13,7 @@
 
 ## createCrmPipeline
 
-Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Returns the created CrmPipeline.
+Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmPipeline.
 
 ### Example Usage
 
@@ -39,7 +39,7 @@ $request = new Operations\CreateCrmPipelineRequest(
         createdAt: Utils\Utils::parseDateTime('2022-12-28T13:45:38.446Z'),
         dealProbability: 99,
         displayOrder: 8,
-        id: 'fa5776cb-9008-462f-9f67-941d72d168cc',
+        id: 'ac0ce5aa-f8b7-4583-9e01-03b573fd1c2c',
         isActive: true,
         metadata: [],
         name: 'Bespoke Steel Chicken',
@@ -49,13 +49,13 @@ $request = new Operations\CreateCrmPipelineRequest(
                 createdAt: Utils\Utils::parseDateTime('2022-12-28T13:45:38.446Z'),
                 dealProbability: 84,
                 displayOrder: 72,
-                id: 'c2187776-936e-4229-9e29-702e15b03755',
+                id: 'd3bd18a2-fd61-449c-bd02-21e61bfee5b7',
                 isClosed: true,
                 name: 'Barba.',
-                updatedAt: Utils\Utils::parseDateTime('2025-11-21T02:56:18.506Z'),
+                updatedAt: Utils\Utils::parseDateTime('2025-11-22T14:11:50.720Z'),
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-12-13T17:42:32.341Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-15T05:43:16.407Z'),
     ),
     connectionId: '<id>',
 );
@@ -188,7 +188,7 @@ if ($response->crmPipelines !== null) {
 
 ## patchCrmPipeline
 
-Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -214,7 +214,7 @@ $request = new Operations\PatchCrmPipelineRequest(
         createdAt: Utils\Utils::parseDateTime('2022-12-28T13:45:38.446Z'),
         dealProbability: 99,
         displayOrder: 8,
-        id: 'e48bcbff-10ed-4a2d-9d83-89fcdb45e520',
+        id: '0227136a-ed01-4a15-ba0d-fb8721ad89ea',
         isActive: true,
         metadata: [],
         name: 'Bespoke Steel Chicken',
@@ -224,13 +224,13 @@ $request = new Operations\PatchCrmPipelineRequest(
                 createdAt: Utils\Utils::parseDateTime('2022-12-28T13:45:38.446Z'),
                 dealProbability: 84,
                 displayOrder: 72,
-                id: '87b6ada6-67f9-4335-931f-658b1e854c0e',
+                id: '1ac4a6e3-2017-4599-96ab-b7387294d53a',
                 isClosed: true,
                 name: 'Barba.',
-                updatedAt: Utils\Utils::parseDateTime('2025-11-21T02:56:18.510Z'),
+                updatedAt: Utils\Utils::parseDateTime('2025-11-22T14:11:50.725Z'),
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-12-13T17:42:32.345Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-15T05:43:16.412Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -314,7 +314,7 @@ if ($response->statusCode === 200) {
 
 ## updateCrmPipeline
 
-Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -340,7 +340,7 @@ $request = new Operations\UpdateCrmPipelineRequest(
         createdAt: Utils\Utils::parseDateTime('2022-12-28T13:45:38.446Z'),
         dealProbability: 99,
         displayOrder: 8,
-        id: 'e48bcbff-10ed-4a2d-9d83-89fcdb45e520',
+        id: '0227136a-ed01-4a15-ba0d-fb8721ad89ea',
         isActive: true,
         metadata: [],
         name: 'Bespoke Steel Chicken',
@@ -350,13 +350,13 @@ $request = new Operations\UpdateCrmPipelineRequest(
                 createdAt: Utils\Utils::parseDateTime('2022-12-28T13:45:38.446Z'),
                 dealProbability: 84,
                 displayOrder: 72,
-                id: '87b6ada6-67f9-4335-931f-658b1e854c0e',
+                id: '1ac4a6e3-2017-4599-96ab-b7387294d53a',
                 isClosed: true,
                 name: 'Barba.',
-                updatedAt: Utils\Utils::parseDateTime('2025-11-21T02:56:18.510Z'),
+                updatedAt: Utils\Utils::parseDateTime('2025-11-22T14:11:50.725Z'),
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-12-13T17:42:32.345Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-12-15T05:43:16.412Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

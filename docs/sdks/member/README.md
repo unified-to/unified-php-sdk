@@ -15,7 +15,7 @@
 
 ## createMartechMember
 
-Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Returns the created MarketingMember.
+Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingMember.
 
 ### Example Usage
 
@@ -47,7 +47,7 @@ $request = new Operations\CreateMartechMemberRequest(
             ),
         ],
         firstName: 'Jeremy',
-        id: 'e5faf777-0217-4dcc-a219-c802f8a04efa',
+        id: '20e9157a-c129-408e-a5cb-a58713d45ded',
         lastName: 'Franecki',
         metadata: [],
         name: 'Jeremy Franecki',
@@ -56,7 +56,7 @@ $request = new Operations\CreateMartechMemberRequest(
             'deleniti',
             'subvenio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-08-18T14:06:10.850Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-20T00:38:50.757Z'),
     ),
     connectionId: '<id>',
 );
@@ -290,7 +290,7 @@ if ($response->marketingMembers !== null) {
 
 ## patchMartechMember
 
-Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -322,7 +322,7 @@ $request = new Operations\PatchMartechMemberRequest(
             ),
         ],
         firstName: 'Jeremy',
-        id: 'b683d7c1-43eb-4bf3-abd4-6c1ac404deb8',
+        id: '62f5d558-de6a-42ef-87b1-eeeea97cca7d',
         lastName: 'Franecki',
         metadata: [],
         name: 'Jeremy Franecki',
@@ -331,7 +331,7 @@ $request = new Operations\PatchMartechMemberRequest(
             'deleniti',
             'subvenio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-08-18T14:06:10.853Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-20T00:38:50.762Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -415,7 +415,7 @@ if ($response->statusCode === 200) {
 
 ## updateMartechMember
 
-Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -447,7 +447,7 @@ $request = new Operations\UpdateMartechMemberRequest(
             ),
         ],
         firstName: 'Jeremy',
-        id: 'b683d7c1-43eb-4bf3-abd4-6c1ac404deb8',
+        id: '62f5d558-de6a-42ef-87b1-eeeea97cca7d',
         lastName: 'Franecki',
         metadata: [],
         name: 'Jeremy Franecki',
@@ -456,7 +456,7 @@ $request = new Operations\UpdateMartechMemberRequest(
             'deleniti',
             'subvenio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2025-08-18T14:06:10.853Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-20T00:38:50.762Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -13,7 +13,7 @@
 
 ## createComputeEnvvar
 
-Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Returns the created ComputeEnvvar.
+Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeEnvvar.
 
 ### Example Usage
 
@@ -40,11 +40,11 @@ $request = new Operations\CreateComputeEnvvarRequest(
         environments: [
             Shared\PropertyComputeEnvvarEnvironments::Preview,
         ],
-        id: 'b989a076-59a7-40bc-9e04-2f635d34cf09',
+        id: '2831d16e-8d76-4e41-862c-d4d9cb200e27',
         isSecret: true,
         metadata: [],
         name: 'CLAMO_TOLLO',
-        updatedAt: Utils\Utils::parseDateTime('2025-08-15T06:37:53.791Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-16T18:48:06.195Z'),
     ),
     connectionId: '<id>',
 );
@@ -177,7 +177,7 @@ if ($response->computeEnvvars !== null) {
 
 ## patchComputeEnvvar
 
-Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -204,11 +204,11 @@ $request = new Operations\PatchComputeEnvvarRequest(
         environments: [
             Shared\PropertyComputeEnvvarEnvironments::Preview,
         ],
-        id: '7131a1c3-74ea-4541-b16c-570fb55566a0',
+        id: '171f9edd-cbb6-4b1f-b263-9ac8ff602c17',
         isSecret: true,
         metadata: [],
         name: 'CLAMO_TOLLO',
-        updatedAt: Utils\Utils::parseDateTime('2025-08-15T06:37:53.793Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-16T18:48:06.198Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -292,7 +292,7 @@ if ($response->statusCode === 200) {
 
 ## updateComputeEnvvar
 
-Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -319,11 +319,11 @@ $request = new Operations\UpdateComputeEnvvarRequest(
         environments: [
             Shared\PropertyComputeEnvvarEnvironments::Preview,
         ],
-        id: '7131a1c3-74ea-4541-b16c-570fb55566a0',
+        id: '171f9edd-cbb6-4b1f-b263-9ac8ff602c17',
         isSecret: true,
         metadata: [],
         name: 'CLAMO_TOLLO',
-        updatedAt: Utils\Utils::parseDateTime('2025-08-15T06:37:53.793Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-08-16T18:48:06.198Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

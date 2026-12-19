@@ -13,7 +13,7 @@
 
 ## createPropertyCharge
 
-Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Returns the created PropertyCharge.
+Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyCharge.
 
 ### Example Usage
 
@@ -40,14 +40,14 @@ $request = new Operations\CreatePropertyChargeRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-13T15:06:35.052Z'),
         currency: 'USD',
         dueAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
-        id: 'a7625112-8dd6-4c17-b6bf-3572e86e0356',
+        id: 'fb41ed11-1a8a-43b5-8017-acbbf492be99',
         isRecurring: true,
         metadata: [],
         name: 'Rent',
         postedAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
         totalAmount: 2174,
         type: Shared\PropertyChargeType::Rent,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-07T15:14:12.082Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-08T01:41:27.426Z'),
     ),
     connectionId: '<id>',
 );
@@ -180,7 +180,7 @@ if ($response->propertyCharges !== null) {
 
 ## patchPropertyCharge
 
-Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -207,14 +207,14 @@ $request = new Operations\PatchPropertyChargeRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-13T15:06:35.052Z'),
         currency: 'USD',
         dueAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
-        id: 'c73523c3-6566-4b6d-8aaf-48cd3015f97f',
+        id: 'ae3a5a7d-b83b-4fd3-a721-cf9d61b02f67',
         isRecurring: true,
         metadata: [],
         name: 'Rent',
         postedAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
         totalAmount: 2174,
         type: Shared\PropertyChargeType::Rent,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-07T15:14:12.086Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-08T01:41:27.428Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -298,7 +298,7 @@ if ($response->statusCode === 200) {
 
 ## updatePropertyCharge
 
-Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -325,14 +325,14 @@ $request = new Operations\UpdatePropertyChargeRequest(
         createdAt: Utils\Utils::parseDateTime('2020-02-13T15:06:35.052Z'),
         currency: 'USD',
         dueAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
-        id: 'c73523c3-6566-4b6d-8aaf-48cd3015f97f',
+        id: 'ae3a5a7d-b83b-4fd3-a721-cf9d61b02f67',
         isRecurring: true,
         metadata: [],
         name: 'Rent',
         postedAt: Utils\Utils::parseDateTime('2023-06-13T08:54:02.758Z'),
         totalAmount: 2174,
         type: Shared\PropertyChargeType::Rent,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-07T15:14:12.086Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-08T01:41:27.428Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

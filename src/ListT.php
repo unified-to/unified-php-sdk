@@ -47,7 +47,7 @@ class ListT
     /**
      * Create a list
      *
-     * Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are mapped to the provider's API. Returns the created MarketingList.
+     * Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingList.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateMartechListRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateMartechListResponse
@@ -247,7 +247,7 @@ class ListT
     /**
      * Update a list
      *
-     * Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body.
+     * Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchMartechListRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchMartechListResponse
@@ -379,7 +379,7 @@ class ListT
     /**
      * Update a list
      *
-     * Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body.
+     * Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateMartechListRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateMartechListResponse

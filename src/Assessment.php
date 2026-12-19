@@ -47,7 +47,7 @@ class Assessment
     /**
      * Create an order
      *
-     * Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Returns the created AssessmentOrder.
+     * Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AssessmentOrder.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAssessmentOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAssessmentOrderResponse
@@ -370,7 +370,7 @@ class Assessment
     /**
      * Update an order
      *
-     * Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+     * Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAssessmentOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAssessmentOrderResponse
@@ -562,7 +562,7 @@ class Assessment
     /**
      * Update an order
      *
-     * Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+     * Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAssessmentOrderRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAssessmentOrderResponse

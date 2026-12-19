@@ -47,7 +47,7 @@ class Opcode
     /**
      * Create an opcode
      *
-     * Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Returns the created DmsOpcode.
+     * Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsOpcode.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateDmsOpcodeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateDmsOpcodeResponse
@@ -247,7 +247,7 @@ class Opcode
     /**
      * Update an opcode
      *
-     * Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+     * Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchDmsOpcodeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchDmsOpcodeResponse
@@ -317,7 +317,7 @@ class Opcode
     /**
      * Update an opcode
      *
-     * Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+     * Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateDmsOpcodeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateDmsOpcodeResponse

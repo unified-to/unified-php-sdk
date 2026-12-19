@@ -13,7 +13,7 @@
 
 ## createPropertyResident
 
-Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Returns the created PropertyResident.
+Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyResident.
 
 ### Example Usage
 
@@ -46,7 +46,7 @@ $request = new Operations\CreatePropertyResidentRequest(
             ),
         ],
         firstName: 'Sallie',
-        id: '467203f1-9206-44cb-a761-a7b02ebc8104',
+        id: 'd601c741-0575-4f98-b0aa-7bb740d03abb',
         lastName: 'Daniel',
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
@@ -60,7 +60,7 @@ $request = new Operations\CreatePropertyResidentRequest(
             ),
         ],
         type: Shared\PropertyResidentType::CoResident,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-31T06:58:43.744Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-31T18:03:59.418Z'),
     ),
     connectionId: '<id>',
 );
@@ -193,7 +193,7 @@ if ($response->propertyResidents !== null) {
 
 ## patchPropertyResident
 
-Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -226,7 +226,7 @@ $request = new Operations\PatchPropertyResidentRequest(
             ),
         ],
         firstName: 'Sallie',
-        id: 'a5dfc01b-9b06-4f0f-b4a9-cefd5249a954',
+        id: '2b115fc6-a9b4-4b9a-a03e-1620c20ebfdd',
         lastName: 'Daniel',
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
@@ -240,7 +240,7 @@ $request = new Operations\PatchPropertyResidentRequest(
             ),
         ],
         type: Shared\PropertyResidentType::CoResident,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-31T06:58:43.748Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-31T18:03:59.421Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -324,7 +324,7 @@ if ($response->statusCode === 200) {
 
 ## updatePropertyResident
 
-Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -357,7 +357,7 @@ $request = new Operations\UpdatePropertyResidentRequest(
             ),
         ],
         firstName: 'Sallie',
-        id: 'a5dfc01b-9b06-4f0f-b4a9-cefd5249a954',
+        id: '2b115fc6-a9b4-4b9a-a03e-1620c20ebfdd',
         lastName: 'Daniel',
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-12-15T17:17:10.101Z'),
@@ -371,7 +371,7 @@ $request = new Operations\UpdatePropertyResidentRequest(
             ),
         ],
         type: Shared\PropertyResidentType::CoResident,
-        updatedAt: Utils\Utils::parseDateTime('2021-12-31T06:58:43.748Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-12-31T18:03:59.421Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

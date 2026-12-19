@@ -13,7 +13,7 @@
 
 ## createComputeDeployment
 
-Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Returns the created ComputeDeployment.
+Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDeployment.
 
 ### Example Usage
 
@@ -41,13 +41,13 @@ $request = new Operations\CreateComputeDeploymentRequest(
         commitMessage: 'transmit auxiliary microchip',
         createdAt: Utils\Utils::parseDateTime('2022-06-07T03:52:04.613Z'),
         environment: Shared\Environment::Preview,
-        finishedAt: Utils\Utils::parseDateTime('2025-10-10T16:53:07.814Z'),
-        id: '207adad5-b9b9-41bf-84ad-67af28416586',
+        finishedAt: Utils\Utils::parseDateTime('2025-10-12T04:32:40.026Z'),
+        id: '235e4af1-df03-4f20-921a-50a310b232db',
         metadata: [],
-        startedAt: Utils\Utils::parseDateTime('2025-05-17T08:18:17.633Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-05-18T15:41:29.094Z'),
         status: Shared\ComputeDeploymentStatus::Live,
         trigger: Shared\Trigger::Api,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-18T08:37:13.229Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-20T01:48:56.400Z'),
         url: 'https://dismal-creature.info',
     ),
     connectionId: '<id>',
@@ -181,7 +181,7 @@ if ($response->computeDeployments !== null) {
 
 ## patchComputeDeployment
 
-Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -209,13 +209,13 @@ $request = new Operations\PatchComputeDeploymentRequest(
         commitMessage: 'transmit auxiliary microchip',
         createdAt: Utils\Utils::parseDateTime('2022-06-07T03:52:04.613Z'),
         environment: Shared\Environment::Preview,
-        finishedAt: Utils\Utils::parseDateTime('2025-10-10T16:53:07.818Z'),
-        id: '55161f4d-5d8c-4244-80d5-ae2b11a3d7c3',
+        finishedAt: Utils\Utils::parseDateTime('2025-10-12T04:32:40.031Z'),
+        id: '02b00e8d-a024-43d3-96d8-79ceda283212',
         metadata: [],
-        startedAt: Utils\Utils::parseDateTime('2025-05-17T08:18:17.636Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-05-18T15:41:29.098Z'),
         status: Shared\ComputeDeploymentStatus::Live,
         trigger: Shared\Trigger::Api,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-18T08:37:13.234Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-20T01:48:56.406Z'),
         url: 'https://dismal-creature.info',
     ),
     connectionId: '<id>',
@@ -300,7 +300,7 @@ if ($response->statusCode === 200) {
 
 ## updateComputeDeployment
 
-Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -328,13 +328,13 @@ $request = new Operations\UpdateComputeDeploymentRequest(
         commitMessage: 'transmit auxiliary microchip',
         createdAt: Utils\Utils::parseDateTime('2022-06-07T03:52:04.613Z'),
         environment: Shared\Environment::Preview,
-        finishedAt: Utils\Utils::parseDateTime('2025-10-10T16:53:07.818Z'),
-        id: '55161f4d-5d8c-4244-80d5-ae2b11a3d7c3',
+        finishedAt: Utils\Utils::parseDateTime('2025-10-12T04:32:40.031Z'),
+        id: '02b00e8d-a024-43d3-96d8-79ceda283212',
         metadata: [],
-        startedAt: Utils\Utils::parseDateTime('2025-05-17T08:18:17.636Z'),
+        startedAt: Utils\Utils::parseDateTime('2025-05-18T15:41:29.098Z'),
         status: Shared\ComputeDeploymentStatus::Live,
         trigger: Shared\Trigger::Api,
-        updatedAt: Utils\Utils::parseDateTime('2026-04-18T08:37:13.234Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-04-20T01:48:56.406Z'),
         url: 'https://dismal-creature.info',
     ),
     connectionId: '<id>',

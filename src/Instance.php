@@ -47,7 +47,7 @@ class Instance
     /**
      * Create an instance
      *
-     * Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Returns the created ComputeInstance.
+     * Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeInstance.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateComputeInstanceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateComputeInstanceResponse
@@ -247,7 +247,7 @@ class Instance
     /**
      * Update an instance
      *
-     * Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+     * Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchComputeInstanceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchComputeInstanceResponse
@@ -379,7 +379,7 @@ class Instance
     /**
      * Update an instance
      *
-     * Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+     * Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateComputeInstanceRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateComputeInstanceResponse

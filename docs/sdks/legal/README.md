@@ -31,7 +31,7 @@
 
 ## createLegalExpense
 
-Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Returns the created LegalExpense.
+Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalExpense.
 
 ### Example Usage
 
@@ -58,7 +58,7 @@ $request = new Operations\CreateLegalExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         currency: 'GBP',
         description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-        id: '5184bd86-5c62-47c2-b2d8-ee2729405c22',
+        id: '7450cf24-f3af-4a35-a2fb-fd46fa6100bd',
         incurredAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         isBilled: false,
         metadata: [],
@@ -66,7 +66,7 @@ $request = new Operations\CreateLegalExpenseRequest(
         quantity: 3,
         totalAmount: 300,
         type: Shared\LegalExpenseType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2024-05-02T10:49:41.092Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-03T14:21:14.037Z'),
     ),
     connectionId: '<id>',
 );
@@ -98,7 +98,7 @@ if ($response->legalExpense !== null) {
 
 ## createLegalMatter
 
-Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Returns the created LegalMatter.
+Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalMatter.
 
 ### Example Usage
 
@@ -128,11 +128,11 @@ $request = new Operations\CreateLegalMatterRequest(
         createdAt: Utils\Utils::parseDateTime('2023-05-28T04:10:42.375Z'),
         currency: 'CRC',
         description: 'Arma currus curiositas utilis decor color summa peior occaecati.',
-        id: '0a1413b9-7682-424d-9ecc-3bdab929f1a8',
+        id: '12f54cc2-55c1-4fe8-9f47-908da9b98b76',
         metadata: [],
         name: 'Spinka v. Dickinson Inc',
         number: '2023-3062',
-        openedAt: Utils\Utils::parseDateTime('2023-07-07T00:14:38.246Z'),
+        openedAt: Utils\Utils::parseDateTime('2023-07-07T01:43:28.953Z'),
         parties: [
             new Shared\LegalParty(
                 description: 'Tremayne Spinka',
@@ -141,8 +141,8 @@ $request = new Operations\CreateLegalMatterRequest(
         ],
         stage: 'recusandae',
         status: Shared\LegalMatterStatus::Open,
-        statuteOfLimitationsAt: Utils\Utils::parseDateTime('2029-10-06T06:33:32.615Z'),
-        updatedAt: Utils\Utils::parseDateTime('2023-07-19T17:24:21.398Z'),
+        statuteOfLimitationsAt: Utils\Utils::parseDateTime('2029-10-08T06:50:09.582Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-19T19:21:33.588Z'),
     ),
     connectionId: '<id>',
 );
@@ -174,7 +174,7 @@ if ($response->legalMatter !== null) {
 
 ## createLegalPracticearea
 
-Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Returns the created LegalPracticearea.
+Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalPracticearea.
 
 ### Example Usage
 
@@ -199,11 +199,11 @@ $request = new Operations\CreateLegalPracticeareaRequest(
     legalPracticearea: new Shared\LegalPracticearea(
         code: 'TLV',
         createdAt: Utils\Utils::parseDateTime('2023-01-28T21:00:26.264Z'),
-        id: 'f2308277-359e-4d1a-9c77-a4a2e341bbb0',
+        id: 'b6902728-cf02-4af1-8e44-24510788751a',
         metadata: [],
         name: 'advanced Law',
         type: Shared\LegalPracticeareaType::Education,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-06T03:07:51.952Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-07T12:32:13.113Z'),
     ),
     connectionId: '<id>',
 );
@@ -235,7 +235,7 @@ if ($response->legalPracticearea !== null) {
 
 ## createLegalTimeentry
 
-Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Returns the created LegalTimeentry.
+Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalTimeentry.
 
 ### Example Usage
 
@@ -262,13 +262,13 @@ $request = new Operations\CreateLegalTimeentryRequest(
         createdAt: Utils\Utils::parseDateTime('2022-05-06T03:26:03.756Z'),
         currency: 'JOD',
         description: 'Torrens volaticus comburo.',
-        id: '3bb3e086-d0ee-4d34-bbe5-42cc39b8ae0d',
+        id: '85010be1-9def-4593-9540-59f2034771cf',
         isBillable: true,
         metadata: [],
         minutes: 390,
         rateAmount: 637,
         totalAmount: 4140.5,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-01T23:55:47.111Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-02T01:33:28.432Z'),
         workedAt: Utils\Utils::parseDateTime('2022-05-06T03:26:03.756Z'),
     ),
     connectionId: '<id>',
@@ -705,7 +705,7 @@ if ($response->legalTimeentries !== null) {
 
 ## patchLegalExpense
 
-Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -732,7 +732,7 @@ $request = new Operations\PatchLegalExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         currency: 'GBP',
         description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-        id: '1e1aaab0-1b58-4da3-a9a9-9c051d5d8a08',
+        id: '100a75d3-543c-4663-adea-21d25acf40a3',
         incurredAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         isBilled: false,
         metadata: [],
@@ -740,7 +740,7 @@ $request = new Operations\PatchLegalExpenseRequest(
         quantity: 3,
         totalAmount: 300,
         type: Shared\LegalExpenseType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2024-05-02T10:49:41.095Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-03T14:21:14.040Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -773,7 +773,7 @@ if ($response->legalExpense !== null) {
 
 ## patchLegalMatter
 
-Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -803,11 +803,11 @@ $request = new Operations\PatchLegalMatterRequest(
         createdAt: Utils\Utils::parseDateTime('2023-05-28T04:10:42.375Z'),
         currency: 'CRC',
         description: 'Arma currus curiositas utilis decor color summa peior occaecati.',
-        id: '4b7f7afe-1295-4a5e-ad20-f48e2a026baf',
+        id: 'fc43c911-bd64-4d4d-bbde-60271ecce28a',
         metadata: [],
         name: 'Spinka v. Dickinson Inc',
         number: '2023-3062',
-        openedAt: Utils\Utils::parseDateTime('2023-07-07T00:14:38.247Z'),
+        openedAt: Utils\Utils::parseDateTime('2023-07-07T01:43:28.953Z'),
         parties: [
             new Shared\LegalParty(
                 description: 'Tremayne Spinka',
@@ -816,8 +816,8 @@ $request = new Operations\PatchLegalMatterRequest(
         ],
         stage: 'recusandae',
         status: Shared\LegalMatterStatus::Open,
-        statuteOfLimitationsAt: Utils\Utils::parseDateTime('2029-10-06T06:33:32.630Z'),
-        updatedAt: Utils\Utils::parseDateTime('2023-07-19T17:24:21.399Z'),
+        statuteOfLimitationsAt: Utils\Utils::parseDateTime('2029-10-08T06:50:09.597Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-19T19:21:33.588Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -850,7 +850,7 @@ if ($response->legalMatter !== null) {
 
 ## patchLegalPracticearea
 
-Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -875,11 +875,11 @@ $request = new Operations\PatchLegalPracticeareaRequest(
     legalPracticearea: new Shared\LegalPracticearea(
         code: 'TLV',
         createdAt: Utils\Utils::parseDateTime('2023-01-28T21:00:26.264Z'),
-        id: 'd4bf059a-fb1e-415d-835e-aa21f708b0a7',
+        id: '35044be0-f380-46cc-a545-071299572899',
         metadata: [],
         name: 'advanced Law',
         type: Shared\LegalPracticeareaType::Education,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-06T03:07:51.955Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-07T12:32:13.118Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -912,7 +912,7 @@ if ($response->legalPracticearea !== null) {
 
 ## patchLegalTimeentry
 
-Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -939,13 +939,13 @@ $request = new Operations\PatchLegalTimeentryRequest(
         createdAt: Utils\Utils::parseDateTime('2022-05-06T03:26:03.756Z'),
         currency: 'JOD',
         description: 'Torrens volaticus comburo.',
-        id: '038b71da-b53d-4451-aea3-397316dc215f',
+        id: 'b4643cea-4723-46a3-9eb2-dbc75755b360',
         isBillable: true,
         metadata: [],
         minutes: 390,
         rateAmount: 637,
         totalAmount: 4140.5,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-01T23:55:47.111Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-02T01:33:28.432Z'),
         workedAt: Utils\Utils::parseDateTime('2022-05-06T03:26:03.756Z'),
     ),
     connectionId: '<id>',
@@ -1183,7 +1183,7 @@ if ($response->statusCode === 200) {
 
 ## updateLegalExpense
 
-Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1210,7 +1210,7 @@ $request = new Operations\UpdateLegalExpenseRequest(
         createdAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         currency: 'GBP',
         description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-        id: '1e1aaab0-1b58-4da3-a9a9-9c051d5d8a08',
+        id: '100a75d3-543c-4663-adea-21d25acf40a3',
         incurredAt: Utils\Utils::parseDateTime('2020-11-08T00:41:42.356Z'),
         isBilled: false,
         metadata: [],
@@ -1218,7 +1218,7 @@ $request = new Operations\UpdateLegalExpenseRequest(
         quantity: 3,
         totalAmount: 300,
         type: Shared\LegalExpenseType::Other,
-        updatedAt: Utils\Utils::parseDateTime('2024-05-02T10:49:41.095Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-05-03T14:21:14.040Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1251,7 +1251,7 @@ if ($response->legalExpense !== null) {
 
 ## updateLegalMatter
 
-Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1281,11 +1281,11 @@ $request = new Operations\UpdateLegalMatterRequest(
         createdAt: Utils\Utils::parseDateTime('2023-05-28T04:10:42.375Z'),
         currency: 'CRC',
         description: 'Arma currus curiositas utilis decor color summa peior occaecati.',
-        id: '4b7f7afe-1295-4a5e-ad20-f48e2a026baf',
+        id: 'fc43c911-bd64-4d4d-bbde-60271ecce28a',
         metadata: [],
         name: 'Spinka v. Dickinson Inc',
         number: '2023-3062',
-        openedAt: Utils\Utils::parseDateTime('2023-07-07T00:14:38.247Z'),
+        openedAt: Utils\Utils::parseDateTime('2023-07-07T01:43:28.953Z'),
         parties: [
             new Shared\LegalParty(
                 description: 'Tremayne Spinka',
@@ -1294,8 +1294,8 @@ $request = new Operations\UpdateLegalMatterRequest(
         ],
         stage: 'recusandae',
         status: Shared\LegalMatterStatus::Open,
-        statuteOfLimitationsAt: Utils\Utils::parseDateTime('2029-10-06T06:33:32.630Z'),
-        updatedAt: Utils\Utils::parseDateTime('2023-07-19T17:24:21.399Z'),
+        statuteOfLimitationsAt: Utils\Utils::parseDateTime('2029-10-08T06:50:09.597Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-07-19T19:21:33.588Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1328,7 +1328,7 @@ if ($response->legalMatter !== null) {
 
 ## updateLegalPracticearea
 
-Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1353,11 +1353,11 @@ $request = new Operations\UpdateLegalPracticeareaRequest(
     legalPracticearea: new Shared\LegalPracticearea(
         code: 'TLV',
         createdAt: Utils\Utils::parseDateTime('2023-01-28T21:00:26.264Z'),
-        id: 'd4bf059a-fb1e-415d-835e-aa21f708b0a7',
+        id: '35044be0-f380-46cc-a545-071299572899',
         metadata: [],
         name: 'advanced Law',
         type: Shared\LegalPracticeareaType::Education,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-06T03:07:51.955Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-07T12:32:13.118Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1390,7 +1390,7 @@ if ($response->legalPracticearea !== null) {
 
 ## updateLegalTimeentry
 
-Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1417,13 +1417,13 @@ $request = new Operations\UpdateLegalTimeentryRequest(
         createdAt: Utils\Utils::parseDateTime('2022-05-06T03:26:03.756Z'),
         currency: 'JOD',
         description: 'Torrens volaticus comburo.',
-        id: '038b71da-b53d-4451-aea3-397316dc215f',
+        id: 'b4643cea-4723-46a3-9eb2-dbc75755b360',
         isBillable: true,
         metadata: [],
         minutes: 390,
         rateAmount: 637,
         totalAmount: 4140.5,
-        updatedAt: Utils\Utils::parseDateTime('2022-07-01T23:55:47.111Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-02T01:33:28.432Z'),
         workedAt: Utils\Utils::parseDateTime('2022-05-06T03:26:03.756Z'),
     ),
     connectionId: '<id>',

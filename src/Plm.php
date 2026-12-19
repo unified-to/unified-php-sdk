@@ -47,7 +47,7 @@ class Plm
     /**
      * Create a bomline
      *
-     * Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Returns the created PlmBomline.
+     * Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmBomline.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePlmBomlineRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePlmBomlineResponse
@@ -117,7 +117,7 @@ class Plm
     /**
      * Create a change
      *
-     * Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Returns the created PlmChange.
+     * Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmChange.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePlmChangeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePlmChangeResponse
@@ -187,7 +187,7 @@ class Plm
     /**
      * Create a document
      *
-     * Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Returns the created PlmDocument.
+     * Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmDocument.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePlmDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePlmDocumentResponse
@@ -257,7 +257,7 @@ class Plm
     /**
      * Create a part
      *
-     * Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Returns the created PlmPart.
+     * Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmPart.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePlmPartRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePlmPartResponse
@@ -977,7 +977,7 @@ class Plm
     /**
      * Update a bomline
      *
-     * Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+     * Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPlmBomlineRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPlmBomlineResponse
@@ -1047,7 +1047,7 @@ class Plm
     /**
      * Update a change
      *
-     * Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+     * Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPlmChangeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPlmChangeResponse
@@ -1117,7 +1117,7 @@ class Plm
     /**
      * Update a document
      *
-     * Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+     * Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPlmDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPlmDocumentResponse
@@ -1187,7 +1187,7 @@ class Plm
     /**
      * Update a part
      *
-     * Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+     * Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPlmPartRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPlmPartResponse
@@ -1381,7 +1381,7 @@ class Plm
     /**
      * Update a bomline
      *
-     * Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+     * Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePlmBomlineRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePlmBomlineResponse
@@ -1451,7 +1451,7 @@ class Plm
     /**
      * Update a change
      *
-     * Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+     * Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePlmChangeRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePlmChangeResponse
@@ -1521,7 +1521,7 @@ class Plm
     /**
      * Update a document
      *
-     * Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+     * Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePlmDocumentRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePlmDocumentResponse
@@ -1591,7 +1591,7 @@ class Plm
     /**
      * Update a part
      *
-     * Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+     * Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePlmPartRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePlmPartResponse

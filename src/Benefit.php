@@ -47,7 +47,7 @@ class Benefit
     /**
      * Create a benefit
      *
-     * Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Returns the created HrisBenefit.
+     * Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBenefit.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisBenefitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisBenefitResponse
@@ -247,7 +247,7 @@ class Benefit
     /**
      * Update a benefit
      *
-     * Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+     * Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisBenefitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisBenefitResponse
@@ -379,7 +379,7 @@ class Benefit
     /**
      * Update a benefit
      *
-     * Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+     * Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisBenefitRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisBenefitResponse

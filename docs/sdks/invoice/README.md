@@ -13,7 +13,7 @@
 
 ## createAccountingInvoice
 
-Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Returns the created AccountingInvoice.
+Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingInvoice.
 
 ### Example Usage
 
@@ -39,13 +39,13 @@ $request = new Operations\CreateAccountingInvoiceRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://simplistic-translation.com',
-                id: 'e1f1fa59-a278-4168-808a-9b1e741b4d61',
+                id: '75dba407-8ba4-4123-93d3-a27e8f762cb9',
                 mimeType: 'application/pdf',
                 name: 'INV-77705.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://squiggly-amnesty.name/',
-                id: '174c0e62-b786-4d50-a041-55417411c431',
+                id: '8f550599-077f-42b6-9bd6-9240ea258f2b',
                 mimeType: 'application/pdf',
                 name: 'INV-77705-1.pdf',
             ),
@@ -57,7 +57,7 @@ $request = new Operations\CreateAccountingInvoiceRequest(
         discountAmount: 0,
         dueAt: Utils\Utils::parseDateTime('2022-12-07T14:17:29.587Z'),
         extendedNotes: [],
-        id: '10045d90-2fbc-4527-81bf-693676d8e6cd',
+        id: 'd6e513fb-19b6-4c11-896c-2c1205105679',
         invoiceNumber: 'INV-77705',
         isInclusiveOfTax: false,
         issuedAt: Utils\Utils::parseDateTime('2022-11-07T14:17:29.587Z'),
@@ -76,7 +76,7 @@ $request = new Operations\CreateAccountingInvoiceRequest(
         term: Shared\AccountingInvoiceTerm::Net25,
         totalAmount: 0,
         type: Shared\AccountingInvoiceType::Invoice,
-        updatedAt: Utils\Utils::parseDateTime('2026-06-12T09:15:39.262Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-14T03:30:09.305Z'),
         url: 'https://helpful-exterior.com/invoices/INV-77705',
     ),
     connectionId: '<id>',
@@ -210,7 +210,7 @@ if ($response->accountingInvoices !== null) {
 
 ## patchAccountingInvoice
 
-Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -236,13 +236,13 @@ $request = new Operations\PatchAccountingInvoiceRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://simplistic-translation.com',
-                id: 'cbe5099c-70d1-46df-8bfe-522e57a648f8',
+                id: 'abb9eee3-4d42-4899-9e51-1da47644b080',
                 mimeType: 'application/pdf',
                 name: 'INV-77705.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://squiggly-amnesty.name/',
-                id: 'a86a5c70-9a59-4c02-8434-17cf1be11dce',
+                id: '63f4743f-f054-4a88-a340-8cdcdb325e85',
                 mimeType: 'application/pdf',
                 name: 'INV-77705-1.pdf',
             ),
@@ -254,7 +254,7 @@ $request = new Operations\PatchAccountingInvoiceRequest(
         discountAmount: 0,
         dueAt: Utils\Utils::parseDateTime('2022-12-07T14:17:29.587Z'),
         extendedNotes: [],
-        id: '8d86ebd5-720e-4407-b0b6-f4927ecfbe20',
+        id: '94927a58-cfaa-4288-9c9c-2a3a1caff777',
         invoiceNumber: 'INV-77705',
         isInclusiveOfTax: false,
         issuedAt: Utils\Utils::parseDateTime('2022-11-07T14:17:29.587Z'),
@@ -273,7 +273,7 @@ $request = new Operations\PatchAccountingInvoiceRequest(
         term: Shared\AccountingInvoiceTerm::Net25,
         totalAmount: 0,
         type: Shared\AccountingInvoiceType::Invoice,
-        updatedAt: Utils\Utils::parseDateTime('2026-06-12T09:15:39.282Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-14T03:30:09.325Z'),
         url: 'https://helpful-exterior.com/invoices/INV-77705',
     ),
     connectionId: '<id>',
@@ -358,7 +358,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingInvoice
 
-Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -384,13 +384,13 @@ $request = new Operations\UpdateAccountingInvoiceRequest(
         attachments: [
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://simplistic-translation.com',
-                id: 'cbe5099c-70d1-46df-8bfe-522e57a648f8',
+                id: 'abb9eee3-4d42-4899-9e51-1da47644b080',
                 mimeType: 'application/pdf',
                 name: 'INV-77705.pdf',
             ),
             new Shared\AccountingAttachment(
                 downloadUrl: 'https://squiggly-amnesty.name/',
-                id: 'a86a5c70-9a59-4c02-8434-17cf1be11dce',
+                id: '63f4743f-f054-4a88-a340-8cdcdb325e85',
                 mimeType: 'application/pdf',
                 name: 'INV-77705-1.pdf',
             ),
@@ -402,7 +402,7 @@ $request = new Operations\UpdateAccountingInvoiceRequest(
         discountAmount: 0,
         dueAt: Utils\Utils::parseDateTime('2022-12-07T14:17:29.587Z'),
         extendedNotes: [],
-        id: '8d86ebd5-720e-4407-b0b6-f4927ecfbe20',
+        id: '94927a58-cfaa-4288-9c9c-2a3a1caff777',
         invoiceNumber: 'INV-77705',
         isInclusiveOfTax: false,
         issuedAt: Utils\Utils::parseDateTime('2022-11-07T14:17:29.587Z'),
@@ -421,7 +421,7 @@ $request = new Operations\UpdateAccountingInvoiceRequest(
         term: Shared\AccountingInvoiceTerm::Net25,
         totalAmount: 0,
         type: Shared\AccountingInvoiceType::Invoice,
-        updatedAt: Utils\Utils::parseDateTime('2026-06-12T09:15:39.282Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-14T03:30:09.325Z'),
         url: 'https://helpful-exterior.com/invoices/INV-77705',
     ),
     connectionId: '<id>',

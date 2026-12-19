@@ -10,7 +10,7 @@
 
 ## createPerformanceFeedback
 
-Creates a PerformanceFeedback. Provide the unified PerformanceFeedback fields in the request body; they are mapped to the provider's API. Returns the created PerformanceFeedback.
+Creates a PerformanceFeedback. Provide the unified PerformanceFeedback fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PerformanceFeedback.
 
 ### Example Usage
 
@@ -34,7 +34,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreatePerformanceFeedbackRequest(
     performanceFeedback: new Shared\PerformanceFeedback(
         createdAt: Utils\Utils::parseDateTime('2023-04-11T16:21:53.862Z'),
-        id: '107cd3e0-aed4-447e-a337-7e3f8d318e9e',
+        id: '2f33d9ac-916c-4085-8597-840c90dfc9e4',
         isVisible: true,
         message: 'Aestus viscus curo iure cernuus contigo damno decor carpo succedo est tergiversatio.',
         metadata: [],
@@ -43,7 +43,7 @@ $request = new Operations\CreatePerformanceFeedbackRequest(
             'mathematics',
         ],
         type: Shared\PerformanceFeedbackType::Praise,
-        updatedAt: Utils\Utils::parseDateTime('2025-10-12T20:29:41.105Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-10-14T05:20:13.490Z'),
         userId: '<id>',
     ),
     connectionId: '<id>',

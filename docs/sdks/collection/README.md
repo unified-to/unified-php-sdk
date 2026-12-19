@@ -19,7 +19,7 @@
 
 ## createCommerceCollection
 
-Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Returns the created CommerceCollection.
+Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
 
 ### Example Usage
 
@@ -44,7 +44,7 @@ $request = new Operations\CreateCommerceCollectionRequest(
     commerceCollection: new Shared\CommerceCollection(
         createdAt: Utils\Utils::parseDateTime('2023-07-14T00:42:54.742Z'),
         description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-        id: 'fc1f36e2-1d75-477e-9f46-66ee11fbd74e',
+        id: 'c3c3f3a2-3565-4838-93f8-a8e6467a2823',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -53,10 +53,10 @@ $request = new Operations\CreateCommerceCollectionRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Armarium amiculum amet defendo.',
                 height: 759,
-                id: '494ab7d6-ba48-4cf5-9ae6-9d65e207eb3d',
+                id: 'ce68625c-0cad-4cbd-92d8-3f14818325cf',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '019f2ebc-3572-4335-9e06-f55c276ec2db',
+                        id: 'aa4765b1-0a62-403d-a106-3bd282b63bad',
                         slug: 'cernuus',
                         value: 'torrens',
                     ),
@@ -69,7 +69,7 @@ $request = new Operations\CreateCommerceCollectionRequest(
         ],
         metadata: [
             new Shared\CommerceMetadata(
-                id: '611fed58-5f3c-42b0-babc-7847f45bdde7',
+                id: '2028535d-b60e-44af-a309-2266bfcc4531',
                 slug: 'velit',
                 value: 'aureus',
             ),
@@ -83,7 +83,7 @@ $request = new Operations\CreateCommerceCollectionRequest(
             'comparo',
         ],
         type: Shared\CommerceCollectionType::Collection,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-13T03:12:42.530Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-14T03:51:25.731Z'),
     ),
     connectionId: '<id>',
 );
@@ -115,7 +115,7 @@ if ($response->commerceCollection !== null) {
 
 ## createLmsCollection
 
-Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Returns the created LmsCollection.
+Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCollection.
 
 ### Example Usage
 
@@ -140,7 +140,7 @@ $request = new Operations\CreateLmsCollectionRequest(
     lmsCollection: new Shared\LmsCollection(
         createdAt: Utils\Utils::parseDateTime('2019-08-19T14:40:29.227Z'),
         description: 'Defluo.',
-        id: 'e2af5b4c-0a0d-47f7-a87c-5d8f5e407c34',
+        id: '2461d7a6-5d5f-4efc-ae5f-1b9df56fc60d',
         isActive: true,
         media: [
             new Shared\LmsMedia(
@@ -157,7 +157,7 @@ $request = new Operations\CreateLmsCollectionRequest(
         ],
         metadata: [],
         name: 'spargo',
-        updatedAt: Utils\Utils::parseDateTime('2026-09-23T11:01:42.089Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-25T09:46:52.440Z'),
     ),
     connectionId: '<id>',
 );
@@ -391,7 +391,7 @@ if ($response->lmsCollections !== null) {
 
 ## patchCommerceCollection
 
-Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -416,7 +416,7 @@ $request = new Operations\PatchCommerceCollectionRequest(
     commerceCollection: new Shared\CommerceCollection(
         createdAt: Utils\Utils::parseDateTime('2023-07-14T00:42:54.742Z'),
         description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-        id: 'ad6e42af-fea6-481c-8c86-def7e29ef0ef',
+        id: 'e514cf4a-f2e5-43c0-b5ec-25956e0b2889',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -425,10 +425,10 @@ $request = new Operations\PatchCommerceCollectionRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Armarium amiculum amet defendo.',
                 height: 759,
-                id: 'ad855379-9f36-4c23-bd38-818059db0d8a',
+                id: '29a25bd0-0a39-4b01-bca4-c8e416353358',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '06b5cb84-a7d8-4174-af58-4696442767b2',
+                        id: '84ecb9fd-d7c7-4031-8690-07baf220241c',
                         slug: 'cernuus',
                         value: 'torrens',
                     ),
@@ -441,7 +441,7 @@ $request = new Operations\PatchCommerceCollectionRequest(
         ],
         metadata: [
             new Shared\CommerceMetadata(
-                id: 'b29615cd-c9f5-41fd-a7b3-e54981d40b4a',
+                id: '2df7a9cb-1ad2-4c32-987b-dbda05b5d09d',
                 slug: 'velit',
                 value: 'aureus',
             ),
@@ -455,7 +455,7 @@ $request = new Operations\PatchCommerceCollectionRequest(
             'comparo',
         ],
         type: Shared\CommerceCollectionType::Collection,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-13T03:12:42.534Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-14T03:51:25.738Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -488,7 +488,7 @@ if ($response->commerceCollection !== null) {
 
 ## patchLmsCollection
 
-Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -513,7 +513,7 @@ $request = new Operations\PatchLmsCollectionRequest(
     lmsCollection: new Shared\LmsCollection(
         createdAt: Utils\Utils::parseDateTime('2019-08-19T14:40:29.227Z'),
         description: 'Defluo.',
-        id: 'b4635d3e-f576-4f31-886c-269c9ce3f183',
+        id: 'a1d413d7-5ec1-4dff-bcca-da4e6d6faa56',
         isActive: true,
         media: [
             new Shared\LmsMedia(
@@ -530,7 +530,7 @@ $request = new Operations\PatchLmsCollectionRequest(
         ],
         metadata: [],
         name: 'spargo',
-        updatedAt: Utils\Utils::parseDateTime('2026-09-23T11:01:42.095Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-25T09:46:52.449Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -665,7 +665,7 @@ if ($response->statusCode === 200) {
 
 ## updateCommerceCollection
 
-Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -690,7 +690,7 @@ $request = new Operations\UpdateCommerceCollectionRequest(
     commerceCollection: new Shared\CommerceCollection(
         createdAt: Utils\Utils::parseDateTime('2023-07-14T00:42:54.742Z'),
         description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-        id: 'ad6e42af-fea6-481c-8c86-def7e29ef0ef',
+        id: 'e514cf4a-f2e5-43c0-b5ec-25956e0b2889',
         isActive: true,
         isFeatured: false,
         isVisible: false,
@@ -699,10 +699,10 @@ $request = new Operations\UpdateCommerceCollectionRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Armarium amiculum amet defendo.',
                 height: 759,
-                id: 'ad855379-9f36-4c23-bd38-818059db0d8a',
+                id: '29a25bd0-0a39-4b01-bca4-c8e416353358',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: '06b5cb84-a7d8-4174-af58-4696442767b2',
+                        id: '84ecb9fd-d7c7-4031-8690-07baf220241c',
                         slug: 'cernuus',
                         value: 'torrens',
                     ),
@@ -715,7 +715,7 @@ $request = new Operations\UpdateCommerceCollectionRequest(
         ],
         metadata: [
             new Shared\CommerceMetadata(
-                id: 'b29615cd-c9f5-41fd-a7b3-e54981d40b4a',
+                id: '2df7a9cb-1ad2-4c32-987b-dbda05b5d09d',
                 slug: 'velit',
                 value: 'aureus',
             ),
@@ -729,7 +729,7 @@ $request = new Operations\UpdateCommerceCollectionRequest(
             'comparo',
         ],
         type: Shared\CommerceCollectionType::Collection,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-13T03:12:42.534Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-14T03:51:25.738Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -762,7 +762,7 @@ if ($response->commerceCollection !== null) {
 
 ## updateLmsCollection
 
-Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -787,7 +787,7 @@ $request = new Operations\UpdateLmsCollectionRequest(
     lmsCollection: new Shared\LmsCollection(
         createdAt: Utils\Utils::parseDateTime('2019-08-19T14:40:29.227Z'),
         description: 'Defluo.',
-        id: 'b4635d3e-f576-4f31-886c-269c9ce3f183',
+        id: 'a1d413d7-5ec1-4dff-bcca-da4e6d6faa56',
         isActive: true,
         media: [
             new Shared\LmsMedia(
@@ -804,7 +804,7 @@ $request = new Operations\UpdateLmsCollectionRequest(
         ],
         metadata: [],
         name: 'spargo',
-        updatedAt: Utils\Utils::parseDateTime('2026-09-23T11:01:42.095Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-25T09:46:52.449Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

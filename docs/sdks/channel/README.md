@@ -13,7 +13,7 @@
 
 ## createMessagingChannel
 
-Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they are mapped to the provider's API. Returns the created MessagingChannel.
+Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MessagingChannel.
 
 ### Example Usage
 
@@ -39,13 +39,13 @@ $request = new Operations\CreateMessagingChannelRequest(
         createdAt: Utils\Utils::parseDateTime('2023-10-05T02:09:22.795Z'),
         description: 'Triduana tenuis.',
         hasSubchannels: true,
-        id: 'c0462355-bcff-4b7a-a836-f280126474a4',
+        id: '11d52c5e-ad29-42bb-82c5-3449897bf3f1',
         isActive: false,
         isPrivate: true,
         members: [],
         metadata: [],
         name: 'tutis',
-        updatedAt: Utils\Utils::parseDateTime('2026-07-09T17:36:34.465Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-11T11:16:08.993Z'),
         webUrl: 'https://blue-intent.biz',
     ),
     connectionId: '<id>',
@@ -179,7 +179,7 @@ if ($response->messagingChannels !== null) {
 
 ## patchMessagingChannel
 
-Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body.
+Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -205,13 +205,13 @@ $request = new Operations\PatchMessagingChannelRequest(
         createdAt: Utils\Utils::parseDateTime('2023-10-05T02:09:22.795Z'),
         description: 'Triduana tenuis.',
         hasSubchannels: true,
-        id: '68acf6c4-350e-455a-90a4-c8f439e2b7c5',
+        id: '8c5e05c2-e1ed-45e4-8a40-4e07b8a991c4',
         isActive: false,
         isPrivate: true,
         members: [],
         metadata: [],
         name: 'tutis',
-        updatedAt: Utils\Utils::parseDateTime('2026-07-09T17:36:34.470Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-11T11:16:08.997Z'),
         webUrl: 'https://blue-intent.biz',
     ),
     connectionId: '<id>',
@@ -296,7 +296,7 @@ if ($response->statusCode === 200) {
 
 ## updateMessagingChannel
 
-Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body.
+Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -322,13 +322,13 @@ $request = new Operations\UpdateMessagingChannelRequest(
         createdAt: Utils\Utils::parseDateTime('2023-10-05T02:09:22.795Z'),
         description: 'Triduana tenuis.',
         hasSubchannels: true,
-        id: '68acf6c4-350e-455a-90a4-c8f439e2b7c5',
+        id: '8c5e05c2-e1ed-45e4-8a40-4e07b8a991c4',
         isActive: false,
         isPrivate: true,
         members: [],
         metadata: [],
         name: 'tutis',
-        updatedAt: Utils\Utils::parseDateTime('2026-07-09T17:36:34.470Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-07-11T11:16:08.997Z'),
         webUrl: 'https://blue-intent.biz',
     ),
     connectionId: '<id>',

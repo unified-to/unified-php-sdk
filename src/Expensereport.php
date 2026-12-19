@@ -47,7 +47,7 @@ class Expensereport
     /**
      * Create an expensereport
      *
-     * Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpensereport.
+     * Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpensereport.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingExpensereportRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingExpensereportResponse
@@ -247,7 +247,7 @@ class Expensereport
     /**
      * Update an expensereport
      *
-     * Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+     * Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingExpensereportRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingExpensereportResponse
@@ -379,7 +379,7 @@ class Expensereport
     /**
      * Update an expensereport
      *
-     * Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+     * Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingExpensereportRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingExpensereportResponse

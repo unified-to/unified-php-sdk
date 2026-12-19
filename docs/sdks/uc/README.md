@@ -38,7 +38,7 @@
 
 ## createUcCall
 
-Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Returns the created UcCall.
+Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcCall.
 
 ### Example Usage
 
@@ -61,16 +61,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateUcCallRequest(
     ucCall: new Shared\UcCall(
-        answerAt: Utils\Utils::parseDateTime('2025-06-16T04:07:04.916Z'),
+        answerAt: Utils\Utils::parseDateTime('2025-06-17T08:32:13.885Z'),
         contacts: [],
-        conversationIdentifier: 'a18357ed-158a-4a3d-9c7a-d3dec33aaaa9',
+        conversationIdentifier: '251b2d01-24c5-457e-ace7-b3be84e7421f',
         costAmount: 2.7016,
         createdAt: Utils\Utils::parseDateTime('2023-04-22T19:05:34.882Z'),
         currency: 'USD',
         disposition: 'CALLBACK',
         durationSeconds: 2132,
-        endAt: Utils\Utils::parseDateTime('2024-06-17T01:14:33.055Z'),
-        id: 'a18357ed-158a-4a3d-9c7a-d3dec33aaaa9',
+        endAt: Utils\Utils::parseDateTime('2024-06-17T16:29:09.048Z'),
+        id: '251b2d01-24c5-457e-ace7-b3be84e7421f',
         isPrivate: false,
         metadata: [
             new Shared\UcMetadata(
@@ -78,7 +78,7 @@ $request = new Operations\CreateUcCallRequest(
 
                 ],
                 format: Shared\UcMetadataFormat::Text,
-                id: '7f8cebd8-8b9c-45b5-ba7e-4a533d48e296',
+                id: 'e3766429-1150-4b0b-b144-ce4f3a214d06',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'curo',
@@ -86,7 +86,7 @@ $request = new Operations\CreateUcCallRequest(
         ],
         notes: 'Torrens est arbor audentia laboriosam.',
         queueIdentifier: 'YvIYeD8s',
-        startAt: Utils\Utils::parseDateTime('2023-12-28T01:26:47.151Z'),
+        startAt: Utils\Utils::parseDateTime('2023-12-28T10:27:58.242Z'),
         status: Shared\UcCallStatus::InProgress,
         tags: [
             'ratione',
@@ -96,7 +96,7 @@ $request = new Operations\CreateUcCallRequest(
             type: Shared\PropertyUcCallTelephoneType::Mobile,
         ),
         type: Shared\UcCallType::Inbound,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-07T22:21:34.350Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-08T02:14:10.702Z'),
         userPhone: '1-894-431-7163 x39343',
     ),
     connectionId: '<id>',
@@ -129,7 +129,7 @@ if ($response->ucCall !== null) {
 
 ## createUcComment
 
-Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Returns the created UcComment.
+Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcComment.
 
 ### Example Usage
 
@@ -153,9 +153,9 @@ $request = new Operations\CreateUcCommentRequest(
     ucComment: new Shared\UcComment(
         content: 'Aestivus odit ducimus nulla talis.',
         createdAt: '2023-04-02T23:42:31.571Z',
-        id: 'c9f8af31-9a2f-4099-83bf-df9b8ac7ee44',
+        id: 'e85d8790-35a1-4b46-a891-0793fcf09631',
         metadata: [],
-        updatedAt: '2024-02-23T12:11:27.000Z',
+        updatedAt: '2024-02-23T23:49:59.692Z',
     ),
     connectionId: '<id>',
 );
@@ -187,7 +187,7 @@ if ($response->ucComment !== null) {
 
 ## createUcContact
 
-Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Returns the created UcContact.
+Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcContact.
 
 ### Example Usage
 
@@ -219,7 +219,7 @@ $request = new Operations\CreateUcContactRequest(
             ),
         ],
         firstName: 'Norval',
-        id: 'ac9d8b4b-0ea1-4bc3-a2f6-7d1ae702ba3a',
+        id: '5194410c-01af-45f7-9ade-2602483440c3',
         lastName: 'Brekke',
         metadata: [],
         name: 'Norval Brekke',
@@ -238,7 +238,7 @@ $request = new Operations\CreateUcContactRequest(
             ),
         ],
         title: 'Internal Creative Director',
-        updatedAt: Utils\Utils::parseDateTime('2024-01-10T22:28:05.837Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-12T02:54:29.022Z'),
     ),
     connectionId: '<id>',
 );
@@ -270,7 +270,7 @@ if ($response->ucContact !== null) {
 
 ## createUcFax
 
-Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Returns the created UcFax.
+Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcFax.
 
 ### Example Usage
 
@@ -297,14 +297,14 @@ $request = new Operations\CreateUcFaxRequest(
         createdAt: Utils\Utils::parseDateTime('2022-10-25T13:37:51.431Z'),
         currency: 'USD',
         fromTelephone: '+15108540908',
-        id: 'b5faae32-9a2a-46a3-87e1-84f644c17515',
+        id: '72ee6a08-0eed-435c-a482-b0aecd5cff1d',
         mediaUrl: 'https://pitiful-stranger.net/',
         metadata: [],
         pages: 10,
         status: Shared\UcFaxStatus::Delivered,
         toTelephone: '+13999866972',
         type: Shared\UcFaxType::Inbound,
-        updatedAt: Utils\Utils::parseDateTime('2023-04-20T10:50:00.412Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-04-20T16:28:33.724Z'),
     ),
     connectionId: '<id>',
 );
@@ -336,7 +336,7 @@ if ($response->ucFax !== null) {
 
 ## createUcRecording
 
-Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Returns the created UcRecording.
+Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcRecording.
 
 ### Example Usage
 
@@ -360,36 +360,36 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateUcRecordingRequest(
     ucRecording: new Shared\UcRecording(
         contacts: [],
-        conversationIdentifier: 'e0e1880a-68b1-4bef-b057-db3f9a2e950f',
+        conversationIdentifier: 'c94d7af6-ceea-4db8-9aff-92bafa70d49a',
         createdAt: Utils\Utils::parseDateTime('2022-09-17T19:41:46.956Z'),
-        endAt: Utils\Utils::parseDateTime('2024-05-27T16:29:36.549Z'),
-        expiresAt: Utils\Utils::parseDateTime('2026-06-15T23:26:21.604Z'),
-        id: 'e0e1880a-68b1-4bef-b057-db3f9a2e950f',
+        endAt: Utils\Utils::parseDateTime('2024-05-28T11:43:25.667Z'),
+        expiresAt: Utils\Utils::parseDateTime('2026-06-17T17:59:25.170Z'),
+        id: 'c94d7af6-ceea-4db8-9aff-92bafa70d49a',
         media: [
             new Shared\UcRecordingMedia(
-                endAt: Utils\Utils::parseDateTime('2024-04-23T05:48:10.400Z'),
+                endAt: Utils\Utils::parseDateTime('2024-04-23T23:57:40.064Z'),
                 language: 'en',
                 recordingDownloadUrl: 'https://parched-wasabi.com/',
-                startAt: Utils\Utils::parseDateTime('2026-07-05T08:35:10.240Z'),
+                startAt: Utils\Utils::parseDateTime('2026-07-07T03:44:25.372Z'),
                 transcriptDownloadUrl: 'https://colossal-cuckoo.name',
                 transcripts: [
                     new Shared\UcRecordingTranscript(
-                        endAt: Utils\Utils::parseDateTime('2026-04-13T09:12:48.421Z'),
-                        startAt: Utils\Utils::parseDateTime('2024-06-26T00:29:20.995Z'),
+                        endAt: Utils\Utils::parseDateTime('2026-04-15T01:47:06.712Z'),
+                        startAt: Utils\Utils::parseDateTime('2024-06-26T20:37:56.759Z'),
                         text: 'Turpis maiores ducimus tero speculum.',
                     ),
                     new Shared\UcRecordingTranscript(
-                        endAt: Utils\Utils::parseDateTime('2024-11-10T08:40:24.151Z'),
-                        startAt: Utils\Utils::parseDateTime('2026-09-25T19:51:02.474Z'),
+                        endAt: Utils\Utils::parseDateTime('2024-11-11T09:05:28.347Z'),
+                        startAt: Utils\Utils::parseDateTime('2026-09-27T17:34:17.920Z'),
                         text: 'Magnam consuasor uxor tergiversatio subseco.',
                     ),
                 ],
             ),
         ],
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-05-06T05:07:52.852Z'),
+        startAt: Utils\Utils::parseDateTime('2023-05-06T12:18:07.347Z'),
         type: Shared\UcRecordingType::Outbound,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-20T04:20:34.542Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-21T09:45:57.833Z'),
         userPhone: '(327) 242-9509',
         webUrl: 'https://ignorant-tuba.biz',
     ),
@@ -1130,7 +1130,7 @@ if ($response->ucScorecardtemplates !== null) {
 
 ## patchUcCall
 
-Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1153,16 +1153,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchUcCallRequest(
     ucCall: new Shared\UcCall(
-        answerAt: Utils\Utils::parseDateTime('2025-06-16T04:07:04.924Z'),
+        answerAt: Utils\Utils::parseDateTime('2025-06-17T08:32:13.894Z'),
         contacts: [],
-        conversationIdentifier: '07330b25-b06c-4c5b-8a49-4b2bb7c19c48',
+        conversationIdentifier: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
         costAmount: 2.7016,
         createdAt: Utils\Utils::parseDateTime('2023-04-22T19:05:34.882Z'),
         currency: 'USD',
         disposition: 'CALLBACK',
         durationSeconds: 2132,
-        endAt: Utils\Utils::parseDateTime('2024-06-17T01:14:33.059Z'),
-        id: '07330b25-b06c-4c5b-8a49-4b2bb7c19c48',
+        endAt: Utils\Utils::parseDateTime('2024-06-17T16:29:09.053Z'),
+        id: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
         isPrivate: false,
         metadata: [
             new Shared\UcMetadata(
@@ -1170,7 +1170,7 @@ $request = new Operations\PatchUcCallRequest(
 
                 ],
                 format: Shared\UcMetadataFormat::Text,
-                id: '8cad42f5-8fb6-4a9a-9f61-c43ba8e12214',
+                id: '428ee12e-bd0a-44be-b722-a5672911a343',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'curo',
@@ -1178,7 +1178,7 @@ $request = new Operations\PatchUcCallRequest(
         ],
         notes: 'Torrens est arbor audentia laboriosam.',
         queueIdentifier: 'YvIYeD8s',
-        startAt: Utils\Utils::parseDateTime('2023-12-28T01:26:47.154Z'),
+        startAt: Utils\Utils::parseDateTime('2023-12-28T10:27:58.245Z'),
         status: Shared\UcCallStatus::InProgress,
         tags: [
             'ratione',
@@ -1188,7 +1188,7 @@ $request = new Operations\PatchUcCallRequest(
             type: Shared\PropertyUcCallTelephoneType::Mobile,
         ),
         type: Shared\UcCallType::Inbound,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-07T22:21:34.352Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-08T02:14:10.704Z'),
         userPhone: '1-894-431-7163 x39343',
     ),
     connectionId: '<id>',
@@ -1222,7 +1222,7 @@ if ($response->ucCall !== null) {
 
 ## patchUcComment
 
-Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1246,9 +1246,9 @@ $request = new Operations\PatchUcCommentRequest(
     ucComment: new Shared\UcComment(
         content: 'Aestivus odit ducimus nulla talis.',
         createdAt: '2023-04-02T23:42:31.571Z',
-        id: 'f2a8caf2-cab5-4595-9ae6-9f71b4c08529',
+        id: '13269627-0e04-46ce-9528-479903a7aeb3',
         metadata: [],
-        updatedAt: '2024-02-23T12:11:27.001Z',
+        updatedAt: '2024-02-23T23:49:59.693Z',
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1281,7 +1281,7 @@ if ($response->ucComment !== null) {
 
 ## patchUcContact
 
-Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1313,7 +1313,7 @@ $request = new Operations\PatchUcContactRequest(
             ),
         ],
         firstName: 'Norval',
-        id: '69ec1c03-12f2-4033-8cd0-4302808b66e7',
+        id: 'e2db485d-0694-4f5e-b1ad-491dcd236eba',
         lastName: 'Brekke',
         metadata: [],
         name: 'Norval Brekke',
@@ -1332,7 +1332,7 @@ $request = new Operations\PatchUcContactRequest(
             ),
         ],
         title: 'Internal Creative Director',
-        updatedAt: Utils\Utils::parseDateTime('2024-01-10T22:28:05.840Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-12T02:54:29.026Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1365,7 +1365,7 @@ if ($response->ucContact !== null) {
 
 ## patchUcRecording
 
-Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1389,36 +1389,36 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchUcRecordingRequest(
     ucRecording: new Shared\UcRecording(
         contacts: [],
-        conversationIdentifier: 'ad904a11-341a-42c2-a2bc-e7fa3ab4c65f',
+        conversationIdentifier: '2de59c9b-f30e-4a8e-ba9b-a09717876af3',
         createdAt: Utils\Utils::parseDateTime('2022-09-17T19:41:46.956Z'),
-        endAt: Utils\Utils::parseDateTime('2024-05-27T16:29:36.555Z'),
-        expiresAt: Utils\Utils::parseDateTime('2026-06-15T23:26:21.616Z'),
-        id: 'ad904a11-341a-42c2-a2bc-e7fa3ab4c65f',
+        endAt: Utils\Utils::parseDateTime('2024-05-28T11:43:25.673Z'),
+        expiresAt: Utils\Utils::parseDateTime('2026-06-17T17:59:25.183Z'),
+        id: '2de59c9b-f30e-4a8e-ba9b-a09717876af3',
         media: [
             new Shared\UcRecordingMedia(
-                endAt: Utils\Utils::parseDateTime('2024-04-23T05:48:10.405Z'),
+                endAt: Utils\Utils::parseDateTime('2024-04-23T23:57:40.070Z'),
                 language: 'en',
                 recordingDownloadUrl: 'https://parched-wasabi.com/',
-                startAt: Utils\Utils::parseDateTime('2026-07-05T08:35:10.252Z'),
+                startAt: Utils\Utils::parseDateTime('2026-07-07T03:44:25.385Z'),
                 transcriptDownloadUrl: 'https://colossal-cuckoo.name',
                 transcripts: [
                     new Shared\UcRecordingTranscript(
-                        endAt: Utils\Utils::parseDateTime('2026-04-13T09:12:48.433Z'),
-                        startAt: Utils\Utils::parseDateTime('2024-06-26T00:29:21.001Z'),
+                        endAt: Utils\Utils::parseDateTime('2026-04-15T01:47:06.724Z'),
+                        startAt: Utils\Utils::parseDateTime('2024-06-26T20:37:56.766Z'),
                         text: 'Turpis maiores ducimus tero speculum.',
                     ),
                     new Shared\UcRecordingTranscript(
-                        endAt: Utils\Utils::parseDateTime('2024-11-10T08:40:24.159Z'),
-                        startAt: Utils\Utils::parseDateTime('2026-09-25T19:51:02.487Z'),
+                        endAt: Utils\Utils::parseDateTime('2024-11-11T09:05:28.354Z'),
+                        startAt: Utils\Utils::parseDateTime('2026-09-27T17:34:17.934Z'),
                         text: 'Magnam consuasor uxor tergiversatio subseco.',
                     ),
                 ],
             ),
         ],
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-05-06T05:07:52.854Z'),
+        startAt: Utils\Utils::parseDateTime('2023-05-06T12:18:07.349Z'),
         type: Shared\UcRecordingType::Outbound,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-20T04:20:34.551Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-21T09:45:57.842Z'),
         userPhone: '(327) 242-9509',
         webUrl: 'https://ignorant-tuba.biz',
     ),
@@ -1657,7 +1657,7 @@ if ($response->statusCode === 200) {
 
 ## updateUcCall
 
-Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1680,16 +1680,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateUcCallRequest(
     ucCall: new Shared\UcCall(
-        answerAt: Utils\Utils::parseDateTime('2025-06-16T04:07:04.924Z'),
+        answerAt: Utils\Utils::parseDateTime('2025-06-17T08:32:13.894Z'),
         contacts: [],
-        conversationIdentifier: '07330b25-b06c-4c5b-8a49-4b2bb7c19c48',
+        conversationIdentifier: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
         costAmount: 2.7016,
         createdAt: Utils\Utils::parseDateTime('2023-04-22T19:05:34.882Z'),
         currency: 'USD',
         disposition: 'CALLBACK',
         durationSeconds: 2132,
-        endAt: Utils\Utils::parseDateTime('2024-06-17T01:14:33.059Z'),
-        id: '07330b25-b06c-4c5b-8a49-4b2bb7c19c48',
+        endAt: Utils\Utils::parseDateTime('2024-06-17T16:29:09.053Z'),
+        id: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
         isPrivate: false,
         metadata: [
             new Shared\UcMetadata(
@@ -1697,7 +1697,7 @@ $request = new Operations\UpdateUcCallRequest(
 
                 ],
                 format: Shared\UcMetadataFormat::Text,
-                id: '8cad42f5-8fb6-4a9a-9f61-c43ba8e12214',
+                id: '428ee12e-bd0a-44be-b722-a5672911a343',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'curo',
@@ -1705,7 +1705,7 @@ $request = new Operations\UpdateUcCallRequest(
         ],
         notes: 'Torrens est arbor audentia laboriosam.',
         queueIdentifier: 'YvIYeD8s',
-        startAt: Utils\Utils::parseDateTime('2023-12-28T01:26:47.154Z'),
+        startAt: Utils\Utils::parseDateTime('2023-12-28T10:27:58.245Z'),
         status: Shared\UcCallStatus::InProgress,
         tags: [
             'ratione',
@@ -1715,7 +1715,7 @@ $request = new Operations\UpdateUcCallRequest(
             type: Shared\PropertyUcCallTelephoneType::Mobile,
         ),
         type: Shared\UcCallType::Inbound,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-07T22:21:34.352Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-08T02:14:10.704Z'),
         userPhone: '1-894-431-7163 x39343',
     ),
     connectionId: '<id>',
@@ -1749,7 +1749,7 @@ if ($response->ucCall !== null) {
 
 ## updateUcComment
 
-Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1773,9 +1773,9 @@ $request = new Operations\UpdateUcCommentRequest(
     ucComment: new Shared\UcComment(
         content: 'Aestivus odit ducimus nulla talis.',
         createdAt: '2023-04-02T23:42:31.571Z',
-        id: 'f2a8caf2-cab5-4595-9ae6-9f71b4c08529',
+        id: '13269627-0e04-46ce-9528-479903a7aeb3',
         metadata: [],
-        updatedAt: '2024-02-23T12:11:27.001Z',
+        updatedAt: '2024-02-23T23:49:59.693Z',
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1808,7 +1808,7 @@ if ($response->ucComment !== null) {
 
 ## updateUcContact
 
-Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1840,7 +1840,7 @@ $request = new Operations\UpdateUcContactRequest(
             ),
         ],
         firstName: 'Norval',
-        id: '69ec1c03-12f2-4033-8cd0-4302808b66e7',
+        id: 'e2db485d-0694-4f5e-b1ad-491dcd236eba',
         lastName: 'Brekke',
         metadata: [],
         name: 'Norval Brekke',
@@ -1859,7 +1859,7 @@ $request = new Operations\UpdateUcContactRequest(
             ),
         ],
         title: 'Internal Creative Director',
-        updatedAt: Utils\Utils::parseDateTime('2024-01-10T22:28:05.840Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-12T02:54:29.026Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1892,7 +1892,7 @@ if ($response->ucContact !== null) {
 
 ## updateUcRecording
 
-Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1916,36 +1916,36 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateUcRecordingRequest(
     ucRecording: new Shared\UcRecording(
         contacts: [],
-        conversationIdentifier: 'ad904a11-341a-42c2-a2bc-e7fa3ab4c65f',
+        conversationIdentifier: '2de59c9b-f30e-4a8e-ba9b-a09717876af3',
         createdAt: Utils\Utils::parseDateTime('2022-09-17T19:41:46.956Z'),
-        endAt: Utils\Utils::parseDateTime('2024-05-27T16:29:36.555Z'),
-        expiresAt: Utils\Utils::parseDateTime('2026-06-15T23:26:21.616Z'),
-        id: 'ad904a11-341a-42c2-a2bc-e7fa3ab4c65f',
+        endAt: Utils\Utils::parseDateTime('2024-05-28T11:43:25.673Z'),
+        expiresAt: Utils\Utils::parseDateTime('2026-06-17T17:59:25.183Z'),
+        id: '2de59c9b-f30e-4a8e-ba9b-a09717876af3',
         media: [
             new Shared\UcRecordingMedia(
-                endAt: Utils\Utils::parseDateTime('2024-04-23T05:48:10.405Z'),
+                endAt: Utils\Utils::parseDateTime('2024-04-23T23:57:40.070Z'),
                 language: 'en',
                 recordingDownloadUrl: 'https://parched-wasabi.com/',
-                startAt: Utils\Utils::parseDateTime('2026-07-05T08:35:10.252Z'),
+                startAt: Utils\Utils::parseDateTime('2026-07-07T03:44:25.385Z'),
                 transcriptDownloadUrl: 'https://colossal-cuckoo.name',
                 transcripts: [
                     new Shared\UcRecordingTranscript(
-                        endAt: Utils\Utils::parseDateTime('2026-04-13T09:12:48.433Z'),
-                        startAt: Utils\Utils::parseDateTime('2024-06-26T00:29:21.001Z'),
+                        endAt: Utils\Utils::parseDateTime('2026-04-15T01:47:06.724Z'),
+                        startAt: Utils\Utils::parseDateTime('2024-06-26T20:37:56.766Z'),
                         text: 'Turpis maiores ducimus tero speculum.',
                     ),
                     new Shared\UcRecordingTranscript(
-                        endAt: Utils\Utils::parseDateTime('2024-11-10T08:40:24.159Z'),
-                        startAt: Utils\Utils::parseDateTime('2026-09-25T19:51:02.487Z'),
+                        endAt: Utils\Utils::parseDateTime('2024-11-11T09:05:28.354Z'),
+                        startAt: Utils\Utils::parseDateTime('2026-09-27T17:34:17.934Z'),
                         text: 'Magnam consuasor uxor tergiversatio subseco.',
                     ),
                 ],
             ),
         ],
         metadata: [],
-        startAt: Utils\Utils::parseDateTime('2023-05-06T05:07:52.854Z'),
+        startAt: Utils\Utils::parseDateTime('2023-05-06T12:18:07.349Z'),
         type: Shared\UcRecordingType::Outbound,
-        updatedAt: Utils\Utils::parseDateTime('2025-04-20T04:20:34.551Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-04-21T09:45:57.842Z'),
         userPhone: '(327) 242-9509',
         webUrl: 'https://ignorant-tuba.biz',
     ),

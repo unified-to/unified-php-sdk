@@ -47,7 +47,7 @@ class Post
     /**
      * Create a post
      *
-     * Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider's API. Returns the created SocialPost.
+     * Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialPost.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateSocialPostRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateSocialPostResponse
@@ -247,7 +247,7 @@ class Post
     /**
      * Update a post
      *
-     * Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body.
+     * Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchSocialPostRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchSocialPostResponse
@@ -379,7 +379,7 @@ class Post
     /**
      * Update a post
      *
-     * Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body.
+     * Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateSocialPostRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateSocialPostResponse

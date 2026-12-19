@@ -47,7 +47,7 @@ class Job
     /**
      * Create a job
      *
-     * Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Returns the created AtsJob.
+     * Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsJob.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsJobRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsJobResponse
@@ -117,7 +117,7 @@ class Job
     /**
      * Create a job
      *
-     * Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Returns the created HrisJob.
+     * Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisJob.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisJobRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisJobResponse
@@ -447,7 +447,7 @@ class Job
     /**
      * Update a job
      *
-     * Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+     * Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsJobRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsJobResponse
@@ -517,7 +517,7 @@ class Job
     /**
      * Update a job
      *
-     * Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+     * Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisJobRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisJobResponse
@@ -711,7 +711,7 @@ class Job
     /**
      * Update a job
      *
-     * Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+     * Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsJobRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsJobResponse
@@ -781,7 +781,7 @@ class Job
     /**
      * Update a job
      *
-     * Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+     * Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisJobRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisJobResponse

@@ -47,7 +47,7 @@ class Bankfeedtransaction
     /**
      * Create a bankfeedtransaction
      *
-     * Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedtransaction.
+     * Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedtransaction.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingBankfeedtransactionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingBankfeedtransactionResponse
@@ -247,7 +247,7 @@ class Bankfeedtransaction
     /**
      * Update a bankfeedtransaction
      *
-     * Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+     * Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingBankfeedtransactionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingBankfeedtransactionResponse
@@ -379,7 +379,7 @@ class Bankfeedtransaction
     /**
      * Update a bankfeedtransaction
      *
-     * Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+     * Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingBankfeedtransactionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingBankfeedtransactionResponse

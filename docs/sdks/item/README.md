@@ -13,7 +13,7 @@
 
 ## createCommerceItem
 
-Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Returns the created CommerceItem.
+Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItem.
 
 ### Example Usage
 
@@ -41,7 +41,7 @@ $request = new Operations\CreateCommerceItemRequest(
         description: 'Abeo surculus custodia ventus solio.',
         duration: 104,
         globalCode: '978-0-85270-680-0',
-        id: '2a3c1977-72eb-4e99-a13c-b1c6bf5f9a66',
+        id: 'b9e02c83-3123-4e15-b315-974f3106d621',
         isActive: false,
         isFeatured: false,
         isTaxable: true,
@@ -50,10 +50,10 @@ $request = new Operations\CreateCommerceItemRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Eveniet acies.',
                 height: 876,
-                id: '55b0d650-a973-4ade-a269-02dd37b01eb3',
+                id: 'ef023fb2-28bc-4d2b-8a4f-42a31d9e42a1',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'c7006d6a-0620-4843-bb16-864a746a5574',
+                        id: '01c961c8-ba08-4193-a31c-d7f6be887db2',
                         slug: 'candidus',
                         value: 'doloremque',
                     ),
@@ -66,10 +66,10 @@ $request = new Operations\CreateCommerceItemRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Comedo.',
                 height: 651,
-                id: '13fe60ce-7914-4580-961c-acc0613f8bc5',
+                id: '87713d84-ec7a-45af-b92f-d56f711bf732',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'd42facb8-0024-48a1-aa9b-6c2dce871853',
+                        id: 'f0b3b016-d96e-4673-bf6a-46403288f808',
                         slug: 'bis',
                         value: 'somniculosus',
                     ),
@@ -86,7 +86,7 @@ $request = new Operations\CreateCommerceItemRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: 'fa37f7e4-fa6f-4918-80cb-155a934ea33a',
+                id: 'ff22763c-c22c-4659-bcc4-a5743b47022e',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'abstergo',
@@ -109,7 +109,7 @@ $request = new Operations\CreateCommerceItemRequest(
         ],
         totalStock: 682,
         type: 'SERVICE',
-        updatedAt: Utils\Utils::parseDateTime('2022-05-11T11:09:47.912Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-12T05:46:41.710Z'),
         vendorName: 'Rohan - Pouros',
         weight: 37,
         weightUnit: Shared\WeightUnit::Oz,
@@ -245,7 +245,7 @@ if ($response->commerceItems !== null) {
 
 ## patchCommerceItem
 
-Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -273,7 +273,7 @@ $request = new Operations\PatchCommerceItemRequest(
         description: 'Abeo surculus custodia ventus solio.',
         duration: 104,
         globalCode: '978-0-85270-680-0',
-        id: '4e98cfd3-3285-4da0-ae5f-50600f3a90e1',
+        id: 'd2da04a8-93e7-42a4-9825-64cbcd9e4099',
         isActive: false,
         isFeatured: false,
         isTaxable: true,
@@ -282,10 +282,10 @@ $request = new Operations\PatchCommerceItemRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Eveniet acies.',
                 height: 876,
-                id: '874a432f-fc41-47d1-b14e-aae3cea625c0',
+                id: '169e1bfe-ef2c-4b9e-bd9b-d7046a39f702',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'de3df2af-3778-4196-812f-1eba3ff05fc9',
+                        id: '4e9f7f2d-8945-40c1-b773-c6c87cd78dbf',
                         slug: 'candidus',
                         value: 'doloremque',
                     ),
@@ -298,10 +298,10 @@ $request = new Operations\PatchCommerceItemRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Comedo.',
                 height: 651,
-                id: '49396d15-929d-4f3a-bd11-d4dc24d913b6',
+                id: 'c2256c97-a226-4bed-a769-34a736213107',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'ead62cb0-a5ef-438b-a6fa-8f799824a3f4',
+                        id: '86b1bcc4-67b5-4a31-b118-45e5e7ab2a7e',
                         slug: 'bis',
                         value: 'somniculosus',
                     ),
@@ -318,7 +318,7 @@ $request = new Operations\PatchCommerceItemRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: '197d1af3-3ffd-4251-8ef7-d72a693e03e3',
+                id: '2bf177b1-83ec-4c64-affa-479fcca8beff',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'abstergo',
@@ -341,7 +341,7 @@ $request = new Operations\PatchCommerceItemRequest(
         ],
         totalStock: 682,
         type: 'SERVICE',
-        updatedAt: Utils\Utils::parseDateTime('2022-05-11T11:09:47.918Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-12T05:46:41.715Z'),
         vendorName: 'Rohan - Pouros',
         weight: 37,
         weightUnit: Shared\WeightUnit::Oz,
@@ -428,7 +428,7 @@ if ($response->statusCode === 200) {
 
 ## updateCommerceItem
 
-Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -456,7 +456,7 @@ $request = new Operations\UpdateCommerceItemRequest(
         description: 'Abeo surculus custodia ventus solio.',
         duration: 104,
         globalCode: '978-0-85270-680-0',
-        id: '4e98cfd3-3285-4da0-ae5f-50600f3a90e1',
+        id: 'd2da04a8-93e7-42a4-9825-64cbcd9e4099',
         isActive: false,
         isFeatured: false,
         isTaxable: true,
@@ -465,10 +465,10 @@ $request = new Operations\UpdateCommerceItemRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Eveniet acies.',
                 height: 876,
-                id: '874a432f-fc41-47d1-b14e-aae3cea625c0',
+                id: '169e1bfe-ef2c-4b9e-bd9b-d7046a39f702',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'de3df2af-3778-4196-812f-1eba3ff05fc9',
+                        id: '4e9f7f2d-8945-40c1-b773-c6c87cd78dbf',
                         slug: 'candidus',
                         value: 'doloremque',
                     ),
@@ -481,10 +481,10 @@ $request = new Operations\UpdateCommerceItemRequest(
             new Shared\CommerceItemMedia(
                 alt: 'Comedo.',
                 height: 651,
-                id: '49396d15-929d-4f3a-bd11-d4dc24d913b6',
+                id: 'c2256c97-a226-4bed-a769-34a736213107',
                 metadata: [
                     new Shared\CommerceMetadata(
-                        id: 'ead62cb0-a5ef-438b-a6fa-8f799824a3f4',
+                        id: '86b1bcc4-67b5-4a31-b118-45e5e7ab2a7e',
                         slug: 'bis',
                         value: 'somniculosus',
                     ),
@@ -501,7 +501,7 @@ $request = new Operations\UpdateCommerceItemRequest(
                     'display_name' => 'Custom Property',
                 ],
                 format: Shared\CommerceMetadataFormat::Text,
-                id: '197d1af3-3ffd-4251-8ef7-d72a693e03e3',
+                id: '2bf177b1-83ec-4c64-affa-479fcca8beff',
                 namespace: 'custom',
                 slug: 'custom_property',
                 value: 'abstergo',
@@ -524,7 +524,7 @@ $request = new Operations\UpdateCommerceItemRequest(
         ],
         totalStock: 682,
         type: 'SERVICE',
-        updatedAt: Utils\Utils::parseDateTime('2022-05-11T11:09:47.918Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-05-12T05:46:41.715Z'),
         vendorName: 'Rohan - Pouros',
         weight: 37,
         weightUnit: Shared\WeightUnit::Oz,

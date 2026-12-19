@@ -13,7 +13,7 @@
 
 ## createHrisAttendance
 
-Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Returns the created HrisAttendance.
+Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisAttendance.
 
 ### Example Usage
 
@@ -44,32 +44,32 @@ $request = new Operations\CreateHrisAttendanceRequest(
             region: 'Vermont',
             regionCode: 'MI',
         ),
-        approvedAt: Utils\Utils::parseDateTime('2021-09-20T18:45:50.857Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-09-20T19:46:33.780Z'),
         breaks: [
             new Shared\HrisAttendanceBreak(
                 durationMinutes: 51,
-                endAt: Utils\Utils::parseDateTime('2024-03-13T02:35:14.914Z'),
-                id: 'd63d8e54-9a23-4238-b4b6-54ef68203d23',
+                endAt: Utils\Utils::parseDateTime('2024-03-14T01:56:27.090Z'),
+                id: '3d8c2d8c-da4f-4d66-8551-55e2acb3bc14',
                 isPaid: false,
                 name: 'Lunch',
-                startAt: Utils\Utils::parseDateTime('2023-11-23T06:50:21.429Z'),
+                startAt: Utils\Utils::parseDateTime('2023-11-24T03:27:17.206Z'),
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2021-08-10T19:43:18.452Z'),
         currency: 'EUR',
         declaredTipsAmount: 54,
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2024-05-22T22:40:53.700Z'),
+        endAt: Utils\Utils::parseDateTime('2024-05-23T23:47:06.024Z'),
         hourlyRate: 16,
         hours: 10,
-        id: '72b821f1-3b19-4ff4-90ce-ad01549630af',
+        id: '9a93865c-ee7d-4be4-9d3d-ab0c557db47d',
         jobName: 'Human Accountability Administrator',
         metadata: [],
         nonCashTipsAmount: 167,
-        startAt: Utils\Utils::parseDateTime('2021-11-13T19:23:09.253Z'),
+        startAt: Utils\Utils::parseDateTime('2021-11-13T21:43:57.151Z'),
         status: Shared\HrisAttendanceStatus::Open,
         timezone: 'Africa/Ouagadougou',
-        updatedAt: Utils\Utils::parseDateTime('2022-01-24T17:51:17.476Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-24T21:58:43.260Z'),
     ),
     connectionId: '<id>',
 );
@@ -202,7 +202,7 @@ if ($response->hrisAttendances !== null) {
 
 ## patchHrisAttendance
 
-Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -233,32 +233,32 @@ $request = new Operations\PatchHrisAttendanceRequest(
             region: 'Vermont',
             regionCode: 'MI',
         ),
-        approvedAt: Utils\Utils::parseDateTime('2021-09-20T18:45:50.857Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-09-20T19:46:33.780Z'),
         breaks: [
             new Shared\HrisAttendanceBreak(
                 durationMinutes: 51,
-                endAt: Utils\Utils::parseDateTime('2024-03-13T02:35:14.918Z'),
-                id: 'aacded06-bb11-4d71-96b9-e5cf0c8e8a6b',
+                endAt: Utils\Utils::parseDateTime('2024-03-14T01:56:27.095Z'),
+                id: '90753278-6630-4382-8843-170009a1bf33',
                 isPaid: false,
                 name: 'Lunch',
-                startAt: Utils\Utils::parseDateTime('2023-11-23T06:50:21.432Z'),
+                startAt: Utils\Utils::parseDateTime('2023-11-24T03:27:17.210Z'),
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2021-08-10T19:43:18.452Z'),
         currency: 'EUR',
         declaredTipsAmount: 54,
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2024-05-22T22:40:53.704Z'),
+        endAt: Utils\Utils::parseDateTime('2024-05-23T23:47:06.029Z'),
         hourlyRate: 16,
         hours: 10,
-        id: '10d6f681-745d-419c-a7b5-bec88178935b',
+        id: 'a1f8de9d-f5f4-4718-8fe1-bf2524bebbe0',
         jobName: 'Human Accountability Administrator',
         metadata: [],
         nonCashTipsAmount: 167,
-        startAt: Utils\Utils::parseDateTime('2021-11-13T19:23:09.253Z'),
+        startAt: Utils\Utils::parseDateTime('2021-11-13T21:43:57.151Z'),
         status: Shared\HrisAttendanceStatus::Open,
         timezone: 'Africa/Ouagadougou',
-        updatedAt: Utils\Utils::parseDateTime('2022-01-24T17:51:17.476Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-24T21:58:43.261Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -342,7 +342,7 @@ if ($response->statusCode === 200) {
 
 ## updateHrisAttendance
 
-Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -373,32 +373,32 @@ $request = new Operations\UpdateHrisAttendanceRequest(
             region: 'Vermont',
             regionCode: 'MI',
         ),
-        approvedAt: Utils\Utils::parseDateTime('2021-09-20T18:45:50.857Z'),
+        approvedAt: Utils\Utils::parseDateTime('2021-09-20T19:46:33.780Z'),
         breaks: [
             new Shared\HrisAttendanceBreak(
                 durationMinutes: 51,
-                endAt: Utils\Utils::parseDateTime('2024-03-13T02:35:14.918Z'),
-                id: 'aacded06-bb11-4d71-96b9-e5cf0c8e8a6b',
+                endAt: Utils\Utils::parseDateTime('2024-03-14T01:56:27.095Z'),
+                id: '90753278-6630-4382-8843-170009a1bf33',
                 isPaid: false,
                 name: 'Lunch',
-                startAt: Utils\Utils::parseDateTime('2023-11-23T06:50:21.432Z'),
+                startAt: Utils\Utils::parseDateTime('2023-11-24T03:27:17.210Z'),
             ),
         ],
         createdAt: Utils\Utils::parseDateTime('2021-08-10T19:43:18.452Z'),
         currency: 'EUR',
         declaredTipsAmount: 54,
         employeeUserId: '<id>',
-        endAt: Utils\Utils::parseDateTime('2024-05-22T22:40:53.704Z'),
+        endAt: Utils\Utils::parseDateTime('2024-05-23T23:47:06.029Z'),
         hourlyRate: 16,
         hours: 10,
-        id: '10d6f681-745d-419c-a7b5-bec88178935b',
+        id: 'a1f8de9d-f5f4-4718-8fe1-bf2524bebbe0',
         jobName: 'Human Accountability Administrator',
         metadata: [],
         nonCashTipsAmount: 167,
-        startAt: Utils\Utils::parseDateTime('2021-11-13T19:23:09.253Z'),
+        startAt: Utils\Utils::parseDateTime('2021-11-13T21:43:57.151Z'),
         status: Shared\HrisAttendanceStatus::Open,
         timezone: 'Africa/Ouagadougou',
-        updatedAt: Utils\Utils::parseDateTime('2022-01-24T17:51:17.476Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-01-24T21:58:43.261Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

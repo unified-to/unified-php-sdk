@@ -37,7 +37,7 @@
 
 ## createRepoBranch
 
-Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Returns the created RepoBranch.
+Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoBranch.
 
 ### Example Usage
 
@@ -61,11 +61,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateRepoBranchRequest(
     repoBranch: new Shared\RepoBranch(
         createdAt: Utils\Utils::parseDateTime('2019-02-24T09:33:48.540Z'),
-        id: 'ffe2e272-542f-4ed7-85f2-ffbc1bb60fac',
+        id: '90d831c1-471d-4214-9b9a-bb82bead210f',
         metadata: [],
         name: 'feed-generate',
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2020-01-13T19:02:16.702Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-01-14T00:30:40.133Z'),
     ),
     connectionId: '<id>',
 );
@@ -97,7 +97,7 @@ if ($response->repoBranch !== null) {
 
 ## createRepoCommit
 
-Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Returns the created RepoCommit.
+Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoCommit.
 
 ### Example Usage
 
@@ -121,14 +121,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateRepoCommitRequest(
     repoCommit: new Shared\RepoCommit(
         createdAt: Utils\Utils::parseDateTime('2020-07-12T16:20:42.520Z'),
-        id: '28fcb0e1-f6b5-4a5c-9b25-d098843c626f',
+        id: '305441c4-9273-4bcd-b371-27fb54043e90',
         linesAdded: 313,
         linesChanged: 659,
         linesDeleted: 482,
         message: 'input bluetooth circuit',
         metadata: [],
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2023-06-26T10:53:33.728Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-27T09:04:14.470Z'),
     ),
     connectionId: '<id>',
 );
@@ -160,7 +160,7 @@ if ($response->repoCommit !== null) {
 
 ## createRepoOrganization
 
-Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Returns the created RepoOrganization.
+Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoOrganization.
 
 ### Example Usage
 
@@ -186,10 +186,10 @@ $request = new Operations\CreateRepoOrganizationRequest(
         avatarUrl: 'https://picsum.photos/seed/lrhLYL/442/3048',
         createdAt: Utils\Utils::parseDateTime('2022-07-07T00:18:40.748Z'),
         description: 'Stella coniuratio.',
-        id: 'ccd20a33-ba5d-404a-b1f7-0b957a91f0b5',
+        id: 'e993fd09-7c3f-4a75-a6bb-35e1b614f125',
         metadata: [],
         name: 'Reilly, Schamberger and Dickens',
-        updatedAt: Utils\Utils::parseDateTime('2023-09-05T13:22:53.762Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-09-06T02:01:56.420Z'),
         webUrl: 'https://authorized-convection.name/',
     ),
     connectionId: '<id>',
@@ -222,7 +222,7 @@ if ($response->repoOrganization !== null) {
 
 ## createRepoPullrequest
 
-Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Returns the created RepoPullrequest.
+Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoPullrequest.
 
 ### Example Usage
 
@@ -245,9 +245,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateRepoPullrequestRequest(
     repoPullrequest: new Shared\RepoPullrequest(
-        closedAt: Utils\Utils::parseDateTime('2025-06-04T13:14:37.037Z'),
+        closedAt: Utils\Utils::parseDateTime('2025-06-05T18:02:12.168Z'),
         createdAt: Utils\Utils::parseDateTime('2023-02-27T09:37:13.663Z'),
-        id: '7ce4cfc7-bb9a-4c6a-b907-212e4b383adb',
+        id: '4965f8a8-cb65-4e25-bdcf-2a4ba945a6ff',
         labels: [
             'crudelis',
             'uxor',
@@ -256,7 +256,7 @@ $request = new Operations\CreateRepoPullrequestRequest(
         notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
         status: Shared\RepoPullrequestStatus::Approved,
         title: 'compress redundant application',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-03T10:08:03.068Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-05T00:22:46.737Z'),
     ),
     connectionId: '<id>',
 );
@@ -288,7 +288,7 @@ if ($response->repoPullrequest !== null) {
 
 ## createRepoRepository
 
-Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Returns the created RepoRepository.
+Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoRepository.
 
 ### Example Usage
 
@@ -313,11 +313,11 @@ $request = new Operations\CreateRepoRepositoryRequest(
     repoRepository: new Shared\RepoRepository(
         createdAt: Utils\Utils::parseDateTime('2023-06-12T09:42:00.080Z'),
         description: 'Armarium suus depono apostolus.',
-        id: '2d08f838-7cd4-43f2-9220-6507e2928d26',
+        id: '360e674a-9677-4ded-bb8c-bfcbec96996b',
         isPrivate: false,
         metadata: [],
         name: 'intently-book',
-        updatedAt: Utils\Utils::parseDateTime('2024-03-13T06:51:41.541Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-03-13T17:12:01.601Z'),
         webUrl: 'https://evil-pantyhose.name',
     ),
     connectionId: '<id>',
@@ -855,7 +855,7 @@ if ($response->repoRepositories !== null) {
 
 ## patchRepoBranch
 
-Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -879,11 +879,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchRepoBranchRequest(
     repoBranch: new Shared\RepoBranch(
         createdAt: Utils\Utils::parseDateTime('2019-02-24T09:33:48.540Z'),
-        id: '8e194ffe-a0df-45e3-b0af-faf99fc5a261',
+        id: '5626a9a0-4056-49a9-9158-77644cba25b8',
         metadata: [],
         name: 'feed-generate',
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2020-01-13T19:02:16.702Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-01-14T00:30:40.133Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -916,7 +916,7 @@ if ($response->repoBranch !== null) {
 
 ## patchRepoCommit
 
-Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -940,14 +940,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchRepoCommitRequest(
     repoCommit: new Shared\RepoCommit(
         createdAt: Utils\Utils::parseDateTime('2020-07-12T16:20:42.520Z'),
-        id: '6aed9521-5dfc-4cc1-aab1-cdf4390eda44',
+        id: 'af51b83b-0ab8-4320-ac79-5d5129213cb5',
         linesAdded: 313,
         linesChanged: 659,
         linesDeleted: 482,
         message: 'input bluetooth circuit',
         metadata: [],
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2023-06-26T10:53:33.729Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-27T09:04:14.472Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -980,7 +980,7 @@ if ($response->repoCommit !== null) {
 
 ## patchRepoOrganization
 
-Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1006,10 +1006,10 @@ $request = new Operations\PatchRepoOrganizationRequest(
         avatarUrl: 'https://picsum.photos/seed/lrhLYL/442/3048',
         createdAt: Utils\Utils::parseDateTime('2022-07-07T00:18:40.748Z'),
         description: 'Stella coniuratio.',
-        id: 'b5ce6980-d157-4aa9-ba05-1e271c90506f',
+        id: 'f2dcfa63-5577-40d9-815d-b52e61f57055',
         metadata: [],
         name: 'Reilly, Schamberger and Dickens',
-        updatedAt: Utils\Utils::parseDateTime('2023-09-05T13:22:53.763Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-09-06T02:01:56.422Z'),
         webUrl: 'https://authorized-convection.name/',
     ),
     connectionId: '<id>',
@@ -1043,7 +1043,7 @@ if ($response->repoOrganization !== null) {
 
 ## patchRepoPullrequest
 
-Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1066,9 +1066,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchRepoPullrequestRequest(
     repoPullrequest: new Shared\RepoPullrequest(
-        closedAt: Utils\Utils::parseDateTime('2025-06-04T13:14:37.040Z'),
+        closedAt: Utils\Utils::parseDateTime('2025-06-05T18:02:12.172Z'),
         createdAt: Utils\Utils::parseDateTime('2023-02-27T09:37:13.663Z'),
-        id: 'dfc631a5-00c7-4706-89c6-97d818f8168f',
+        id: '1f9c33c5-febc-455e-8d59-34ab4b67f0d3',
         labels: [
             'crudelis',
             'uxor',
@@ -1077,7 +1077,7 @@ $request = new Operations\PatchRepoPullrequestRequest(
         notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
         status: Shared\RepoPullrequestStatus::Approved,
         title: 'compress redundant application',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-03T10:08:03.072Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-05T00:22:46.742Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1110,7 +1110,7 @@ if ($response->repoPullrequest !== null) {
 
 ## patchRepoRepository
 
-Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1135,11 +1135,11 @@ $request = new Operations\PatchRepoRepositoryRequest(
     repoRepository: new Shared\RepoRepository(
         createdAt: Utils\Utils::parseDateTime('2023-06-12T09:42:00.080Z'),
         description: 'Armarium suus depono apostolus.',
-        id: '4841593e-2f3a-4042-873e-52ac74355ec1',
+        id: '4e0b7bcb-01d2-4912-8324-17047c57ccca',
         isPrivate: false,
         metadata: [],
         name: 'intently-book',
-        updatedAt: Utils\Utils::parseDateTime('2024-03-13T06:51:41.542Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-03-13T17:12:01.602Z'),
         webUrl: 'https://evil-pantyhose.name',
     ),
     connectionId: '<id>',
@@ -1428,7 +1428,7 @@ if ($response->statusCode === 200) {
 
 ## updateRepoBranch
 
-Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1452,11 +1452,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateRepoBranchRequest(
     repoBranch: new Shared\RepoBranch(
         createdAt: Utils\Utils::parseDateTime('2019-02-24T09:33:48.540Z'),
-        id: '8e194ffe-a0df-45e3-b0af-faf99fc5a261',
+        id: '5626a9a0-4056-49a9-9158-77644cba25b8',
         metadata: [],
         name: 'feed-generate',
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2020-01-13T19:02:16.702Z'),
+        updatedAt: Utils\Utils::parseDateTime('2020-01-14T00:30:40.133Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1489,7 +1489,7 @@ if ($response->repoBranch !== null) {
 
 ## updateRepoCommit
 
-Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1513,14 +1513,14 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateRepoCommitRequest(
     repoCommit: new Shared\RepoCommit(
         createdAt: Utils\Utils::parseDateTime('2020-07-12T16:20:42.520Z'),
-        id: '6aed9521-5dfc-4cc1-aab1-cdf4390eda44',
+        id: 'af51b83b-0ab8-4320-ac79-5d5129213cb5',
         linesAdded: 313,
         linesChanged: 659,
         linesDeleted: 482,
         message: 'input bluetooth circuit',
         metadata: [],
         repoId: '<id>',
-        updatedAt: Utils\Utils::parseDateTime('2023-06-26T10:53:33.729Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-06-27T09:04:14.472Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1553,7 +1553,7 @@ if ($response->repoCommit !== null) {
 
 ## updateRepoOrganization
 
-Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1579,10 +1579,10 @@ $request = new Operations\UpdateRepoOrganizationRequest(
         avatarUrl: 'https://picsum.photos/seed/lrhLYL/442/3048',
         createdAt: Utils\Utils::parseDateTime('2022-07-07T00:18:40.748Z'),
         description: 'Stella coniuratio.',
-        id: 'b5ce6980-d157-4aa9-ba05-1e271c90506f',
+        id: 'f2dcfa63-5577-40d9-815d-b52e61f57055',
         metadata: [],
         name: 'Reilly, Schamberger and Dickens',
-        updatedAt: Utils\Utils::parseDateTime('2023-09-05T13:22:53.763Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-09-06T02:01:56.422Z'),
         webUrl: 'https://authorized-convection.name/',
     ),
     connectionId: '<id>',
@@ -1616,7 +1616,7 @@ if ($response->repoOrganization !== null) {
 
 ## updateRepoPullrequest
 
-Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1639,9 +1639,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateRepoPullrequestRequest(
     repoPullrequest: new Shared\RepoPullrequest(
-        closedAt: Utils\Utils::parseDateTime('2025-06-04T13:14:37.040Z'),
+        closedAt: Utils\Utils::parseDateTime('2025-06-05T18:02:12.172Z'),
         createdAt: Utils\Utils::parseDateTime('2023-02-27T09:37:13.663Z'),
-        id: 'dfc631a5-00c7-4706-89c6-97d818f8168f',
+        id: '1f9c33c5-febc-455e-8d59-34ab4b67f0d3',
         labels: [
             'crudelis',
             'uxor',
@@ -1650,7 +1650,7 @@ $request = new Operations\UpdateRepoPullrequestRequest(
         notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
         status: Shared\RepoPullrequestStatus::Approved,
         title: 'compress redundant application',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-03T10:08:03.072Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-05T00:22:46.742Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1683,7 +1683,7 @@ if ($response->repoPullrequest !== null) {
 
 ## updateRepoRepository
 
-Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1708,11 +1708,11 @@ $request = new Operations\UpdateRepoRepositoryRequest(
     repoRepository: new Shared\RepoRepository(
         createdAt: Utils\Utils::parseDateTime('2023-06-12T09:42:00.080Z'),
         description: 'Armarium suus depono apostolus.',
-        id: '4841593e-2f3a-4042-873e-52ac74355ec1',
+        id: '4e0b7bcb-01d2-4912-8324-17047c57ccca',
         isPrivate: false,
         metadata: [],
         name: 'intently-book',
-        updatedAt: Utils\Utils::parseDateTime('2024-03-13T06:51:41.542Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-03-13T17:12:01.602Z'),
         webUrl: 'https://evil-pantyhose.name',
     ),
     connectionId: '<id>',

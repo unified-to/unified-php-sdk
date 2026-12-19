@@ -47,7 +47,7 @@ class Paymentterm
     /**
      * Create a paymentterm
      *
-     * Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Returns the created AccountingPaymentterm.
+     * Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPaymentterm.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAccountingPaymenttermRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAccountingPaymenttermResponse
@@ -247,7 +247,7 @@ class Paymentterm
     /**
      * Update a paymentterm
      *
-     * Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+     * Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAccountingPaymenttermRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAccountingPaymenttermResponse
@@ -379,7 +379,7 @@ class Paymentterm
     /**
      * Update a paymentterm
      *
-     * Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+     * Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAccountingPaymenttermRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAccountingPaymenttermResponse

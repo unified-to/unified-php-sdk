@@ -12,7 +12,7 @@
 
 ## createQmsInspection
 
-Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Returns the created QmsInspection.
+Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsInspection.
 
 ### Example Usage
 
@@ -66,8 +66,8 @@ $request = new Operations\CreateQmsInspectionRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2020-04-18T21:23:54.000Z'),
         fileIds: [],
-        id: '6ae157f3-68f3-40e4-b077-1b462195bb74',
-        inspectedAt: Utils\Utils::parseDateTime('2021-02-11T10:03:53.126Z'),
+        id: '962e18bc-e74e-49e9-b7e2-bb7343e2b185',
+        inspectedAt: Utils\Utils::parseDateTime('2021-02-11T15:59:17.423Z'),
         issueIds: [],
         lifecycleState: 'Complete',
         metadata: [],
@@ -82,7 +82,7 @@ $request = new Operations\CreateQmsInspectionRequest(
         status: Shared\QmsInspectionStatus::Closed,
         supplierName: 'Lehner Inc',
         type: Shared\QmsInspectionType::Source,
-        updatedAt: Utils\Utils::parseDateTime('2026-06-08T00:36:05.594Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-09T21:04:13.198Z'),
         url: 'https://willing-petal.name/',
     ),
     connectionId: '<id>',
@@ -216,7 +216,7 @@ if ($response->qmsInspections !== null) {
 
 ## patchQmsInspection
 
-Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -270,8 +270,8 @@ $request = new Operations\PatchQmsInspectionRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2020-04-18T21:23:54.000Z'),
         fileIds: [],
-        id: '6087b77a-92c0-4af8-a318-3172521014bd',
-        inspectedAt: Utils\Utils::parseDateTime('2021-02-11T10:03:53.127Z'),
+        id: 'c2a03d98-2bee-41aa-8b68-633d4966e944',
+        inspectedAt: Utils\Utils::parseDateTime('2021-02-11T15:59:17.424Z'),
         issueIds: [],
         lifecycleState: 'Complete',
         metadata: [],
@@ -286,7 +286,7 @@ $request = new Operations\PatchQmsInspectionRequest(
         status: Shared\QmsInspectionStatus::Closed,
         supplierName: 'Lehner Inc',
         type: Shared\QmsInspectionType::Source,
-        updatedAt: Utils\Utils::parseDateTime('2026-06-08T00:36:05.602Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-09T21:04:13.206Z'),
         url: 'https://willing-petal.name/',
     ),
     connectionId: '<id>',
@@ -320,7 +320,7 @@ if ($response->qmsInspection !== null) {
 
 ## updateQmsInspection
 
-Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -374,8 +374,8 @@ $request = new Operations\UpdateQmsInspectionRequest(
         ],
         createdAt: Utils\Utils::parseDateTime('2020-04-18T21:23:54.000Z'),
         fileIds: [],
-        id: '6087b77a-92c0-4af8-a318-3172521014bd',
-        inspectedAt: Utils\Utils::parseDateTime('2021-02-11T10:03:53.127Z'),
+        id: 'c2a03d98-2bee-41aa-8b68-633d4966e944',
+        inspectedAt: Utils\Utils::parseDateTime('2021-02-11T15:59:17.424Z'),
         issueIds: [],
         lifecycleState: 'Complete',
         metadata: [],
@@ -390,7 +390,7 @@ $request = new Operations\UpdateQmsInspectionRequest(
         status: Shared\QmsInspectionStatus::Closed,
         supplierName: 'Lehner Inc',
         type: Shared\QmsInspectionType::Source,
-        updatedAt: Utils\Utils::parseDateTime('2026-06-08T00:36:05.602Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-09T21:04:13.206Z'),
         url: 'https://willing-petal.name/',
     ),
     connectionId: '<id>',

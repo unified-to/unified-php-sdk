@@ -47,7 +47,7 @@ class Calendar
     /**
      * Create a bot
      *
-     * Creates a CalendarBot. Provide the unified CalendarBot fields in the request body; they are mapped to the provider's API. Returns the created CalendarBot.
+     * Creates a CalendarBot. Provide the unified CalendarBot fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarBot.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCalendarBotRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCalendarBotResponse
@@ -117,7 +117,7 @@ class Calendar
     /**
      * Create a calendar
      *
-     * Creates a CalendarCalendar. Provide the unified CalendarCalendar fields in the request body; they are mapped to the provider's API. Returns the created CalendarCalendar.
+     * Creates a CalendarCalendar. Provide the unified CalendarCalendar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarCalendar.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCalendarCalendarRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCalendarCalendarResponse
@@ -187,7 +187,7 @@ class Calendar
     /**
      * Create an event
      *
-     * Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Returns the created CalendarEvent.
+     * Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarEvent.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCalendarEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCalendarEventResponse
@@ -257,7 +257,7 @@ class Calendar
     /**
      * Create a link
      *
-     * Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Returns the created CalendarLink.
+     * Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarLink.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCalendarLinkRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCalendarLinkResponse
@@ -327,7 +327,7 @@ class Calendar
     /**
      * Create a webinar
      *
-     * Creates a CalendarWebinar. Provide the unified CalendarWebinar fields in the request body; they are mapped to the provider's API. Returns the created CalendarWebinar.
+     * Creates a CalendarWebinar. Provide the unified CalendarWebinar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarWebinar.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCalendarWebinarRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCalendarWebinarResponse
@@ -1502,7 +1502,7 @@ class Calendar
     /**
      * Update a bot
      *
-     * Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body.
+     * Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCalendarBotRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCalendarBotResponse
@@ -1572,7 +1572,7 @@ class Calendar
     /**
      * Update a calendar
      *
-     * Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body.
+     * Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCalendarCalendarRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCalendarCalendarResponse
@@ -1642,7 +1642,7 @@ class Calendar
     /**
      * Update an event
      *
-     * Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+     * Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCalendarEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCalendarEventResponse
@@ -1712,7 +1712,7 @@ class Calendar
     /**
      * Update a link
      *
-     * Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+     * Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCalendarLinkRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCalendarLinkResponse
@@ -1782,7 +1782,7 @@ class Calendar
     /**
      * Update a webinar
      *
-     * Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body.
+     * Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCalendarWebinarRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCalendarWebinarResponse
@@ -2162,7 +2162,7 @@ class Calendar
     /**
      * Update a bot
      *
-     * Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body.
+     * Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCalendarBotRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCalendarBotResponse
@@ -2232,7 +2232,7 @@ class Calendar
     /**
      * Update a calendar
      *
-     * Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body.
+     * Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCalendarCalendarRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCalendarCalendarResponse
@@ -2302,7 +2302,7 @@ class Calendar
     /**
      * Update an event
      *
-     * Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+     * Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCalendarEventRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCalendarEventResponse
@@ -2372,7 +2372,7 @@ class Calendar
     /**
      * Update a link
      *
-     * Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+     * Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCalendarLinkRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCalendarLinkResponse
@@ -2442,7 +2442,7 @@ class Calendar
     /**
      * Update a webinar
      *
-     * Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body.
+     * Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCalendarWebinarRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCalendarWebinarResponse

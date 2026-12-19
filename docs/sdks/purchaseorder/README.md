@@ -13,7 +13,7 @@
 
 ## createAccountingPurchaseorder
 
-Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingPurchaseorder.
+Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPurchaseorder.
 
 ### Example Usage
 
@@ -49,7 +49,7 @@ $request = new Operations\CreateAccountingPurchaseorderRequest(
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-12-12T07:17:47.021Z'),
         currency: 'EUR',
-        id: 'fbd7262f-ab5a-45d5-8c94-00fc64445ffe',
+        id: '854d1be2-86ec-4dc9-bf77-22409a4ae730',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-12-12T07:17:47.021Z'),
@@ -63,7 +63,7 @@ $request = new Operations\CreateAccountingPurchaseorderRequest(
         ),
         status: Shared\AccountingPurchaseorderStatus::Submitted,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-17T16:39:55.083Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-17T22:07:36.487Z'),
     ),
     connectionId: '<id>',
 );
@@ -196,7 +196,7 @@ if ($response->accountingPurchaseorders !== null) {
 
 ## patchAccountingPurchaseorder
 
-Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -232,7 +232,7 @@ $request = new Operations\PatchAccountingPurchaseorderRequest(
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-12-12T07:17:47.021Z'),
         currency: 'EUR',
-        id: 'c0eac41e-c510-4a86-a0d8-507caf879514',
+        id: '036b4671-b73e-4817-9f68-daa5203a82d9',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-12-12T07:17:47.021Z'),
@@ -246,7 +246,7 @@ $request = new Operations\PatchAccountingPurchaseorderRequest(
         ),
         status: Shared\AccountingPurchaseorderStatus::Submitted,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-17T16:39:55.085Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-17T22:07:36.489Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -330,7 +330,7 @@ if ($response->statusCode === 200) {
 
 ## updateAccountingPurchaseorder
 
-Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -366,7 +366,7 @@ $request = new Operations\UpdateAccountingPurchaseorderRequest(
         categoryIds: [],
         createdAt: Utils\Utils::parseDateTime('2020-12-12T07:17:47.021Z'),
         currency: 'EUR',
-        id: 'c0eac41e-c510-4a86-a0d8-507caf879514',
+        id: '036b4671-b73e-4817-9f68-daa5203a82d9',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-12-12T07:17:47.021Z'),
@@ -380,7 +380,7 @@ $request = new Operations\UpdateAccountingPurchaseorderRequest(
         ),
         status: Shared\AccountingPurchaseorderStatus::Submitted,
         totalAmount: 0,
-        updatedAt: Utils\Utils::parseDateTime('2021-08-17T16:39:55.085Z'),
+        updatedAt: Utils\Utils::parseDateTime('2021-08-17T22:07:36.489Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

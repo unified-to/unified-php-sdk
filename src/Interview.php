@@ -47,7 +47,7 @@ class Interview
     /**
      * Create an interview
      *
-     * Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Returns the created AtsInterview.
+     * Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsInterview.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsInterviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsInterviewResponse
@@ -247,7 +247,7 @@ class Interview
     /**
      * Update an interview
      *
-     * Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+     * Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsInterviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsInterviewResponse
@@ -379,7 +379,7 @@ class Interview
     /**
      * Update an interview
      *
-     * Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+     * Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsInterviewRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsInterviewResponse

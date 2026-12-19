@@ -47,7 +47,7 @@ class Collection
     /**
      * Create a collection
      *
-     * Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Returns the created CommerceCollection.
+     * Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateCommerceCollectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateCommerceCollectionResponse
@@ -117,7 +117,7 @@ class Collection
     /**
      * Create a collection
      *
-     * Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Returns the created LmsCollection.
+     * Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCollection.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateLmsCollectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateLmsCollectionResponse
@@ -447,7 +447,7 @@ class Collection
     /**
      * Update a collection
      *
-     * Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+     * Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchCommerceCollectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchCommerceCollectionResponse
@@ -517,7 +517,7 @@ class Collection
     /**
      * Update a collection
      *
-     * Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+     * Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchLmsCollectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchLmsCollectionResponse
@@ -711,7 +711,7 @@ class Collection
     /**
      * Update a collection
      *
-     * Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+     * Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateCommerceCollectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateCommerceCollectionResponse
@@ -781,7 +781,7 @@ class Collection
     /**
      * Update a collection
      *
-     * Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+     * Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateLmsCollectionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateLmsCollectionResponse

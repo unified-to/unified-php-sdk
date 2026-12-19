@@ -13,7 +13,7 @@
 
 ## createComputeKey
 
-Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Returns the created ComputeKey.
+Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeKey.
 
 ### Example Usage
 
@@ -37,11 +37,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateComputeKeyRequest(
     computeKey: new Shared\ComputeKey(
         createdAt: Utils\Utils::parseDateTime('2023-08-19T14:31:46.492Z'),
-        id: 'f42075b8-e73d-4618-afb6-f39607270e3c',
+        id: 'a2e45a30-9ff0-45d6-875f-f878feeca4fc',
         metadata: [],
         name: 'huels-secret',
         type: Shared\ComputeKeyType::Secret,
-        updatedAt: Utils\Utils::parseDateTime('2024-10-27T08:22:32.164Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-28T01:38:41.522Z'),
     ),
     connectionId: '<id>',
 );
@@ -174,7 +174,7 @@ if ($response->computeKeys !== null) {
 
 ## patchComputeKey
 
-Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -198,11 +198,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchComputeKeyRequest(
     computeKey: new Shared\ComputeKey(
         createdAt: Utils\Utils::parseDateTime('2023-08-19T14:31:46.492Z'),
-        id: 'f912f8ea-ab97-4f0b-91d9-0f99e23144a8',
+        id: 'd0c04b69-bbaa-44b0-afeb-0b31f8e2f696',
         metadata: [],
         name: 'huels-secret',
         type: Shared\ComputeKeyType::Secret,
-        updatedAt: Utils\Utils::parseDateTime('2024-10-27T08:22:32.167Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-28T01:38:41.524Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -286,7 +286,7 @@ if ($response->statusCode === 200) {
 
 ## updateComputeKey
 
-Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -310,11 +310,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateComputeKeyRequest(
     computeKey: new Shared\ComputeKey(
         createdAt: Utils\Utils::parseDateTime('2023-08-19T14:31:46.492Z'),
-        id: 'f912f8ea-ab97-4f0b-91d9-0f99e23144a8',
+        id: 'd0c04b69-bbaa-44b0-afeb-0b31f8e2f696',
         metadata: [],
         name: 'huels-secret',
         type: Shared\ComputeKeyType::Secret,
-        updatedAt: Utils\Utils::parseDateTime('2024-10-27T08:22:32.167Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-28T01:38:41.524Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

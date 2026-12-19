@@ -19,7 +19,7 @@
 
 ## createAdsCampaign
 
-Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Returns the created AdsCampaign.
+Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCampaign.
 
 ### Example Usage
 
@@ -48,18 +48,18 @@ $request = new Operations\CreateAdsCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2022-05-21T08:51:41.868Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsCampaignEffectiveStatus::NotEligible,
-        endAt: Utils\Utils::parseDateTime('2025-07-10T01:03:33.586Z'),
-        id: 'ca6a4709-153c-49af-be9d-f18311b89e2e',
+        endAt: Utils\Utils::parseDateTime('2025-07-11T10:10:02.593Z'),
+        id: '3d43eba4-8394-43e4-9d29-5e40fdf7ff95',
         labels: [
             'adsuesco',
         ],
         metadata: [],
         name: 'Davis-Ziemann - Gerhold',
-        startAt: Utils\Utils::parseDateTime('2022-07-23T14:35:24.251Z'),
+        startAt: Utils\Utils::parseDateTime('2022-07-23T16:25:03.217Z'),
         status: Shared\AdsCampaignStatus::ProcessingFailed,
         targeting: new Shared\PropertyAdsCampaignTargeting(),
         totalSpendAmount: 2349.8642875347286,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-17T05:30:23.889Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-18T21:02:07.696Z'),
     ),
     connectionId: '<id>',
 );
@@ -91,7 +91,7 @@ if ($response->adsCampaign !== null) {
 
 ## createMartechCampaign
 
-Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Returns the created MarketingCampaign.
+Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingCampaign.
 
 ### Example Usage
 
@@ -117,7 +117,7 @@ $request = new Operations\CreateMartechCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2019-05-19T11:18:15.589Z'),
         fromEmail: 'liana.dare@gmail.com',
         fromName: 'Liana Dare',
-        id: '486c34b4-56fc-4dad-9086-31177b6ec876',
+        id: 'fad858b1-f574-4aa6-95bc-7cb4cae2da64',
         metadata: [],
         name: 'Sumo trepide utpote conculco tibi solio supplanto.',
         previewText: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -126,7 +126,7 @@ $request = new Operations\CreateMartechCampaignRequest(
         status: Shared\MarketingCampaignStatus::Scheduled,
         subjectLine: 'Tibi volo auctus votum ver umbra corroboro.',
         type: 'absplit',
-        updatedAt: Utils\Utils::parseDateTime('2022-07-15T20:23:27.090Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-16T16:30:12.767Z'),
     ),
     connectionId: '<id>',
 );
@@ -360,7 +360,7 @@ if ($response->marketingCampaigns !== null) {
 
 ## patchAdsCampaign
 
-Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -389,18 +389,18 @@ $request = new Operations\PatchAdsCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2022-05-21T08:51:41.868Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsCampaignEffectiveStatus::NotEligible,
-        endAt: Utils\Utils::parseDateTime('2025-07-10T01:03:33.634Z'),
-        id: 'ba21c0fa-a779-4b61-aebf-d39b846a14e8',
+        endAt: Utils\Utils::parseDateTime('2025-07-11T10:10:02.646Z'),
+        id: '07c6c9d0-60da-47d1-8790-bbfe8dd76e43',
         labels: [
             'adsuesco',
         ],
         metadata: [],
         name: 'Davis-Ziemann - Gerhold',
-        startAt: Utils\Utils::parseDateTime('2022-07-23T14:35:24.254Z'),
+        startAt: Utils\Utils::parseDateTime('2022-07-23T16:25:03.220Z'),
         status: Shared\AdsCampaignStatus::ProcessingFailed,
         targeting: new Shared\PropertyAdsCampaignTargeting(),
         totalSpendAmount: 2349.8642875347286,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-17T05:30:23.946Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-18T21:02:07.758Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -433,7 +433,7 @@ if ($response->adsCampaign !== null) {
 
 ## patchMartechCampaign
 
-Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -459,7 +459,7 @@ $request = new Operations\PatchMartechCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2019-05-19T11:18:15.589Z'),
         fromEmail: 'liana.dare@gmail.com',
         fromName: 'Liana Dare',
-        id: 'd584def2-beed-425f-8cb3-5505eb1b49e9',
+        id: '9d03324d-c94c-48ed-944b-825fcd218c8a',
         metadata: [],
         name: 'Sumo trepide utpote conculco tibi solio supplanto.',
         previewText: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -468,7 +468,7 @@ $request = new Operations\PatchMartechCampaignRequest(
         status: Shared\MarketingCampaignStatus::Scheduled,
         subjectLine: 'Tibi volo auctus votum ver umbra corroboro.',
         type: 'absplit',
-        updatedAt: Utils\Utils::parseDateTime('2022-07-15T20:23:27.094Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-16T16:30:12.769Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -603,7 +603,7 @@ if ($response->statusCode === 200) {
 
 ## updateAdsCampaign
 
-Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -632,18 +632,18 @@ $request = new Operations\UpdateAdsCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2022-05-21T08:51:41.868Z'),
         currency: 'USD',
         effectiveStatus: Shared\AdsCampaignEffectiveStatus::NotEligible,
-        endAt: Utils\Utils::parseDateTime('2025-07-10T01:03:33.634Z'),
-        id: 'ba21c0fa-a779-4b61-aebf-d39b846a14e8',
+        endAt: Utils\Utils::parseDateTime('2025-07-11T10:10:02.646Z'),
+        id: '07c6c9d0-60da-47d1-8790-bbfe8dd76e43',
         labels: [
             'adsuesco',
         ],
         metadata: [],
         name: 'Davis-Ziemann - Gerhold',
-        startAt: Utils\Utils::parseDateTime('2022-07-23T14:35:24.254Z'),
+        startAt: Utils\Utils::parseDateTime('2022-07-23T16:25:03.220Z'),
         status: Shared\AdsCampaignStatus::ProcessingFailed,
         targeting: new Shared\PropertyAdsCampaignTargeting(),
         totalSpendAmount: 2349.8642875347286,
-        updatedAt: Utils\Utils::parseDateTime('2026-02-17T05:30:23.946Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-02-18T21:02:07.758Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -676,7 +676,7 @@ if ($response->adsCampaign !== null) {
 
 ## updateMartechCampaign
 
-Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -702,7 +702,7 @@ $request = new Operations\UpdateMartechCampaignRequest(
         createdAt: Utils\Utils::parseDateTime('2019-05-19T11:18:15.589Z'),
         fromEmail: 'liana.dare@gmail.com',
         fromName: 'Liana Dare',
-        id: 'd584def2-beed-425f-8cb3-5505eb1b49e9',
+        id: '9d03324d-c94c-48ed-944b-825fcd218c8a',
         metadata: [],
         name: 'Sumo trepide utpote conculco tibi solio supplanto.',
         previewText: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -711,7 +711,7 @@ $request = new Operations\UpdateMartechCampaignRequest(
         status: Shared\MarketingCampaignStatus::Scheduled,
         subjectLine: 'Tibi volo auctus votum ver umbra corroboro.',
         type: 'absplit',
-        updatedAt: Utils\Utils::parseDateTime('2022-07-15T20:23:27.094Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-16T16:30:12.769Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

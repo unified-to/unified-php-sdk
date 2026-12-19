@@ -47,7 +47,7 @@ class Action
     /**
      * Create an action
      *
-     * Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Returns the created QmsAction.
+     * Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAction.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateQmsActionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateQmsActionResponse
@@ -247,7 +247,7 @@ class Action
     /**
      * Update an action
      *
-     * Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+     * Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchQmsActionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchQmsActionResponse
@@ -317,7 +317,7 @@ class Action
     /**
      * Update an action
      *
-     * Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+     * Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateQmsActionRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateQmsActionResponse

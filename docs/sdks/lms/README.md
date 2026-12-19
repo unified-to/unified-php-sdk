@@ -49,7 +49,7 @@
 
 ## createLmsActivity
 
-Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Returns the created LmsActivity.
+Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsActivity.
 
 ### Example Usage
 
@@ -73,15 +73,15 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateLmsActivityRequest(
     lmsActivity: new Shared\LmsActivity(
         assignedGrade: 'deserunt',
-        completedAt: Utils\Utils::parseDateTime('2024-01-04T16:47:33.117Z'),
+        completedAt: Utils\Utils::parseDateTime('2024-01-05T17:58:29.840Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-17T01:25:21.745Z'),
         durationMinutes: 55,
-        id: '75f9a186-c336-4db3-bba5-b1f1c2906321',
+        id: 'c7031473-48b0-4069-9201-0cdb759ebbb9',
         isCompleted: true,
         metadata: [],
         progressPercentage: 100,
-        startedAt: Utils\Utils::parseDateTime('2021-04-30T02:48:37.602Z'),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-12T05:00:18.739Z'),
+        startedAt: Utils\Utils::parseDateTime('2021-04-30T06:59:31.829Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-12T15:21:47.367Z'),
     ),
     connectionId: '<id>',
 );
@@ -113,7 +113,7 @@ if ($response->lmsActivity !== null) {
 
 ## createLmsClass
 
-Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Returns the created LmsClass.
+Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsClass.
 
 ### Example Usage
 
@@ -138,7 +138,7 @@ $request = new Operations\CreateLmsClassRequest(
     lmsClass: new Shared\LmsClass(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T14:48:51.845Z'),
         description: 'Animus callide corpus.',
-        id: '42764d79-adf2-4ef2-81e8-12b91f58ca4b',
+        id: '77f9f84e-e032-459e-be3c-b38cb94bdc31',
         instructors: [],
         languages: [
             'in',
@@ -160,7 +160,7 @@ $request = new Operations\CreateLmsClassRequest(
         metadata: [],
         name: 'sperno',
         students: [],
-        updatedAt: Utils\Utils::parseDateTime('2025-09-19T11:47:01.386Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-21T03:16:24.798Z'),
     ),
     connectionId: '<id>',
 );
@@ -192,7 +192,7 @@ if ($response->lmsClass !== null) {
 
 ## createLmsCollection
 
-Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Returns the created LmsCollection.
+Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCollection.
 
 ### Example Usage
 
@@ -217,7 +217,7 @@ $request = new Operations\CreateLmsCollectionRequest(
     lmsCollection: new Shared\LmsCollection(
         createdAt: Utils\Utils::parseDateTime('2019-08-19T14:40:29.227Z'),
         description: 'Defluo.',
-        id: 'e2af5b4c-0a0d-47f7-a87c-5d8f5e407c34',
+        id: '2461d7a6-5d5f-4efc-ae5f-1b9df56fc60d',
         isActive: true,
         media: [
             new Shared\LmsMedia(
@@ -234,7 +234,7 @@ $request = new Operations\CreateLmsCollectionRequest(
         ],
         metadata: [],
         name: 'spargo',
-        updatedAt: Utils\Utils::parseDateTime('2026-09-23T11:01:42.089Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-25T09:46:52.440Z'),
     ),
     connectionId: '<id>',
 );
@@ -266,7 +266,7 @@ if ($response->lmsCollection !== null) {
 
 ## createLmsContent
 
-Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Returns the created LmsContent.
+Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsContent.
 
 ### Example Usage
 
@@ -296,7 +296,7 @@ $request = new Operations\CreateLmsContentRequest(
         description: 'Adflicto despecto suppellex socius cresco.',
         difficulty: 'Beginner',
         durationMinutes: 19,
-        id: '9b397ffa-cc85-4a75-ae87-e075fbd573d0',
+        id: 'b0d141a3-412c-45f9-be1d-746e3e98196c',
         instructors: [],
         isActive: true,
         languages: [
@@ -356,7 +356,7 @@ $request = new Operations\CreateLmsContentRequest(
         metadata: [],
         name: 'laboriosam',
         providerName: 'Mraz - Keeling',
-        publishedAt: Utils\Utils::parseDateTime('2022-09-20T23:11:09.103Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-09-21T14:11:22.703Z'),
         shortDescription: 'Videlicet pauci.',
         skills: [
             'soleo',
@@ -371,7 +371,7 @@ $request = new Operations\CreateLmsContentRequest(
         tags: [
             'audio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-10-22T16:46:22.751Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-23T08:27:31.843Z'),
     ),
     connectionId: '<id>',
 );
@@ -403,7 +403,7 @@ if ($response->lmsContent !== null) {
 
 ## createLmsCourse
 
-Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Returns the created LmsCourse.
+Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCourse.
 
 ### Example Usage
 
@@ -434,7 +434,7 @@ $request = new Operations\CreateLmsCourseRequest(
         currency: 'DZD',
         description: 'Aut.',
         durationMinutes: 148,
-        id: 'b3980240-71fa-452f-81d8-ab4e63f570bd',
+        id: '848166d7-2836-4d0a-8ccd-f41865b19dbc',
         instructors: [],
         isActive: true,
         isPrivate: false,
@@ -461,14 +461,14 @@ $request = new Operations\CreateLmsCourseRequest(
         name: 'vinco',
         priceAmount: 84,
         providerName: 'Roberts Group',
-        publishedAt: Utils\Utils::parseDateTime('2022-11-06T22:17:47.339Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-11-06T23:17:21.085Z'),
         skills: [
             'aveho',
             'via',
         ],
         students: [],
         timeEstimateMinutes: 100,
-        updatedAt: Utils\Utils::parseDateTime('2023-02-14T15:23:46.395Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-14T19:31:48.038Z'),
     ),
     connectionId: '<id>',
 );
@@ -500,7 +500,7 @@ if ($response->lmsCourse !== null) {
 
 ## createLmsInstructor
 
-Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Returns the created LmsInstructor.
+Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsInstructor.
 
 ### Example Usage
 
@@ -528,7 +528,7 @@ $request = new Operations\CreateLmsInstructorRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Miranda',
-        id: 'f500e7f5-7d66-4ad5-bcf3-1a648d247e2e',
+        id: '88150744-a6bb-4f1f-9ceb-eb631a10dd6b',
         imageUrl: 'https://avatars.githubusercontent.com/u/96902788',
         lastName: 'Turcotte',
         metadata: [],
@@ -544,7 +544,7 @@ $request = new Operations\CreateLmsInstructorRequest(
             ),
         ],
         title: 'Customer Brand Planner',
-        updatedAt: Utils\Utils::parseDateTime('2025-09-05T07:23:51.947Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-06T19:44:15.036Z'),
     ),
     connectionId: '<id>',
 );
@@ -576,7 +576,7 @@ if ($response->lmsInstructor !== null) {
 
 ## createLmsStudent
 
-Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Returns the created LmsStudent.
+Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsStudent.
 
 ### Example Usage
 
@@ -612,7 +612,7 @@ $request = new Operations\CreateLmsStudentRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Lazaro',
-        id: '1794e296-7ecf-4557-984b-108e11a2d75e',
+        id: '9026add9-0fcf-4336-956d-10e5b4813f4e',
         imageUrl: 'https://avatars.githubusercontent.com/u/3245424',
         lastName: 'Zulauf-Schowalter',
         metadata: [],
@@ -631,7 +631,7 @@ $request = new Operations\CreateLmsStudentRequest(
                 type: Shared\LmsTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-07-20T15:31:39.193Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T08:11:53.811Z'),
     ),
     connectionId: '<id>',
 );
@@ -1370,7 +1370,7 @@ if ($response->lmsStudents !== null) {
 
 ## patchLmsActivity
 
-Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1394,15 +1394,15 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchLmsActivityRequest(
     lmsActivity: new Shared\LmsActivity(
         assignedGrade: 'deserunt',
-        completedAt: Utils\Utils::parseDateTime('2024-01-04T16:47:33.119Z'),
+        completedAt: Utils\Utils::parseDateTime('2024-01-05T17:58:29.843Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-17T01:25:21.745Z'),
         durationMinutes: 55,
-        id: 'bedf8da9-7ad9-4850-b3c3-9d6f7840c32d',
+        id: '6f34c14c-f48b-4512-8b92-da0a9bae6ba8',
         isCompleted: true,
         metadata: [],
         progressPercentage: 100,
-        startedAt: Utils\Utils::parseDateTime('2021-04-30T02:48:37.602Z'),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-12T05:00:18.739Z'),
+        startedAt: Utils\Utils::parseDateTime('2021-04-30T06:59:31.829Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-12T15:21:47.368Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1435,7 +1435,7 @@ if ($response->lmsActivity !== null) {
 
 ## patchLmsClass
 
-Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1460,7 +1460,7 @@ $request = new Operations\PatchLmsClassRequest(
     lmsClass: new Shared\LmsClass(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T14:48:51.845Z'),
         description: 'Animus callide corpus.',
-        id: '66a99f8f-a483-495e-a363-9baa81575731',
+        id: '72b9c9e8-8dfa-4646-8fd4-ee14b144042f',
         instructors: [],
         languages: [
             'in',
@@ -1482,7 +1482,7 @@ $request = new Operations\PatchLmsClassRequest(
         metadata: [],
         name: 'sperno',
         students: [],
-        updatedAt: Utils\Utils::parseDateTime('2025-09-19T11:47:01.391Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-21T03:16:24.804Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1515,7 +1515,7 @@ if ($response->lmsClass !== null) {
 
 ## patchLmsCollection
 
-Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1540,7 +1540,7 @@ $request = new Operations\PatchLmsCollectionRequest(
     lmsCollection: new Shared\LmsCollection(
         createdAt: Utils\Utils::parseDateTime('2019-08-19T14:40:29.227Z'),
         description: 'Defluo.',
-        id: 'b4635d3e-f576-4f31-886c-269c9ce3f183',
+        id: 'a1d413d7-5ec1-4dff-bcca-da4e6d6faa56',
         isActive: true,
         media: [
             new Shared\LmsMedia(
@@ -1557,7 +1557,7 @@ $request = new Operations\PatchLmsCollectionRequest(
         ],
         metadata: [],
         name: 'spargo',
-        updatedAt: Utils\Utils::parseDateTime('2026-09-23T11:01:42.095Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-25T09:46:52.449Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1590,7 +1590,7 @@ if ($response->lmsCollection !== null) {
 
 ## patchLmsContent
 
-Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1620,7 +1620,7 @@ $request = new Operations\PatchLmsContentRequest(
         description: 'Adflicto despecto suppellex socius cresco.',
         difficulty: 'Beginner',
         durationMinutes: 19,
-        id: '3266a929-dbec-4ec9-97c7-92d680c09387',
+        id: '1bc2d88f-5b3c-4fb6-91c3-58810b2e8a0a',
         instructors: [],
         isActive: true,
         languages: [
@@ -1680,7 +1680,7 @@ $request = new Operations\PatchLmsContentRequest(
         metadata: [],
         name: 'laboriosam',
         providerName: 'Mraz - Keeling',
-        publishedAt: Utils\Utils::parseDateTime('2022-09-20T23:11:09.107Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-09-21T14:11:22.708Z'),
         shortDescription: 'Videlicet pauci.',
         skills: [
             'soleo',
@@ -1695,7 +1695,7 @@ $request = new Operations\PatchLmsContentRequest(
         tags: [
             'audio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-10-22T16:46:22.756Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-23T08:27:31.849Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1728,7 +1728,7 @@ if ($response->lmsContent !== null) {
 
 ## patchLmsCourse
 
-Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1759,7 +1759,7 @@ $request = new Operations\PatchLmsCourseRequest(
         currency: 'DZD',
         description: 'Aut.',
         durationMinutes: 148,
-        id: '035e0c46-1f45-41eb-8555-9d4f822ea7a5',
+        id: 'b7e8623c-7a1d-4973-808d-e059229f3acb',
         instructors: [],
         isActive: true,
         isPrivate: false,
@@ -1786,14 +1786,14 @@ $request = new Operations\PatchLmsCourseRequest(
         name: 'vinco',
         priceAmount: 84,
         providerName: 'Roberts Group',
-        publishedAt: Utils\Utils::parseDateTime('2022-11-06T22:17:47.339Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-11-06T23:17:21.086Z'),
         skills: [
             'aveho',
             'via',
         ],
         students: [],
         timeEstimateMinutes: 100,
-        updatedAt: Utils\Utils::parseDateTime('2023-02-14T15:23:46.396Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-14T19:31:48.039Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1826,7 +1826,7 @@ if ($response->lmsCourse !== null) {
 
 ## patchLmsInstructor
 
-Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1854,7 +1854,7 @@ $request = new Operations\PatchLmsInstructorRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Miranda',
-        id: 'e669bcf2-31e3-44f3-92d7-7eb4a1e14a96',
+        id: 'cf6afc3e-44eb-42af-8e1a-fd8299ab91e0',
         imageUrl: 'https://avatars.githubusercontent.com/u/96902788',
         lastName: 'Turcotte',
         metadata: [],
@@ -1870,7 +1870,7 @@ $request = new Operations\PatchLmsInstructorRequest(
             ),
         ],
         title: 'Customer Brand Planner',
-        updatedAt: Utils\Utils::parseDateTime('2025-09-05T07:23:51.951Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-06T19:44:15.040Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1903,7 +1903,7 @@ if ($response->lmsInstructor !== null) {
 
 ## patchLmsStudent
 
-Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1939,7 +1939,7 @@ $request = new Operations\PatchLmsStudentRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Lazaro',
-        id: 'cdc0c351-2207-4f87-b41b-56817fc4de92',
+        id: 'acb7f9d4-b851-4b4e-a645-f925281bdba9',
         imageUrl: 'https://avatars.githubusercontent.com/u/3245424',
         lastName: 'Zulauf-Schowalter',
         metadata: [],
@@ -1958,7 +1958,7 @@ $request = new Operations\PatchLmsStudentRequest(
                 type: Shared\LmsTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-07-20T15:31:39.196Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T08:11:53.814Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2348,7 +2348,7 @@ if ($response->statusCode === 200) {
 
 ## updateLmsActivity
 
-Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2372,15 +2372,15 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateLmsActivityRequest(
     lmsActivity: new Shared\LmsActivity(
         assignedGrade: 'deserunt',
-        completedAt: Utils\Utils::parseDateTime('2024-01-04T16:47:33.119Z'),
+        completedAt: Utils\Utils::parseDateTime('2024-01-05T17:58:29.843Z'),
         createdAt: Utils\Utils::parseDateTime('2020-10-17T01:25:21.745Z'),
         durationMinutes: 55,
-        id: 'bedf8da9-7ad9-4850-b3c3-9d6f7840c32d',
+        id: '6f34c14c-f48b-4512-8b92-da0a9bae6ba8',
         isCompleted: true,
         metadata: [],
         progressPercentage: 100,
-        startedAt: Utils\Utils::parseDateTime('2021-04-30T02:48:37.602Z'),
-        updatedAt: Utils\Utils::parseDateTime('2022-02-12T05:00:18.739Z'),
+        startedAt: Utils\Utils::parseDateTime('2021-04-30T06:59:31.829Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-12T15:21:47.368Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2413,7 +2413,7 @@ if ($response->lmsActivity !== null) {
 
 ## updateLmsClass
 
-Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2438,7 +2438,7 @@ $request = new Operations\UpdateLmsClassRequest(
     lmsClass: new Shared\LmsClass(
         createdAt: Utils\Utils::parseDateTime('2020-02-20T14:48:51.845Z'),
         description: 'Animus callide corpus.',
-        id: '66a99f8f-a483-495e-a363-9baa81575731',
+        id: '72b9c9e8-8dfa-4646-8fd4-ee14b144042f',
         instructors: [],
         languages: [
             'in',
@@ -2460,7 +2460,7 @@ $request = new Operations\UpdateLmsClassRequest(
         metadata: [],
         name: 'sperno',
         students: [],
-        updatedAt: Utils\Utils::parseDateTime('2025-09-19T11:47:01.391Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-21T03:16:24.804Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2493,7 +2493,7 @@ if ($response->lmsClass !== null) {
 
 ## updateLmsCollection
 
-Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2518,7 +2518,7 @@ $request = new Operations\UpdateLmsCollectionRequest(
     lmsCollection: new Shared\LmsCollection(
         createdAt: Utils\Utils::parseDateTime('2019-08-19T14:40:29.227Z'),
         description: 'Defluo.',
-        id: 'b4635d3e-f576-4f31-886c-269c9ce3f183',
+        id: 'a1d413d7-5ec1-4dff-bcca-da4e6d6faa56',
         isActive: true,
         media: [
             new Shared\LmsMedia(
@@ -2535,7 +2535,7 @@ $request = new Operations\UpdateLmsCollectionRequest(
         ],
         metadata: [],
         name: 'spargo',
-        updatedAt: Utils\Utils::parseDateTime('2026-09-23T11:01:42.095Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-09-25T09:46:52.449Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2568,7 +2568,7 @@ if ($response->lmsCollection !== null) {
 
 ## updateLmsContent
 
-Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2598,7 +2598,7 @@ $request = new Operations\UpdateLmsContentRequest(
         description: 'Adflicto despecto suppellex socius cresco.',
         difficulty: 'Beginner',
         durationMinutes: 19,
-        id: '3266a929-dbec-4ec9-97c7-92d680c09387',
+        id: '1bc2d88f-5b3c-4fb6-91c3-58810b2e8a0a',
         instructors: [],
         isActive: true,
         languages: [
@@ -2658,7 +2658,7 @@ $request = new Operations\UpdateLmsContentRequest(
         metadata: [],
         name: 'laboriosam',
         providerName: 'Mraz - Keeling',
-        publishedAt: Utils\Utils::parseDateTime('2022-09-20T23:11:09.107Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-09-21T14:11:22.708Z'),
         shortDescription: 'Videlicet pauci.',
         skills: [
             'soleo',
@@ -2673,7 +2673,7 @@ $request = new Operations\UpdateLmsContentRequest(
         tags: [
             'audio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-10-22T16:46:22.756Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-23T08:27:31.849Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2706,7 +2706,7 @@ if ($response->lmsContent !== null) {
 
 ## updateLmsCourse
 
-Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2737,7 +2737,7 @@ $request = new Operations\UpdateLmsCourseRequest(
         currency: 'DZD',
         description: 'Aut.',
         durationMinutes: 148,
-        id: '035e0c46-1f45-41eb-8555-9d4f822ea7a5',
+        id: 'b7e8623c-7a1d-4973-808d-e059229f3acb',
         instructors: [],
         isActive: true,
         isPrivate: false,
@@ -2764,14 +2764,14 @@ $request = new Operations\UpdateLmsCourseRequest(
         name: 'vinco',
         priceAmount: 84,
         providerName: 'Roberts Group',
-        publishedAt: Utils\Utils::parseDateTime('2022-11-06T22:17:47.339Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-11-06T23:17:21.086Z'),
         skills: [
             'aveho',
             'via',
         ],
         students: [],
         timeEstimateMinutes: 100,
-        updatedAt: Utils\Utils::parseDateTime('2023-02-14T15:23:46.396Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-14T19:31:48.039Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2804,7 +2804,7 @@ if ($response->lmsCourse !== null) {
 
 ## updateLmsInstructor
 
-Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2832,7 +2832,7 @@ $request = new Operations\UpdateLmsInstructorRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Miranda',
-        id: 'e669bcf2-31e3-44f3-92d7-7eb4a1e14a96',
+        id: 'cf6afc3e-44eb-42af-8e1a-fd8299ab91e0',
         imageUrl: 'https://avatars.githubusercontent.com/u/96902788',
         lastName: 'Turcotte',
         metadata: [],
@@ -2848,7 +2848,7 @@ $request = new Operations\UpdateLmsInstructorRequest(
             ),
         ],
         title: 'Customer Brand Planner',
-        updatedAt: Utils\Utils::parseDateTime('2025-09-05T07:23:51.951Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-09-06T19:44:15.040Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -2881,7 +2881,7 @@ if ($response->lmsInstructor !== null) {
 
 ## updateLmsStudent
 
-Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2917,7 +2917,7 @@ $request = new Operations\UpdateLmsStudentRequest(
             new Shared\LmsEmail(),
         ],
         firstName: 'Lazaro',
-        id: 'cdc0c351-2207-4f87-b41b-56817fc4de92',
+        id: 'acb7f9d4-b851-4b4e-a645-f925281bdba9',
         imageUrl: 'https://avatars.githubusercontent.com/u/3245424',
         lastName: 'Zulauf-Schowalter',
         metadata: [],
@@ -2936,7 +2936,7 @@ $request = new Operations\UpdateLmsStudentRequest(
                 type: Shared\LmsTelephoneType::Fax,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-07-20T15:31:39.196Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-07-21T08:11:53.814Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

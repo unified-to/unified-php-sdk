@@ -13,7 +13,7 @@
 
 ## createPropertyLease
 
-Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Returns the created PropertyLease.
+Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyLease.
 
 ### Example Usage
 
@@ -40,7 +40,7 @@ $request = new Operations\CreatePropertyLeaseRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-18T17:26:45.443Z'),
         currency: 'USD',
         endAt: Utils\Utils::parseDateTime('2023-10-11T17:49:50.467Z'),
-        id: '28ce83f3-1714-49b5-bfec-b5cb3245bbfb',
+        id: 'b2365acc-5ab7-445e-902a-0c1de14b50a5',
         isMonthToMonth: true,
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
@@ -48,7 +48,7 @@ $request = new Operations\CreatePropertyLeaseRequest(
         rentAmount: 974,
         startAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
         status: Shared\PropertyLeaseStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-01-26T07:13:08.719Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-26T15:35:39.221Z'),
     ),
     connectionId: '<id>',
 );
@@ -181,7 +181,7 @@ if ($response->propertyLeases !== null) {
 
 ## patchPropertyLease
 
-Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -208,7 +208,7 @@ $request = new Operations\PatchPropertyLeaseRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-18T17:26:45.443Z'),
         currency: 'USD',
         endAt: Utils\Utils::parseDateTime('2023-10-11T17:49:50.467Z'),
-        id: '4534bbf9-8156-414d-b4a1-b672cfe9c557',
+        id: '080e1667-c165-43eb-85c8-1b1d682928ca',
         isMonthToMonth: true,
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
@@ -216,7 +216,7 @@ $request = new Operations\PatchPropertyLeaseRequest(
         rentAmount: 974,
         startAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
         status: Shared\PropertyLeaseStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-01-26T07:13:08.720Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-26T15:35:39.223Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -300,7 +300,7 @@ if ($response->statusCode === 200) {
 
 ## updatePropertyLease
 
-Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -327,7 +327,7 @@ $request = new Operations\UpdatePropertyLeaseRequest(
         createdAt: Utils\Utils::parseDateTime('2023-06-18T17:26:45.443Z'),
         currency: 'USD',
         endAt: Utils\Utils::parseDateTime('2023-10-11T17:49:50.467Z'),
-        id: '4534bbf9-8156-414d-b4a1-b672cfe9c557',
+        id: '080e1667-c165-43eb-85c8-1b1d682928ca',
         isMonthToMonth: true,
         metadata: [],
         moveInAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
@@ -335,7 +335,7 @@ $request = new Operations\UpdatePropertyLeaseRequest(
         rentAmount: 974,
         startAt: Utils\Utils::parseDateTime('2022-10-11T17:49:50.467Z'),
         status: Shared\PropertyLeaseStatus::Active,
-        updatedAt: Utils\Utils::parseDateTime('2024-01-26T07:13:08.720Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-01-26T15:35:39.223Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

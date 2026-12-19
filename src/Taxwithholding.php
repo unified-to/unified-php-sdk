@@ -47,7 +47,7 @@ class Taxwithholding
     /**
      * Create a taxwithholding
      *
-     * Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+     * Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxwithholding.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateHrisTaxwithholdingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateHrisTaxwithholdingResponse
@@ -247,7 +247,7 @@ class Taxwithholding
     /**
      * Update a taxwithholding
      *
-     * Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+     * Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchHrisTaxwithholdingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchHrisTaxwithholdingResponse
@@ -379,7 +379,7 @@ class Taxwithholding
     /**
      * Update a taxwithholding
      *
-     * Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+     * Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateHrisTaxwithholdingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateHrisTaxwithholdingResponse

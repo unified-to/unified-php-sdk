@@ -47,7 +47,7 @@ class Building
     /**
      * Create a building
      *
-     * Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Returns the created PropertyBuilding.
+     * Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyBuilding.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreatePropertyBuildingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreatePropertyBuildingResponse
@@ -247,7 +247,7 @@ class Building
     /**
      * Update a building
      *
-     * Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+     * Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchPropertyBuildingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchPropertyBuildingResponse
@@ -379,7 +379,7 @@ class Building
     /**
      * Update a building
      *
-     * Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+     * Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdatePropertyBuildingRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdatePropertyBuildingResponse

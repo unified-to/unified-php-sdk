@@ -20,7 +20,7 @@ class GenaiModel
     public ?string $description = null;
 
     /**
-     * Whether the model is a decision model (such as TypeSafe Jev or Cloudflare Clef) that answers the typed questions of a prompt with answers instead of generating text responses.
+     * Whether the model is a decision model (such as TypeSafe Jev or Cloudflare Clef) that answers the typed questions of a genai_decision with answers instead of generating text responses (genai_prompt).
      *
      * @var ?bool $hasQuestions
      */

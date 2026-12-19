@@ -47,7 +47,7 @@ class Application
     /**
      * Create an application
      *
-     * Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Returns the created AtsApplication.
+     * Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsApplication.
      *
      * @param  \Unified\Unified_to\Models\Operations\CreateAtsApplicationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\CreateAtsApplicationResponse
@@ -247,7 +247,7 @@ class Application
     /**
      * Update an application
      *
-     * Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+     * Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\PatchAtsApplicationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\PatchAtsApplicationResponse
@@ -379,7 +379,7 @@ class Application
     /**
      * Update an application
      *
-     * Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+     * Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
      *
      * @param  \Unified\Unified_to\Models\Operations\UpdateAtsApplicationRequest  $request
      * @return \Unified\Unified_to\Models\Operations\UpdateAtsApplicationResponse
