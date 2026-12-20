@@ -58,7 +58,7 @@ $request = new Operations\CreateAccountingOrderRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
         currency: 'GBP',
-        id: '453471f3-815b-468c-b9c1-cee5ac3279e1',
+        id: 'f9c117e3-ba33-42a6-a1d4-882af0373a67',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
@@ -73,7 +73,7 @@ $request = new Operations\CreateAccountingOrderRequest(
         status: Shared\AccountingOrderStatus::Authorized,
         totalAmount: 0,
         type: Shared\AccountingOrderType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2022-02-20T10:53:38.365Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-20T16:02:15.765Z'),
     ),
     connectionId: '<id>',
 );
@@ -130,7 +130,7 @@ $request = new Operations\CreateAssessmentOrderRequest(
     assessmentOrder: new Shared\AssessmentOrder(
         connectionId: '',
         createdAt: Utils\Utils::parseDateTime('2021-09-18T10:33:57.803Z'),
-        id: 'c82740e8-d138-445f-9ded-a0f410b7dc6c',
+        id: '27349a2b-ebe1-4bd5-8380-6045259fc918',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -157,7 +157,7 @@ $request = new Operations\CreateAssessmentOrderRequest(
         responseUrl: 'https://nervous-daughter.info/',
         status: Shared\AssessmentOrderStatus::Rejected,
         targetUrl: 'https://idolized-suv.info',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-10T13:06:16.012Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-10T19:44:48.126Z'),
         workspaceId: '<id>',
     ),
     connectionId: '<id>',
@@ -216,7 +216,7 @@ $request = new Operations\CreatePrintingOrderRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-14T11:16:15.147Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '79574080-a8b4-43df-809e-a3375cc12541',
+        id: 'd8b279cc-cff0-47f6-8d62-9da230eeb326',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -266,7 +266,7 @@ $request = new Operations\CreatePrintingOrderRequest(
         subtotalAmount: 62.78,
         taxAmount: 5.02,
         totalAmount: 72.49,
-        updatedAt: Utils\Utils::parseDateTime('2025-02-06T00:46:58.103Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-02-06T15:58:58.449Z'),
     ),
     connectionId: '<id>',
 );
@@ -590,7 +590,7 @@ $request = new Operations\PatchAccountingOrderRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
         currency: 'GBP',
-        id: 'd4d060dc-0084-4625-a7b7-4601f9721788',
+        id: '003dda02-246e-4f90-b0aa-d309308cfeb8',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
@@ -605,7 +605,7 @@ $request = new Operations\PatchAccountingOrderRequest(
         status: Shared\AccountingOrderStatus::Authorized,
         totalAmount: 0,
         type: Shared\AccountingOrderType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2022-02-20T10:53:38.368Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-20T16:02:15.768Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -663,7 +663,7 @@ $request = new Operations\PatchAssessmentOrderRequest(
     assessmentOrder: new Shared\AssessmentOrder(
         connectionId: '',
         createdAt: Utils\Utils::parseDateTime('2021-09-18T10:33:57.803Z'),
-        id: 'e47c15e7-c3bf-4611-aefb-c46c5763102d',
+        id: '46dafde4-1888-4254-9c78-770c405ac9a5',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -690,7 +690,7 @@ $request = new Operations\PatchAssessmentOrderRequest(
         responseUrl: 'https://nervous-daughter.info/',
         status: Shared\AssessmentOrderStatus::Rejected,
         targetUrl: 'https://idolized-suv.info',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-10T13:06:16.019Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-10T19:44:48.129Z'),
         workspaceId: '<id>',
     ),
     connectionId: '<id>',
@@ -750,7 +750,7 @@ $request = new Operations\PatchPrintingOrderRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-14T11:16:15.147Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '11f33510-031f-48d5-8cf9-1117f6fd2cb9',
+        id: '61228aae-e06b-4c22-9b17-630b176997c8',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -800,7 +800,7 @@ $request = new Operations\PatchPrintingOrderRequest(
         subtotalAmount: 62.78,
         taxAmount: 5.02,
         totalAmount: 72.49,
-        updatedAt: Utils\Utils::parseDateTime('2025-02-06T00:46:58.111Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-02-06T15:58:58.457Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -972,7 +972,7 @@ $request = new Operations\UpdateAccountingOrderRequest(
         ),
         createdAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
         currency: 'GBP',
-        id: 'd4d060dc-0084-4625-a7b7-4601f9721788',
+        id: '003dda02-246e-4f90-b0aa-d309308cfeb8',
         lineitems: [],
         metadata: [],
         postedAt: Utils\Utils::parseDateTime('2020-11-20T03:46:49.837Z'),
@@ -987,7 +987,7 @@ $request = new Operations\UpdateAccountingOrderRequest(
         status: Shared\AccountingOrderStatus::Authorized,
         totalAmount: 0,
         type: Shared\AccountingOrderType::Sales,
-        updatedAt: Utils\Utils::parseDateTime('2022-02-20T10:53:38.368Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-02-20T16:02:15.768Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -1045,7 +1045,7 @@ $request = new Operations\UpdateAssessmentOrderRequest(
     assessmentOrder: new Shared\AssessmentOrder(
         connectionId: '',
         createdAt: Utils\Utils::parseDateTime('2021-09-18T10:33:57.803Z'),
-        id: 'e47c15e7-c3bf-4611-aefb-c46c5763102d',
+        id: '46dafde4-1888-4254-9c78-770c405ac9a5',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -1072,7 +1072,7 @@ $request = new Operations\UpdateAssessmentOrderRequest(
         responseUrl: 'https://nervous-daughter.info/',
         status: Shared\AssessmentOrderStatus::Rejected,
         targetUrl: 'https://idolized-suv.info',
-        updatedAt: Utils\Utils::parseDateTime('2023-02-10T13:06:16.019Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-02-10T19:44:48.129Z'),
         workspaceId: '<id>',
     ),
     connectionId: '<id>',
@@ -1132,7 +1132,7 @@ $request = new Operations\UpdatePrintingOrderRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-14T11:16:15.147Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '11f33510-031f-48d5-8cf9-1117f6fd2cb9',
+        id: '61228aae-e06b-4c22-9b17-630b176997c8',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -1182,7 +1182,7 @@ $request = new Operations\UpdatePrintingOrderRequest(
         subtotalAmount: 62.78,
         taxAmount: 5.02,
         totalAmount: 72.49,
-        updatedAt: Utils\Utils::parseDateTime('2025-02-06T00:46:58.111Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-02-06T15:58:58.457Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

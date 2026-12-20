@@ -22,7 +22,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '2aa6723a-d41e-40fd-a7f6-ddd19bd53417',
+        id: '29bfba88-e474-43c0-aefb-cf61b1b6a237',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -35,7 +35,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-21T21:28:20.465Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-22T03:49:09.789Z'),
     ),
     connectionId: '<id>',
 );

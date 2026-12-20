@@ -37,12 +37,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAccountingTransactionRequest(
     accountingTransaction: new Shared\AccountingTransaction(
         createdAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        id: '937bce07-a6fb-47ab-8e5f-f4a4600b401b',
+        id: '88c833ca-7940-40c6-b8dd-b830f58c588c',
         lineitems: [
             new Shared\AccountingTransactionLineItem(
                 categoryIds: [],
                 description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-                id: 'e173091d-2921-485b-aa27-6c5a96467d2e',
+                id: '2bc34b25-37e4-4e9f-a6a0-e9c4350a1749',
                 name: 'Table',
                 totalAmount: 10184,
                 unitAmount: 536,
@@ -55,7 +55,7 @@ $request = new Operations\CreateAccountingTransactionRequest(
         taxAmount: 0,
         totalAmount: 10184,
         transactionAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        updatedAt: Utils\Utils::parseDateTime('2019-10-14T16:25:41.953Z'),
+        updatedAt: Utils\Utils::parseDateTime('2019-10-14T16:36:35.241Z'),
     ),
     connectionId: '<id>',
 );
@@ -212,12 +212,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAccountingTransactionRequest(
     accountingTransaction: new Shared\AccountingTransaction(
         createdAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        id: 'a92046cd-ddd2-4ba0-895f-a354fd643024',
+        id: 'dadc8109-2c54-4054-b8ef-6e27c1367cd0',
         lineitems: [
             new Shared\AccountingTransactionLineItem(
                 categoryIds: [],
                 description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-                id: '212ff512-32e3-4d6d-abf5-512d92459d6b',
+                id: '4f3a3698-487f-4552-8285-5e7aa13ba278',
                 name: 'Table',
                 totalAmount: 10184,
                 unitAmount: 536,
@@ -230,7 +230,7 @@ $request = new Operations\PatchAccountingTransactionRequest(
         taxAmount: 0,
         totalAmount: 10184,
         transactionAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        updatedAt: Utils\Utils::parseDateTime('2019-10-14T16:25:41.953Z'),
+        updatedAt: Utils\Utils::parseDateTime('2019-10-14T16:36:35.241Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -338,12 +338,12 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAccountingTransactionRequest(
     accountingTransaction: new Shared\AccountingTransaction(
         createdAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        id: 'a92046cd-ddd2-4ba0-895f-a354fd643024',
+        id: 'dadc8109-2c54-4054-b8ef-6e27c1367cd0',
         lineitems: [
             new Shared\AccountingTransactionLineItem(
                 categoryIds: [],
                 description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-                id: '212ff512-32e3-4d6d-abf5-512d92459d6b',
+                id: '4f3a3698-487f-4552-8285-5e7aa13ba278',
                 name: 'Table',
                 totalAmount: 10184,
                 unitAmount: 536,
@@ -356,7 +356,7 @@ $request = new Operations\UpdateAccountingTransactionRequest(
         taxAmount: 0,
         totalAmount: 10184,
         transactionAt: Utils\Utils::parseDateTime('2019-09-25T11:40:42.574Z'),
-        updatedAt: Utils\Utils::parseDateTime('2019-10-14T16:25:41.953Z'),
+        updatedAt: Utils\Utils::parseDateTime('2019-10-14T16:36:35.241Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
