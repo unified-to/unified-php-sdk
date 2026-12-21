@@ -35,13 +35,13 @@ $request = new Operations\CreatePropertyConversationRequest(
     propertyConversation: new Shared\PropertyConversation(
         createdAt: Utils\Utils::parseDateTime('2022-06-20T00:02:46.530Z'),
         guestName: 'Maida Funk',
-        id: '3c96d6b4-419e-430d-878c-b8e033a613d8',
+        id: '2b1636a8-0382-4e5f-a4bd-cad4d750c833',
         isUnread: false,
         messages: [
             new Shared\PropertyMessage(
                 attachments: [],
-                createdAt: Utils\Utils::parseDateTime('2025-05-25T14:47:56.570Z'),
-                id: 'c5eaa329-8935-4808-b7b3-83db0f4177f9',
+                createdAt: Utils\Utils::parseDateTime('2025-05-25T15:23:12.956Z'),
+                id: '88b315a4-5e07-46ed-b231-c3d4d6711dfb',
                 isAutomatic: false,
                 message: 'Sophismata admitto colo.',
                 senderName: 'Maida Funk',
@@ -49,8 +49,8 @@ $request = new Operations\CreatePropertyConversationRequest(
             ),
             new Shared\PropertyMessage(
                 attachments: [],
-                createdAt: Utils\Utils::parseDateTime('2026-06-19T23:51:32.773Z'),
-                id: 'bef01b83-85fa-4c7a-9309-fc312aa3480a',
+                createdAt: Utils\Utils::parseDateTime('2026-06-20T00:39:40.854Z'),
+                id: '2b1e442a-e616-444a-a9fa-175943478f5a',
                 message: 'Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.',
                 senderName: 'Alysson Sanford',
                 senderType: Shared\SenderType::Host,
@@ -58,7 +58,7 @@ $request = new Operations\CreatePropertyConversationRequest(
         ],
         metadata: [],
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-06-19T23:51:32.773Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-20T00:39:40.854Z'),
     ),
     connectionId: '<id>',
 );

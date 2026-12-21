@@ -31,7 +31,7 @@ generation:
   baseServerURL: ""
   flattenGlobalSecurity: true
 php:
-  version: 1.8.1
+  version: 1.8.2
   additionalDependencies:
     autoload: {}
     autoload-dev: {}

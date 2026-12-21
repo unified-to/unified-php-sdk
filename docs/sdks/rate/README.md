@@ -32,7 +32,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateShippingRateRequest(
     shippingRate: new Shared\ShippingRate(
         currency: 'USD',
-        id: 'f5b8add7-1b51-422a-b235-38e86c940af4',
+        id: '21095186-3770-4019-8012-2d8970c54167',
         metadata: [],
         rates: [
             new Shared\ShippingRateRate(
