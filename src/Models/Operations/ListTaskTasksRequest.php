@@ -36,6 +36,14 @@ class ListTaskTasksRequest
     public ?string $endLt = null;
 
     /**
+     * Whether to flatten grouped or recurring items into individual entries.
+     *
+     * @var ?bool $expand
+     */
+    #[SpeakeasyMetadata('queryParam:style=form,explode=true,name=expand')]
+    public ?bool $expand = null;
+
+    /**
      * Fields to return
      *
      * @var ?array<\Unified\Unified_to\Models\Operations\ListTaskTasksQueryParamFields> $fields
@@ -139,6 +147,7 @@ class ListTaskTasksRequest
      * @param  string  $connectionId
      * @param  ?string  $assignedUserId
      * @param  ?string  $endLt
+     * @param  ?bool  $expand
      * @param  ?array<\Unified\Unified_to\Models\Operations\ListTaskTasksQueryParamFields>  $fields
      * @param  ?float  $limit
      * @param  ?float  $offset
@@ -154,11 +163,12 @@ class ListTaskTasksRequest
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(string $connectionId, ?string $assignedUserId = null, ?string $endLt = null, ?array $fields = null, ?float $limit = null, ?float $offset = null, ?string $order = null, ?string $parentId = null, ?string $projectId = null, ?string $query = null, ?string $raw = null, ?string $sort = null, ?string $startGte = null, ?string $status = null, ?string $updatedGte = null, ?string $userId = null)
+    public function __construct(string $connectionId, ?string $assignedUserId = null, ?string $endLt = null, ?bool $expand = null, ?array $fields = null, ?float $limit = null, ?float $offset = null, ?string $order = null, ?string $parentId = null, ?string $projectId = null, ?string $query = null, ?string $raw = null, ?string $sort = null, ?string $startGte = null, ?string $status = null, ?string $updatedGte = null, ?string $userId = null)
     {
         $this->connectionId = $connectionId;
         $this->assignedUserId = $assignedUserId;
         $this->endLt = $endLt;
+        $this->expand = $expand;
         $this->fields = $fields;
         $this->limit = $limit;
         $this->offset = $offset;

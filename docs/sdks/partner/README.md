@@ -40,7 +40,7 @@ $request = new Operations\CreateAffiliatePartnerRequest(
         createdAt: Utils\Utils::parseDateTime('2020-05-07T10:20:02.883Z'),
         description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
         hasCollaborated: false,
-        id: '038cb077-2032-417f-a3f2-16daea77b00b',
+        id: 'c8b8cca4-2beb-4844-beec-153586a91a60',
         metadata: [],
         metrics: [
             new Shared\AffiliateMetric(
@@ -63,7 +63,7 @@ $request = new Operations\CreateAffiliatePartnerRequest(
         ],
         name: 'Harry Schumm',
         region: 'VN',
-        updatedAt: Utils\Utils::parseDateTime('2024-09-02T22:57:05.821Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-04T03:36:27.849Z'),
         username: 'harry.grant',
     ),
     connectionId: '<id>',
@@ -224,7 +224,7 @@ $request = new Operations\PatchAffiliatePartnerRequest(
         createdAt: Utils\Utils::parseDateTime('2020-05-07T10:20:02.883Z'),
         description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
         hasCollaborated: false,
-        id: '5a3682ea-4ef1-43cb-8eb1-8fc1a76a7d31',
+        id: 'e22b8351-1e75-45a5-b336-505689d39056',
         metadata: [],
         metrics: [
             new Shared\AffiliateMetric(
@@ -247,7 +247,7 @@ $request = new Operations\PatchAffiliatePartnerRequest(
         ],
         name: 'Harry Schumm',
         region: 'VN',
-        updatedAt: Utils\Utils::parseDateTime('2024-09-02T22:57:05.825Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-04T03:36:27.852Z'),
         username: 'harry.grant',
     ),
     connectionId: '<id>',
@@ -359,7 +359,7 @@ $request = new Operations\UpdateAffiliatePartnerRequest(
         createdAt: Utils\Utils::parseDateTime('2020-05-07T10:20:02.883Z'),
         description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
         hasCollaborated: false,
-        id: '5a3682ea-4ef1-43cb-8eb1-8fc1a76a7d31',
+        id: 'e22b8351-1e75-45a5-b336-505689d39056',
         metadata: [],
         metrics: [
             new Shared\AffiliateMetric(
@@ -382,7 +382,7 @@ $request = new Operations\UpdateAffiliatePartnerRequest(
         ],
         name: 'Harry Schumm',
         region: 'VN',
-        updatedAt: Utils\Utils::parseDateTime('2024-09-02T22:57:05.825Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-04T03:36:27.852Z'),
         username: 'harry.grant',
     ),
     connectionId: '<id>',

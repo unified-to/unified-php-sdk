@@ -28,6 +28,14 @@ class ListMessagingMessagesRequest
     public ?string $channelId = null;
 
     /**
+     * Comma-separated conversation types to filter by: `public`, `private`, `direct` or `group`. Prefix a type with `!` to exclude it (e.g. `!public`).
+     *
+     * @var ?string $channelType
+     */
+    #[SpeakeasyMetadata('queryParam:style=form,explode=true,name=channel_type')]
+    public ?string $channelType = null;
+
+    /**
      * The end date to filter by (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      *
      * @var ?string $endLt
@@ -145,6 +153,7 @@ class ListMessagingMessagesRequest
     /**
      * @param  string  $connectionId
      * @param  ?string  $channelId
+     * @param  ?string  $channelType
      * @param  ?string  $endLt
      * @param  ?bool  $expand
      * @param  ?array<\Unified\Unified_to\Models\Operations\ListMessagingMessagesQueryParamFields>  $fields
@@ -162,10 +171,11 @@ class ListMessagingMessagesRequest
      * @param  ?string  $userMentionedId
      * @phpstan-pure
      */
-    public function __construct(string $connectionId, ?string $channelId = null, ?string $endLt = null, ?bool $expand = null, ?array $fields = null, ?float $limit = null, ?float $offset = null, ?string $order = null, ?string $parentId = null, ?string $query = null, ?string $raw = null, ?string $sort = null, ?string $startGte = null, ?string $type = null, ?string $updatedGte = null, ?string $userId = null, ?string $userMentionedId = null)
+    public function __construct(string $connectionId, ?string $channelId = null, ?string $channelType = null, ?string $endLt = null, ?bool $expand = null, ?array $fields = null, ?float $limit = null, ?float $offset = null, ?string $order = null, ?string $parentId = null, ?string $query = null, ?string $raw = null, ?string $sort = null, ?string $startGte = null, ?string $type = null, ?string $updatedGte = null, ?string $userId = null, ?string $userMentionedId = null)
     {
         $this->connectionId = $connectionId;
         $this->channelId = $channelId;
+        $this->channelType = $channelType;
         $this->endLt = $endLt;
         $this->expand = $expand;
         $this->fields = $fields;
