@@ -54,5 +54,6 @@ enum PatchDmsVehicleQueryParamFields: string
     case IsPublished = 'is_published';
     case IsActive = 'is_active';
     case Metadata = 'metadata';
+    case VinDecoded = 'vin_decoded';
     case Raw = 'raw';
 }

@@ -388,6 +388,16 @@ class DmsVehicle
     public ?string $vin = null;
 
     /**
+     * Specification decoded from the VIN by Unified (US-market vehicles). Only returned when requested in `fields`, or by default for workspaces with slow fields opt-in
+     *
+     * @var ?\Unified\Unified_to\Models\Shared\PropertyDmsVehicleVinDecoded $vinDecoded
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('vin_decoded')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Unified\Unified_to\Models\Shared\PropertyDmsVehicleVinDecoded|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?PropertyDmsVehicleVinDecoded $vinDecoded = null;
+
+    /**
      * Factory warranty expiry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
      *
      * @var ?\DateTime $warrantyExpiresAt
@@ -448,11 +458,12 @@ class DmsVehicle
      * @param  ?\Unified\Unified_to\Models\Shared\DmsVehicleType  $type
      * @param  ?\DateTime  $updatedAt
      * @param  ?string  $vin
+     * @param  ?\Unified\Unified_to\Models\Shared\PropertyDmsVehicleVinDecoded  $vinDecoded
      * @param  ?\DateTime  $warrantyExpiresAt
      * @param  ?float  $year
      * @phpstan-pure
      */
-    public function __construct(?string $bodyStyle = null, ?string $companyId = null, ?Condition $condition = null, ?string $contactId = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?string $description = null, ?string $exteriorColor = null, ?string $fleetNumber = null, ?FuelType $fuelType = null, ?string $id = null, ?array $imageUrls = null, ?\DateTime $inServiceAt = null, ?string $interiorColor = null, ?float $internetPriceAmount = null, ?bool $isActive = null, ?bool $isCertified = null, ?bool $isInventory = null, ?bool $isPublished = null, ?\DateTime $lastServiceAt = null, ?string $licensePlate = null, ?string $make = null, ?array $metadata = null, ?string $model = null, ?string $modelCode = null, ?float $msrpAmount = null, ?float $odometer = null, ?DmsVehicleOdometerUnit $odometerUnit = null, ?array $options = null, ?float $priceAmount = null, ?array $raw = null, ?\DateTime $receivedAt = null, ?\DateTime $soldAt = null, ?DmsVehicleStatus $status = null, ?string $stockNumber = null, ?string $transmission = null, ?string $trim = null, ?DmsVehicleType $type = null, ?\DateTime $updatedAt = null, ?string $vin = null, ?\DateTime $warrantyExpiresAt = null, ?float $year = null)
+    public function __construct(?string $bodyStyle = null, ?string $companyId = null, ?Condition $condition = null, ?string $contactId = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?string $description = null, ?string $exteriorColor = null, ?string $fleetNumber = null, ?FuelType $fuelType = null, ?string $id = null, ?array $imageUrls = null, ?\DateTime $inServiceAt = null, ?string $interiorColor = null, ?float $internetPriceAmount = null, ?bool $isActive = null, ?bool $isCertified = null, ?bool $isInventory = null, ?bool $isPublished = null, ?\DateTime $lastServiceAt = null, ?string $licensePlate = null, ?string $make = null, ?array $metadata = null, ?string $model = null, ?string $modelCode = null, ?float $msrpAmount = null, ?float $odometer = null, ?DmsVehicleOdometerUnit $odometerUnit = null, ?array $options = null, ?float $priceAmount = null, ?array $raw = null, ?\DateTime $receivedAt = null, ?\DateTime $soldAt = null, ?DmsVehicleStatus $status = null, ?string $stockNumber = null, ?string $transmission = null, ?string $trim = null, ?DmsVehicleType $type = null, ?\DateTime $updatedAt = null, ?string $vin = null, ?PropertyDmsVehicleVinDecoded $vinDecoded = null, ?\DateTime $warrantyExpiresAt = null, ?float $year = null)
     {
         $this->bodyStyle = $bodyStyle;
         $this->companyId = $companyId;
@@ -496,6 +507,7 @@ class DmsVehicle
         $this->type = $type;
         $this->updatedAt = $updatedAt;
         $this->vin = $vin;
+        $this->vinDecoded = $vinDecoded;
         $this->warrantyExpiresAt = $warrantyExpiresAt;
         $this->year = $year;
     }

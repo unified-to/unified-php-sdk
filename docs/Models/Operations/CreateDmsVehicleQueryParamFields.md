@@ -48,4 +48,5 @@
 | `IsPublished`         | is_published          |
 | `IsActive`            | is_active             |
 | `Metadata`            | metadata              |
+| `VinDecoded`          | vin_decoded           |
 | `Raw`                 | raw                   |
