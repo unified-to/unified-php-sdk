@@ -37,11 +37,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateComputeKeyRequest(
     computeKey: new Shared\ComputeKey(
         createdAt: Utils\Utils::parseDateTime('2023-08-19T14:31:46.492Z'),
-        id: '86a93f31-c48c-473a-abf6-fa23c699a87a',
+        id: 'fdacf203-8016-467f-83f8-04a520ad8e0b',
         metadata: [],
         name: 'huels-secret',
         type: Shared\ComputeKeyType::Secret,
-        updatedAt: Utils\Utils::parseDateTime('2024-10-29T12:04:57.120Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-29T20:28:19.532Z'),
     ),
     connectionId: '<id>',
 );
@@ -198,11 +198,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchComputeKeyRequest(
     computeKey: new Shared\ComputeKey(
         createdAt: Utils\Utils::parseDateTime('2023-08-19T14:31:46.492Z'),
-        id: '98a2c91a-fd4c-49cd-815c-b259356bc4c4',
+        id: 'eb33a4bf-7c7f-4c9a-afa8-bac223621cdd',
         metadata: [],
         name: 'huels-secret',
         type: Shared\ComputeKeyType::Secret,
-        updatedAt: Utils\Utils::parseDateTime('2024-10-29T12:04:57.122Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-29T20:28:19.533Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -310,11 +310,11 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateComputeKeyRequest(
     computeKey: new Shared\ComputeKey(
         createdAt: Utils\Utils::parseDateTime('2023-08-19T14:31:46.492Z'),
-        id: '98a2c91a-fd4c-49cd-815c-b259356bc4c4',
+        id: 'eb33a4bf-7c7f-4c9a-afa8-bac223621cdd',
         metadata: [],
         name: 'huels-secret',
         type: Shared\ComputeKeyType::Secret,
-        updatedAt: Utils\Utils::parseDateTime('2024-10-29T12:04:57.122Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-10-29T20:28:19.533Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

@@ -225,6 +225,7 @@ enum PropertyWorkspaceIntegrationPatchPermissions: string
     case GenaiSkillWrite = 'genai_skill_write';
     case GenaiMemoryRead = 'genai_memory_read';
     case GenaiMemoryWrite = 'genai_memory_write';
+    case GenaiConversationRead = 'genai_conversation_read';
     case MessagingMessageRead = 'messaging_message_read';
     case MessagingMessageWrite = 'messaging_message_write';
     case MessagingChannelRead = 'messaging_channel_read';

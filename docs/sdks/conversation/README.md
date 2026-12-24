@@ -5,7 +5,9 @@
 ### Available Operations
 
 * [createPropertyConversation](#createpropertyconversation) - Create a conversation
+* [getGenaiConversation](#getgenaiconversation) - Retrieve a conversation
 * [getPropertyConversation](#getpropertyconversation) - Retrieve a conversation
+* [listGenaiConversations](#listgenaiconversations) - List all conversations
 * [listPropertyConversations](#listpropertyconversations) - List all conversations
 
 ## createPropertyConversation
@@ -35,13 +37,13 @@ $request = new Operations\CreatePropertyConversationRequest(
     propertyConversation: new Shared\PropertyConversation(
         createdAt: Utils\Utils::parseDateTime('2022-06-20T00:02:46.530Z'),
         guestName: 'Maida Funk',
-        id: '535ed13a-15eb-480e-af64-fa4410062c01',
+        id: 'a85b9380-bd49-46dc-8168-7087dcf3ed17',
         isUnread: false,
         messages: [
             new Shared\PropertyMessage(
                 attachments: [],
-                createdAt: Utils\Utils::parseDateTime('2025-05-27T13:14:01.308Z'),
-                id: '76ebf1fe-d480-4389-afd6-fd33acb16fec',
+                createdAt: Utils\Utils::parseDateTime('2025-05-28T04:30:25.564Z'),
+                id: '74456005-a508-4ba8-95a1-acc6414ed451',
                 isAutomatic: false,
                 message: 'Sophismata admitto colo.',
                 senderName: 'Maida Funk',
@@ -49,8 +51,8 @@ $request = new Operations\CreatePropertyConversationRequest(
             ),
             new Shared\PropertyMessage(
                 attachments: [],
-                createdAt: Utils\Utils::parseDateTime('2026-06-22T15:13:30.674Z'),
-                id: '998a774a-2889-4ec8-b1cb-e40543888e55',
+                createdAt: Utils\Utils::parseDateTime('2026-06-23T12:04:03.801Z'),
+                id: '83ef80b0-0dd1-44db-bfdf-971021076a23',
                 message: 'Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.',
                 senderName: 'Alysson Sanford',
                 senderType: Shared\SenderType::Host,
@@ -58,7 +60,7 @@ $request = new Operations\CreatePropertyConversationRequest(
         ],
         metadata: [],
         source: 'Airbnb',
-        updatedAt: Utils\Utils::parseDateTime('2026-06-22T15:13:30.674Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-06-23T12:04:03.801Z'),
     ),
     connectionId: '<id>',
 );
@@ -81,6 +83,57 @@ if ($response->propertyConversation !== null) {
 ### Response
 
 **[?Operations\CreatePropertyConversationResponse](../../Models/Operations/CreatePropertyConversationResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getGenaiConversation
+
+Retrieves a single GenaiConversation by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getGenaiConversation" method="get" path="/genai/{connection_id}/conversation/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetGenaiConversationRequest(
+    connectionId: '<id>',
+    id: '<id>',
+);
+
+$response = $sdk->conversation->getGenaiConversation(
+    request: $request
+);
+
+if ($response->genaiConversation !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `$request`                                                                                       | [Operations\GetGenaiConversationRequest](../../Models/Operations/GetGenaiConversationRequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+
+### Response
+
+**[?Operations\GetGenaiConversationResponse](../../Models/Operations/GetGenaiConversationResponse.md)**
 
 ### Errors
 
@@ -132,6 +185,56 @@ if ($response->propertyConversation !== null) {
 ### Response
 
 **[?Operations\GetPropertyConversationResponse](../../Models/Operations/GetPropertyConversationResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listGenaiConversations
+
+Returns a list of GenaiConversations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listGenaiConversations" method="get" path="/genai/{connection_id}/conversation" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\ListGenaiConversationsRequest(
+    connectionId: '<id>',
+);
+
+$response = $sdk->conversation->listGenaiConversations(
+    request: $request
+);
+
+if ($response->genaiConversations !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                           | [Operations\ListGenaiConversationsRequest](../../Models/Operations/ListGenaiConversationsRequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+
+### Response
+
+**[?Operations\ListGenaiConversationsResponse](../../Models/Operations/ListGenaiConversationsResponse.md)**
 
 ### Errors
 

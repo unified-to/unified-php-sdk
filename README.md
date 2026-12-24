@@ -43,7 +43,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8d4efdb0-1f31-4369-a878-e5e3a61285de',
+        id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -56,7 +56,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-22T21:56:40.980Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-23T03:54:23.924Z'),
     ),
     connectionId: '<id>',
 );
@@ -106,7 +106,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8d4efdb0-1f31-4369-a878-e5e3a61285de',
+        id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -119,7 +119,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-22T21:56:40.980Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-23T03:54:23.924Z'),
     ),
     connectionId: '<id>',
 );
@@ -1151,7 +1151,9 @@ if ($response->accountingAccount !== null) {
 ### [Conversation](docs/sdks/conversation/README.md)
 
 * [createPropertyConversation](docs/sdks/conversation/README.md#createpropertyconversation) - Create a conversation
+* [getGenaiConversation](docs/sdks/conversation/README.md#getgenaiconversation) - Retrieve a conversation
 * [getPropertyConversation](docs/sdks/conversation/README.md#getpropertyconversation) - Retrieve a conversation
+* [listGenaiConversations](docs/sdks/conversation/README.md#listgenaiconversations) - List all conversations
 * [listPropertyConversations](docs/sdks/conversation/README.md#listpropertyconversations) - List all conversations
 
 ### [Conversion](docs/sdks/conversion/README.md)
@@ -1620,12 +1622,14 @@ if ($response->accountingAccount !== null) {
 * [createGenaiPrompt](docs/sdks/genai/README.md#creategenaiprompt) - Create a prompt
 * [createGenaiTask](docs/sdks/genai/README.md#creategenaitask) - Create a task
 * [getGenaiAgent](docs/sdks/genai/README.md#getgenaiagent) - Retrieve an agent
+* [getGenaiConversation](docs/sdks/genai/README.md#getgenaiconversation) - Retrieve a conversation
 * [getGenaiMemory](docs/sdks/genai/README.md#getgenaimemory) - Retrieve a memory
 * [getGenaiModel](docs/sdks/genai/README.md#getgenaimodel) - Retrieve a model
 * [getGenaiOrganization](docs/sdks/genai/README.md#getgenaiorganization) - Retrieve an organization
 * [getGenaiSkill](docs/sdks/genai/README.md#getgenaiskill) - Retrieve a skill
 * [getGenaiTask](docs/sdks/genai/README.md#getgenaitask) - Retrieve a task
 * [listGenaiAgents](docs/sdks/genai/README.md#listgenaiagents) - List all agents
+* [listGenaiConversations](docs/sdks/genai/README.md#listgenaiconversations) - List all conversations
 * [listGenaiMemories](docs/sdks/genai/README.md#listgenaimemories) - List all memories
 * [listGenaiModels](docs/sdks/genai/README.md#listgenaimodels) - List all models
 * [listGenaiOrganizations](docs/sdks/genai/README.md#listgenaiorganizations) - List all organizations
@@ -3631,7 +3635,7 @@ try {
             currency: 'CAD',
             customerDefinedCode: '6170',
             description: 'Comedo vilitas harum cupiditate animus quo iste.',
-            id: '8d4efdb0-1f31-4369-a878-e5e3a61285de',
+            id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
             isPayable: false,
             metadata: [],
             name: 'Savings Account',
@@ -3644,7 +3648,7 @@ try {
                 ),
             ],
             type: Shared\Type::AccountsReceivable,
-            updatedAt: Utils\Utils::parseDateTime('2023-08-22T21:56:40.980Z'),
+            updatedAt: Utils\Utils::parseDateTime('2023-08-23T03:54:23.924Z'),
         ),
         connectionId: '<id>',
     );
@@ -3702,7 +3706,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8d4efdb0-1f31-4369-a878-e5e3a61285de',
+        id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -3715,7 +3719,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-22T21:56:40.980Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-23T03:54:23.924Z'),
     ),
     connectionId: '<id>',
 );
@@ -3756,7 +3760,7 @@ $request = new Operations\CreateAccountingAccountRequest(
         currency: 'CAD',
         customerDefinedCode: '6170',
         description: 'Comedo vilitas harum cupiditate animus quo iste.',
-        id: '8d4efdb0-1f31-4369-a878-e5e3a61285de',
+        id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
         isPayable: false,
         metadata: [],
         name: 'Savings Account',
@@ -3769,7 +3773,7 @@ $request = new Operations\CreateAccountingAccountRequest(
             ),
         ],
         type: Shared\Type::AccountsReceivable,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-22T21:56:40.980Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-23T03:54:23.924Z'),
     ),
     connectionId: '<id>',
 );

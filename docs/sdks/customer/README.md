@@ -43,7 +43,7 @@ $request = new Operations\CreateTicketingCustomerRequest(
                 type: Shared\TicketingEmailType::Home,
             ),
         ],
-        id: '7ecffa30-6ab1-4d8f-9054-84cf494c7cfe',
+        id: '97a5f444-ce62-4983-bb1a-5dbc20873252',
         metadata: [],
         name: 'Veronica Waters',
         tags: [
@@ -64,7 +64,7 @@ $request = new Operations\CreateTicketingCustomerRequest(
                 type: Shared\TicketingTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-01T18:56:11.911Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-02T16:47:51.527Z'),
     ),
     connectionId: '<id>',
 );
@@ -227,7 +227,7 @@ $request = new Operations\PatchTicketingCustomerRequest(
                 type: Shared\TicketingEmailType::Home,
             ),
         ],
-        id: '4e16726f-ce19-4d2a-962a-e9b9af88b3f4',
+        id: 'fefa0879-4265-4a13-bafb-9aff8b83828c',
         metadata: [],
         name: 'Veronica Waters',
         tags: [
@@ -248,7 +248,7 @@ $request = new Operations\PatchTicketingCustomerRequest(
                 type: Shared\TicketingTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-01T18:56:11.920Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-02T16:47:51.532Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -362,7 +362,7 @@ $request = new Operations\UpdateTicketingCustomerRequest(
                 type: Shared\TicketingEmailType::Home,
             ),
         ],
-        id: '4e16726f-ce19-4d2a-962a-e9b9af88b3f4',
+        id: 'fefa0879-4265-4a13-bafb-9aff8b83828c',
         metadata: [],
         name: 'Veronica Waters',
         tags: [
@@ -383,7 +383,7 @@ $request = new Operations\UpdateTicketingCustomerRequest(
                 type: Shared\TicketingTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-01T18:56:11.920Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-02T16:47:51.532Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

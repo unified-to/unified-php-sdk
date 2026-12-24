@@ -318,6 +318,8 @@ class UnifiedTo
 
     public Agent $agent;
 
+    public Conversation $conversation;
+
     public Decision $decision;
 
     public Embedding $embedding;
@@ -437,8 +439,6 @@ class UnifiedTo
     public Building $building;
 
     public Charge $charge;
-
-    public Conversation $conversation;
 
     public Guest $guest;
 
@@ -711,6 +711,7 @@ class UnifiedTo
         $this->submission = new Submission($this->sdkConfiguration);
         $this->genai = new Genai($this->sdkConfiguration);
         $this->agent = new Agent($this->sdkConfiguration);
+        $this->conversation = new Conversation($this->sdkConfiguration);
         $this->decision = new Decision($this->sdkConfiguration);
         $this->embedding = new Embedding($this->sdkConfiguration);
         $this->memory = new Memory($this->sdkConfiguration);
@@ -771,7 +772,6 @@ class UnifiedTo
         $this->product = new Product($this->sdkConfiguration);
         $this->building = new Building($this->sdkConfiguration);
         $this->charge = new Charge($this->sdkConfiguration);
-        $this->conversation = new Conversation($this->sdkConfiguration);
         $this->guest = new Guest($this->sdkConfiguration);
         $this->lease = new Lease($this->sdkConfiguration);
         $this->listing = new Listing($this->sdkConfiguration);

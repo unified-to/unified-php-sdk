@@ -124,6 +124,7 @@ The object to return (eg. CRM "contact")
 | `GenaiOrganization`             | genai_organization              |
 | `GenaiSkill`                    | genai_skill                     |
 | `GenaiMemory`                   | genai_memory                    |
+| `GenaiConversation`             | genai_conversation              |
 | `MessagingMessage`              | messaging_message               |
 | `MessagingChannel`              | messaging_channel               |
 | `MessagingEvent`                | messaging_event                 |
