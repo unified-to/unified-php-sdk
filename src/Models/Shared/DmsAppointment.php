@@ -66,6 +66,16 @@ class DmsAppointment
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsAppointment1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsAppointment1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\DmsMetadata> $metadata
@@ -199,6 +209,7 @@ class DmsAppointment
      * @param  ?\DateTime  $createdAt
      * @param  ?\DateTime  $endAt
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsAppointment1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\DmsMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?string  $number
@@ -215,7 +226,7 @@ class DmsAppointment
      * @param  ?string  $vin
      * @phpstan-pure
      */
-    public function __construct(?string $advisorUserId = null, ?string $bookedByUserId = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $id = null, ?array $metadata = null, ?string $notes = null, ?string $number = null, ?float $odometer = null, ?OdometerUnit $odometerUnit = null, ?array $raw = null, ?string $repairorderId = null, ?array $services = null, ?\DateTime $startAt = null, ?DmsAppointmentStatus $status = null, ?TransportType $transportType = null, ?\DateTime $updatedAt = null, ?string $vehicleId = null, ?string $vin = null)
+    public function __construct(?string $advisorUserId = null, ?string $bookedByUserId = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $notes = null, ?string $number = null, ?float $odometer = null, ?OdometerUnit $odometerUnit = null, ?array $raw = null, ?string $repairorderId = null, ?array $services = null, ?\DateTime $startAt = null, ?DmsAppointmentStatus $status = null, ?TransportType $transportType = null, ?\DateTime $updatedAt = null, ?string $vehicleId = null, ?string $vin = null)
     {
         $this->advisorUserId = $advisorUserId;
         $this->bookedByUserId = $bookedByUserId;
@@ -223,6 +234,7 @@ class DmsAppointment
         $this->createdAt = $createdAt;
         $this->endAt = $endAt;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->number = $number;

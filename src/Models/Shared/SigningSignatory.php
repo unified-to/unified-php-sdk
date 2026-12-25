@@ -57,6 +57,16 @@ class SigningSignatory
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SigningSignatory1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SigningSignatory1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\SigningMetadata> $metadata
@@ -138,6 +148,7 @@ class SigningSignatory
      * @param  ?string  $documentId
      * @param  ?string  $email
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SigningSignatory1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\SigningMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?float  $order
@@ -148,13 +159,14 @@ class SigningSignatory
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $declineReason = null, ?string $documentId = null, ?string $email = null, ?string $id = null, ?array $metadata = null, ?string $name = null, ?float $order = null, ?array $raw = null, ?SigningSignatoryRole $role = null, ?\DateTime $signedAt = null, ?SigningSignatoryStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $declineReason = null, ?string $documentId = null, ?string $email = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?float $order = null, ?array $raw = null, ?SigningSignatoryRole $role = null, ?\DateTime $signedAt = null, ?SigningSignatoryStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->createdAt = $createdAt;
         $this->declineReason = $declineReason;
         $this->documentId = $documentId;
         $this->email = $email;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->order = $order;

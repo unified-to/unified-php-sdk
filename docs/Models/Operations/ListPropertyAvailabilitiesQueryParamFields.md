@@ -18,3 +18,4 @@
 | `ReservationIds` | reservation_ids  |
 | `RateplanId`     | rateplan_id      |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |

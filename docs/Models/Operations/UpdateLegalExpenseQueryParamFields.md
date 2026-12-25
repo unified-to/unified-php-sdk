@@ -24,3 +24,4 @@
 | `ExpenseCode` | expense_code  |
 | `Metadata`    | metadata      |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |

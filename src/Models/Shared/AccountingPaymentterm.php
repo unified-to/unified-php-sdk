@@ -109,6 +109,16 @@ class AccountingPaymentterm
     public ?bool $isActive = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingPaymentterm1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingPaymentterm1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -175,6 +185,7 @@ class AccountingPaymentterm
      * @param  ?float  $dueNextMonthDays
      * @param  ?string  $id
      * @param  ?bool  $isActive
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingPaymentterm1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $organizationId
@@ -183,7 +194,7 @@ class AccountingPaymentterm
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?Category $category = null, ?\DateTime $createdAt = null, ?float $dayOfMonthDue = null, ?string $description = null, ?float $discountDayOfMonth = null, ?float $discountDays = null, ?float $discountPercent = null, ?float $dueDays = null, ?float $dueNextMonthDays = null, ?string $id = null, ?bool $isActive = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?array $raw = null, ?AccountingPaymenttermType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?Category $category = null, ?\DateTime $createdAt = null, ?float $dayOfMonthDue = null, ?string $description = null, ?float $discountDayOfMonth = null, ?float $discountDays = null, ?float $discountPercent = null, ?float $dueDays = null, ?float $dueNextMonthDays = null, ?string $id = null, ?bool $isActive = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?array $raw = null, ?AccountingPaymenttermType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->category = $category;
         $this->createdAt = $createdAt;
@@ -196,6 +207,7 @@ class AccountingPaymentterm
         $this->dueNextMonthDays = $dueNextMonthDays;
         $this->id = $id;
         $this->isActive = $isActive;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->organizationId = $organizationId;

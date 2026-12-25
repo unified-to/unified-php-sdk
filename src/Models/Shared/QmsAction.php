@@ -95,6 +95,16 @@ class QmsAction
     public ?string $lifecycleState = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\QmsAction1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\QmsAction1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\QmsMetadata> $metadata
@@ -229,6 +239,7 @@ class QmsAction
      * @param  ?string  $id
      * @param  ?array<string>  $issueIds
      * @param  ?string  $lifecycleState
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\QmsAction1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\QmsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $number
@@ -245,7 +256,7 @@ class QmsAction
      * @param  ?\DateTime  $verifiedAt
      * @phpstan-pure
      */
-    public function __construct(?array $affectedItems = null, ?\DateTime $closedAt = null, ?\DateTime $createdAt = null, ?string $description = null, ?\DateTime $dueAt = null, ?array $fileIds = null, ?string $id = null, ?array $issueIds = null, ?string $lifecycleState = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?string $originalType = null, ?string $priority = null, ?array $raw = null, ?string $rootCause = null, ?QmsActionStatus $status = null, ?string $supplierName = null, ?QmsActionType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null, ?\DateTime $verifiedAt = null)
+    public function __construct(?array $affectedItems = null, ?\DateTime $closedAt = null, ?\DateTime $createdAt = null, ?string $description = null, ?\DateTime $dueAt = null, ?array $fileIds = null, ?string $id = null, ?array $issueIds = null, ?string $lifecycleState = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?string $originalType = null, ?string $priority = null, ?array $raw = null, ?string $rootCause = null, ?QmsActionStatus $status = null, ?string $supplierName = null, ?QmsActionType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null, ?\DateTime $verifiedAt = null)
     {
         $this->affectedItems = $affectedItems;
         $this->closedAt = $closedAt;
@@ -256,6 +267,7 @@ class QmsAction
         $this->id = $id;
         $this->issueIds = $issueIds;
         $this->lifecycleState = $lifecycleState;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->number = $number;

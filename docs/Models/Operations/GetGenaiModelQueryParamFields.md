@@ -14,3 +14,4 @@
 | `HasQuestions`   | has_questions    |
 | `HasVision`      | has_vision       |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |

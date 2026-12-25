@@ -25,4 +25,5 @@ enum PatchLmsActivityQueryParamFields: string
     case CompletedAt = 'completed_at';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

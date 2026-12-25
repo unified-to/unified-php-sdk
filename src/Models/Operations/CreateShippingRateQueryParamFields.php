@@ -22,4 +22,5 @@ enum CreateShippingRateQueryParamFields: string
     case Rates = 'rates';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

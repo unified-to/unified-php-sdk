@@ -88,6 +88,16 @@ class CommerceReservation
     public ?string $locationId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceReservation1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceReservation1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CommerceMetadata> $metadata
@@ -185,6 +195,7 @@ class CommerceReservation
      * @param  ?string  $itemId
      * @param  ?string  $itemName
      * @param  ?string  $locationId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceReservation1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?array<string, mixed>  $raw
@@ -197,7 +208,7 @@ class CommerceReservation
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $guestEmail = null, ?string $guestName = null, ?string $guestPhone = null, ?string $id = null, ?string $itemId = null, ?string $itemName = null, ?string $locationId = null, ?array $metadata = null, ?string $notes = null, ?array $raw = null, ?float $size = null, ?string $staffName = null, ?string $staffUserId = null, ?\DateTime $startAt = null, ?CommerceReservationStatus $status = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $guestEmail = null, ?string $guestName = null, ?string $guestPhone = null, ?string $id = null, ?string $itemId = null, ?string $itemName = null, ?string $locationId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $notes = null, ?array $raw = null, ?float $size = null, ?string $staffName = null, ?string $staffUserId = null, ?\DateTime $startAt = null, ?CommerceReservationStatus $status = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->createdAt = $createdAt;
         $this->endAt = $endAt;
@@ -208,6 +219,7 @@ class CommerceReservation
         $this->itemId = $itemId;
         $this->itemName = $itemName;
         $this->locationId = $locationId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->raw = $raw;

@@ -20,4 +20,5 @@ enum CreateCalendarCalendarQueryParamFields: string
     case IsPrimary = 'is_primary';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

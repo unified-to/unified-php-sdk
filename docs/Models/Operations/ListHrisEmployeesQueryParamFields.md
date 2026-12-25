@@ -63,4 +63,5 @@
 | `Certifications`         | certifications           |
 | `Ethnicity`              | ethnicity                |
 | `Raw`                    | raw                      |
+| `Mapped`                 | mapped                   |
 | `UnifiedPersonIds`       | __unified_person_ids     |

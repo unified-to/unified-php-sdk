@@ -26,3 +26,4 @@
 | `IsMissing`          | is_missing           |
 | `Metadata`           | metadata             |
 | `Raw`                | raw                  |
+| `Mapped`             | mapped               |

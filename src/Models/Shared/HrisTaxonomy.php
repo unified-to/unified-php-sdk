@@ -73,6 +73,16 @@ class HrisTaxonomy
     public ?bool $isActive = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisTaxonomy1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisTaxonomy1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisMetadata> $metadata
@@ -165,6 +175,7 @@ class HrisTaxonomy
      * @param  ?string  $domain
      * @param  ?string  $id
      * @param  ?bool  $isActive
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisTaxonomy1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $parentId
@@ -176,7 +187,7 @@ class HrisTaxonomy
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?array $alternativeNames = null, ?string $category = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $domain = null, ?string $id = null, ?bool $isActive = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?array $roleIds = null, ?string $subcategory = null, ?HrisTaxonomyType $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?array $alternativeNames = null, ?string $category = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $domain = null, ?string $id = null, ?bool $isActive = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?array $roleIds = null, ?string $subcategory = null, ?HrisTaxonomyType $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->alternativeNames = $alternativeNames;
         $this->category = $category;
@@ -185,6 +196,7 @@ class HrisTaxonomy
         $this->domain = $domain;
         $this->id = $id;
         $this->isActive = $isActive;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->parentId = $parentId;

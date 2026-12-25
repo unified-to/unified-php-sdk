@@ -30,4 +30,5 @@ enum GetHealthcareCoverageQueryParamFields: string
     case Identifiers = 'identifiers';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -34,4 +34,5 @@ enum UpdateMessagingMessageQueryParamFields: string
     case Buttons = 'buttons';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -36,4 +36,5 @@ enum UpdateLegalMatterQueryParamFields: string
     case StatuteOfLimitationsAt = 'statute_of_limitations_at';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

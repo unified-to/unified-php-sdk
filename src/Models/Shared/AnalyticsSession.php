@@ -131,6 +131,16 @@ class AnalyticsSession
     public ?string $landingPage = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AnalyticsSession1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AnalyticsSession1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      *
      * @var ?string $medium
      */
@@ -234,6 +244,7 @@ class AnalyticsSession
      * @param  ?bool  $isBounce
      * @param  ?bool  $isConversion
      * @param  ?string  $landingPage
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AnalyticsSession1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $medium
      * @param  ?array<\Unified\Unified_to\Models\Shared\AnalyticsMetadata>  $metadata
      * @param  ?string  $os
@@ -246,7 +257,7 @@ class AnalyticsSession
      * @param  ?string  $visitorId
      * @phpstan-pure
      */
-    public function __construct(?string $browser = null, ?string $campaign = null, ?string $city = null, ?string $country = null, ?\DateTime $createdAt = null, ?string $device = null, ?float $durationSeconds = null, ?\DateTime $endAt = null, ?float $eventsCount = null, ?string $exitPage = null, ?string $id = null, ?bool $isBounce = null, ?bool $isConversion = null, ?string $landingPage = null, ?string $medium = null, ?array $metadata = null, ?string $os = null, ?float $pageViews = null, ?string $propertyId = null, ?array $raw = null, ?string $source = null, ?\DateTime $startAt = null, ?\DateTime $updatedAt = null, ?string $visitorId = null)
+    public function __construct(?string $browser = null, ?string $campaign = null, ?string $city = null, ?string $country = null, ?\DateTime $createdAt = null, ?string $device = null, ?float $durationSeconds = null, ?\DateTime $endAt = null, ?float $eventsCount = null, ?string $exitPage = null, ?string $id = null, ?bool $isBounce = null, ?bool $isConversion = null, ?string $landingPage = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $medium = null, ?array $metadata = null, ?string $os = null, ?float $pageViews = null, ?string $propertyId = null, ?array $raw = null, ?string $source = null, ?\DateTime $startAt = null, ?\DateTime $updatedAt = null, ?string $visitorId = null)
     {
         $this->browser = $browser;
         $this->campaign = $campaign;
@@ -262,6 +273,7 @@ class AnalyticsSession
         $this->isBounce = $isBounce;
         $this->isConversion = $isConversion;
         $this->landingPage = $landingPage;
+        $this->mapped = $mapped;
         $this->medium = $medium;
         $this->metadata = $metadata;
         $this->os = $os;

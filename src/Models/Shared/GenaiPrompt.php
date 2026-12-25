@@ -30,6 +30,16 @@ class GenaiPrompt
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiPrompt1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiPrompt1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * a float between 0-1
      *
      * @var ?float $maxTokens
@@ -144,6 +154,7 @@ class GenaiPrompt
     /**
      * @param  ?bool  $hasThread
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiPrompt1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $maxTokens
      * @param  ?string  $mcpAuthorizationToken
      * @param  ?array<string>  $mcpDeferredTools
@@ -158,10 +169,11 @@ class GenaiPrompt
      * @param  ?float  $tokensUsed
      * @phpstan-pure
      */
-    public function __construct(?bool $hasThread = null, ?string $id = null, ?float $maxTokens = null, ?string $mcpAuthorizationToken = null, ?array $mcpDeferredTools = null, ?string $mcpUrl = null, ?array $messages = null, ?string $modelId = null, ?string $parentId = null, ?array $raw = null, ?array $responses = null, ?array $skillIds = null, ?float $temperature = null, ?float $tokensUsed = null)
+    public function __construct(?bool $hasThread = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $maxTokens = null, ?string $mcpAuthorizationToken = null, ?array $mcpDeferredTools = null, ?string $mcpUrl = null, ?array $messages = null, ?string $modelId = null, ?string $parentId = null, ?array $raw = null, ?array $responses = null, ?array $skillIds = null, ?float $temperature = null, ?float $tokensUsed = null)
     {
         $this->hasThread = $hasThread;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->maxTokens = $maxTokens;
         $this->mcpAuthorizationToken = $mcpAuthorizationToken;
         $this->mcpDeferredTools = $mcpDeferredTools;

@@ -39,4 +39,5 @@ enum PatchCommerceItemvariantQueryParamFields: string
     case Metadata = 'metadata';
     case Items = 'items';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

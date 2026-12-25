@@ -33,4 +33,5 @@ enum PatchPropertyUnitQueryParamFields: string
     case ImageUrls = 'image_urls';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

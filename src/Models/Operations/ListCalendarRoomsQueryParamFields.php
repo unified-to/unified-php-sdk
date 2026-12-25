@@ -21,6 +21,7 @@ enum ListCalendarRoomsQueryParamFields: string
     case Description = 'description';
     case Email = 'email';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case CalendarId = 'calendar_id';
     case Floor = 'floor';
     case Timezone = 'timezone';

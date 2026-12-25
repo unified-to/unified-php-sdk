@@ -113,6 +113,16 @@ class CommerceLocation
     public ?float $longitude = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceLocation1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceLocation1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $media
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CommerceItemMedia> $media
@@ -222,6 +232,7 @@ class CommerceLocation
      * @param  ?float  $latitude
      * @param  ?\Unified\Unified_to\Models\Shared\LocationType  $locationType
      * @param  ?float  $longitude
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceLocation1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceItemMedia>  $media
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceMetadata>  $metadata
      * @param  ?string  $name
@@ -235,7 +246,7 @@ class CommerceLocation
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?PropertyCommerceLocationAddress $address = null, ?array $categories = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?string $imageUrl = null, ?bool $isActive = null, ?string $languageLocale = null, ?float $latitude = null, ?LocationType $locationType = null, ?float $longitude = null, ?array $media = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?string $priceLevel = null, ?float $rating = null, ?array $raw = null, ?float $reviewCount = null, ?array $telephones = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
+    public function __construct(?PropertyCommerceLocationAddress $address = null, ?array $categories = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?string $imageUrl = null, ?bool $isActive = null, ?string $languageLocale = null, ?float $latitude = null, ?LocationType $locationType = null, ?float $longitude = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $media = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?string $priceLevel = null, ?float $rating = null, ?array $raw = null, ?float $reviewCount = null, ?array $telephones = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
     {
         $this->address = $address;
         $this->categories = $categories;
@@ -249,6 +260,7 @@ class CommerceLocation
         $this->latitude = $latitude;
         $this->locationType = $locationType;
         $this->longitude = $longitude;
+        $this->mapped = $mapped;
         $this->media = $media;
         $this->metadata = $metadata;
         $this->name = $name;

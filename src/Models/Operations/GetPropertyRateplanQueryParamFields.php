@@ -29,4 +29,5 @@ enum GetPropertyRateplanQueryParamFields: string
     case MaxNights = 'max_nights';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

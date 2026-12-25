@@ -20,6 +20,16 @@ class DatastoreQuery
     public ?string $databaseId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DatastoreQuery1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DatastoreQuery1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\DatastoreMetadata> $metadata
@@ -68,6 +78,7 @@ class DatastoreQuery
 
     /**
      * @param  ?string  $databaseId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DatastoreQuery1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\DatastoreMetadata>  $metadata
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyDatastoreQueryQuery  $query
      * @param  ?array<string, mixed>  $raw
@@ -75,9 +86,10 @@ class DatastoreQuery
      * @param  ?string  $tableId
      * @phpstan-pure
      */
-    public function __construct(?string $databaseId = null, ?array $metadata = null, ?PropertyDatastoreQueryQuery $query = null, ?array $raw = null, ?PropertyDatastoreQueryResponse $response = null, ?string $tableId = null)
+    public function __construct(?string $databaseId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?PropertyDatastoreQueryQuery $query = null, ?array $raw = null, ?PropertyDatastoreQueryResponse $response = null, ?string $tableId = null)
     {
         $this->databaseId = $databaseId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->query = $query;
         $this->raw = $raw;

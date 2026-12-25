@@ -25,4 +25,5 @@ enum ListPropertyConversationsQueryParamFields: string
     case Messages = 'messages';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

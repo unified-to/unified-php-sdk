@@ -21,4 +21,5 @@ enum ListCalendarLocationsQueryParamFields: string
     case Timezone = 'timezone';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

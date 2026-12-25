@@ -164,6 +164,16 @@ class PropertyHealthcarePatientRecordPatient
     public ?string $lastName = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyHealthcarePatientRecordPatient1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyHealthcarePatientRecordPatient1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Marital status of the patient
      *
      * @var ?\Unified\Unified_to\Models\Shared\PropertyHealthcarePatientRecordPatientMaritalStatus $maritalStatus
@@ -258,6 +268,7 @@ class PropertyHealthcarePatientRecordPatient
      * @param  ?bool  $isDeceased
      * @param  ?string  $language
      * @param  ?string  $lastName
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyHealthcarePatientRecordPatient1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyHealthcarePatientRecordPatientMaritalStatus  $maritalStatus
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $name
@@ -268,7 +279,7 @@ class PropertyHealthcarePatientRecordPatient
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $unifiedPersonIds = null, ?PropertyHealthcarePatientRecordPatientAddress $address = null, ?string $birthdate = null, ?array $contacts = null, ?\DateTime $createdAt = null, ?\DateTime $deceasedAt = null, ?array $emails = null, ?array $ethnicities = null, ?string $firstName = null, ?PropertyHealthcarePatientRecordPatientGender $gender = null, ?string $id = null, ?array $identifiers = null, ?bool $isActive = null, ?bool $isDeceased = null, ?string $language = null, ?string $lastName = null, ?PropertyHealthcarePatientRecordPatientMaritalStatus $maritalStatus = null, ?array $metadata = null, ?string $name = null, ?array $practitionerIds = null, ?array $races = null, ?array $raw = null, ?array $telephones = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $unifiedPersonIds = null, ?PropertyHealthcarePatientRecordPatientAddress $address = null, ?string $birthdate = null, ?array $contacts = null, ?\DateTime $createdAt = null, ?\DateTime $deceasedAt = null, ?array $emails = null, ?array $ethnicities = null, ?string $firstName = null, ?PropertyHealthcarePatientRecordPatientGender $gender = null, ?string $id = null, ?array $identifiers = null, ?bool $isActive = null, ?bool $isDeceased = null, ?string $language = null, ?string $lastName = null, array|string|float|bool|\stdClass|null $mapped = null, ?PropertyHealthcarePatientRecordPatientMaritalStatus $maritalStatus = null, ?array $metadata = null, ?string $name = null, ?array $practitionerIds = null, ?array $races = null, ?array $raw = null, ?array $telephones = null, ?\DateTime $updatedAt = null)
     {
         $this->unifiedPersonIds = $unifiedPersonIds;
         $this->address = $address;
@@ -286,6 +297,7 @@ class PropertyHealthcarePatientRecordPatient
         $this->isDeceased = $isDeceased;
         $this->language = $language;
         $this->lastName = $lastName;
+        $this->mapped = $mapped;
         $this->maritalStatus = $maritalStatus;
         $this->metadata = $metadata;
         $this->name = $name;

@@ -49,6 +49,16 @@ class HealthcareCondition
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareCondition1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareCondition1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata> $metadata
@@ -165,6 +175,7 @@ class HealthcareCondition
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $encounterId
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareCondition1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $notes
@@ -179,12 +190,13 @@ class HealthcareCondition
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $codes = null, ?\DateTime $createdAt = null, ?string $encounterId = null, ?string $id = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?\DateTime $onsetAt = null, ?string $patientId = null, ?string $practitionerId = null, ?array $raw = null, ?\DateTime $recordedAt = null, ?\DateTime $resolvedAt = null, ?HealthcareConditionStatus $status = null, ?HealthcareConditionType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $codes = null, ?\DateTime $createdAt = null, ?string $encounterId = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?\DateTime $onsetAt = null, ?string $patientId = null, ?string $practitionerId = null, ?array $raw = null, ?\DateTime $recordedAt = null, ?\DateTime $resolvedAt = null, ?HealthcareConditionStatus $status = null, ?HealthcareConditionType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->codes = $codes;
         $this->createdAt = $createdAt;
         $this->encounterId = $encounterId;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->notes = $notes;

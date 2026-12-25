@@ -25,4 +25,5 @@ enum GetPrintingFileQueryParamFields: string
     case Status = 'status';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -29,4 +29,5 @@ enum ListAdsAudiencesQueryParamFields: string
     case Targeting = 'targeting';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -75,6 +75,16 @@ class ShippingLabel
     public ?string $labelUrl = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingLabel1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingLabel1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\ShippingMetadata> $metadata
@@ -157,6 +167,7 @@ class ShippingLabel
      * @param  ?string  $labelCostCurrency
      * @param  ?\Unified\Unified_to\Models\Shared\LabelFormat  $labelFormat
      * @param  ?string  $labelUrl
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingLabel1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\ShippingMetadata>  $metadata
      * @param  ?string  $rateId
      * @param  ?array<string, mixed>  $raw
@@ -167,7 +178,7 @@ class ShippingLabel
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $id = null, ?bool $isVoided = null, ?float $labelCost = null, ?string $labelCostCurrency = null, ?LabelFormat $labelFormat = null, ?string $labelUrl = null, ?array $metadata = null, ?string $rateId = null, ?array $raw = null, ?string $serviceCode = null, ?string $shipmentId = null, ?ShippingLabelStatus $status = null, ?string $trackingNumber = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $id = null, ?bool $isVoided = null, ?float $labelCost = null, ?string $labelCostCurrency = null, ?LabelFormat $labelFormat = null, ?string $labelUrl = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $rateId = null, ?array $raw = null, ?string $serviceCode = null, ?string $shipmentId = null, ?ShippingLabelStatus $status = null, ?string $trackingNumber = null, ?\DateTime $updatedAt = null)
     {
         $this->createdAt = $createdAt;
         $this->id = $id;
@@ -176,6 +187,7 @@ class ShippingLabel
         $this->labelCostCurrency = $labelCostCurrency;
         $this->labelFormat = $labelFormat;
         $this->labelUrl = $labelUrl;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->rateId = $rateId;
         $this->raw = $raw;

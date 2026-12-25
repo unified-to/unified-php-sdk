@@ -145,6 +145,16 @@ class PaymentSubscription
     public ?array $lineitems = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PaymentSubscription1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PaymentSubscription1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PaymentMetadata> $metadata
@@ -224,6 +234,7 @@ class PaymentSubscription
      * @param  ?\Unified\Unified_to\Models\Shared\IntervalUnit  $intervalUnit
      * @param  ?string  $invoiceId
      * @param  ?array<\Unified\Unified_to\Models\Shared\PaymentLineitem>  $lineitems
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PaymentSubscription1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PaymentMetadata>  $metadata
      * @param  ?float  $month
      * @param  ?array<string, mixed>  $raw
@@ -233,7 +244,7 @@ class PaymentSubscription
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $canceledAt = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $currentPeriodEndAt = null, ?\DateTime $currentPeriodStartAt = null, ?float $dayOfMonth = null, ?float $dayOfWeek = null, ?string $description = null, ?\DateTime $endAt = null, ?string $id = null, ?float $interval = null, ?IntervalUnit $intervalUnit = null, ?string $invoiceId = null, ?array $lineitems = null, ?array $metadata = null, ?float $month = null, ?array $raw = null, ?\DateTime $startAt = null, ?PaymentSubscriptionStatus $status = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $canceledAt = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $currentPeriodEndAt = null, ?\DateTime $currentPeriodStartAt = null, ?float $dayOfMonth = null, ?float $dayOfWeek = null, ?string $description = null, ?\DateTime $endAt = null, ?string $id = null, ?float $interval = null, ?IntervalUnit $intervalUnit = null, ?string $invoiceId = null, ?array $lineitems = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?float $month = null, ?array $raw = null, ?\DateTime $startAt = null, ?PaymentSubscriptionStatus $status = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
     {
         $this->canceledAt = $canceledAt;
         $this->contactId = $contactId;
@@ -250,6 +261,7 @@ class PaymentSubscription
         $this->intervalUnit = $intervalUnit;
         $this->invoiceId = $invoiceId;
         $this->lineitems = $lineitems;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->month = $month;
         $this->raw = $raw;

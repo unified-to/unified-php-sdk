@@ -24,4 +24,5 @@ enum ListComputeVolumesQueryParamFields: string
     case InstanceIds = 'instance_ids';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

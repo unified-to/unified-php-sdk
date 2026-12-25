@@ -31,4 +31,5 @@ enum GetDmsAppointmentQueryParamFields: string
     case Services = 'services';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

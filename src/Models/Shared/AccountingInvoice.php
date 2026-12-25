@@ -165,6 +165,16 @@ class AccountingInvoice
     public ?array $lineitems = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingInvoice1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingInvoice1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -431,6 +441,7 @@ class AccountingInvoice
      * @param  ?bool  $isInclusiveOfTax
      * @param  ?\DateTime  $issuedAt
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingLineitem>  $lineitems
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingInvoice1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?string  $organizationId
@@ -461,7 +472,7 @@ class AccountingInvoice
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?array $attachments = null, ?float $balanceAmount = null, ?\DateTime $cancelledAt = null, ?array $categoryIds = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?float $discountAmount = null, ?\DateTime $dueAt = null, ?float $exchangeRate = null, ?array $extendedNotes = null, ?string $id = null, ?string $invoiceNumber = null, ?bool $isInclusiveOfTax = null, ?\DateTime $issuedAt = null, ?array $lineitems = null, ?array $metadata = null, ?string $notes = null, ?string $organizationId = null, ?float $paidAmount = null, ?\DateTime $paidAt = null, ?AccountingInvoicePaymentCollectionMethod $paymentCollectionMethod = null, ?AccountingInvoicePaymentTerms $paymentTerms = null, ?array $payments = null, ?string $paymenttermId = null, ?\DateTime $postedAt = null, ?string $projectId = null, ?array $raw = null, ?string $reference = null, ?float $refundAmount = null, ?string $refundReason = null, ?\DateTime $refundedAt = null, ?array $salesorderIds = null, ?bool $send = null, ?\DateTime $serviceEndAt = null, ?\DateTime $serviceStartAt = null, ?AccountingInvoiceStatus $status = null, ?float $subTotalAmount = null, ?float $taxAmount = null, ?AccountingInvoiceTerm $term = null, ?float $totalAmount = null, ?AccountingInvoiceType $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?array $attachments = null, ?float $balanceAmount = null, ?\DateTime $cancelledAt = null, ?array $categoryIds = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?float $discountAmount = null, ?\DateTime $dueAt = null, ?float $exchangeRate = null, ?array $extendedNotes = null, ?string $id = null, ?string $invoiceNumber = null, ?bool $isInclusiveOfTax = null, ?\DateTime $issuedAt = null, ?array $lineitems = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $notes = null, ?string $organizationId = null, ?float $paidAmount = null, ?\DateTime $paidAt = null, ?AccountingInvoicePaymentCollectionMethod $paymentCollectionMethod = null, ?AccountingInvoicePaymentTerms $paymentTerms = null, ?array $payments = null, ?string $paymenttermId = null, ?\DateTime $postedAt = null, ?string $projectId = null, ?array $raw = null, ?string $reference = null, ?float $refundAmount = null, ?string $refundReason = null, ?\DateTime $refundedAt = null, ?array $salesorderIds = null, ?bool $send = null, ?\DateTime $serviceEndAt = null, ?\DateTime $serviceStartAt = null, ?AccountingInvoiceStatus $status = null, ?float $subTotalAmount = null, ?float $taxAmount = null, ?AccountingInvoiceTerm $term = null, ?float $totalAmount = null, ?AccountingInvoiceType $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->attachments = $attachments;
         $this->balanceAmount = $balanceAmount;
@@ -480,6 +491,7 @@ class AccountingInvoice
         $this->isInclusiveOfTax = $isInclusiveOfTax;
         $this->issuedAt = $issuedAt;
         $this->lineitems = $lineitems;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->organizationId = $organizationId;

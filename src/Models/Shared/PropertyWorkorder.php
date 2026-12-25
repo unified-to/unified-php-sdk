@@ -102,6 +102,16 @@ class PropertyWorkorder
     public ?bool $isEntryPermitted = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyWorkorder1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyWorkorder1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata> $metadata
@@ -215,6 +225,7 @@ class PropertyWorkorder
      * @param  ?\DateTime  $dueAt
      * @param  ?string  $id
      * @param  ?bool  $isEntryPermitted
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyWorkorder1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?\Unified\Unified_to\Models\Shared\Priority  $priority
@@ -228,7 +239,7 @@ class PropertyWorkorder
      * @param  ?string  $vendorName
      * @phpstan-pure
      */
-    public function __construct(?string $buildingId = null, ?string $category = null, ?\DateTime $completedAt = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?\DateTime $dueAt = null, ?string $id = null, ?bool $isEntryPermitted = null, ?array $metadata = null, ?string $name = null, ?Priority $priority = null, ?array $raw = null, ?string $residentId = null, ?\DateTime $scheduledAt = null, ?PropertyWorkorderStatus $status = null, ?string $unitId = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?string $vendorName = null)
+    public function __construct(?string $buildingId = null, ?string $category = null, ?\DateTime $completedAt = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?\DateTime $dueAt = null, ?string $id = null, ?bool $isEntryPermitted = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?Priority $priority = null, ?array $raw = null, ?string $residentId = null, ?\DateTime $scheduledAt = null, ?PropertyWorkorderStatus $status = null, ?string $unitId = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?string $vendorName = null)
     {
         $this->buildingId = $buildingId;
         $this->category = $category;
@@ -240,6 +251,7 @@ class PropertyWorkorder
         $this->dueAt = $dueAt;
         $this->id = $id;
         $this->isEntryPermitted = $isEntryPermitted;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->priority = $priority;

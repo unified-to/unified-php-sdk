@@ -15,3 +15,4 @@
 | `Sizes`     | sizes       |
 | `Metadata`  | metadata    |
 | `Raw`       | raw         |
+| `Mapped`    | mapped      |

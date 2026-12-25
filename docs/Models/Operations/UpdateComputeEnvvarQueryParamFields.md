@@ -15,3 +15,4 @@
 | `IsSecret`     | is_secret      |
 | `Metadata`     | metadata       |
 | `Raw`          | raw            |
+| `Mapped`       | mapped         |

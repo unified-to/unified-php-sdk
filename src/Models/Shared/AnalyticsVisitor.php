@@ -120,6 +120,16 @@ class AnalyticsVisitor
     public ?\DateTime $lastSeenAt = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AnalyticsVisitor1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AnalyticsVisitor1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<string, \Unified\Unified_to\Models\Shared\PropertyAnalyticsVisitorMetadata> $metadata
@@ -211,6 +221,7 @@ class AnalyticsVisitor
      * @param  ?string  $language
      * @param  ?string  $lastName
      * @param  ?\DateTime  $lastSeenAt
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AnalyticsVisitor1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<string, \Unified\Unified_to\Models\Shared\PropertyAnalyticsVisitorMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $propertyId
@@ -222,7 +233,7 @@ class AnalyticsVisitor
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?float $age = null, ?string $city = null, ?string $country = null, ?string $countryCode = null, ?\DateTime $createdAt = null, ?string $email = null, ?string $firstName = null, ?\DateTime $firstSeenAt = null, ?Gender $gender = null, ?string $id = null, ?string $language = null, ?string $lastName = null, ?\DateTime $lastSeenAt = null, ?array $metadata = null, ?string $name = null, ?string $propertyId = null, ?array $raw = null, ?string $timezone = null, ?float $totalEvents = null, ?float $totalPageViews = null, ?float $totalSessions = null, ?\DateTime $updatedAt = null)
+    public function __construct(?float $age = null, ?string $city = null, ?string $country = null, ?string $countryCode = null, ?\DateTime $createdAt = null, ?string $email = null, ?string $firstName = null, ?\DateTime $firstSeenAt = null, ?Gender $gender = null, ?string $id = null, ?string $language = null, ?string $lastName = null, ?\DateTime $lastSeenAt = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $propertyId = null, ?array $raw = null, ?string $timezone = null, ?float $totalEvents = null, ?float $totalPageViews = null, ?float $totalSessions = null, ?\DateTime $updatedAt = null)
     {
         $this->age = $age;
         $this->city = $city;
@@ -237,6 +248,7 @@ class AnalyticsVisitor
         $this->language = $language;
         $this->lastName = $lastName;
         $this->lastSeenAt = $lastSeenAt;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->propertyId = $propertyId;

@@ -206,6 +206,16 @@ class PropertyAdsReportMetricsCreative
     public ?string $linkUrl = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsCreative1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsCreative1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AdsMetadata> $metadata
@@ -352,6 +362,7 @@ class PropertyAdsReportMetricsCreative
      * @param  ?string  $itemId
      * @param  ?array<string>  $labels
      * @param  ?string  $linkUrl
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsCreative1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $organizationId
@@ -368,7 +379,7 @@ class PropertyAdsReportMetricsCreative
      * @param  ?float  $width
      * @phpstan-pure
      */
-    public function __construct(?array $assetUrls = null, ?string $body = null, ?string $campaignId = null, ?array $cards = null, ?\DateTime $createdAt = null, ?PropertyAdsReportMetricsCreativeCreativeType $creativeType = null, ?string $cta = null, ?string $data = null, ?array $descriptions = null, ?string $externalAdReference = null, ?string $externalCreativeReference = null, ?string $externalPlacementReference = null, ?string $groupId = null, ?bool $hasEndCard = null, ?array $headlines = null, ?float $height = null, ?PropertyAdsReportMetricsCreativeHostingSource $hostingSource = null, ?string $id = null, ?bool $isCardOrderOptimized = null, ?string $itemId = null, ?array $labels = null, ?string $linkUrl = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?string $path1 = null, ?string $path2 = null, ?array $promoted = null, ?array $raw = null, ?PropertyAdsReportMetricsCreativeStatus $status = null, ?string $thirdPartyTag = null, ?string $title = null, ?\DateTime $updatedAt = null, ?string $urlTags = null, ?string $vastTagUrl = null, ?float $width = null)
+    public function __construct(?array $assetUrls = null, ?string $body = null, ?string $campaignId = null, ?array $cards = null, ?\DateTime $createdAt = null, ?PropertyAdsReportMetricsCreativeCreativeType $creativeType = null, ?string $cta = null, ?string $data = null, ?array $descriptions = null, ?string $externalAdReference = null, ?string $externalCreativeReference = null, ?string $externalPlacementReference = null, ?string $groupId = null, ?bool $hasEndCard = null, ?array $headlines = null, ?float $height = null, ?PropertyAdsReportMetricsCreativeHostingSource $hostingSource = null, ?string $id = null, ?bool $isCardOrderOptimized = null, ?string $itemId = null, ?array $labels = null, ?string $linkUrl = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?string $path1 = null, ?string $path2 = null, ?array $promoted = null, ?array $raw = null, ?PropertyAdsReportMetricsCreativeStatus $status = null, ?string $thirdPartyTag = null, ?string $title = null, ?\DateTime $updatedAt = null, ?string $urlTags = null, ?string $vastTagUrl = null, ?float $width = null)
     {
         $this->assetUrls = $assetUrls;
         $this->body = $body;
@@ -392,6 +403,7 @@ class PropertyAdsReportMetricsCreative
         $this->itemId = $itemId;
         $this->labels = $labels;
         $this->linkUrl = $linkUrl;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->organizationId = $organizationId;

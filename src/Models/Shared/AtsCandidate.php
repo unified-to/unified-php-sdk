@@ -174,6 +174,16 @@ class AtsCandidate
     public ?array $linkUrls = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsCandidate1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsCandidate1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AtsMetadata> $metadata
@@ -324,6 +334,7 @@ class AtsCandidate
      * @param  ?array<string>  $jobIds
      * @param  ?string  $lastName
      * @param  ?array<string>  $linkUrls
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsCandidate1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AtsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?\Unified\Unified_to\Models\Shared\Origin  $origin
@@ -340,7 +351,7 @@ class AtsCandidate
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?array $unifiedPersonIds = null, ?PropertyAtsCandidateAddress $address = null, ?string $companyId = null, ?string $companyName = null, ?\DateTime $createdAt = null, ?\DateTime $dateOfBirth = null, ?array $education = null, ?array $emails = null, ?array $experiences = null, ?string $externalIdentifier = null, ?string $firstName = null, ?bool $hasDoNotContact = null, ?string $id = null, ?string $imageUrl = null, ?bool $isPrivate = null, ?array $jobIds = null, ?string $lastName = null, ?array $linkUrls = null, ?array $metadata = null, ?string $name = null, ?Origin $origin = null, ?array $raw = null, ?array $skills = null, ?array $sources = null, ?string $summary = null, ?array $tags = null, ?array $telephones = null, ?string $title = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?array $userIds = null, ?string $webUrl = null)
+    public function __construct(?array $unifiedPersonIds = null, ?PropertyAtsCandidateAddress $address = null, ?string $companyId = null, ?string $companyName = null, ?\DateTime $createdAt = null, ?\DateTime $dateOfBirth = null, ?array $education = null, ?array $emails = null, ?array $experiences = null, ?string $externalIdentifier = null, ?string $firstName = null, ?bool $hasDoNotContact = null, ?string $id = null, ?string $imageUrl = null, ?bool $isPrivate = null, ?array $jobIds = null, ?string $lastName = null, ?array $linkUrls = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?Origin $origin = null, ?array $raw = null, ?array $skills = null, ?array $sources = null, ?string $summary = null, ?array $tags = null, ?array $telephones = null, ?string $title = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?array $userIds = null, ?string $webUrl = null)
     {
         $this->unifiedPersonIds = $unifiedPersonIds;
         $this->address = $address;
@@ -360,6 +371,7 @@ class AtsCandidate
         $this->jobIds = $jobIds;
         $this->lastName = $lastName;
         $this->linkUrls = $linkUrls;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->origin = $origin;

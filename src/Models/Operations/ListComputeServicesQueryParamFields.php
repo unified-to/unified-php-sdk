@@ -34,4 +34,5 @@ enum ListComputeServicesQueryParamFields: string
     case Env = 'env';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

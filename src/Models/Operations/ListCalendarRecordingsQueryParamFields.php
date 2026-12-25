@@ -22,4 +22,5 @@ enum ListCalendarRecordingsQueryParamFields: string
     case Media = 'media';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

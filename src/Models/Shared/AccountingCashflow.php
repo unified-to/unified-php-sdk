@@ -105,6 +105,16 @@ class AccountingCashflow
     public ?array $investingSections = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingCashflow1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingCashflow1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -181,6 +191,7 @@ class AccountingCashflow
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingCashflowSection>  $financingSections
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingCashflowSection>  $investingSections
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingCashflow1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?float  $netChangeInCashAmount
@@ -190,7 +201,7 @@ class AccountingCashflow
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?float $cashBeginningAmount = null, ?float $cashEndingAmount = null, ?array $categoryIds = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?array $financingSections = null, ?string $id = null, ?array $investingSections = null, ?array $metadata = null, ?string $name = null, ?float $netChangeInCashAmount = null, ?array $operatingSections = null, ?array $raw = null, ?\DateTime $startAt = null, ?\DateTime $updatedAt = null)
+    public function __construct(?float $cashBeginningAmount = null, ?float $cashEndingAmount = null, ?array $categoryIds = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?array $financingSections = null, ?string $id = null, ?array $investingSections = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?float $netChangeInCashAmount = null, ?array $operatingSections = null, ?array $raw = null, ?\DateTime $startAt = null, ?\DateTime $updatedAt = null)
     {
         $this->cashBeginningAmount = $cashBeginningAmount;
         $this->cashEndingAmount = $cashEndingAmount;
@@ -202,6 +213,7 @@ class AccountingCashflow
         $this->financingSections = $financingSections;
         $this->id = $id;
         $this->investingSections = $investingSections;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->netChangeInCashAmount = $netChangeInCashAmount;

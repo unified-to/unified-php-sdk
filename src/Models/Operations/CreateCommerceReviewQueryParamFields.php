@@ -36,4 +36,5 @@ enum CreateCommerceReviewQueryParamFields: string
     case Metadata = 'metadata';
     case Url = 'url';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

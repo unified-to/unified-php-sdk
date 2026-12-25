@@ -27,3 +27,4 @@
 | `Domains`     | domains       |
 | `LogoUrl`     | logo_url      |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |

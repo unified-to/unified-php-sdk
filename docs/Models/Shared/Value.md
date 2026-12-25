@@ -45,7 +45,7 @@ bool $value = /* values here */
 
 ```php
 /**
-* @var array<\Unified\Unified_to\Models\Shared\AccountingMetadata1|string|float|bool>
+* @var array<\Unified\Unified_to\Models\Shared\AccountingMetadataSchemas1|string|float|bool>
 */
 array $value = /* values here */
 ```

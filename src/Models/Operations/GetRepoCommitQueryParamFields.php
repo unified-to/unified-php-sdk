@@ -24,4 +24,5 @@ enum GetRepoCommitQueryParamFields: string
     case LinesChanged = 'lines_changed';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

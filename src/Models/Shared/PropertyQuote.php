@@ -103,6 +103,16 @@ class PropertyQuote
     public ?string $listingId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyQuote1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyQuote1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * promotion or coupon code to apply
      *
      * @var ?string $promotionCode
@@ -168,6 +178,7 @@ class PropertyQuote
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyLineitem>  $lineItems
      * @param  ?string  $listingId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyQuote1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $promotionCode
      * @param  ?string  $rateplanId
      * @param  ?array<string, mixed>  $raw
@@ -176,7 +187,7 @@ class PropertyQuote
      * @param  ?string  $unittypeId
      * @phpstan-pure
      */
-    public function __construct(?float $adults = null, ?float $children = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $depositAmount = null, ?\DateTime $endAt = null, ?float $guests = null, ?string $id = null, ?array $lineItems = null, ?string $listingId = null, ?string $promotionCode = null, ?string $rateplanId = null, ?array $raw = null, ?\DateTime $startAt = null, ?float $totalAmount = null, ?string $unittypeId = null)
+    public function __construct(?float $adults = null, ?float $children = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $depositAmount = null, ?\DateTime $endAt = null, ?float $guests = null, ?string $id = null, ?array $lineItems = null, ?string $listingId = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $promotionCode = null, ?string $rateplanId = null, ?array $raw = null, ?\DateTime $startAt = null, ?float $totalAmount = null, ?string $unittypeId = null)
     {
         $this->adults = $adults;
         $this->children = $children;
@@ -188,6 +199,7 @@ class PropertyQuote
         $this->id = $id;
         $this->lineItems = $lineItems;
         $this->listingId = $listingId;
+        $this->mapped = $mapped;
         $this->promotionCode = $promotionCode;
         $this->rateplanId = $rateplanId;
         $this->raw = $raw;

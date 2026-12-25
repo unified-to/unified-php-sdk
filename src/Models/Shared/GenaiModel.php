@@ -55,6 +55,16 @@ class GenaiModel
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiModel1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiModel1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * The maximum number of tokens that the model can process in a single response. This limits ensures computational efficiency and resource management.
      *
      * @var ?float $maxTokens
@@ -95,19 +105,21 @@ class GenaiModel
      * @param  ?bool  $hasTemperature
      * @param  ?bool  $hasVision
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiModel1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $maxTokens
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?string $description = null, ?bool $hasQuestions = null, ?bool $hasTemperature = null, ?bool $hasVision = null, ?string $id = null, ?float $maxTokens = null, ?string $name = null, ?array $raw = null, ?string $webUrl = null)
+    public function __construct(?string $description = null, ?bool $hasQuestions = null, ?bool $hasTemperature = null, ?bool $hasVision = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $maxTokens = null, ?string $name = null, ?array $raw = null, ?string $webUrl = null)
     {
         $this->description = $description;
         $this->hasQuestions = $hasQuestions;
         $this->hasTemperature = $hasTemperature;
         $this->hasVision = $hasVision;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->maxTokens = $maxTokens;
         $this->name = $name;
         $this->raw = $raw;

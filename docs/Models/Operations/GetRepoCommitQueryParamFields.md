@@ -18,3 +18,4 @@
 | `LinesChanged`   | lines_changed    |
 | `Metadata`       | metadata         |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |

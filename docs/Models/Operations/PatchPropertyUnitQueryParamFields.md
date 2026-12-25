@@ -27,3 +27,4 @@
 | `ImageUrls`        | image_urls         |
 | `Metadata`         | metadata           |
 | `Raw`              | raw                |
+| `Mapped`           | mapped             |

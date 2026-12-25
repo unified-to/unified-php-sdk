@@ -100,6 +100,16 @@ class CrmEvent
     public ?array $leadIds = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CrmEvent1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CrmEvent1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      *
      * @var ?\Unified\Unified_to\Models\Shared\PropertyCrmEventMarketingEmail $marketingEmail
      */
@@ -205,6 +215,7 @@ class CrmEvent
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyCrmEventForm  $form
      * @param  ?string  $id
      * @param  ?array<string>  $leadIds
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CrmEvent1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyCrmEventMarketingEmail  $marketingEmail
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyCrmEventMeeting  $meeting
      * @param  ?array<\Unified\Unified_to\Models\Shared\CrmMetadata>  $metadata
@@ -217,7 +228,7 @@ class CrmEvent
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?PropertyCrmEventCall $call = null, ?array $companyIds = null, ?array $contactIds = null, ?\DateTime $createdAt = null, ?array $dealIds = null, ?PropertyCrmEventEmail $email = null, ?PropertyCrmEventForm $form = null, ?string $id = null, ?array $leadIds = null, ?PropertyCrmEventMarketingEmail $marketingEmail = null, ?PropertyCrmEventMeeting $meeting = null, ?array $metadata = null, ?PropertyCrmEventNote $note = null, ?PropertyCrmEventPageView $pageView = null, ?array $raw = null, ?PropertyCrmEventTask $task = null, ?CrmEventType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?PropertyCrmEventCall $call = null, ?array $companyIds = null, ?array $contactIds = null, ?\DateTime $createdAt = null, ?array $dealIds = null, ?PropertyCrmEventEmail $email = null, ?PropertyCrmEventForm $form = null, ?string $id = null, ?array $leadIds = null, array|string|float|bool|\stdClass|null $mapped = null, ?PropertyCrmEventMarketingEmail $marketingEmail = null, ?PropertyCrmEventMeeting $meeting = null, ?array $metadata = null, ?PropertyCrmEventNote $note = null, ?PropertyCrmEventPageView $pageView = null, ?array $raw = null, ?PropertyCrmEventTask $task = null, ?CrmEventType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->call = $call;
         $this->companyIds = $companyIds;
@@ -228,6 +239,7 @@ class CrmEvent
         $this->form = $form;
         $this->id = $id;
         $this->leadIds = $leadIds;
+        $this->mapped = $mapped;
         $this->marketingEmail = $marketingEmail;
         $this->meeting = $meeting;
         $this->metadata = $metadata;

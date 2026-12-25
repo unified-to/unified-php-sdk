@@ -49,6 +49,16 @@ class CdpSource
     public ?bool $isEnabled = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpSource1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpSource1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CdpMetadata> $metadata
@@ -109,6 +119,7 @@ class CdpSource
      * @param  ?\Unified\Unified_to\Models\Shared\CdpSourceDirection  $direction
      * @param  ?string  $id
      * @param  ?bool  $isEnabled
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpSource1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CdpMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -117,12 +128,13 @@ class CdpSource
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?CdpSourceDirection $direction = null, ?string $id = null, ?bool $isEnabled = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $slug = null, ?string $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $createdAt = null, ?CdpSourceDirection $direction = null, ?string $id = null, ?bool $isEnabled = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $slug = null, ?string $type = null, ?\DateTime $updatedAt = null)
     {
         $this->createdAt = $createdAt;
         $this->direction = $direction;
         $this->id = $id;
         $this->isEnabled = $isEnabled;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

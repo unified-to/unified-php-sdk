@@ -164,6 +164,16 @@ class DmsRepairorder
     public ?float $laborAmount = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsRepairorder1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsRepairorder1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\DmsMetadata> $metadata
@@ -397,6 +407,7 @@ class DmsRepairorder
      * @param  ?bool  $isComeback
      * @param  ?array<\Unified\Unified_to\Models\Shared\DmsRepairorderJob>  $jobs
      * @param  ?float  $laborAmount
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsRepairorder1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\DmsMetadata>  $metadata
      * @param  ?float  $miscAmount
      * @param  ?string  $notes
@@ -423,7 +434,7 @@ class DmsRepairorder
      * @param  ?string  $vin
      * @phpstan-pure
      */
-    public function __construct(?string $advisorUserId = null, ?\DateTime $appointmentAt = null, ?string $appointmentId = null, ?float $balanceAmount = null, ?string $billingContactId = null, ?\DateTime $closedAt = null, ?\DateTime $completedAt = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?float $discountAmount = null, ?float $estimateAmount = null, ?string $id = null, ?bool $isComeback = null, ?array $jobs = null, ?float $laborAmount = null, ?array $metadata = null, ?float $miscAmount = null, ?string $notes = null, ?string $number = null, ?float $odometerIn = null, ?float $odometerOut = null, ?DmsRepairorderOdometerUnit $odometerUnit = null, ?\DateTime $openedAt = null, ?float $partsAmount = null, ?DmsRepairorderPayType $payType = null, ?\DateTime $promisedAt = null, ?string $purchaseOrderNumber = null, ?array $raw = null, ?DmsRepairorderStatus $status = null, ?float $subletAmount = null, ?string $tagNumber = null, ?float $taxAmount = null, ?array $technicianUserIds = null, ?float $totalAmount = null, ?array $totals = null, ?DmsRepairorderTransportType $transportType = null, ?\DateTime $updatedAt = null, ?string $vehicleId = null, ?string $vin = null)
+    public function __construct(?string $advisorUserId = null, ?\DateTime $appointmentAt = null, ?string $appointmentId = null, ?float $balanceAmount = null, ?string $billingContactId = null, ?\DateTime $closedAt = null, ?\DateTime $completedAt = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?float $discountAmount = null, ?float $estimateAmount = null, ?string $id = null, ?bool $isComeback = null, ?array $jobs = null, ?float $laborAmount = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?float $miscAmount = null, ?string $notes = null, ?string $number = null, ?float $odometerIn = null, ?float $odometerOut = null, ?DmsRepairorderOdometerUnit $odometerUnit = null, ?\DateTime $openedAt = null, ?float $partsAmount = null, ?DmsRepairorderPayType $payType = null, ?\DateTime $promisedAt = null, ?string $purchaseOrderNumber = null, ?array $raw = null, ?DmsRepairorderStatus $status = null, ?float $subletAmount = null, ?string $tagNumber = null, ?float $taxAmount = null, ?array $technicianUserIds = null, ?float $totalAmount = null, ?array $totals = null, ?DmsRepairorderTransportType $transportType = null, ?\DateTime $updatedAt = null, ?string $vehicleId = null, ?string $vin = null)
     {
         $this->advisorUserId = $advisorUserId;
         $this->appointmentAt = $appointmentAt;
@@ -442,6 +453,7 @@ class DmsRepairorder
         $this->isComeback = $isComeback;
         $this->jobs = $jobs;
         $this->laborAmount = $laborAmount;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->miscAmount = $miscAmount;
         $this->notes = $notes;

@@ -49,6 +49,16 @@ class ComputeEnvvar
     public ?bool $isSecret = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeEnvvar1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeEnvvar1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata> $metadata
@@ -109,6 +119,7 @@ class ComputeEnvvar
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyComputeEnvvarEnvironments>  $environments
      * @param  ?string  $id
      * @param  ?bool  $isSecret
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeEnvvar1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -117,12 +128,13 @@ class ComputeEnvvar
      * @param  ?string  $value
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?array $environments = null, ?string $id = null, ?bool $isSecret = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $serviceId = null, ?\DateTime $updatedAt = null, ?string $value = null)
+    public function __construct(?\DateTime $createdAt = null, ?array $environments = null, ?string $id = null, ?bool $isSecret = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $serviceId = null, ?\DateTime $updatedAt = null, ?string $value = null)
     {
         $this->createdAt = $createdAt;
         $this->environments = $environments;
         $this->id = $id;
         $this->isSecret = $isSecret;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

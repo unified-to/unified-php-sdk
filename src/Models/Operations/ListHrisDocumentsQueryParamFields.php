@@ -22,4 +22,5 @@ enum ListHrisDocumentsQueryParamFields: string
     case CompanyId = 'company_id';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

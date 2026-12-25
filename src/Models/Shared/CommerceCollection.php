@@ -80,6 +80,16 @@ class CommerceCollection
     public ?array $itemMetadata = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceCollection1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceCollection1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $media
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CommerceItemMedia> $media
@@ -170,6 +180,7 @@ class CommerceCollection
      * @param  ?bool  $isFeatured
      * @param  ?bool  $isVisible
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceMetadata>  $itemMetadata
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceCollection1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceItemMedia>  $media
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceMetadata>  $metadata
      * @param  ?string  $parentId
@@ -181,7 +192,7 @@ class CommerceCollection
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(string $name, ?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?bool $isActive = null, ?bool $isFeatured = null, ?bool $isVisible = null, ?array $itemMetadata = null, ?array $media = null, ?array $metadata = null, ?string $parentId = null, ?string $publicDescription = null, ?string $publicName = null, ?array $raw = null, ?array $tags = null, ?CommerceCollectionType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(string $name, ?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?bool $isActive = null, ?bool $isFeatured = null, ?bool $isVisible = null, ?array $itemMetadata = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $media = null, ?array $metadata = null, ?string $parentId = null, ?string $publicDescription = null, ?string $publicName = null, ?array $raw = null, ?array $tags = null, ?CommerceCollectionType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->name = $name;
         $this->createdAt = $createdAt;
@@ -191,6 +202,7 @@ class CommerceCollection
         $this->isFeatured = $isFeatured;
         $this->isVisible = $isVisible;
         $this->itemMetadata = $itemMetadata;
+        $this->mapped = $mapped;
         $this->media = $media;
         $this->metadata = $metadata;
         $this->parentId = $parentId;

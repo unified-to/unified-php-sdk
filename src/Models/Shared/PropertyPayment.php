@@ -67,6 +67,16 @@ class PropertyPayment
     public ?string $leaseId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyPayment1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyPayment1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata> $metadata
@@ -176,6 +186,7 @@ class PropertyPayment
      * @param  ?string  $currency
      * @param  ?string  $id
      * @param  ?string  $leaseId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyPayment1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata>  $metadata
      * @param  ?\Unified\Unified_to\Models\Shared\Method  $method
      * @param  ?string  $notes
@@ -189,7 +200,7 @@ class PropertyPayment
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $buildingId = null, ?array $chargeIds = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $id = null, ?string $leaseId = null, ?array $metadata = null, ?Method $method = null, ?string $notes = null, ?\DateTime $paidAt = null, ?array $raw = null, ?string $reference = null, ?string $residentId = null, ?PropertyPaymentStatus $status = null, ?float $totalAmount = null, ?string $unitId = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $buildingId = null, ?array $chargeIds = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $id = null, ?string $leaseId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?Method $method = null, ?string $notes = null, ?\DateTime $paidAt = null, ?array $raw = null, ?string $reference = null, ?string $residentId = null, ?PropertyPaymentStatus $status = null, ?float $totalAmount = null, ?string $unitId = null, ?\DateTime $updatedAt = null)
     {
         $this->buildingId = $buildingId;
         $this->chargeIds = $chargeIds;
@@ -197,6 +208,7 @@ class PropertyPayment
         $this->currency = $currency;
         $this->id = $id;
         $this->leaseId = $leaseId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->method = $method;
         $this->notes = $notes;

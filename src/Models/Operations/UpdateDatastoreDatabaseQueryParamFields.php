@@ -22,4 +22,5 @@ enum UpdateDatastoreDatabaseQueryParamFields: string
     case Region = 'region';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

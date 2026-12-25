@@ -26,4 +26,5 @@ enum ListHrisGroupsQueryParamFields: string
     case NextPaidAt = 'next_paid_at';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -121,6 +121,16 @@ class CalendarWebinar
     public ?string $joinUrl = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarWebinar1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarWebinar1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CalendarMetadata> $metadata
@@ -325,6 +335,7 @@ class CalendarWebinar
      * @param  ?bool  $isEnabled
      * @param  ?bool  $isWebcast
      * @param  ?string  $joinUrl
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarWebinar1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CalendarMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyCalendarWebinarOrganizer  $organizer
@@ -349,7 +360,7 @@ class CalendarWebinar
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?string $calendarId = null, ?float $capacity = null, ?array $conference = null, ?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?bool $hasPolls = null, ?bool $hasQa = null, ?bool $hasRecording = null, ?string $id = null, ?bool $isAutoApprove = null, ?bool $isEnabled = null, ?bool $isWebcast = null, ?string $joinUrl = null, ?array $metadata = null, ?string $notes = null, ?PropertyCalendarWebinarOrganizer $organizer = null, ?string $panelistPassword = null, ?array $panelists = null, ?array $raw = null, ?array $recurrence = null, ?string $registrantPassword = null, ?array $registrants = null, ?bool $requireAddress = null, ?bool $requireCompany = null, ?bool $requireEmail = null, ?bool $requireFirstName = null, ?bool $requireJobTitle = null, ?bool $requireLastName = null, ?bool $requirePhone = null, ?\DateTime $startAt = null, ?CalendarWebinarStatus $status = null, ?string $subject = null, ?string $timezone = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
+    public function __construct(?string $calendarId = null, ?float $capacity = null, ?array $conference = null, ?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?bool $hasPolls = null, ?bool $hasQa = null, ?bool $hasRecording = null, ?string $id = null, ?bool $isAutoApprove = null, ?bool $isEnabled = null, ?bool $isWebcast = null, ?string $joinUrl = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $notes = null, ?PropertyCalendarWebinarOrganizer $organizer = null, ?string $panelistPassword = null, ?array $panelists = null, ?array $raw = null, ?array $recurrence = null, ?string $registrantPassword = null, ?array $registrants = null, ?bool $requireAddress = null, ?bool $requireCompany = null, ?bool $requireEmail = null, ?bool $requireFirstName = null, ?bool $requireJobTitle = null, ?bool $requireLastName = null, ?bool $requirePhone = null, ?\DateTime $startAt = null, ?CalendarWebinarStatus $status = null, ?string $subject = null, ?string $timezone = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
     {
         $this->calendarId = $calendarId;
         $this->capacity = $capacity;
@@ -364,6 +375,7 @@ class CalendarWebinar
         $this->isEnabled = $isEnabled;
         $this->isWebcast = $isWebcast;
         $this->joinUrl = $joinUrl;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->organizer = $organizer;

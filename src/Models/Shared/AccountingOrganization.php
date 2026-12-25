@@ -82,6 +82,16 @@ class AccountingOrganization
     public ?string $legalName = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingOrganization1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingOrganization1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -188,6 +198,7 @@ class AccountingOrganization
      * @param  ?string  $id
      * @param  ?bool  $isElimination
      * @param  ?string  $legalName
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingOrganization1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $organizationCode
@@ -201,7 +212,7 @@ class AccountingOrganization
      * @param  ?string  $website
      * @phpstan-pure
      */
-    public function __construct(?PropertyAccountingOrganizationAddress $address = null, ?\DateTime $booksCloseAt = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $fiscalYearEndMonth = null, ?string $id = null, ?bool $isElimination = null, ?string $legalName = null, ?array $metadata = null, ?string $name = null, ?string $organizationCode = null, ?string $parentId = null, ?array $raw = null, ?string $registrationNumber = null, ?string $taxNumber = null, ?string $timezone = null, ?AccountingOrganizationType $type = null, ?\DateTime $updatedAt = null, ?string $website = null)
+    public function __construct(?PropertyAccountingOrganizationAddress $address = null, ?\DateTime $booksCloseAt = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $fiscalYearEndMonth = null, ?string $id = null, ?bool $isElimination = null, ?string $legalName = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $organizationCode = null, ?string $parentId = null, ?array $raw = null, ?string $registrationNumber = null, ?string $taxNumber = null, ?string $timezone = null, ?AccountingOrganizationType $type = null, ?\DateTime $updatedAt = null, ?string $website = null)
     {
         $this->address = $address;
         $this->booksCloseAt = $booksCloseAt;
@@ -211,6 +222,7 @@ class AccountingOrganization
         $this->id = $id;
         $this->isElimination = $isElimination;
         $this->legalName = $legalName;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->organizationCode = $organizationCode;

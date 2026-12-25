@@ -45,6 +45,16 @@ class RepoOrganization
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\RepoOrganization1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\RepoOrganization1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\RepoMetadata> $metadata
@@ -104,6 +114,7 @@ class RepoOrganization
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $description
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\RepoOrganization1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\RepoMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -112,12 +123,13 @@ class RepoOrganization
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?string $avatarUrl = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?array $userIds = null, ?string $webUrl = null)
+    public function __construct(?string $avatarUrl = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?array $userIds = null, ?string $webUrl = null)
     {
         $this->avatarUrl = $avatarUrl;
         $this->createdAt = $createdAt;
         $this->description = $description;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

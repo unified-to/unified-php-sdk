@@ -67,6 +67,16 @@ class HealthcareEncounter
     public ?string $locationId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareEncounter1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareEncounter1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata> $metadata
@@ -160,6 +170,7 @@ class HealthcareEncounter
      * @param  ?\DateTime  $endAt
      * @param  ?string  $id
      * @param  ?string  $locationId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareEncounter1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $patientId
      * @param  ?array<string>  $practitionerIds
@@ -171,7 +182,7 @@ class HealthcareEncounter
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $appointmentId = null, ?array $conditionIds = null, ?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $id = null, ?string $locationId = null, ?array $metadata = null, ?string $patientId = null, ?array $practitionerIds = null, ?array $raw = null, ?array $reasons = null, ?\DateTime $startAt = null, ?HealthcareEncounterStatus $status = null, ?HealthcareEncounterType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $appointmentId = null, ?array $conditionIds = null, ?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $id = null, ?string $locationId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $patientId = null, ?array $practitionerIds = null, ?array $raw = null, ?array $reasons = null, ?\DateTime $startAt = null, ?HealthcareEncounterStatus $status = null, ?HealthcareEncounterType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->appointmentId = $appointmentId;
         $this->conditionIds = $conditionIds;
@@ -179,6 +190,7 @@ class HealthcareEncounter
         $this->endAt = $endAt;
         $this->id = $id;
         $this->locationId = $locationId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->patientId = $patientId;
         $this->practitionerIds = $practitionerIds;

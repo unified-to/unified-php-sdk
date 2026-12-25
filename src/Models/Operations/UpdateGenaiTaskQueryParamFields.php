@@ -36,4 +36,5 @@ enum UpdateGenaiTaskQueryParamFields: string
     case AgentId = 'agent_id';
     case OrganizationId = 'organization_id';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

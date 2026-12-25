@@ -14,4 +14,5 @@
 | `Embeddings`     | embeddings       |
 | `TokensUsed`     | tokens_used      |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |
 | `Id`             | id               |

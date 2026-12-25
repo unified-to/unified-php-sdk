@@ -20,5 +20,6 @@ enum CreateGenaiEmbeddingQueryParamFields: string
     case Embeddings = 'embeddings';
     case TokensUsed = 'tokens_used';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case Id = 'id';
 }

@@ -78,6 +78,16 @@ class HealthcareObservation
     public ?\DateTime $issuedAt = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareObservation1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareObservation1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata> $metadata
@@ -216,6 +226,7 @@ class HealthcareObservation
      * @param  ?string  $id
      * @param  ?\Unified\Unified_to\Models\Shared\Interpretation  $interpretation
      * @param  ?\DateTime  $issuedAt
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareObservation1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $notes
@@ -232,7 +243,7 @@ class HealthcareObservation
      * @param  ?string  $valueUnit
      * @phpstan-pure
      */
-    public function __construct(?array $codes = null, ?array $components = null, ?\DateTime $createdAt = null, ?string $encounterId = null, ?string $id = null, ?Interpretation $interpretation = null, ?\DateTime $issuedAt = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?\DateTime $observedAt = null, ?string $patientId = null, ?string $practitionerId = null, ?array $raw = null, ?PropertyHealthcareObservationReferenceRange $referenceRange = null, ?HealthcareObservationStatus $status = null, ?HealthcareObservationType $type = null, ?\DateTime $updatedAt = null, ?float $valueNumber = null, ?string $valueText = null, ?string $valueUnit = null)
+    public function __construct(?array $codes = null, ?array $components = null, ?\DateTime $createdAt = null, ?string $encounterId = null, ?string $id = null, ?Interpretation $interpretation = null, ?\DateTime $issuedAt = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?\DateTime $observedAt = null, ?string $patientId = null, ?string $practitionerId = null, ?array $raw = null, ?PropertyHealthcareObservationReferenceRange $referenceRange = null, ?HealthcareObservationStatus $status = null, ?HealthcareObservationType $type = null, ?\DateTime $updatedAt = null, ?float $valueNumber = null, ?string $valueText = null, ?string $valueUnit = null)
     {
         $this->codes = $codes;
         $this->components = $components;
@@ -241,6 +252,7 @@ class HealthcareObservation
         $this->id = $id;
         $this->interpretation = $interpretation;
         $this->issuedAt = $issuedAt;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->notes = $notes;

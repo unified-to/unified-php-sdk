@@ -122,6 +122,16 @@ class CommerceItem
     public ?string $locationId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceItem1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceItem1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $media
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CommerceItemMedia> $media
@@ -286,6 +296,7 @@ class CommerceItem
      * @param  ?bool  $isTaxable
      * @param  ?bool  $isVisible
      * @param  ?string  $locationId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceItem1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceItemMedia>  $media
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceMetadata>  $metadata
      * @param  ?string  $name
@@ -305,7 +316,7 @@ class CommerceItem
      * @param  ?\Unified\Unified_to\Models\Shared\WeightUnit  $weightUnit
      * @phpstan-pure
      */
-    public function __construct(?string $accountId = null, ?array $collections = null, ?\DateTime $createdAt = null, ?string $description = null, ?float $duration = null, ?string $globalCode = null, ?string $id = null, ?string $inventoryId = null, ?bool $isActive = null, ?bool $isFeatured = null, ?bool $isTaxable = null, ?bool $isVisible = null, ?string $locationId = null, ?array $media = null, ?array $metadata = null, ?string $name = null, ?array $prices = null, ?string $publicDescription = null, ?string $publicName = null, ?array $raw = null, ?bool $requiresShipping = null, ?string $slug = null, ?array $tags = null, ?string $taxrateId = null, ?float $totalStock = null, ?string $type = null, ?\DateTime $updatedAt = null, ?string $vendorName = null, ?float $weight = null, ?WeightUnit $weightUnit = null)
+    public function __construct(?string $accountId = null, ?array $collections = null, ?\DateTime $createdAt = null, ?string $description = null, ?float $duration = null, ?string $globalCode = null, ?string $id = null, ?string $inventoryId = null, ?bool $isActive = null, ?bool $isFeatured = null, ?bool $isTaxable = null, ?bool $isVisible = null, ?string $locationId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $media = null, ?array $metadata = null, ?string $name = null, ?array $prices = null, ?string $publicDescription = null, ?string $publicName = null, ?array $raw = null, ?bool $requiresShipping = null, ?string $slug = null, ?array $tags = null, ?string $taxrateId = null, ?float $totalStock = null, ?string $type = null, ?\DateTime $updatedAt = null, ?string $vendorName = null, ?float $weight = null, ?WeightUnit $weightUnit = null)
     {
         $this->accountId = $accountId;
         $this->collections = $collections;
@@ -320,6 +331,7 @@ class CommerceItem
         $this->isTaxable = $isTaxable;
         $this->isVisible = $isVisible;
         $this->locationId = $locationId;
+        $this->mapped = $mapped;
         $this->media = $media;
         $this->metadata = $metadata;
         $this->name = $name;

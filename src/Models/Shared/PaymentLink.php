@@ -115,6 +115,16 @@ class PaymentLink
     public ?array $lineitems = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PaymentLink1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PaymentLink1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PaymentMetadata> $metadata
@@ -182,6 +192,7 @@ class PaymentLink
      * @param  ?bool  $isActive
      * @param  ?bool  $isChargeableNow
      * @param  ?array<\Unified\Unified_to\Models\Shared\PaymentLineitem>  $lineitems
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PaymentLink1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PaymentMetadata>  $metadata
      * @param  ?string  $paymentId
      * @param  ?array<string, mixed>  $raw
@@ -190,7 +201,7 @@ class PaymentLink
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?float $amount = null, ?string $contactEmail = null, ?string $contactId = null, ?string $contactName = null, ?string $contactPhone = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?bool $isActive = null, ?bool $isChargeableNow = null, ?array $lineitems = null, ?array $metadata = null, ?string $paymentId = null, ?array $raw = null, ?string $successUrl = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?float $amount = null, ?string $contactEmail = null, ?string $contactId = null, ?string $contactName = null, ?string $contactPhone = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?bool $isActive = null, ?bool $isChargeableNow = null, ?array $lineitems = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $paymentId = null, ?array $raw = null, ?string $successUrl = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->amount = $amount;
         $this->contactEmail = $contactEmail;
@@ -204,6 +215,7 @@ class PaymentLink
         $this->isActive = $isActive;
         $this->isChargeableNow = $isChargeableNow;
         $this->lineitems = $lineitems;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->paymentId = $paymentId;
         $this->raw = $raw;

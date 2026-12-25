@@ -22,4 +22,5 @@ enum UpdateTaskCommentQueryParamFields: string
     case HasChildren = 'has_children';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

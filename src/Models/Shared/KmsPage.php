@@ -70,6 +70,16 @@ class KmsPage
     public ?bool $isActive = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\KmsPage1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\KmsPage1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\KmsPageMetadata> $metadata
@@ -149,6 +159,7 @@ class KmsPage
      * @param  ?bool  $hasChildren
      * @param  ?string  $id
      * @param  ?bool  $isActive
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\KmsPage1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\KmsPageMetadata>  $metadata
      * @param  ?string  $parentId
      * @param  ?array<string, mixed>  $raw
@@ -159,7 +170,7 @@ class KmsPage
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(KmsPageType $type, ?string $content = null, ?\DateTime $createdAt = null, ?string $downloadUrl = null, ?bool $hasChildren = null, ?string $id = null, ?bool $isActive = null, ?array $metadata = null, ?string $parentId = null, ?array $raw = null, ?string $spaceId = null, ?string $title = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?string $webUrl = null)
+    public function __construct(KmsPageType $type, ?string $content = null, ?\DateTime $createdAt = null, ?string $downloadUrl = null, ?bool $hasChildren = null, ?string $id = null, ?bool $isActive = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $parentId = null, ?array $raw = null, ?string $spaceId = null, ?string $title = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?string $webUrl = null)
     {
         $this->type = $type;
         $this->content = $content;
@@ -168,6 +179,7 @@ class KmsPage
         $this->hasChildren = $hasChildren;
         $this->id = $id;
         $this->isActive = $isActive;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->parentId = $parentId;
         $this->raw = $raw;

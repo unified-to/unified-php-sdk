@@ -46,6 +46,16 @@ class AdsAudience
     public ?bool $isReadOnly = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsAudience1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsAudience1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Customer lists: share of uploaded people the platform matched (0-100)
      *
      * @var ?float $matchRatePercent
@@ -177,6 +187,7 @@ class AdsAudience
      * @param  ?string  $description
      * @param  ?string  $id
      * @param  ?bool  $isReadOnly
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsAudience1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $matchRatePercent
      * @param  ?float  $membershipDurationDays
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
@@ -193,12 +204,13 @@ class AdsAudience
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?bool $isReadOnly = null, ?float $matchRatePercent = null, ?float $membershipDurationDays = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?array $raw = null, ?float $size = null, ?float $sizeMax = null, ?float $sizeMin = null, ?string $sourceAudienceId = null, ?AdsAudienceStatus $status = null, ?PropertyAdsAudienceTargeting $targeting = null, ?AdsAudienceType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?bool $isReadOnly = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $matchRatePercent = null, ?float $membershipDurationDays = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?array $raw = null, ?float $size = null, ?float $sizeMax = null, ?float $sizeMin = null, ?string $sourceAudienceId = null, ?AdsAudienceStatus $status = null, ?PropertyAdsAudienceTargeting $targeting = null, ?AdsAudienceType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->createdAt = $createdAt;
         $this->description = $description;
         $this->id = $id;
         $this->isReadOnly = $isReadOnly;
+        $this->mapped = $mapped;
         $this->matchRatePercent = $matchRatePercent;
         $this->membershipDurationDays = $membershipDurationDays;
         $this->metadata = $metadata;

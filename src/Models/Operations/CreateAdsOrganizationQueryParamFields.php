@@ -23,4 +23,5 @@ enum CreateAdsOrganizationQueryParamFields: string
     case Managers = 'managers';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

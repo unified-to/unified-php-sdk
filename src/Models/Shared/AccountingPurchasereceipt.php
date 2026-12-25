@@ -66,6 +66,16 @@ class AccountingPurchasereceipt
     public ?array $lineitems = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingPurchasereceipt1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingPurchasereceipt1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -161,6 +171,7 @@ class AccountingPurchasereceipt
      * @param  ?string  $currency
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingPurchasereceiptLineitem>  $lineitems
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingPurchasereceipt1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?string  $organizationId
@@ -173,7 +184,7 @@ class AccountingPurchasereceipt
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $attachments = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $id = null, ?array $lineitems = null, ?array $metadata = null, ?string $notes = null, ?string $organizationId = null, ?\DateTime $postedAt = null, ?string $purchaseorderId = null, ?array $raw = null, ?string $receiptNumber = null, ?AccountingPurchasereceiptStatus $status = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $attachments = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $id = null, ?array $lineitems = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $notes = null, ?string $organizationId = null, ?\DateTime $postedAt = null, ?string $purchaseorderId = null, ?array $raw = null, ?string $receiptNumber = null, ?AccountingPurchasereceiptStatus $status = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
     {
         $this->attachments = $attachments;
         $this->contactId = $contactId;
@@ -181,6 +192,7 @@ class AccountingPurchasereceipt
         $this->currency = $currency;
         $this->id = $id;
         $this->lineitems = $lineitems;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->organizationId = $organizationId;

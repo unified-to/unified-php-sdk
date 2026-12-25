@@ -142,6 +142,16 @@ class ShippingShipment
     public ?array $lineitems = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingShipment1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingShipment1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\ShippingMetadata> $metadata
@@ -407,6 +417,7 @@ class ShippingShipment
      * @param  ?bool  $isSignatureRequired
      * @param  ?string  $labelId
      * @param  ?array<\Unified\Unified_to\Models\Shared\ShippingShipmentLineitem>  $lineitems
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingShipment1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\ShippingMetadata>  $metadata
      * @param  ?string  $orderId
      * @param  ?string  $organizationId
@@ -436,7 +447,7 @@ class ShippingShipment
      * @param  ?string  $warehouseLocationName
      * @phpstan-pure
      */
-    public function __construct(?string $carrierId = null, ?string $carrierName = null, ?\DateTime $createdAt = null, ?PropertyShippingShipmentCustoms $customs = null, ?PropertyShippingShipmentFromAddress $fromAddress = null, ?string $id = null, ?PropertyShippingShipmentInsurance $insurance = null, ?bool $isAdultSignatureRequired = null, ?bool $isInternational = null, ?bool $isRateGuaranteed = null, ?bool $isReturn = null, ?bool $isSignatureRequired = null, ?string $labelId = null, ?array $lineitems = null, ?array $metadata = null, ?string $orderId = null, ?string $organizationId = null, ?string $originalShipmentId = null, ?array $packages = null, ?float $rateAmount = null, ?string $rateCurrency = null, ?float $rateEstimatedDays = null, ?\DateTime $rateEstimatedDeliveryAt = null, ?string $rateId = null, ?string $rateServiceName = null, ?array $raw = null, ?string $referenceNumber = null, ?PropertyShippingShipmentReturnAddress $returnAddress = null, ?string $returnAuthorizationNumber = null, ?string $returnReason = null, ?ReturnType $returnType = null, ?string $serviceCode = null, ?\DateTime $shippedAt = null, ?array $specialInstructions = null, ?ShippingShipmentStatus $status = null, ?PropertyShippingShipmentToAddress $toAddress = null, ?string $trackingId = null, ?string $trackingUrl = null, ?\DateTime $updatedAt = null, ?string $warehouseLocationId = null, ?string $warehouseLocationName = null)
+    public function __construct(?string $carrierId = null, ?string $carrierName = null, ?\DateTime $createdAt = null, ?PropertyShippingShipmentCustoms $customs = null, ?PropertyShippingShipmentFromAddress $fromAddress = null, ?string $id = null, ?PropertyShippingShipmentInsurance $insurance = null, ?bool $isAdultSignatureRequired = null, ?bool $isInternational = null, ?bool $isRateGuaranteed = null, ?bool $isReturn = null, ?bool $isSignatureRequired = null, ?string $labelId = null, ?array $lineitems = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $orderId = null, ?string $organizationId = null, ?string $originalShipmentId = null, ?array $packages = null, ?float $rateAmount = null, ?string $rateCurrency = null, ?float $rateEstimatedDays = null, ?\DateTime $rateEstimatedDeliveryAt = null, ?string $rateId = null, ?string $rateServiceName = null, ?array $raw = null, ?string $referenceNumber = null, ?PropertyShippingShipmentReturnAddress $returnAddress = null, ?string $returnAuthorizationNumber = null, ?string $returnReason = null, ?ReturnType $returnType = null, ?string $serviceCode = null, ?\DateTime $shippedAt = null, ?array $specialInstructions = null, ?ShippingShipmentStatus $status = null, ?PropertyShippingShipmentToAddress $toAddress = null, ?string $trackingId = null, ?string $trackingUrl = null, ?\DateTime $updatedAt = null, ?string $warehouseLocationId = null, ?string $warehouseLocationName = null)
     {
         $this->carrierId = $carrierId;
         $this->carrierName = $carrierName;
@@ -452,6 +463,7 @@ class ShippingShipment
         $this->isSignatureRequired = $isSignatureRequired;
         $this->labelId = $labelId;
         $this->lineitems = $lineitems;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->orderId = $orderId;
         $this->organizationId = $organizationId;

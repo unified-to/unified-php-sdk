@@ -128,6 +128,16 @@ class CrmLead
     public ?array $linkUrls = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CrmLead1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CrmLead1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Custom field values. Include only existing custom fields and only the ones being set; omit to leave them unchanged.
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CrmMetadata> $metadata
@@ -233,6 +243,7 @@ class CrmLead
      * @param  ?bool  $isActive
      * @param  ?string  $lastName
      * @param  ?array<string>  $linkUrls
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CrmLead1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CrmMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -245,7 +256,7 @@ class CrmLead
      * @param  ?array<string>  $vehicleIds
      * @phpstan-pure
      */
-    public function __construct(?array $unifiedPersonIds = null, ?PropertyCrmLeadAddress $address = null, ?string $companyId = null, ?string $companyName = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $creatorUserId = null, ?array $emails = null, ?string $firstName = null, ?string $id = null, ?bool $isActive = null, ?string $lastName = null, ?array $linkUrls = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $source = null, ?string $status = null, ?array $telephones = null, ?string $title = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?array $vehicleIds = null)
+    public function __construct(?array $unifiedPersonIds = null, ?PropertyCrmLeadAddress $address = null, ?string $companyId = null, ?string $companyName = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $creatorUserId = null, ?array $emails = null, ?string $firstName = null, ?string $id = null, ?bool $isActive = null, ?string $lastName = null, ?array $linkUrls = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $source = null, ?string $status = null, ?array $telephones = null, ?string $title = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?array $vehicleIds = null)
     {
         $this->unifiedPersonIds = $unifiedPersonIds;
         $this->address = $address;
@@ -260,6 +271,7 @@ class CrmLead
         $this->isActive = $isActive;
         $this->lastName = $lastName;
         $this->linkUrls = $linkUrls;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

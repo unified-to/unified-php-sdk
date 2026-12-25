@@ -166,6 +166,16 @@ class MarketingReport
     public ?string $listId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MarketingReport1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MarketingReport1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\MarketingMetadata> $metadata
@@ -293,6 +303,7 @@ class MarketingReport
      * @param  ?\DateTime  $lastOpenAt
      * @param  ?array<\Unified\Unified_to\Models\Shared\MarketingReportLink>  $links
      * @param  ?string  $listId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MarketingReport1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\MarketingMetadata>  $metadata
      * @param  ?float  $openRate
      * @param  ?float  $opensTotal
@@ -307,7 +318,7 @@ class MarketingReport
      * @param  ?float  $unsubscribed
      * @phpstan-pure
      */
-    public function __construct(?float $abuseReports = null, ?string $campaignId = null, ?float $clickRate = null, ?float $clicksTotal = null, ?float $emailsSent = null, ?\DateTime $endAt = null, ?float $forwardsCount = null, ?float $forwardsOpens = null, ?float $hardBounces = null, ?float $humanOpenRate = null, ?float $humanOpensTotal = null, ?float $humanUniqueOpens = null, ?string $id = null, ?\DateTime $lastClickAt = null, ?\DateTime $lastOpenAt = null, ?array $links = null, ?string $listId = null, ?array $metadata = null, ?float $openRate = null, ?float $opensTotal = null, ?array $raw = null, ?\DateTime $sentAt = null, ?float $softBounces = null, ?\DateTime $startAt = null, ?float $syntaxErrors = null, ?float $uniqueClicks = null, ?float $uniqueOpens = null, ?float $uniqueSubscriberClicks = null, ?float $unsubscribed = null)
+    public function __construct(?float $abuseReports = null, ?string $campaignId = null, ?float $clickRate = null, ?float $clicksTotal = null, ?float $emailsSent = null, ?\DateTime $endAt = null, ?float $forwardsCount = null, ?float $forwardsOpens = null, ?float $hardBounces = null, ?float $humanOpenRate = null, ?float $humanOpensTotal = null, ?float $humanUniqueOpens = null, ?string $id = null, ?\DateTime $lastClickAt = null, ?\DateTime $lastOpenAt = null, ?array $links = null, ?string $listId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?float $openRate = null, ?float $opensTotal = null, ?array $raw = null, ?\DateTime $sentAt = null, ?float $softBounces = null, ?\DateTime $startAt = null, ?float $syntaxErrors = null, ?float $uniqueClicks = null, ?float $uniqueOpens = null, ?float $uniqueSubscriberClicks = null, ?float $unsubscribed = null)
     {
         $this->abuseReports = $abuseReports;
         $this->campaignId = $campaignId;
@@ -326,6 +337,7 @@ class MarketingReport
         $this->lastOpenAt = $lastOpenAt;
         $this->links = $links;
         $this->listId = $listId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->openRate = $openRate;
         $this->opensTotal = $opensTotal;

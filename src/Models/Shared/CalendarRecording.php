@@ -56,6 +56,16 @@ class CalendarRecording
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarRecording1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarRecording1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $media
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CalendarRecordingMedia> $media
@@ -117,6 +127,7 @@ class CalendarRecording
      * @param  ?string  $eventId
      * @param  ?\DateTime  $expiresAt
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarRecording1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CalendarRecordingMedia>  $media
      * @param  ?array<\Unified\Unified_to\Models\Shared\CalendarMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
@@ -125,13 +136,14 @@ class CalendarRecording
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $eventId = null, ?\DateTime $expiresAt = null, ?string $id = null, ?array $media = null, ?array $metadata = null, ?array $raw = null, ?\DateTime $startAt = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
+    public function __construct(?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $eventId = null, ?\DateTime $expiresAt = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $media = null, ?array $metadata = null, ?array $raw = null, ?\DateTime $startAt = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
     {
         $this->createdAt = $createdAt;
         $this->endAt = $endAt;
         $this->eventId = $eventId;
         $this->expiresAt = $expiresAt;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->media = $media;
         $this->metadata = $metadata;
         $this->raw = $raw;

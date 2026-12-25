@@ -43,4 +43,5 @@ enum CreateAdsCampaignQueryParamFields: string
     case OptimizationScore = 'optimization_score';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

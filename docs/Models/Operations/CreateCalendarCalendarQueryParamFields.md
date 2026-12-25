@@ -14,3 +14,4 @@
 | `IsPrimary`   | is_primary    |
 | `Metadata`    | metadata      |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |

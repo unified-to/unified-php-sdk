@@ -85,6 +85,16 @@ class HealthcareImmunization
     public ?string $lotNumber = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareImmunization1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareImmunization1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata> $metadata
@@ -168,6 +178,7 @@ class HealthcareImmunization
      * @param  ?string  $id
      * @param  ?string  $locationId
      * @param  ?string  $lotNumber
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareImmunization1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $notes
@@ -178,7 +189,7 @@ class HealthcareImmunization
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $administeredAt = null, ?array $codes = null, ?\DateTime $createdAt = null, ?string $encounterId = null, ?\DateTime $expiresAt = null, ?string $id = null, ?string $locationId = null, ?string $lotNumber = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $patientId = null, ?string $practitionerId = null, ?array $raw = null, ?HealthcareImmunizationStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $administeredAt = null, ?array $codes = null, ?\DateTime $createdAt = null, ?string $encounterId = null, ?\DateTime $expiresAt = null, ?string $id = null, ?string $locationId = null, ?string $lotNumber = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $patientId = null, ?string $practitionerId = null, ?array $raw = null, ?HealthcareImmunizationStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->administeredAt = $administeredAt;
         $this->codes = $codes;
@@ -188,6 +199,7 @@ class HealthcareImmunization
         $this->id = $id;
         $this->locationId = $locationId;
         $this->lotNumber = $lotNumber;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->notes = $notes;

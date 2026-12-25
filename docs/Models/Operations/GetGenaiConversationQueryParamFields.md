@@ -15,3 +15,4 @@
 | `TokensUsed` | tokens_used  |
 | `Metadata`   | metadata     |
 | `Raw`        | raw          |
+| `Mapped`     | mapped       |

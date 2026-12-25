@@ -23,3 +23,4 @@
 | `IsRecurring`   | is_recurring    |
 | `Metadata`      | metadata        |
 | `Raw`           | raw             |
+| `Mapped`        | mapped          |

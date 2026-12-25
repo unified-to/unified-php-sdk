@@ -29,4 +29,5 @@ enum GetCommerceTableQueryParamFields: string
     case SalesorderIds = 'salesorder_ids';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

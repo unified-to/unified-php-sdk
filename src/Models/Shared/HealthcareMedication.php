@@ -94,6 +94,16 @@ class HealthcareMedication
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareMedication1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareMedication1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata> $metadata
@@ -205,6 +215,7 @@ class HealthcareMedication
      * @param  ?string  $encounterId
      * @param  ?\DateTime  $endAt
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareMedication1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $notes
@@ -218,7 +229,7 @@ class HealthcareMedication
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $authoredAt = null, ?array $codes = null, ?\DateTime $createdAt = null, ?string $dosage = null, ?float $doseNumber = null, ?string $doseUnit = null, ?string $encounterId = null, ?\DateTime $endAt = null, ?string $id = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $patientId = null, ?string $practitionerId = null, ?array $raw = null, ?float $refillCount = null, ?string $route = null, ?\DateTime $startAt = null, ?HealthcareMedicationStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $authoredAt = null, ?array $codes = null, ?\DateTime $createdAt = null, ?string $dosage = null, ?float $doseNumber = null, ?string $doseUnit = null, ?string $encounterId = null, ?\DateTime $endAt = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $patientId = null, ?string $practitionerId = null, ?array $raw = null, ?float $refillCount = null, ?string $route = null, ?\DateTime $startAt = null, ?HealthcareMedicationStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->authoredAt = $authoredAt;
         $this->codes = $codes;
@@ -229,6 +240,7 @@ class HealthcareMedication
         $this->encounterId = $encounterId;
         $this->endAt = $endAt;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->notes = $notes;

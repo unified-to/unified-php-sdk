@@ -27,4 +27,5 @@ enum UpdateAffiliateProgramQueryParamFields: string
     case Metrics = 'metrics';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

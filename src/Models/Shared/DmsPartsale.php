@@ -93,6 +93,16 @@ class DmsPartsale
     public ?array $lines = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsPartsale1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsPartsale1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\DmsMetadata> $metadata
@@ -245,6 +255,7 @@ class DmsPartsale
      * @param  ?float  $freightAmount
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\DmsPartline>  $lines
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsPartsale1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\DmsMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?string  $number
@@ -263,7 +274,7 @@ class DmsPartsale
      * @param  ?string  $vehicleId
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $closedAt = null, ?string $contactId = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $discountAmount = null, ?float $freightAmount = null, ?string $id = null, ?array $lines = null, ?array $metadata = null, ?string $notes = null, ?string $number = null, ?DmsPartsalePayType $payType = null, ?string $purchaseOrderNumber = null, ?array $raw = null, ?string $salespersonUserId = null, ?\DateTime $shippedAt = null, ?PropertyDmsPartsaleShippingAddress $shippingAddress = null, ?DmsPartsaleStatus $status = null, ?float $subtotalAmount = null, ?float $taxAmount = null, ?float $totalAmount = null, ?DmsPartsaleType $type = null, ?\DateTime $updatedAt = null, ?string $vehicleId = null)
+    public function __construct(?\DateTime $closedAt = null, ?string $contactId = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $discountAmount = null, ?float $freightAmount = null, ?string $id = null, ?array $lines = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $notes = null, ?string $number = null, ?DmsPartsalePayType $payType = null, ?string $purchaseOrderNumber = null, ?array $raw = null, ?string $salespersonUserId = null, ?\DateTime $shippedAt = null, ?PropertyDmsPartsaleShippingAddress $shippingAddress = null, ?DmsPartsaleStatus $status = null, ?float $subtotalAmount = null, ?float $taxAmount = null, ?float $totalAmount = null, ?DmsPartsaleType $type = null, ?\DateTime $updatedAt = null, ?string $vehicleId = null)
     {
         $this->closedAt = $closedAt;
         $this->contactId = $contactId;
@@ -274,6 +285,7 @@ class DmsPartsale
         $this->freightAmount = $freightAmount;
         $this->id = $id;
         $this->lines = $lines;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->number = $number;

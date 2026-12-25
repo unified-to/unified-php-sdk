@@ -205,6 +205,16 @@ class PropertyListing
     public ?float $longitude = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyListing1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyListing1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * maximum length of stay, in nights
      *
      * @var ?float $maxNights
@@ -366,6 +376,7 @@ class PropertyListing
      * @param  ?bool  $isActive
      * @param  ?float  $latitude
      * @param  ?float  $longitude
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyListing1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $maxNights
      * @param  ?float  $maxOccupancy
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata>  $metadata
@@ -383,7 +394,7 @@ class PropertyListing
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?PropertyPropertyListingAddress $address = null, ?array $amenities = null, ?float $bathrooms = null, ?float $bedrooms = null, ?float $beds = null, ?string $cancellationPolicy = null, ?array $channels = null, ?string $checkInEndTime = null, ?string $checkInStartTime = null, ?string $checkOutTime = null, ?float $cleaningFeeAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $houseRules = null, ?string $id = null, ?array $imageUrls = null, ?string $internalName = null, ?bool $isActive = null, ?float $latitude = null, ?float $longitude = null, ?float $maxNights = null, ?float $maxOccupancy = null, ?array $metadata = null, ?float $minNights = null, ?string $name = null, ?array $ownerUserIds = null, ?float $rating = null, ?array $raw = null, ?float $reviewCount = null, ?float $startPriceAmount = null, ?string $timezone = null, ?PropertyListingType $type = null, ?array $unittypeIds = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
+    public function __construct(?PropertyPropertyListingAddress $address = null, ?array $amenities = null, ?float $bathrooms = null, ?float $bedrooms = null, ?float $beds = null, ?string $cancellationPolicy = null, ?array $channels = null, ?string $checkInEndTime = null, ?string $checkInStartTime = null, ?string $checkOutTime = null, ?float $cleaningFeeAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $houseRules = null, ?string $id = null, ?array $imageUrls = null, ?string $internalName = null, ?bool $isActive = null, ?float $latitude = null, ?float $longitude = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $maxNights = null, ?float $maxOccupancy = null, ?array $metadata = null, ?float $minNights = null, ?string $name = null, ?array $ownerUserIds = null, ?float $rating = null, ?array $raw = null, ?float $reviewCount = null, ?float $startPriceAmount = null, ?string $timezone = null, ?PropertyListingType $type = null, ?array $unittypeIds = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
     {
         $this->address = $address;
         $this->amenities = $amenities;
@@ -406,6 +417,7 @@ class PropertyListing
         $this->isActive = $isActive;
         $this->latitude = $latitude;
         $this->longitude = $longitude;
+        $this->mapped = $mapped;
         $this->maxNights = $maxNights;
         $this->maxOccupancy = $maxOccupancy;
         $this->metadata = $metadata;

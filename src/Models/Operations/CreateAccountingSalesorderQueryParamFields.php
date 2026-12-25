@@ -47,4 +47,5 @@ enum CreateAccountingSalesorderQueryParamFields: string
     case PaidAmount = 'paid_amount';
     case BalanceAmount = 'balance_amount';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

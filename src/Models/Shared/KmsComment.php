@@ -46,6 +46,16 @@ class KmsComment
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\KmsComment1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\KmsComment1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\KmsPageMetadata> $metadata
@@ -114,6 +124,7 @@ class KmsComment
      * @param  ?\Unified\Unified_to\Models\Shared\KmsCommentContentType  $contentType
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\KmsComment1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\KmsPageMetadata>  $metadata
      * @param  ?string  $pageId
      * @param  ?string  $parentId
@@ -123,12 +134,13 @@ class KmsComment
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?string $content = null, ?KmsCommentContentType $contentType = null, ?\DateTime $createdAt = null, ?string $id = null, ?array $metadata = null, ?string $pageId = null, ?string $parentId = null, ?array $raw = null, ?KmsCommentType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?string $content = null, ?KmsCommentContentType $contentType = null, ?\DateTime $createdAt = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $pageId = null, ?string $parentId = null, ?array $raw = null, ?KmsCommentType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->content = $content;
         $this->contentType = $contentType;
         $this->createdAt = $createdAt;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->pageId = $pageId;
         $this->parentId = $parentId;

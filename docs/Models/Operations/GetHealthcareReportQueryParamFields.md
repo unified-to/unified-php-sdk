@@ -21,3 +21,4 @@
 | `IssuedAt`        | issued_at         |
 | `Metadata`        | metadata          |
 | `Raw`             | raw               |
+| `Mapped`          | mapped            |

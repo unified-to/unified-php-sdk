@@ -29,6 +29,16 @@ class AdsPromoted
     public AdsPromotedType $type;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsPromoted1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsPromoted1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AdsMetadata> $metadata
@@ -59,15 +69,17 @@ class AdsPromoted
     /**
      * @param  string  $id
      * @param  \Unified\Unified_to\Models\Shared\AdsPromotedType  $type
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsPromoted1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
      * @phpstan-pure
      */
-    public function __construct(string $id, AdsPromotedType $type, ?array $metadata = null, ?string $name = null, ?array $raw = null)
+    public function __construct(string $id, AdsPromotedType $type, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null)
     {
         $this->id = $id;
         $this->type = $type;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

@@ -28,4 +28,5 @@ enum ListAccountingProfitlossesQueryParamFields: string
     case CostOfGoodsSoldSections = 'cost_of_goods_sold_sections';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -33,5 +33,6 @@ enum CreateCrmLeadQueryParamFields: string
     case Metadata = 'metadata';
     case VehicleIds = 'vehicle_ids';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case UnifiedPersonIds = '__unified_person_ids';
 }

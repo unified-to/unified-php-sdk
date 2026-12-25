@@ -65,6 +65,16 @@ class PlmDocument
     public ?string $lifecycleState = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PlmDocument1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PlmDocument1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Vendor ID shared by every revision of the same document; not a unified object
      *
      * @var ?string $masterIdentifier
@@ -189,6 +199,7 @@ class PlmDocument
      * @param  ?array<string>  $fileIds
      * @param  ?string  $id
      * @param  ?string  $lifecycleState
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PlmDocument1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $masterIdentifier
      * @param  ?array<\Unified\Unified_to\Models\Shared\PlmMetadata>  $metadata
      * @param  ?string  $name
@@ -204,7 +215,7 @@ class PlmDocument
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?string $categoryId = null, ?\DateTime $createdAt = null, ?string $description = null, ?array $fileIds = null, ?string $id = null, ?string $lifecycleState = null, ?string $masterIdentifier = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?string $originalType = null, ?array $partIds = null, ?array $raw = null, ?string $revision = null, ?PlmDocumentStatus $status = null, ?PlmDocumentType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null)
+    public function __construct(?string $categoryId = null, ?\DateTime $createdAt = null, ?string $description = null, ?array $fileIds = null, ?string $id = null, ?string $lifecycleState = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $masterIdentifier = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?string $originalType = null, ?array $partIds = null, ?array $raw = null, ?string $revision = null, ?PlmDocumentStatus $status = null, ?PlmDocumentType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null)
     {
         $this->categoryId = $categoryId;
         $this->createdAt = $createdAt;
@@ -212,6 +223,7 @@ class PlmDocument
         $this->fileIds = $fileIds;
         $this->id = $id;
         $this->lifecycleState = $lifecycleState;
+        $this->mapped = $mapped;
         $this->masterIdentifier = $masterIdentifier;
         $this->metadata = $metadata;
         $this->name = $name;

@@ -75,6 +75,16 @@ class HealthcareAppointment
     public ?string $locationId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareAppointment1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareAppointment1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Join link for a telehealth/virtual visit
      *
      * @var ?string $meetingUrl
@@ -197,6 +207,7 @@ class HealthcareAppointment
      * @param  ?string  $id
      * @param  ?bool  $isVirtual
      * @param  ?string  $locationId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareAppointment1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $meetingUrl
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $notes
@@ -211,7 +222,7 @@ class HealthcareAppointment
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $cancellationReason = null, ?\DateTime $createdAt = null, ?string $description = null, ?\DateTime $endAt = null, ?string $id = null, ?bool $isVirtual = null, ?string $locationId = null, ?string $meetingUrl = null, ?array $metadata = null, ?string $notes = null, ?string $patientId = null, ?array $practitionerIds = null, ?array $raw = null, ?array $reasons = null, ?array $serviceTypes = null, ?array $slotIds = null, ?\DateTime $startAt = null, ?HealthcareAppointmentStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $cancellationReason = null, ?\DateTime $createdAt = null, ?string $description = null, ?\DateTime $endAt = null, ?string $id = null, ?bool $isVirtual = null, ?string $locationId = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $meetingUrl = null, ?array $metadata = null, ?string $notes = null, ?string $patientId = null, ?array $practitionerIds = null, ?array $raw = null, ?array $reasons = null, ?array $serviceTypes = null, ?array $slotIds = null, ?\DateTime $startAt = null, ?HealthcareAppointmentStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->cancellationReason = $cancellationReason;
         $this->createdAt = $createdAt;
@@ -220,6 +231,7 @@ class HealthcareAppointment
         $this->id = $id;
         $this->isVirtual = $isVirtual;
         $this->locationId = $locationId;
+        $this->mapped = $mapped;
         $this->meetingUrl = $meetingUrl;
         $this->metadata = $metadata;
         $this->notes = $notes;

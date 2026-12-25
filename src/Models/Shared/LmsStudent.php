@@ -82,6 +82,16 @@ class LmsStudent
     public ?string $lastName = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsStudent1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsStudent1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\LmsMetadata> $metadata
@@ -137,6 +147,7 @@ class LmsStudent
      * @param  ?string  $id
      * @param  ?string  $imageUrl
      * @param  ?string  $lastName
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsStudent1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\LmsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -144,7 +155,7 @@ class LmsStudent
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $unifiedPersonIds = null, ?PropertyLmsStudentAddress $address = null, ?\DateTime $createdAt = null, ?array $emails = null, ?string $firstName = null, ?string $id = null, ?string $imageUrl = null, ?string $lastName = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?array $telephones = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $unifiedPersonIds = null, ?PropertyLmsStudentAddress $address = null, ?\DateTime $createdAt = null, ?array $emails = null, ?string $firstName = null, ?string $id = null, ?string $imageUrl = null, ?string $lastName = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?array $telephones = null, ?\DateTime $updatedAt = null)
     {
         $this->unifiedPersonIds = $unifiedPersonIds;
         $this->address = $address;
@@ -154,6 +165,7 @@ class LmsStudent
         $this->id = $id;
         $this->imageUrl = $imageUrl;
         $this->lastName = $lastName;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

@@ -18,3 +18,4 @@
 | `IsEnabled`     | is_enabled      |
 | `Metadata`      | metadata        |
 | `Raw`           | raw             |
+| `Mapped`        | mapped          |

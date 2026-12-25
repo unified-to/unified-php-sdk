@@ -113,6 +113,16 @@ class TaskTask
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\TaskTask1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\TaskTask1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\TaskMetadata> $metadata
@@ -282,6 +292,7 @@ class TaskTask
      * @param  ?array<string>  $groupIds
      * @param  ?bool  $hasChildren
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\TaskTask1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\TaskMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $notes
@@ -302,7 +313,7 @@ class TaskTask
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?array $assignedUserIds = null, ?array $attachmentIds = null, ?\DateTime $completedAt = null, ?\DateTime $createdAt = null, ?string $creatorUserId = null, ?\DateTime $dueAt = null, ?\DateTime $endAt = null, ?array $followerUserIds = null, ?array $groupIds = null, ?bool $hasChildren = null, ?string $id = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $originalStatus = null, ?string $parentId = null, ?string $priority = null, ?float $progress = null, ?string $projectId = null, ?array $raw = null, ?\DateTime $startAt = null, ?TaskTaskStatus $status = null, ?float $storyPoints = null, ?array $tags = null, ?float $timeSpent = null, ?string $timeSpentUnit = null, ?string $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?array $assignedUserIds = null, ?array $attachmentIds = null, ?\DateTime $completedAt = null, ?\DateTime $createdAt = null, ?string $creatorUserId = null, ?\DateTime $dueAt = null, ?\DateTime $endAt = null, ?array $followerUserIds = null, ?array $groupIds = null, ?bool $hasChildren = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $originalStatus = null, ?string $parentId = null, ?string $priority = null, ?float $progress = null, ?string $projectId = null, ?array $raw = null, ?\DateTime $startAt = null, ?TaskTaskStatus $status = null, ?float $storyPoints = null, ?array $tags = null, ?float $timeSpent = null, ?string $timeSpentUnit = null, ?string $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->assignedUserIds = $assignedUserIds;
         $this->attachmentIds = $attachmentIds;
@@ -315,6 +326,7 @@ class TaskTask
         $this->groupIds = $groupIds;
         $this->hasChildren = $hasChildren;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->notes = $notes;

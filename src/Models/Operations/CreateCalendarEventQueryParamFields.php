@@ -38,4 +38,5 @@ enum CreateCalendarEventQueryParamFields: string
     case Metadata = 'metadata';
     case Rooms = 'rooms';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

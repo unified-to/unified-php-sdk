@@ -19,3 +19,4 @@
 | `TenderType`  | tender_type   |
 | `Metadata`    | metadata      |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |

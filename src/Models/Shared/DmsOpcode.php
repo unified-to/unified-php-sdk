@@ -109,6 +109,16 @@ class DmsOpcode
     public ?string $make = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsOpcode1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsOpcode1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\DmsMetadata> $metadata
@@ -205,6 +215,7 @@ class DmsOpcode
      * @param  ?bool  $isActive
      * @param  ?float  $laborRateAmount
      * @param  ?string  $make
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsOpcode1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\DmsMetadata>  $metadata
      * @param  ?string  $oemCode
      * @param  ?array<\Unified\Unified_to\Models\Shared\DmsPartline>  $parts
@@ -216,7 +227,7 @@ class DmsOpcode
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $category = null, ?string $code = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?float $estimatedHours = null, ?float $flatRateHours = null, ?string $id = null, ?bool $isActive = null, ?float $laborRateAmount = null, ?string $make = null, ?array $metadata = null, ?string $oemCode = null, ?array $parts = null, ?DmsOpcodePayType $payType = null, ?float $priceAmount = null, ?array $raw = null, ?string $skillCode = null, ?DmsOpcodeType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $category = null, ?string $code = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?float $estimatedHours = null, ?float $flatRateHours = null, ?string $id = null, ?bool $isActive = null, ?float $laborRateAmount = null, ?string $make = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $oemCode = null, ?array $parts = null, ?DmsOpcodePayType $payType = null, ?float $priceAmount = null, ?array $raw = null, ?string $skillCode = null, ?DmsOpcodeType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->category = $category;
         $this->code = $code;
@@ -229,6 +240,7 @@ class DmsOpcode
         $this->isActive = $isActive;
         $this->laborRateAmount = $laborRateAmount;
         $this->make = $make;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->oemCode = $oemCode;
         $this->parts = $parts;

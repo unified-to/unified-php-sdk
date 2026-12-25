@@ -34,3 +34,4 @@
 | `StoryPoints`     | story_points      |
 | `OriginalStatus`  | original_status   |
 | `Raw`             | raw               |
+| `Mapped`          | mapped            |

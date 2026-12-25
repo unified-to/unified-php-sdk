@@ -30,4 +30,5 @@ enum ListLegalExpensesQueryParamFields: string
     case ExpenseCode = 'expense_code';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -25,4 +25,5 @@ enum ListPaymentRefundsQueryParamFields: string
     case TenderType = 'tender_type';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

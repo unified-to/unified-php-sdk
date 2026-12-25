@@ -267,6 +267,16 @@ class PropertyAdsReportMetricsGroup
     public ?string $languageLocale = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroup1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroup1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AdsMetadata> $metadata
@@ -432,6 +442,7 @@ class PropertyAdsReportMetricsGroup
      * @param  ?string  $id
      * @param  ?string  $insertionorderId
      * @param  ?string  $languageLocale
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroup1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsGroupOptimizationGoal  $optimizationGoal
@@ -449,7 +460,7 @@ class PropertyAdsReportMetricsGroup
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $beneficiaryName = null, ?float $bidAmount = null, ?PropertyAdsReportMetricsGroupBidStrategy $bidStrategy = null, ?PropertyAdsReportMetricsGroupBillingEvent $billingEvent = null, ?PropertyAdsReportMetricsGroupBudgetAllocationType $budgetAllocationType = null, ?float $budgetAmount = null, ?float $budgetMaxAmount = null, ?PropertyAdsReportMetricsGroupBudgetPeriod $budgetPeriod = null, ?PropertyAdsReportMetricsGroupBudgetUnit $budgetUnit = null, ?string $campaignId = null, ?array $conversionTracking = null, ?PropertyAdsReportMetricsGroupCostType $costType = null, ?\DateTime $createdAt = null, ?array $creativeIds = null, ?PropertyAdsReportMetricsGroupCreativeSelection $creativeSelection = null, ?array $creativeSizes = null, ?string $currency = null, ?PropertyAdsReportMetricsGroupDeliveryGoal $deliveryGoal = null, ?PropertyAdsReportMetricsGroupDeliveryType $deliveryType = null, ?PropertyAdsReportMetricsGroupDestinationType $destinationType = null, ?PropertyAdsReportMetricsGroupEffectiveStatus $effectiveStatus = null, ?\DateTime $endAt = null, ?string $finalUrl = null, ?PropertyAdsReportMetricsGroupFrequencyCap $frequencyCap = null, ?bool $hasEuPoliticalAds = null, ?string $id = null, ?string $insertionorderId = null, ?string $languageLocale = null, ?array $metadata = null, ?string $name = null, ?PropertyAdsReportMetricsGroupOptimizationGoal $optimizationGoal = null, ?string $organizationId = null, ?PropertyAdsReportMetricsGroupPacing $pacing = null, ?string $parentId = null, ?string $payerName = null, ?float $priority = null, ?array $promoted = null, ?array $raw = null, ?\DateTime $startAt = null, ?PropertyAdsReportMetricsGroupStatus $status = null, ?PropertyAdsReportMetricsGroupTargeting $targeting = null, ?PropertyAdsReportMetricsGroupType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $beneficiaryName = null, ?float $bidAmount = null, ?PropertyAdsReportMetricsGroupBidStrategy $bidStrategy = null, ?PropertyAdsReportMetricsGroupBillingEvent $billingEvent = null, ?PropertyAdsReportMetricsGroupBudgetAllocationType $budgetAllocationType = null, ?float $budgetAmount = null, ?float $budgetMaxAmount = null, ?PropertyAdsReportMetricsGroupBudgetPeriod $budgetPeriod = null, ?PropertyAdsReportMetricsGroupBudgetUnit $budgetUnit = null, ?string $campaignId = null, ?array $conversionTracking = null, ?PropertyAdsReportMetricsGroupCostType $costType = null, ?\DateTime $createdAt = null, ?array $creativeIds = null, ?PropertyAdsReportMetricsGroupCreativeSelection $creativeSelection = null, ?array $creativeSizes = null, ?string $currency = null, ?PropertyAdsReportMetricsGroupDeliveryGoal $deliveryGoal = null, ?PropertyAdsReportMetricsGroupDeliveryType $deliveryType = null, ?PropertyAdsReportMetricsGroupDestinationType $destinationType = null, ?PropertyAdsReportMetricsGroupEffectiveStatus $effectiveStatus = null, ?\DateTime $endAt = null, ?string $finalUrl = null, ?PropertyAdsReportMetricsGroupFrequencyCap $frequencyCap = null, ?bool $hasEuPoliticalAds = null, ?string $id = null, ?string $insertionorderId = null, ?string $languageLocale = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?PropertyAdsReportMetricsGroupOptimizationGoal $optimizationGoal = null, ?string $organizationId = null, ?PropertyAdsReportMetricsGroupPacing $pacing = null, ?string $parentId = null, ?string $payerName = null, ?float $priority = null, ?array $promoted = null, ?array $raw = null, ?\DateTime $startAt = null, ?PropertyAdsReportMetricsGroupStatus $status = null, ?PropertyAdsReportMetricsGroupTargeting $targeting = null, ?PropertyAdsReportMetricsGroupType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->beneficiaryName = $beneficiaryName;
         $this->bidAmount = $bidAmount;
@@ -479,6 +490,7 @@ class PropertyAdsReportMetricsGroup
         $this->id = $id;
         $this->insertionorderId = $insertionorderId;
         $this->languageLocale = $languageLocale;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->optimizationGoal = $optimizationGoal;

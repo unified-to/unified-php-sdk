@@ -30,4 +30,5 @@ enum ListPerformanceGoalsQueryParamFields: string
     case Milestones = 'milestones';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

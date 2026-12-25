@@ -117,6 +117,16 @@ class CalendarEvent
     public ?string $location = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarEvent1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarEvent1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * pointer to Legal Matter
      *
      * @var ?string $matterId
@@ -263,6 +273,7 @@ class CalendarEvent
      * @param  ?bool  $isFree
      * @param  ?bool  $isPrivate
      * @param  ?string  $location
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarEvent1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $matterId
      * @param  ?array<\Unified\Unified_to\Models\Shared\CalendarMetadata>  $metadata
      * @param  ?string  $notes
@@ -280,7 +291,7 @@ class CalendarEvent
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?array $attachments = null, ?array $attendees = null, ?string $calendarId = null, ?array $conference = null, ?string $createdAt = null, ?string $endAt = null, ?bool $hasConference = null, ?string $id = null, ?bool $isAllDay = null, ?bool $isFree = null, ?bool $isPrivate = null, ?string $location = null, ?string $matterId = null, ?array $metadata = null, ?string $notes = null, ?PropertyCalendarEventOrganizer $organizer = null, ?array $raw = null, ?array $recurrence = null, ?string $recurringEventId = null, ?array $rooms = null, ?bool $sendNotifications = null, ?string $startAt = null, ?CalendarEventStatus $status = null, ?string $subject = null, ?string $timezone = null, ?string $updatedAt = null, ?string $webUrl = null)
+    public function __construct(?array $attachments = null, ?array $attendees = null, ?string $calendarId = null, ?array $conference = null, ?string $createdAt = null, ?string $endAt = null, ?bool $hasConference = null, ?string $id = null, ?bool $isAllDay = null, ?bool $isFree = null, ?bool $isPrivate = null, ?string $location = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $matterId = null, ?array $metadata = null, ?string $notes = null, ?PropertyCalendarEventOrganizer $organizer = null, ?array $raw = null, ?array $recurrence = null, ?string $recurringEventId = null, ?array $rooms = null, ?bool $sendNotifications = null, ?string $startAt = null, ?CalendarEventStatus $status = null, ?string $subject = null, ?string $timezone = null, ?string $updatedAt = null, ?string $webUrl = null)
     {
         $this->attachments = $attachments;
         $this->attendees = $attendees;
@@ -294,6 +305,7 @@ class CalendarEvent
         $this->isFree = $isFree;
         $this->isPrivate = $isPrivate;
         $this->location = $location;
+        $this->mapped = $mapped;
         $this->matterId = $matterId;
         $this->metadata = $metadata;
         $this->notes = $notes;

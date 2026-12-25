@@ -86,6 +86,16 @@ class MarketingMember
     public ?array $listIds = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MarketingMember1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MarketingMember1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\MarketingMetadata> $metadata
@@ -151,6 +161,7 @@ class MarketingMember
      * @param  ?string  $id
      * @param  ?string  $lastName
      * @param  ?array<string>  $listIds
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MarketingMember1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\MarketingMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -159,7 +170,7 @@ class MarketingMember
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $unifiedPersonIds = null, ?string $company = null, ?\DateTime $createdAt = null, ?array $emails = null, ?string $firstName = null, ?string $id = null, ?string $lastName = null, ?array $listIds = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?MarketingMemberStatus $status = null, ?array $tags = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $unifiedPersonIds = null, ?string $company = null, ?\DateTime $createdAt = null, ?array $emails = null, ?string $firstName = null, ?string $id = null, ?string $lastName = null, ?array $listIds = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?MarketingMemberStatus $status = null, ?array $tags = null, ?\DateTime $updatedAt = null)
     {
         $this->unifiedPersonIds = $unifiedPersonIds;
         $this->company = $company;
@@ -169,6 +180,7 @@ class MarketingMember
         $this->id = $id;
         $this->lastName = $lastName;
         $this->listIds = $listIds;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

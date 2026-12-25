@@ -31,3 +31,4 @@
 | `ResponseSource`            | response_source             |
 | `Metadata`                  | metadata                    |
 | `Raw`                       | raw                         |
+| `Mapped`                    | mapped                      |

@@ -38,4 +38,5 @@ enum GetQmsIssueQueryParamFields: string
     case Url = 'url';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

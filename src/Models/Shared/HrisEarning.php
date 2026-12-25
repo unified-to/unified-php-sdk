@@ -82,6 +82,16 @@ class HrisEarning
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisEarning1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisEarning1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisMetadata> $metadata
@@ -190,6 +200,7 @@ class HrisEarning
      * @param  ?\Unified\Unified_to\Models\Shared\HrisEarningFrequency  $frequency
      * @param  ?float  $hours
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisEarning1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?string  $paycodeId
@@ -203,7 +214,7 @@ class HrisEarning
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?float $amount = null, ?string $companyId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?HrisEarningFrequency $frequency = null, ?float $hours = null, ?string $id = null, ?array $metadata = null, ?string $notes = null, ?string $paycodeId = null, ?string $payrollId = null, ?string $payslipId = null, ?float $rateAmount = null, ?array $raw = null, ?\DateTime $startAt = null, ?HrisEarningStatus $status = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?float $amount = null, ?string $companyId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?HrisEarningFrequency $frequency = null, ?float $hours = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $notes = null, ?string $paycodeId = null, ?string $payrollId = null, ?string $payslipId = null, ?float $rateAmount = null, ?array $raw = null, ?\DateTime $startAt = null, ?HrisEarningStatus $status = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->amount = $amount;
         $this->companyId = $companyId;
@@ -213,6 +224,7 @@ class HrisEarning
         $this->frequency = $frequency;
         $this->hours = $hours;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->paycodeId = $paycodeId;

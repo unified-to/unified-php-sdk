@@ -67,6 +67,16 @@ class HealthcareReport
     public ?\DateTime $issuedAt = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareReport1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareReport1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata> $metadata
@@ -169,6 +179,7 @@ class HealthcareReport
      * @param  ?string  $encounterId
      * @param  ?string  $id
      * @param  ?\DateTime  $issuedAt
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareReport1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string>  $observationIds
@@ -181,7 +192,7 @@ class HealthcareReport
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $codes = null, ?string $conclusion = null, ?\DateTime $createdAt = null, ?string $encounterId = null, ?string $id = null, ?\DateTime $issuedAt = null, ?array $metadata = null, ?string $name = null, ?array $observationIds = null, ?\DateTime $observedAt = null, ?string $patientId = null, ?array $practitionerIds = null, ?array $raw = null, ?HealthcareReportStatus $status = null, ?HealthcareReportType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $codes = null, ?string $conclusion = null, ?\DateTime $createdAt = null, ?string $encounterId = null, ?string $id = null, ?\DateTime $issuedAt = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $observationIds = null, ?\DateTime $observedAt = null, ?string $patientId = null, ?array $practitionerIds = null, ?array $raw = null, ?HealthcareReportStatus $status = null, ?HealthcareReportType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->codes = $codes;
         $this->conclusion = $conclusion;
@@ -189,6 +200,7 @@ class HealthcareReport
         $this->encounterId = $encounterId;
         $this->id = $id;
         $this->issuedAt = $issuedAt;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->observationIds = $observationIds;

@@ -23,3 +23,4 @@
 | `MaxNights`          | max_nights           |
 | `Metadata`           | metadata             |
 | `Raw`                | raw                  |
+| `Mapped`             | mapped               |

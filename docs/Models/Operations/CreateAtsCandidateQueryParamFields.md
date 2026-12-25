@@ -36,4 +36,5 @@
 | `IsPrivate`          | is_private           |
 | `HasDoNotContact`    | has_do_not_contact   |
 | `Raw`                | raw                  |
+| `Mapped`             | mapped               |
 | `UnifiedPersonIds`   | __unified_person_ids |

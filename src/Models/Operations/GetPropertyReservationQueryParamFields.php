@@ -44,4 +44,5 @@ enum GetPropertyReservationQueryParamFields: string
     case RateplanIds = 'rateplan_ids';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

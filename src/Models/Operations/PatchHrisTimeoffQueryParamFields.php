@@ -31,4 +31,5 @@ enum PatchHrisTimeoffQueryParamFields: string
     case Attachments = 'attachments';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

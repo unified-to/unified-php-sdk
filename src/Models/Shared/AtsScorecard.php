@@ -77,6 +77,16 @@ class AtsScorecard
     public ?string $jobId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsScorecard1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsScorecard1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AtsMetadata> $metadata
@@ -133,6 +143,7 @@ class AtsScorecard
      * @param  ?string  $interviewId
      * @param  ?string  $interviewerId
      * @param  ?string  $jobId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsScorecard1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AtsMetadata>  $metadata
      * @param  ?array<\Unified\Unified_to\Models\Shared\AtsScorecardQuestion>  $questions
      * @param  ?array<string, mixed>  $raw
@@ -140,7 +151,7 @@ class AtsScorecard
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $applicationId = null, ?string $candidateId = null, ?string $comment = null, ?\DateTime $createdAt = null, ?string $id = null, ?string $interviewId = null, ?string $interviewerId = null, ?string $jobId = null, ?array $metadata = null, ?array $questions = null, ?array $raw = null, ?Recommendation $recommendation = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $applicationId = null, ?string $candidateId = null, ?string $comment = null, ?\DateTime $createdAt = null, ?string $id = null, ?string $interviewId = null, ?string $interviewerId = null, ?string $jobId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $questions = null, ?array $raw = null, ?Recommendation $recommendation = null, ?\DateTime $updatedAt = null)
     {
         $this->applicationId = $applicationId;
         $this->candidateId = $candidateId;
@@ -150,6 +161,7 @@ class AtsScorecard
         $this->interviewId = $interviewId;
         $this->interviewerId = $interviewerId;
         $this->jobId = $jobId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->questions = $questions;
         $this->raw = $raw;

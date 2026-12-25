@@ -18,3 +18,4 @@
 | `Fees`         | fees           |
 | `LogoUrl`      | logo_url       |
 | `Raw`          | raw            |
+| `Mapped`       | mapped         |

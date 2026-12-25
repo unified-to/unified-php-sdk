@@ -14,3 +14,4 @@
 | `AudienceCountMax` | audience_count_max |
 | `Metadata`         | metadata           |
 | `Raw`              | raw                |
+| `Mapped`           | mapped             |

@@ -141,6 +141,16 @@ class PropertyUnit
     public ?bool $isAvailable = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyUnit1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyUnit1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * the market rent per month
      *
      * @var ?float $marketRentAmount
@@ -230,6 +240,7 @@ class PropertyUnit
      * @param  ?string  $id
      * @param  ?array<string>  $imageUrls
      * @param  ?bool  $isAvailable
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyUnit1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $marketRentAmount
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata>  $metadata
      * @param  ?string  $name
@@ -240,7 +251,7 @@ class PropertyUnit
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?PropertyPropertyUnitAddress $address = null, ?array $amenities = null, ?\DateTime $availableAt = null, ?float $bathrooms = null, ?float $bedrooms = null, ?string $buildingId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $depositAmount = null, ?string $description = null, ?string $floor = null, ?string $id = null, ?array $imageUrls = null, ?bool $isAvailable = null, ?float $marketRentAmount = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?float $squareFeet = null, ?PropertyUnitStatus $status = null, ?string $unittypeId = null, ?\DateTime $updatedAt = null)
+    public function __construct(?PropertyPropertyUnitAddress $address = null, ?array $amenities = null, ?\DateTime $availableAt = null, ?float $bathrooms = null, ?float $bedrooms = null, ?string $buildingId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $depositAmount = null, ?string $description = null, ?string $floor = null, ?string $id = null, ?array $imageUrls = null, ?bool $isAvailable = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $marketRentAmount = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?float $squareFeet = null, ?PropertyUnitStatus $status = null, ?string $unittypeId = null, ?\DateTime $updatedAt = null)
     {
         $this->address = $address;
         $this->amenities = $amenities;
@@ -256,6 +267,7 @@ class PropertyUnit
         $this->id = $id;
         $this->imageUrls = $imageUrls;
         $this->isAvailable = $isAvailable;
+        $this->mapped = $mapped;
         $this->marketRentAmount = $marketRentAmount;
         $this->metadata = $metadata;
         $this->name = $name;

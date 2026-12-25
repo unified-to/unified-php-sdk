@@ -12,3 +12,4 @@
 | `Description` | description   |
 | `Version`     | version       |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |

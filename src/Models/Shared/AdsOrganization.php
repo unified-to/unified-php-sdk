@@ -56,6 +56,16 @@ class AdsOrganization
     public ?array $managers = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsOrganization1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsOrganization1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AdsMetadata> $metadata
@@ -123,6 +133,7 @@ class AdsOrganization
      * @param  ?string  $currency
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsManager>  $managers
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsOrganization1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $parentId
@@ -132,13 +143,14 @@ class AdsOrganization
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $accountNumber = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $id = null, ?array $managers = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?AdsOrganizationStatus $status = null, ?string $timezone = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $accountNumber = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $id = null, ?array $managers = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?AdsOrganizationStatus $status = null, ?string $timezone = null, ?\DateTime $updatedAt = null)
     {
         $this->accountNumber = $accountNumber;
         $this->createdAt = $createdAt;
         $this->currency = $currency;
         $this->id = $id;
         $this->managers = $managers;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->parentId = $parentId;

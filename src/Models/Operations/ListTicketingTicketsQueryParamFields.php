@@ -31,4 +31,5 @@ enum ListTicketingTicketsQueryParamFields: string
     case Metadata = 'metadata';
     case OriginalStatus = 'original_status';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -21,4 +21,5 @@ enum UpdateRepoOrganizationQueryParamFields: string
     case UserIds = 'user_ids';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

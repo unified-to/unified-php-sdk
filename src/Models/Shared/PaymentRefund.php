@@ -37,6 +37,16 @@ class PaymentRefund
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PaymentRefund1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PaymentRefund1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PaymentMetadata> $metadata
@@ -140,6 +150,7 @@ class PaymentRefund
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $currency
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PaymentRefund1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PaymentMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?string  $paymentId
@@ -153,11 +164,12 @@ class PaymentRefund
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $currency = null, ?string $id = null, ?array $metadata = null, ?string $notes = null, ?string $paymentId = null, ?array $raw = null, ?Reason $reason = null, ?string $reference = null, ?\DateTime $refundedAt = null, ?PaymentRefundStatus $status = null, ?PaymentRefundTenderType $tenderType = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $currency = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $notes = null, ?string $paymentId = null, ?array $raw = null, ?Reason $reason = null, ?string $reference = null, ?\DateTime $refundedAt = null, ?PaymentRefundStatus $status = null, ?PaymentRefundTenderType $tenderType = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
     {
         $this->createdAt = $createdAt;
         $this->currency = $currency;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->paymentId = $paymentId;

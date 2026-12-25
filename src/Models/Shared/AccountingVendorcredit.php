@@ -126,6 +126,16 @@ class AccountingVendorcredit
     public ?array $lineitems = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingVendorcredit1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingVendorcredit1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -228,6 +238,7 @@ class AccountingVendorcredit
      * @param  ?string  $id
      * @param  ?\DateTime  $issuedAt
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingLineitem>  $lineitems
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingVendorcredit1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?string  $organizationId
@@ -240,7 +251,7 @@ class AccountingVendorcredit
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $accountId = null, ?array $applications = null, ?float $applyAmount = null, ?float $balanceAmount = null, ?string $billId = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?\DateTime $dueAt = null, ?string $id = null, ?\DateTime $issuedAt = null, ?array $lineitems = null, ?array $metadata = null, ?string $notes = null, ?string $organizationId = null, ?\DateTime $postedAt = null, ?array $raw = null, ?\DateTime $serviceEndAt = null, ?\DateTime $serviceStartAt = null, ?AccountingVendorcreditStatus $status = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $accountId = null, ?array $applications = null, ?float $applyAmount = null, ?float $balanceAmount = null, ?string $billId = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?\DateTime $dueAt = null, ?string $id = null, ?\DateTime $issuedAt = null, ?array $lineitems = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $notes = null, ?string $organizationId = null, ?\DateTime $postedAt = null, ?array $raw = null, ?\DateTime $serviceEndAt = null, ?\DateTime $serviceStartAt = null, ?AccountingVendorcreditStatus $status = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
     {
         $this->accountId = $accountId;
         $this->applications = $applications;
@@ -255,6 +266,7 @@ class AccountingVendorcredit
         $this->id = $id;
         $this->issuedAt = $issuedAt;
         $this->lineitems = $lineitems;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->organizationId = $organizationId;

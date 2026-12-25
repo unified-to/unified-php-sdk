@@ -86,6 +86,16 @@ class QmsInspection
     public ?string $lotNumber = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\QmsInspection1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\QmsInspection1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\QmsMetadata> $metadata
@@ -267,6 +277,7 @@ class QmsInspection
      * @param  ?array<string>  $issueIds
      * @param  ?string  $lifecycleState
      * @param  ?string  $lotNumber
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\QmsInspection1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\QmsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $number
@@ -289,7 +300,7 @@ class QmsInspection
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?array $characteristics = null, ?\DateTime $createdAt = null, ?array $fileIds = null, ?string $id = null, ?\DateTime $inspectedAt = null, ?array $issueIds = null, ?string $lifecycleState = null, ?string $lotNumber = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?string $originalType = null, ?string $partId = null, ?string $partNumber = null, ?string $planName = null, ?float $quantityAccepted = null, ?float $quantityInspected = null, ?float $quantityRejected = null, ?array $raw = null, ?QmsInspectionResult $result = null, ?string $revision = null, ?string $serialNumber = null, ?QmsInspectionStatus $status = null, ?string $supplierName = null, ?QmsInspectionType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null)
+    public function __construct(?array $characteristics = null, ?\DateTime $createdAt = null, ?array $fileIds = null, ?string $id = null, ?\DateTime $inspectedAt = null, ?array $issueIds = null, ?string $lifecycleState = null, ?string $lotNumber = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?string $originalType = null, ?string $partId = null, ?string $partNumber = null, ?string $planName = null, ?float $quantityAccepted = null, ?float $quantityInspected = null, ?float $quantityRejected = null, ?array $raw = null, ?QmsInspectionResult $result = null, ?string $revision = null, ?string $serialNumber = null, ?QmsInspectionStatus $status = null, ?string $supplierName = null, ?QmsInspectionType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null)
     {
         $this->characteristics = $characteristics;
         $this->createdAt = $createdAt;
@@ -299,6 +310,7 @@ class QmsInspection
         $this->issueIds = $issueIds;
         $this->lifecycleState = $lifecycleState;
         $this->lotNumber = $lotNumber;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->number = $number;

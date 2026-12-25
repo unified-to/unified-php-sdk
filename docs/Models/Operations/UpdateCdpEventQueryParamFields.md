@@ -16,3 +16,4 @@
 | `Source`      | source        |
 | `SourceId`    | source_id     |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |

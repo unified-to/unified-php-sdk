@@ -37,7 +37,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateAdsAudienceRequest(
     adsAudience: new Shared\AdsAudience(
         createdAt: Utils\Utils::parseDateTime('2023-11-10T10:18:59.315Z'),
-        id: 'a8c80e7c-fe66-4884-ba97-b3e3b43c153d',
+        id: '79b41ab4-e064-4aed-ad94-a2e351a968c3',
         isReadOnly: false,
         matchRatePercent: 32,
         membershipDurationDays: 30,
@@ -46,7 +46,7 @@ $request = new Operations\CreateAdsAudienceRequest(
         size: 352652,
         status: Shared\AdsAudienceStatus::Active,
         type: Shared\AdsAudienceType::Lookalike,
-        updatedAt: Utils\Utils::parseDateTime('2024-09-22T06:50:37.612Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-22T13:14:22.591Z'),
     ),
     connectionId: '<id>',
 );
@@ -203,7 +203,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchAdsAudienceRequest(
     adsAudience: new Shared\AdsAudience(
         createdAt: Utils\Utils::parseDateTime('2023-11-10T10:18:59.315Z'),
-        id: 'd8c4714d-c33f-48e2-b596-67bb330754f2',
+        id: '88bbc32e-0691-4dd8-b77d-0e2e72297740',
         isReadOnly: false,
         matchRatePercent: 32,
         membershipDurationDays: 30,
@@ -212,7 +212,7 @@ $request = new Operations\PatchAdsAudienceRequest(
         size: 352652,
         status: Shared\AdsAudienceStatus::Active,
         type: Shared\AdsAudienceType::Lookalike,
-        updatedAt: Utils\Utils::parseDateTime('2024-09-22T06:50:37.624Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-22T13:14:22.608Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -320,7 +320,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateAdsAudienceRequest(
     adsAudience: new Shared\AdsAudience(
         createdAt: Utils\Utils::parseDateTime('2023-11-10T10:18:59.315Z'),
-        id: 'd8c4714d-c33f-48e2-b596-67bb330754f2',
+        id: '88bbc32e-0691-4dd8-b77d-0e2e72297740',
         isReadOnly: false,
         matchRatePercent: 32,
         membershipDurationDays: 30,
@@ -329,7 +329,7 @@ $request = new Operations\UpdateAdsAudienceRequest(
         size: 352652,
         status: Shared\AdsAudienceStatus::Active,
         type: Shared\AdsAudienceType::Lookalike,
-        updatedAt: Utils\Utils::parseDateTime('2024-09-22T06:50:37.624Z'),
+        updatedAt: Utils\Utils::parseDateTime('2024-09-22T13:14:22.608Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

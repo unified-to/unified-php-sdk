@@ -15,3 +15,4 @@
 | `Timezone`  | timezone    |
 | `Metadata`  | metadata    |
 | `Raw`       | raw         |
+| `Mapped`    | mapped      |

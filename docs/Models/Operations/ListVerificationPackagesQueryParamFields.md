@@ -25,3 +25,4 @@
 | `ValidRegions`           | valid_regions            |
 | `Metadata`               | metadata                 |
 | `Raw`                    | raw                      |
+| `Mapped`                 | mapped                   |

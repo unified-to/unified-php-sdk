@@ -38,3 +38,4 @@
 | `RateplanIds`            | rateplan_ids             |
 | `Metadata`               | metadata                 |
 | `Raw`                    | raw                      |
+| `Mapped`                 | mapped                   |

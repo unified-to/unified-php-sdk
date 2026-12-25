@@ -32,3 +32,4 @@
 | `Metadata`          | metadata            |
 | `Rooms`             | rooms               |
 | `Raw`               | raw                 |
+| `Mapped`            | mapped              |

@@ -76,6 +76,16 @@ class AccountingAccount
     public ?bool $isPayable = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\One|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\One|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -168,6 +178,7 @@ class AccountingAccount
      * @param  ?string  $description
      * @param  ?string  $id
      * @param  ?bool  $isPayable
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\One|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $organizationId
@@ -179,7 +190,7 @@ class AccountingAccount
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?float $balance = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $customerDefinedCode = null, ?string $description = null, ?string $id = null, ?bool $isPayable = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?string $parentId = null, ?array $raw = null, ?Status $status = null, ?array $taxonomy = null, ?Type $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?float $balance = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $customerDefinedCode = null, ?string $description = null, ?string $id = null, ?bool $isPayable = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?string $parentId = null, ?array $raw = null, ?Status $status = null, ?array $taxonomy = null, ?Type $type = null, ?\DateTime $updatedAt = null)
     {
         $this->balance = $balance;
         $this->createdAt = $createdAt;
@@ -188,6 +199,7 @@ class AccountingAccount
         $this->description = $description;
         $this->id = $id;
         $this->isPayable = $isPayable;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->organizationId = $organizationId;

@@ -26,4 +26,5 @@ enum ListRepoPullrequestsQueryParamFields: string
     case CommitIds = 'commit_ids';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

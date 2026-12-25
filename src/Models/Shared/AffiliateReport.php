@@ -56,6 +56,16 @@ class AffiliateReport
     public ?string $itemId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AffiliateReport1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AffiliateReport1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AffiliateMetadata> $metadata
@@ -125,6 +135,7 @@ class AffiliateReport
      * @param  ?\DateTime  $endAt
      * @param  ?string  $id
      * @param  ?string  $itemId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AffiliateReport1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AffiliateMetadata>  $metadata
      * @param  ?array<\Unified\Unified_to\Models\Shared\AffiliateMetric>  $metrics
      * @param  ?string  $partnerId
@@ -134,13 +145,14 @@ class AffiliateReport
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?string $id = null, ?string $itemId = null, ?array $metadata = null, ?array $metrics = null, ?string $partnerId = null, ?string $programId = null, ?array $raw = null, ?\DateTime $startAt = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?string $id = null, ?string $itemId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $metrics = null, ?string $partnerId = null, ?string $programId = null, ?array $raw = null, ?\DateTime $startAt = null, ?\DateTime $updatedAt = null)
     {
         $this->createdAt = $createdAt;
         $this->currency = $currency;
         $this->endAt = $endAt;
         $this->id = $id;
         $this->itemId = $itemId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->metrics = $metrics;
         $this->partnerId = $partnerId;

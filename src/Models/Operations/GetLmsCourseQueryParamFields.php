@@ -33,4 +33,5 @@ enum GetLmsCourseQueryParamFields: string
     case TimeEstimateMinutes = 'time_estimate_minutes';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

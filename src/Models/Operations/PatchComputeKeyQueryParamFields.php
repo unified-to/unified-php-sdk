@@ -26,4 +26,5 @@ enum PatchComputeKeyQueryParamFields: string
     case ExpiresAt = 'expires_at';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

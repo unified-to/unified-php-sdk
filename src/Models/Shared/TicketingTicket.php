@@ -83,6 +83,16 @@ class TicketingTicket
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\TicketingTicket1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\TicketingTicket1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\TicketingMetadata> $metadata
@@ -200,6 +210,7 @@ class TicketingTicket
      * @param  ?string  $description
      * @param  ?\DateTime  $dueAt
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\TicketingTicket1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\TicketingMetadata>  $metadata
      * @param  ?string  $originalStatus
      * @param  ?string  $priority
@@ -214,7 +225,7 @@ class TicketingTicket
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?array $attachmentIds = null, ?string $categoryId = null, ?\DateTime $closedAt = null, ?\DateTime $createdAt = null, ?string $customerId = null, ?string $description = null, ?\DateTime $dueAt = null, ?string $id = null, ?array $metadata = null, ?string $originalStatus = null, ?string $priority = null, ?array $raw = null, ?string $source = null, ?string $sourceRef = null, ?TicketingTicketStatus $status = null, ?string $subject = null, ?array $tags = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null)
+    public function __construct(?array $attachmentIds = null, ?string $categoryId = null, ?\DateTime $closedAt = null, ?\DateTime $createdAt = null, ?string $customerId = null, ?string $description = null, ?\DateTime $dueAt = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $originalStatus = null, ?string $priority = null, ?array $raw = null, ?string $source = null, ?string $sourceRef = null, ?TicketingTicketStatus $status = null, ?string $subject = null, ?array $tags = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null)
     {
         $this->attachmentIds = $attachmentIds;
         $this->categoryId = $categoryId;
@@ -224,6 +235,7 @@ class TicketingTicket
         $this->description = $description;
         $this->dueAt = $dueAt;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->originalStatus = $originalStatus;
         $this->priority = $priority;

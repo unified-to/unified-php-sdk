@@ -57,6 +57,16 @@ class CdpActivation
     public ?\DateTime $lastRunAt = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpActivation1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpActivation1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CdpMetadata> $metadata
@@ -137,6 +147,7 @@ class CdpActivation
      * @param  ?string  $id
      * @param  ?bool  $isEnabled
      * @param  ?\DateTime  $lastRunAt
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpActivation1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CdpMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -147,13 +158,14 @@ class CdpActivation
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $destinationId = null, ?string $id = null, ?bool $isEnabled = null, ?\DateTime $lastRunAt = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $schedule = null, ?string $segmentId = null, ?string $sourceId = null, ?CdpActivationStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $destinationId = null, ?string $id = null, ?bool $isEnabled = null, ?\DateTime $lastRunAt = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $schedule = null, ?string $segmentId = null, ?string $sourceId = null, ?CdpActivationStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->createdAt = $createdAt;
         $this->destinationId = $destinationId;
         $this->id = $id;
         $this->isEnabled = $isEnabled;
         $this->lastRunAt = $lastRunAt;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

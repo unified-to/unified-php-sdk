@@ -22,3 +22,4 @@
 | `FinancingSections`       | financing_sections        |
 | `Metadata`                | metadata                  |
 | `Raw`                     | raw                       |
+| `Mapped`                  | mapped                    |

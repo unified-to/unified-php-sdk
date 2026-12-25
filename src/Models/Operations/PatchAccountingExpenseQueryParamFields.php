@@ -41,4 +41,5 @@ enum PatchAccountingExpenseQueryParamFields: string
     case ExchangeRate = 'exchange_rate';
     case Type = 'type';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

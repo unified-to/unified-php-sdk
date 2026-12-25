@@ -105,6 +105,16 @@ class PropertyResident
     public ?array $leaseIds = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyResident1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyResident1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata> $metadata
@@ -219,6 +229,7 @@ class PropertyResident
      * @param  ?string  $id
      * @param  ?string  $lastName
      * @param  ?array<string>  $leaseIds
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyResident1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata>  $metadata
      * @param  ?\DateTime  $moveInAt
      * @param  ?\DateTime  $moveOutAt
@@ -232,7 +243,7 @@ class PropertyResident
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?PropertyPropertyResidentAddress $address = null, ?float $balanceAmount = null, ?string $buildingId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?array $emails = null, ?string $firstName = null, ?string $id = null, ?string $lastName = null, ?array $leaseIds = null, ?array $metadata = null, ?\DateTime $moveInAt = null, ?\DateTime $moveOutAt = null, ?string $name = null, ?string $notes = null, ?array $raw = null, ?PropertyResidentStatus $status = null, ?array $telephones = null, ?PropertyResidentType $type = null, ?string $unitId = null, ?\DateTime $updatedAt = null)
+    public function __construct(?PropertyPropertyResidentAddress $address = null, ?float $balanceAmount = null, ?string $buildingId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?array $emails = null, ?string $firstName = null, ?string $id = null, ?string $lastName = null, ?array $leaseIds = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?\DateTime $moveInAt = null, ?\DateTime $moveOutAt = null, ?string $name = null, ?string $notes = null, ?array $raw = null, ?PropertyResidentStatus $status = null, ?array $telephones = null, ?PropertyResidentType $type = null, ?string $unitId = null, ?\DateTime $updatedAt = null)
     {
         $this->address = $address;
         $this->balanceAmount = $balanceAmount;
@@ -244,6 +255,7 @@ class PropertyResident
         $this->id = $id;
         $this->lastName = $lastName;
         $this->leaseIds = $leaseIds;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->moveInAt = $moveInAt;
         $this->moveOutAt = $moveOutAt;

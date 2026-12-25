@@ -21,4 +21,5 @@ enum GetGenaiConversationQueryParamFields: string
     case TokensUsed = 'tokens_used';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -161,6 +161,16 @@ class HrisAttendance
     public ?string $locationId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisAttendance1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisAttendance1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisMetadata> $metadata
@@ -242,6 +252,7 @@ class HrisAttendance
      * @param  ?string  $id
      * @param  ?string  $jobName
      * @param  ?string  $locationId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisAttendance1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?float  $nonCashTipsAmount
      * @param  ?array<string, mixed>  $raw
@@ -251,7 +262,7 @@ class HrisAttendance
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(string $employeeUserId, \DateTime $endAt, \DateTime $startAt, ?PropertyHrisAttendanceAddress $address = null, ?\DateTime $approvedAt = null, ?string $approverUserId = null, ?array $breaks = null, ?string $companyId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $declaredTipsAmount = null, ?string $groupId = null, ?float $hourlyRate = null, ?float $hours = null, ?string $id = null, ?string $jobName = null, ?string $locationId = null, ?array $metadata = null, ?float $nonCashTipsAmount = null, ?array $raw = null, ?HrisAttendanceStatus $status = null, ?string $timeshiftId = null, ?string $timezone = null, ?\DateTime $updatedAt = null)
+    public function __construct(string $employeeUserId, \DateTime $endAt, \DateTime $startAt, ?PropertyHrisAttendanceAddress $address = null, ?\DateTime $approvedAt = null, ?string $approverUserId = null, ?array $breaks = null, ?string $companyId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $declaredTipsAmount = null, ?string $groupId = null, ?float $hourlyRate = null, ?float $hours = null, ?string $id = null, ?string $jobName = null, ?string $locationId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?float $nonCashTipsAmount = null, ?array $raw = null, ?HrisAttendanceStatus $status = null, ?string $timeshiftId = null, ?string $timezone = null, ?\DateTime $updatedAt = null)
     {
         $this->employeeUserId = $employeeUserId;
         $this->endAt = $endAt;
@@ -270,6 +281,7 @@ class HrisAttendance
         $this->id = $id;
         $this->jobName = $jobName;
         $this->locationId = $locationId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->nonCashTipsAmount = $nonCashTipsAmount;
         $this->raw = $raw;

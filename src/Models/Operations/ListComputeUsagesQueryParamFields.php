@@ -24,4 +24,5 @@ enum ListComputeUsagesQueryParamFields: string
     case Currency = 'currency';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

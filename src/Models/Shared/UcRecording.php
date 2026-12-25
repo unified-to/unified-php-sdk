@@ -74,6 +74,16 @@ class UcRecording
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\UcRecording1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\UcRecording1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $media
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\UcRecordingMedia> $media
@@ -171,6 +181,7 @@ class UcRecording
      * @param  ?\DateTime  $endAt
      * @param  ?\DateTime  $expiresAt
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\UcRecording1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\UcRecordingMedia>  $media
      * @param  ?array<\Unified\Unified_to\Models\Shared\UcMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
@@ -183,7 +194,7 @@ class UcRecording
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?string $callId = null, ?array $contacts = null, ?string $conversationIdentifier = null, ?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?\DateTime $expiresAt = null, ?string $id = null, ?array $media = null, ?array $metadata = null, ?array $raw = null, ?\DateTime $startAt = null, ?UcRecordingType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?string $userName = null, ?string $userPhone = null, ?string $webUrl = null)
+    public function __construct(?string $callId = null, ?array $contacts = null, ?string $conversationIdentifier = null, ?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?\DateTime $expiresAt = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $media = null, ?array $metadata = null, ?array $raw = null, ?\DateTime $startAt = null, ?UcRecordingType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?string $userName = null, ?string $userPhone = null, ?string $webUrl = null)
     {
         $this->callId = $callId;
         $this->contacts = $contacts;
@@ -192,6 +203,7 @@ class UcRecording
         $this->endAt = $endAt;
         $this->expiresAt = $expiresAt;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->media = $media;
         $this->metadata = $metadata;
         $this->raw = $raw;

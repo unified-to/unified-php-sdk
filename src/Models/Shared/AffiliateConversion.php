@@ -118,6 +118,16 @@ class AffiliateConversion
     public ?string $itemVariantId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AffiliateConversion1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AffiliateConversion1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AffiliateMetadata> $metadata
@@ -235,6 +245,7 @@ class AffiliateConversion
      * @param  ?string  $itemId
      * @param  ?string  $itemName
      * @param  ?string  $itemVariantId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AffiliateConversion1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AffiliateMetadata>  $metadata
      * @param  ?string  $partnerId
      * @param  ?string  $partnerUsername
@@ -249,7 +260,7 @@ class AffiliateConversion
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?float $commissionAmount = null, ?float $commissionRate = null, ?string $contentIdentifier = null, ?ContentType $contentType = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?string $id = null, ?bool $isCommissionEstimated = null, ?string $itemId = null, ?string $itemName = null, ?string $itemVariantId = null, ?array $metadata = null, ?string $partnerId = null, ?string $partnerUsername = null, ?float $priceAmount = null, ?string $programId = null, ?float $quantity = null, ?array $raw = null, ?float $refundedQuantity = null, ?string $salesorderId = null, ?string $sku = null, ?AffiliateConversionStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?float $commissionAmount = null, ?float $commissionRate = null, ?string $contentIdentifier = null, ?ContentType $contentType = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?string $id = null, ?bool $isCommissionEstimated = null, ?string $itemId = null, ?string $itemName = null, ?string $itemVariantId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $partnerId = null, ?string $partnerUsername = null, ?float $priceAmount = null, ?string $programId = null, ?float $quantity = null, ?array $raw = null, ?float $refundedQuantity = null, ?string $salesorderId = null, ?string $sku = null, ?AffiliateConversionStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->commissionAmount = $commissionAmount;
         $this->commissionRate = $commissionRate;
@@ -263,6 +274,7 @@ class AffiliateConversion
         $this->itemId = $itemId;
         $this->itemName = $itemName;
         $this->itemVariantId = $itemVariantId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->partnerId = $partnerId;
         $this->partnerUsername = $partnerUsername;

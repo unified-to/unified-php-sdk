@@ -26,4 +26,5 @@ enum ListAtsInterviewsQueryParamFields: string
     case ExternalEventXref = 'external_event_xref';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

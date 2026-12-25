@@ -19,3 +19,4 @@
 | `Lineitems`         | lineitems           |
 | `Metadata`          | metadata            |
 | `Raw`               | raw                 |
+| `Mapped`            | mapped              |

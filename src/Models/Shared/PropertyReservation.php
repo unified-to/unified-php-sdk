@@ -184,6 +184,16 @@ class PropertyReservation
     public ?string $listingId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyReservation1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyReservation1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata> $metadata
@@ -334,6 +344,7 @@ class PropertyReservation
      * @param  ?float  $infants
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyLineitem>  $lineItems
      * @param  ?string  $listingId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyReservation1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata>  $metadata
      * @param  ?float  $nights
      * @param  ?string  $notes
@@ -350,7 +361,7 @@ class PropertyReservation
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?float $adults = null, ?float $balanceAmount = null, ?\DateTime $cancelledAt = null, ?float $children = null, ?string $confirmationCode = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?string $estimatedArrivalTime = null, ?string $estimatedDepartureTime = null, ?string $guestEmail = null, ?string $guestId = null, ?string $guestName = null, ?string $guestPhone = null, ?float $guests = null, ?string $id = null, ?float $infants = null, ?array $lineItems = null, ?string $listingId = null, ?array $metadata = null, ?float $nights = null, ?string $notes = null, ?float $paidAmount = null, ?float $pets = null, ?array $rateplanIds = null, ?array $raw = null, ?string $source = null, ?\DateTime $startAt = null, ?PropertyReservationStatus $status = null, ?float $totalAmount = null, ?array $unittypeIds = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
+    public function __construct(?float $adults = null, ?float $balanceAmount = null, ?\DateTime $cancelledAt = null, ?float $children = null, ?string $confirmationCode = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?string $estimatedArrivalTime = null, ?string $estimatedDepartureTime = null, ?string $guestEmail = null, ?string $guestId = null, ?string $guestName = null, ?string $guestPhone = null, ?float $guests = null, ?string $id = null, ?float $infants = null, ?array $lineItems = null, ?string $listingId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?float $nights = null, ?string $notes = null, ?float $paidAmount = null, ?float $pets = null, ?array $rateplanIds = null, ?array $raw = null, ?string $source = null, ?\DateTime $startAt = null, ?PropertyReservationStatus $status = null, ?float $totalAmount = null, ?array $unittypeIds = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
     {
         $this->adults = $adults;
         $this->balanceAmount = $balanceAmount;
@@ -371,6 +382,7 @@ class PropertyReservation
         $this->infants = $infants;
         $this->lineItems = $lineItems;
         $this->listingId = $listingId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->nights = $nights;
         $this->notes = $notes;

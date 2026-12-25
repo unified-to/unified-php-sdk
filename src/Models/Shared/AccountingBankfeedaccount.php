@@ -102,6 +102,16 @@ class AccountingBankfeedaccount
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingBankfeedaccount1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingBankfeedaccount1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -178,6 +188,7 @@ class AccountingBankfeedaccount
      * @param  ?string  $currency
      * @param  ?\DateTime  $feedStartAt
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingBankfeedaccount1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $organizationId
@@ -187,7 +198,7 @@ class AccountingBankfeedaccount
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $accountId = null, ?string $accountNumber = null, ?string $accountNumberLast4 = null, ?AccountType $accountType = null, ?float $balance = null, ?string $bankName = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $feedStartAt = null, ?string $id = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?array $raw = null, ?string $routingNumber = null, ?AccountingBankfeedaccountStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $accountId = null, ?string $accountNumber = null, ?string $accountNumberLast4 = null, ?AccountType $accountType = null, ?float $balance = null, ?string $bankName = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $feedStartAt = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?array $raw = null, ?string $routingNumber = null, ?AccountingBankfeedaccountStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->accountId = $accountId;
         $this->accountNumber = $accountNumber;
@@ -199,6 +210,7 @@ class AccountingBankfeedaccount
         $this->currency = $currency;
         $this->feedStartAt = $feedStartAt;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->organizationId = $organizationId;

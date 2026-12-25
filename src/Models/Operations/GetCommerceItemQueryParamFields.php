@@ -41,4 +41,5 @@ enum GetCommerceItemQueryParamFields: string
     case LocationId = 'location_id';
     case Duration = 'duration';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

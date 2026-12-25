@@ -17,3 +17,4 @@
 | `Managers`      | managers        |
 | `Metadata`      | metadata        |
 | `Raw`           | raw             |
+| `Mapped`        | mapped          |

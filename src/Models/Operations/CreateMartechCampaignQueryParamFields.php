@@ -26,4 +26,5 @@ enum CreateMartechCampaignQueryParamFields: string
     case SendAt = 'send_at';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

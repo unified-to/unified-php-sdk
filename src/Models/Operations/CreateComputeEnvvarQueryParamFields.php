@@ -21,4 +21,5 @@ enum CreateComputeEnvvarQueryParamFields: string
     case IsSecret = 'is_secret';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

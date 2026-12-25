@@ -30,4 +30,5 @@ enum ListLegalTimeentriesQueryParamFields: string
     case TaskCode = 'task_code';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

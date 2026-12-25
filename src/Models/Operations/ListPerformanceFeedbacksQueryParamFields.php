@@ -22,4 +22,5 @@ enum ListPerformanceFeedbacksQueryParamFields: string
     case IsVisible = 'is_visible';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -63,6 +63,16 @@ class CommerceReturn
     public ?array $lineitems = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceReturn1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceReturn1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CommerceMetadata> $metadata
@@ -140,6 +150,7 @@ class CommerceReturn
      * @param  ?string  $customerName
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceReturnLineitem>  $lineitems
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceReturn1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceMetadata>  $metadata
      * @param  ?string  $orderId
      * @param  ?array<string, mixed>  $raw
@@ -150,7 +161,7 @@ class CommerceReturn
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $currency = null, ?string $customerEmail = null, ?string $customerName = null, ?string $id = null, ?array $lineitems = null, ?array $metadata = null, ?string $orderId = null, ?array $raw = null, ?\DateTime $returnByAt = null, ?CommerceReturnStatus $status = null, ?float $totalRefundAmount = null, ?string $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $currency = null, ?string $customerEmail = null, ?string $customerName = null, ?string $id = null, ?array $lineitems = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $orderId = null, ?array $raw = null, ?\DateTime $returnByAt = null, ?CommerceReturnStatus $status = null, ?float $totalRefundAmount = null, ?string $type = null, ?\DateTime $updatedAt = null)
     {
         $this->createdAt = $createdAt;
         $this->currency = $currency;
@@ -158,6 +169,7 @@ class CommerceReturn
         $this->customerName = $customerName;
         $this->id = $id;
         $this->lineitems = $lineitems;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->orderId = $orderId;
         $this->raw = $raw;

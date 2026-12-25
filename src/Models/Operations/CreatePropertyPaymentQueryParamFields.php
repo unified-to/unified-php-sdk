@@ -28,4 +28,5 @@ enum CreatePropertyPaymentQueryParamFields: string
     case Notes = 'notes';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

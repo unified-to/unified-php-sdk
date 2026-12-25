@@ -67,6 +67,16 @@ class ClubsLocation
     public ?float $longitude = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ClubsLocation1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ClubsLocation1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\ClubsMetadata> $metadata
@@ -129,6 +139,7 @@ class ClubsLocation
      * @param  ?string  $id
      * @param  ?float  $latitude
      * @param  ?float  $longitude
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ClubsLocation1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\ClubsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -137,7 +148,7 @@ class ClubsLocation
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?PropertyClubsLocationAddress $address = null, ?\DateTime $createdAt = null, ?string $groupId = null, ?string $id = null, ?float $latitude = null, ?float $longitude = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $telephone = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?PropertyClubsLocationAddress $address = null, ?\DateTime $createdAt = null, ?string $groupId = null, ?string $id = null, ?float $latitude = null, ?float $longitude = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $telephone = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->address = $address;
         $this->createdAt = $createdAt;
@@ -145,6 +156,7 @@ class ClubsLocation
         $this->id = $id;
         $this->latitude = $latitude;
         $this->longitude = $longitude;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

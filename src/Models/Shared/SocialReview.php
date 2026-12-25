@@ -66,6 +66,16 @@ class SocialReview
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialReview1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialReview1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\SocialMetadata> $metadata
@@ -147,6 +157,7 @@ class SocialReview
      * @param  ?string  $content
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialReview1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\SocialMetadata>  $metadata
      * @param  ?string  $profileId
      * @param  ?float  $rating
@@ -157,7 +168,7 @@ class SocialReview
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?string $authorAvatarUrl = null, ?string $authorLocation = null, ?string $authorName = null, ?string $content = null, ?\DateTime $createdAt = null, ?string $id = null, ?array $metadata = null, ?string $profileId = null, ?float $rating = null, ?array $raw = null, ?PropertySocialReviewReply $reply = null, ?string $title = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?string $authorAvatarUrl = null, ?string $authorLocation = null, ?string $authorName = null, ?string $content = null, ?\DateTime $createdAt = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $profileId = null, ?float $rating = null, ?array $raw = null, ?PropertySocialReviewReply $reply = null, ?string $title = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->authorAvatarUrl = $authorAvatarUrl;
         $this->authorLocation = $authorLocation;
@@ -165,6 +176,7 @@ class SocialReview
         $this->content = $content;
         $this->createdAt = $createdAt;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->profileId = $profileId;
         $this->rating = $rating;

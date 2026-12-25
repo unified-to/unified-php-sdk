@@ -37,6 +37,16 @@ class UcScorecard
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\UcScorecard1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\UcScorecard1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\UcMetadata> $metadata
@@ -132,6 +142,7 @@ class UcScorecard
      * @param  ?string  $callId
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\UcScorecard1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\UcMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<\Unified\Unified_to\Models\Shared\UcScorecardQuestion>  $questions
@@ -144,11 +155,12 @@ class UcScorecard
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?string $callId = null, ?\DateTime $createdAt = null, ?string $id = null, ?array $metadata = null, ?string $name = null, ?array $questions = null, ?array $raw = null, ?\DateTime $reviewedAt = null, ?string $reviewerUserId = null, ?float $score = null, ?string $scorecardtemplateId = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?string $callId = null, ?\DateTime $createdAt = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $questions = null, ?array $raw = null, ?\DateTime $reviewedAt = null, ?string $reviewerUserId = null, ?float $score = null, ?string $scorecardtemplateId = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->callId = $callId;
         $this->createdAt = $createdAt;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->questions = $questions;

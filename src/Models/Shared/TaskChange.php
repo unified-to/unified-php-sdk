@@ -39,6 +39,16 @@ class TaskChange
     public ?array $items = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\TaskChange1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\TaskChange1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\TaskMetadata> $metadata
@@ -89,6 +99,7 @@ class TaskChange
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\TaskChangeItem>  $items
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\TaskChange1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\TaskMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
      * @param  ?string  $taskId
@@ -96,11 +107,12 @@ class TaskChange
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $id = null, ?array $items = null, ?array $metadata = null, ?array $raw = null, ?string $taskId = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $id = null, ?array $items = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $raw = null, ?string $taskId = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->createdAt = $createdAt;
         $this->id = $id;
         $this->items = $items;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->raw = $raw;
         $this->taskId = $taskId;

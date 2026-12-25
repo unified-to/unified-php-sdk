@@ -27,4 +27,5 @@ enum UpdateAccountingOrderQueryParamFields: string
     case OrganizationId = 'organization_id';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

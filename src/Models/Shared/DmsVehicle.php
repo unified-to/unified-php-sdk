@@ -223,6 +223,16 @@ class DmsVehicle
     public ?string $make = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsVehicle1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsVehicle1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\DmsMetadata> $metadata
@@ -440,6 +450,7 @@ class DmsVehicle
      * @param  ?\DateTime  $lastServiceAt
      * @param  ?string  $licensePlate
      * @param  ?string  $make
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsVehicle1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\DmsMetadata>  $metadata
      * @param  ?string  $model
      * @param  ?string  $modelCode
@@ -463,7 +474,7 @@ class DmsVehicle
      * @param  ?float  $year
      * @phpstan-pure
      */
-    public function __construct(?string $bodyStyle = null, ?string $companyId = null, ?Condition $condition = null, ?string $contactId = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?string $description = null, ?string $exteriorColor = null, ?string $fleetNumber = null, ?FuelType $fuelType = null, ?string $id = null, ?array $imageUrls = null, ?\DateTime $inServiceAt = null, ?string $interiorColor = null, ?float $internetPriceAmount = null, ?bool $isActive = null, ?bool $isCertified = null, ?bool $isInventory = null, ?bool $isPublished = null, ?\DateTime $lastServiceAt = null, ?string $licensePlate = null, ?string $make = null, ?array $metadata = null, ?string $model = null, ?string $modelCode = null, ?float $msrpAmount = null, ?float $odometer = null, ?DmsVehicleOdometerUnit $odometerUnit = null, ?array $options = null, ?float $priceAmount = null, ?array $raw = null, ?\DateTime $receivedAt = null, ?\DateTime $soldAt = null, ?DmsVehicleStatus $status = null, ?string $stockNumber = null, ?string $transmission = null, ?string $trim = null, ?DmsVehicleType $type = null, ?\DateTime $updatedAt = null, ?string $vin = null, ?PropertyDmsVehicleVinDecoded $vinDecoded = null, ?\DateTime $warrantyExpiresAt = null, ?float $year = null)
+    public function __construct(?string $bodyStyle = null, ?string $companyId = null, ?Condition $condition = null, ?string $contactId = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?string $description = null, ?string $exteriorColor = null, ?string $fleetNumber = null, ?FuelType $fuelType = null, ?string $id = null, ?array $imageUrls = null, ?\DateTime $inServiceAt = null, ?string $interiorColor = null, ?float $internetPriceAmount = null, ?bool $isActive = null, ?bool $isCertified = null, ?bool $isInventory = null, ?bool $isPublished = null, ?\DateTime $lastServiceAt = null, ?string $licensePlate = null, ?string $make = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $model = null, ?string $modelCode = null, ?float $msrpAmount = null, ?float $odometer = null, ?DmsVehicleOdometerUnit $odometerUnit = null, ?array $options = null, ?float $priceAmount = null, ?array $raw = null, ?\DateTime $receivedAt = null, ?\DateTime $soldAt = null, ?DmsVehicleStatus $status = null, ?string $stockNumber = null, ?string $transmission = null, ?string $trim = null, ?DmsVehicleType $type = null, ?\DateTime $updatedAt = null, ?string $vin = null, ?PropertyDmsVehicleVinDecoded $vinDecoded = null, ?\DateTime $warrantyExpiresAt = null, ?float $year = null)
     {
         $this->bodyStyle = $bodyStyle;
         $this->companyId = $companyId;
@@ -489,6 +500,7 @@ class DmsVehicle
         $this->lastServiceAt = $lastServiceAt;
         $this->licensePlate = $licensePlate;
         $this->make = $make;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->model = $model;
         $this->modelCode = $modelCode;

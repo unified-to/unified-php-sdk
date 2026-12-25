@@ -26,3 +26,4 @@
 | `CostAmount`       | cost_amount        |
 | `Metadata`         | metadata           |
 | `Raw`              | raw                |
+| `Mapped`           | mapped             |

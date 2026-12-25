@@ -74,6 +74,16 @@ class PaymentPayout
     public ?array $lineitems = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PaymentPayout1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PaymentPayout1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PaymentMetadata> $metadata
@@ -144,6 +154,7 @@ class PaymentPayout
      * @param  ?float  $feeAmount
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\PaymentPayoutLineitem>  $lineitems
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PaymentPayout1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PaymentMetadata>  $metadata
      * @param  ?float  $netAmount
      * @param  ?string  $notes
@@ -153,7 +164,7 @@ class PaymentPayout
      * @param  ?string  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $accountId = null, ?\DateTime $arrivalAt = null, ?string $createdAt = null, ?string $currency = null, ?float $feeAmount = null, ?string $id = null, ?array $lineitems = null, ?array $metadata = null, ?float $netAmount = null, ?string $notes = null, ?array $raw = null, ?PaymentPayoutStatus $status = null, ?float $totalAmount = null, ?string $updatedAt = null)
+    public function __construct(?string $accountId = null, ?\DateTime $arrivalAt = null, ?string $createdAt = null, ?string $currency = null, ?float $feeAmount = null, ?string $id = null, ?array $lineitems = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?float $netAmount = null, ?string $notes = null, ?array $raw = null, ?PaymentPayoutStatus $status = null, ?float $totalAmount = null, ?string $updatedAt = null)
     {
         $this->accountId = $accountId;
         $this->arrivalAt = $arrivalAt;
@@ -162,6 +173,7 @@ class PaymentPayout
         $this->feeAmount = $feeAmount;
         $this->id = $id;
         $this->lineitems = $lineitems;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->netAmount = $netAmount;
         $this->notes = $notes;

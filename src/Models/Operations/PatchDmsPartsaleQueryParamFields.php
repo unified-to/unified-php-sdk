@@ -36,4 +36,5 @@ enum PatchDmsPartsaleQueryParamFields: string
     case Lines = 'lines';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

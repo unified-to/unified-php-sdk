@@ -76,6 +76,16 @@ class AccountingBalancesheet
     public ?array $liabilities = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingBalancesheet1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingBalancesheet1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -137,6 +147,7 @@ class AccountingBalancesheet
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingBalancesheetItem>  $equity
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingBalancesheetItem>  $liabilities
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingBalancesheet1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?float  $netAssetsAmount
@@ -145,7 +156,7 @@ class AccountingBalancesheet
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $assets = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?array $equity = null, ?string $id = null, ?array $liabilities = null, ?array $metadata = null, ?string $name = null, ?float $netAssetsAmount = null, ?array $raw = null, ?\DateTime $startAt = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $assets = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?array $equity = null, ?string $id = null, ?array $liabilities = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?float $netAssetsAmount = null, ?array $raw = null, ?\DateTime $startAt = null, ?\DateTime $updatedAt = null)
     {
         $this->assets = $assets;
         $this->createdAt = $createdAt;
@@ -154,6 +165,7 @@ class AccountingBalancesheet
         $this->equity = $equity;
         $this->id = $id;
         $this->liabilities = $liabilities;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->netAssetsAmount = $netAssetsAmount;

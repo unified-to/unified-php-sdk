@@ -31,4 +31,5 @@ enum GetVerificationPackageQueryParamFields: string
     case ValidRegions = 'valid_regions';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -73,6 +73,16 @@ class MarketingList
     public ?string $language = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MarketingList1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MarketingList1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\MarketingMetadata> $metadata
@@ -176,6 +186,7 @@ class MarketingList
      * @param  ?string  $id
      * @param  ?bool  $isActive
      * @param  ?string  $language
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MarketingList1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\MarketingMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -189,7 +200,7 @@ class MarketingList
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?PropertyMarketingListAddress $address = null, ?\DateTime $createdAt = null, ?string $description = null, ?\DateTime $endAt = null, ?string $id = null, ?bool $isActive = null, ?string $language = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $senderCompany = null, ?string $senderEmail = null, ?string $senderName = null, ?string $senderPhone = null, ?\DateTime $startAt = null, ?string $subject = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?PropertyMarketingListAddress $address = null, ?\DateTime $createdAt = null, ?string $description = null, ?\DateTime $endAt = null, ?string $id = null, ?bool $isActive = null, ?string $language = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $senderCompany = null, ?string $senderEmail = null, ?string $senderName = null, ?string $senderPhone = null, ?\DateTime $startAt = null, ?string $subject = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->address = $address;
         $this->createdAt = $createdAt;
@@ -198,6 +209,7 @@ class MarketingList
         $this->id = $id;
         $this->isActive = $isActive;
         $this->language = $language;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

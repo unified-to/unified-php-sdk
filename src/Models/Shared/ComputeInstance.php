@@ -161,6 +161,16 @@ class ComputeInstance
     public ?string $image = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeInstance1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeInstance1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Pricing market the instance runs in
      *
      * @var ?\Unified\Unified_to\Models\Shared\Market $market
@@ -412,6 +422,7 @@ class ComputeInstance
      * @param  ?string  $id
      * @param  ?float  $idleTimeoutSeconds
      * @param  ?string  $image
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeInstance1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?\Unified\Unified_to\Models\Shared\Market  $market
      * @param  ?float  $memoryMb
      * @param  ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata>  $metadata
@@ -439,7 +450,7 @@ class ComputeInstance
      * @param  ?array<string>  $volumeIds
      * @phpstan-pure
      */
-    public function __construct(?array $allowedActions = null, ?ComputeInstanceArchitecture $architecture = null, ?float $cpuCount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $diskMb = null, ?array $endpoints = null, ?array $env = null, ?\DateTime $expiresAt = null, ?float $gpuCount = null, ?ComputeInstanceGpuModel $gpuModel = null, ?string $gputypeId = null, ?bool $hasInternetAccess = null, ?string $id = null, ?float $idleTimeoutSeconds = null, ?string $image = null, ?Market $market = null, ?float $memoryMb = null, ?array $metadata = null, ?string $name = null, ?OnExpire $onExpire = null, ?OnIdle $onIdle = null, ?string $parentInstanceId = null, ?float $priceAmount = null, ?PriceUnit $priceUnit = null, ?string $projectIdentifier = null, ?array $raw = null, ?string $regionId = null, ?string $serviceId = null, ?string $sku = null, ?string $sourceSnapshotId = null, ?PropertyComputeInstanceSsh $ssh = null, ?\DateTime $startedAt = null, ?ComputeInstanceStatus $status = null, ?string $statusReason = null, ?string $templateId = null, ?\DateTime $terminatedAt = null, ?float $timeoutSeconds = null, ?ComputeInstanceType $type = null, ?\DateTime $updatedAt = null, ?array $volumeIds = null)
+    public function __construct(?array $allowedActions = null, ?ComputeInstanceArchitecture $architecture = null, ?float $cpuCount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $diskMb = null, ?array $endpoints = null, ?array $env = null, ?\DateTime $expiresAt = null, ?float $gpuCount = null, ?ComputeInstanceGpuModel $gpuModel = null, ?string $gputypeId = null, ?bool $hasInternetAccess = null, ?string $id = null, ?float $idleTimeoutSeconds = null, ?string $image = null, array|string|float|bool|\stdClass|null $mapped = null, ?Market $market = null, ?float $memoryMb = null, ?array $metadata = null, ?string $name = null, ?OnExpire $onExpire = null, ?OnIdle $onIdle = null, ?string $parentInstanceId = null, ?float $priceAmount = null, ?PriceUnit $priceUnit = null, ?string $projectIdentifier = null, ?array $raw = null, ?string $regionId = null, ?string $serviceId = null, ?string $sku = null, ?string $sourceSnapshotId = null, ?PropertyComputeInstanceSsh $ssh = null, ?\DateTime $startedAt = null, ?ComputeInstanceStatus $status = null, ?string $statusReason = null, ?string $templateId = null, ?\DateTime $terminatedAt = null, ?float $timeoutSeconds = null, ?ComputeInstanceType $type = null, ?\DateTime $updatedAt = null, ?array $volumeIds = null)
     {
         $this->allowedActions = $allowedActions;
         $this->architecture = $architecture;
@@ -457,6 +468,7 @@ class ComputeInstance
         $this->id = $id;
         $this->idleTimeoutSeconds = $idleTimeoutSeconds;
         $this->image = $image;
+        $this->mapped = $mapped;
         $this->market = $market;
         $this->memoryMb = $memoryMb;
         $this->metadata = $metadata;

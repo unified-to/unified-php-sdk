@@ -150,6 +150,16 @@ class AdsAudiencemember
     public ?string $lastName = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsAudiencemember1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsAudiencemember1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Number of people sent to the platform in this upload
      *
      * @var ?float $memberCount
@@ -249,6 +259,7 @@ class AdsAudiencemember
      * @param  ?bool  $isHashed
      * @param  ?string  $jobTitle
      * @param  ?string  $lastName
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsAudiencemember1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $memberCount
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsAudiencememberPerson>  $members
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
@@ -260,7 +271,7 @@ class AdsAudiencemember
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?Action $action = null, ?AdPersonalizationConsent $adPersonalizationConsent = null, ?AdUserDataConsent $adUserDataConsent = null, ?string $audienceId = null, ?string $companyDomain = null, ?string $companyName = null, ?string $country = null, ?\DateTime $createdAt = null, ?array $emails = null, ?array $externalIdentifiers = null, ?string $firstName = null, ?string $id = null, ?bool $isHashed = null, ?string $jobTitle = null, ?string $lastName = null, ?float $memberCount = null, ?array $members = null, ?array $metadata = null, ?array $mobileIdentifiers = null, ?string $organizationId = null, ?string $postalCode = null, ?array $raw = null, ?array $telephones = null, ?\DateTime $updatedAt = null)
+    public function __construct(?Action $action = null, ?AdPersonalizationConsent $adPersonalizationConsent = null, ?AdUserDataConsent $adUserDataConsent = null, ?string $audienceId = null, ?string $companyDomain = null, ?string $companyName = null, ?string $country = null, ?\DateTime $createdAt = null, ?array $emails = null, ?array $externalIdentifiers = null, ?string $firstName = null, ?string $id = null, ?bool $isHashed = null, ?string $jobTitle = null, ?string $lastName = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $memberCount = null, ?array $members = null, ?array $metadata = null, ?array $mobileIdentifiers = null, ?string $organizationId = null, ?string $postalCode = null, ?array $raw = null, ?array $telephones = null, ?\DateTime $updatedAt = null)
     {
         $this->action = $action;
         $this->adPersonalizationConsent = $adPersonalizationConsent;
@@ -277,6 +288,7 @@ class AdsAudiencemember
         $this->isHashed = $isHashed;
         $this->jobTitle = $jobTitle;
         $this->lastName = $lastName;
+        $this->mapped = $mapped;
         $this->memberCount = $memberCount;
         $this->members = $members;
         $this->metadata = $metadata;

@@ -18,3 +18,4 @@
 | `UserId`        | user_id         |
 | `Metadata`      | metadata        |
 | `Raw`           | raw             |
+| `Mapped`        | mapped          |

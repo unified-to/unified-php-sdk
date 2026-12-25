@@ -93,6 +93,16 @@ class LegalTimeentry
     public ?bool $isBilled = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LegalTimeentry1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LegalTimeentry1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * pointer to the Legal Matter this time is recorded against
      *
      * @var ?string $matterId
@@ -194,6 +204,7 @@ class LegalTimeentry
      * @param  ?string  $invoiceId
      * @param  ?bool  $isBillable
      * @param  ?bool  $isBilled
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LegalTimeentry1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $matterId
      * @param  ?array<\Unified\Unified_to\Models\Shared\LegalMetadata>  $metadata
      * @param  ?float  $minutes
@@ -206,7 +217,7 @@ class LegalTimeentry
      * @param  ?\DateTime  $workedAt
      * @phpstan-pure
      */
-    public function __construct(?string $activityCode = null, ?float $billableMinutes = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?string $invoiceId = null, ?bool $isBillable = null, ?bool $isBilled = null, ?string $matterId = null, ?array $metadata = null, ?float $minutes = null, ?float $rateAmount = null, ?array $raw = null, ?string $taskCode = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?\DateTime $workedAt = null)
+    public function __construct(?string $activityCode = null, ?float $billableMinutes = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?string $invoiceId = null, ?bool $isBillable = null, ?bool $isBilled = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $matterId = null, ?array $metadata = null, ?float $minutes = null, ?float $rateAmount = null, ?array $raw = null, ?string $taskCode = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?\DateTime $workedAt = null)
     {
         $this->activityCode = $activityCode;
         $this->billableMinutes = $billableMinutes;
@@ -217,6 +228,7 @@ class LegalTimeentry
         $this->invoiceId = $invoiceId;
         $this->isBillable = $isBillable;
         $this->isBilled = $isBilled;
+        $this->mapped = $mapped;
         $this->matterId = $matterId;
         $this->metadata = $metadata;
         $this->minutes = $minutes;

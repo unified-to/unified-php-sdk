@@ -32,4 +32,5 @@ enum GetPropertyUnittypeQueryParamFields: string
     case Amenities = 'amenities';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

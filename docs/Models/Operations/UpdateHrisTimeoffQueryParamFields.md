@@ -25,3 +25,4 @@
 | `Attachments`    | attachments      |
 | `Metadata`       | metadata         |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |

@@ -19,4 +19,5 @@
 | `HasChildren` | has_children  |
 | `WebUrl`      | web_url       |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |
 | `Content`     | content       |

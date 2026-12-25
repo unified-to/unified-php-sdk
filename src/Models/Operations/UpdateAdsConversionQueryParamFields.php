@@ -27,6 +27,7 @@ enum UpdateAdsConversionQueryParamFields: string
     case IsPrimary = 'is_primary';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case PromotedId = 'promoted_id';
     case UrlRules = 'url_rules';
 }

@@ -33,4 +33,5 @@ enum ListCrmDealsQueryParamFields: string
     case Metadata = 'metadata';
     case VehicleIds = 'vehicle_ids';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

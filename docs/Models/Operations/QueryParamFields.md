@@ -21,3 +21,4 @@
 | `OrganizationId`      | organization_id       |
 | `Metadata`            | metadata              |
 | `Raw`                 | raw                   |
+| `Mapped`              | mapped                |

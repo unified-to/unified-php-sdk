@@ -22,3 +22,4 @@
 | `Participants`    | participants      |
 | `RecordingId`     | recording_id      |
 | `Raw`             | raw               |
+| `Mapped`          | mapped            |

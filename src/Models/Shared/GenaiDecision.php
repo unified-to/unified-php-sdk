@@ -22,6 +22,16 @@ class GenaiDecision
     public ?array $answers = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiDecision1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiDecision1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * The state to evaluate the questions against, in order; each message has a role and its content
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\GenaiContent> $messages
@@ -70,6 +80,7 @@ class GenaiDecision
 
     /**
      * @param  ?array<\Unified\Unified_to\Models\Shared\GenaiAnswer>  $answers
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiDecision1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\GenaiContent>  $messages
      * @param  ?string  $modelId
      * @param  ?array<\Unified\Unified_to\Models\Shared\GenaiQuestion>  $questions
@@ -77,9 +88,10 @@ class GenaiDecision
      * @param  ?float  $tokensUsed
      * @phpstan-pure
      */
-    public function __construct(?array $answers = null, ?array $messages = null, ?string $modelId = null, ?array $questions = null, ?array $raw = null, ?float $tokensUsed = null)
+    public function __construct(?array $answers = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $messages = null, ?string $modelId = null, ?array $questions = null, ?array $raw = null, ?float $tokensUsed = null)
     {
         $this->answers = $answers;
+        $this->mapped = $mapped;
         $this->messages = $messages;
         $this->modelId = $modelId;
         $this->questions = $questions;

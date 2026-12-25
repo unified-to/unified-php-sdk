@@ -23,4 +23,5 @@ enum GetPerformanceCycleQueryParamFields: string
     case DueAt = 'due_at';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

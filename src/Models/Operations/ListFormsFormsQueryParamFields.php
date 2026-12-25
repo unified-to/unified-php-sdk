@@ -27,4 +27,5 @@ enum ListFormsFormsQueryParamFields: string
     case ConfirmationRedirectUrl = 'confirmation_redirect_url';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

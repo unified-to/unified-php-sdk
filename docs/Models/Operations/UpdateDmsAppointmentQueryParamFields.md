@@ -25,3 +25,4 @@
 | `Services`        | services          |
 | `Metadata`        | metadata          |
 | `Raw`             | raw               |
+| `Mapped`          | mapped            |

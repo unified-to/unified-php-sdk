@@ -23,4 +23,5 @@ enum PatchDatastoreTableQueryParamFields: string
     case ParentId = 'parent_id';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

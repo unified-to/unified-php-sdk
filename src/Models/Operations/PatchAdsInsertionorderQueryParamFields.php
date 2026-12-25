@@ -27,4 +27,5 @@ enum PatchAdsInsertionorderQueryParamFields: string
     case Reference = 'reference';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -35,3 +35,4 @@
 | `LocationId`        | location_id         |
 | `Duration`          | duration            |
 | `Raw`               | raw                 |
+| `Mapped`            | mapped              |

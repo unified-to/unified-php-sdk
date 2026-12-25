@@ -118,6 +118,16 @@ class VerificationPackage
     public ?string $infoUrl = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\VerificationPackage1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\VerificationPackage1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * if this verification returns a score, what is the maximum?
      *
      * @var ?float $maxScore
@@ -206,6 +216,7 @@ class VerificationPackage
      * @param  ?bool  $hasTargetUrl
      * @param  ?string  $id
      * @param  ?string  $infoUrl
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\VerificationPackage1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $maxScore
      * @param  ?array<\Unified\Unified_to\Models\Shared\VerificationMetadata>  $metadata
      * @param  ?bool  $needsIpAddress
@@ -216,7 +227,7 @@ class VerificationPackage
      * @param  ?array<string>  $validRegions
      * @phpstan-pure
      */
-    public function __construct(string $name, VerificationPackageType $type, ?array $aliases = null, ?array $averageProcessingTimes = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?bool $hasRedirectUrl = null, ?bool $hasTargetUrl = null, ?string $id = null, ?string $infoUrl = null, ?float $maxScore = null, ?array $metadata = null, ?bool $needsIpAddress = null, ?array $parameters = null, ?array $raw = null, ?array $tags = null, ?\DateTime $updatedAt = null, ?array $validRegions = null)
+    public function __construct(string $name, VerificationPackageType $type, ?array $aliases = null, ?array $averageProcessingTimes = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?bool $hasRedirectUrl = null, ?bool $hasTargetUrl = null, ?string $id = null, ?string $infoUrl = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $maxScore = null, ?array $metadata = null, ?bool $needsIpAddress = null, ?array $parameters = null, ?array $raw = null, ?array $tags = null, ?\DateTime $updatedAt = null, ?array $validRegions = null)
     {
         $this->name = $name;
         $this->type = $type;
@@ -230,6 +241,7 @@ class VerificationPackage
         $this->hasTargetUrl = $hasTargetUrl;
         $this->id = $id;
         $this->infoUrl = $infoUrl;
+        $this->mapped = $mapped;
         $this->maxScore = $maxScore;
         $this->metadata = $metadata;
         $this->needsIpAddress = $needsIpAddress;

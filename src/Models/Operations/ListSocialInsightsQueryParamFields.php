@@ -21,4 +21,5 @@ enum ListSocialInsightsQueryParamFields: string
     case Value = 'value';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

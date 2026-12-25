@@ -36,9 +36,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateRepoPullrequestRequest(
     repoPullrequest: new Shared\RepoPullrequest(
-        closedAt: Utils\Utils::parseDateTime('2025-06-08T17:26:33.734Z'),
+        closedAt: Utils\Utils::parseDateTime('2025-06-09T07:09:40.343Z'),
         createdAt: Utils\Utils::parseDateTime('2023-02-27T09:37:13.663Z'),
-        id: 'fa0e1780-2e7b-4e49-bd0b-4dd10b23d4f7',
+        id: '09c49992-374c-480e-a073-fac96ee2ca74',
         labels: [
             'crudelis',
             'uxor',
@@ -47,7 +47,7 @@ $request = new Operations\CreateRepoPullrequestRequest(
         notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
         status: Shared\RepoPullrequestStatus::Approved,
         title: 'compress redundant application',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-08T23:13:38.038Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-09T17:26:57.584Z'),
     ),
     connectionId: '<id>',
 );
@@ -203,9 +203,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchRepoPullrequestRequest(
     repoPullrequest: new Shared\RepoPullrequest(
-        closedAt: Utils\Utils::parseDateTime('2025-06-08T17:26:33.736Z'),
+        closedAt: Utils\Utils::parseDateTime('2025-06-09T07:09:40.346Z'),
         createdAt: Utils\Utils::parseDateTime('2023-02-27T09:37:13.663Z'),
-        id: 'ea741c16-1404-411e-99fd-2a6a40e652bc',
+        id: '3a08ee4d-3f95-405d-a3c9-97a745112806',
         labels: [
             'crudelis',
             'uxor',
@@ -214,7 +214,7 @@ $request = new Operations\PatchRepoPullrequestRequest(
         notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
         status: Shared\RepoPullrequestStatus::Approved,
         title: 'compress redundant application',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-08T23:13:38.041Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-09T17:26:57.588Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -321,9 +321,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateRepoPullrequestRequest(
     repoPullrequest: new Shared\RepoPullrequest(
-        closedAt: Utils\Utils::parseDateTime('2025-06-08T17:26:33.736Z'),
+        closedAt: Utils\Utils::parseDateTime('2025-06-09T07:09:40.346Z'),
         createdAt: Utils\Utils::parseDateTime('2023-02-27T09:37:13.663Z'),
-        id: 'ea741c16-1404-411e-99fd-2a6a40e652bc',
+        id: '3a08ee4d-3f95-405d-a3c9-97a745112806',
         labels: [
             'crudelis',
             'uxor',
@@ -332,7 +332,7 @@ $request = new Operations\UpdateRepoPullrequestRequest(
         notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
         status: Shared\RepoPullrequestStatus::Approved,
         title: 'compress redundant application',
-        updatedAt: Utils\Utils::parseDateTime('2026-03-08T23:13:38.041Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-03-09T17:26:57.588Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

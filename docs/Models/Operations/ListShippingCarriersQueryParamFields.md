@@ -15,3 +15,4 @@
 | `WebsiteUrl` | website_url  |
 | `Metadata`   | metadata     |
 | `Raw`        | raw          |
+| `Mapped`     | mapped       |

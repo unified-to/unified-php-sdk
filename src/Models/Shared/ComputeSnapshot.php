@@ -48,6 +48,16 @@ class ComputeSnapshot
     public ?string $instanceId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeSnapshot1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeSnapshot1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Vendor labels, tags and metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata> $metadata
@@ -128,6 +138,7 @@ class ComputeSnapshot
      * @param  ?\DateTime  $expiresAt
      * @param  ?string  $id
      * @param  ?string  $instanceId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeSnapshot1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -138,12 +149,13 @@ class ComputeSnapshot
      * @param  ?string  $volumeId
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?\DateTime $expiresAt = null, ?string $id = null, ?string $instanceId = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?float $sizeMb = null, ?ComputeSnapshotStatus $status = null, ?ComputeSnapshotType $type = null, ?\DateTime $updatedAt = null, ?string $volumeId = null)
+    public function __construct(?\DateTime $createdAt = null, ?\DateTime $expiresAt = null, ?string $id = null, ?string $instanceId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?float $sizeMb = null, ?ComputeSnapshotStatus $status = null, ?ComputeSnapshotType $type = null, ?\DateTime $updatedAt = null, ?string $volumeId = null)
     {
         $this->createdAt = $createdAt;
         $this->expiresAt = $expiresAt;
         $this->id = $id;
         $this->instanceId = $instanceId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

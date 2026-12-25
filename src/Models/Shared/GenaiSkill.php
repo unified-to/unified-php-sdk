@@ -38,6 +38,16 @@ class GenaiSkill
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiSkill1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiSkill1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      *
      * @var ?string $name
      */
@@ -77,17 +87,19 @@ class GenaiSkill
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $description
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiSkill1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
      * @param  ?\DateTime  $updatedAt
      * @param  ?string  $version
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?string $name = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $version = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $name = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $version = null)
     {
         $this->createdAt = $createdAt;
         $this->description = $description;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->name = $name;
         $this->raw = $raw;
         $this->updatedAt = $updatedAt;

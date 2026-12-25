@@ -138,6 +138,16 @@ class CommerceReview
     public ?string $locationId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceReview1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceReview1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Photosvideos attached to the review
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CommerceItemMedia> $media
@@ -242,6 +252,7 @@ class CommerceReview
      * @param  ?string  $itemId
      * @param  ?string  $itemVariantId
      * @param  ?string  $locationId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceReview1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceItemMedia>  $media
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceMetadata>  $metadata
      * @param  ?float  $rating
@@ -254,7 +265,7 @@ class CommerceReview
      * @param  ?bool  $verifiedPurchase
      * @phpstan-pure
      */
-    public function __construct(?string $authorAvatarUrl = null, ?string $authorEmail = null, ?string $authorLocation = null, ?string $authorName = null, ?array $comments = null, ?string $content = null, ?\DateTime $createdAt = null, ?float $helpfulVotes = null, ?string $id = null, ?bool $isFeatured = null, ?bool $isPublic = null, ?bool $isVerified = null, ?string $itemId = null, ?string $itemVariantId = null, ?string $locationId = null, ?array $media = null, ?array $metadata = null, ?float $rating = null, ?array $raw = null, ?CommerceReviewStatus $status = null, ?string $title = null, ?float $unhelpfulVotes = null, ?\DateTime $updatedAt = null, ?string $url = null, ?bool $verifiedPurchase = null)
+    public function __construct(?string $authorAvatarUrl = null, ?string $authorEmail = null, ?string $authorLocation = null, ?string $authorName = null, ?array $comments = null, ?string $content = null, ?\DateTime $createdAt = null, ?float $helpfulVotes = null, ?string $id = null, ?bool $isFeatured = null, ?bool $isPublic = null, ?bool $isVerified = null, ?string $itemId = null, ?string $itemVariantId = null, ?string $locationId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $media = null, ?array $metadata = null, ?float $rating = null, ?array $raw = null, ?CommerceReviewStatus $status = null, ?string $title = null, ?float $unhelpfulVotes = null, ?\DateTime $updatedAt = null, ?string $url = null, ?bool $verifiedPurchase = null)
     {
         $this->authorAvatarUrl = $authorAvatarUrl;
         $this->authorEmail = $authorEmail;
@@ -271,6 +282,7 @@ class CommerceReview
         $this->itemId = $itemId;
         $this->itemVariantId = $itemVariantId;
         $this->locationId = $locationId;
+        $this->mapped = $mapped;
         $this->media = $media;
         $this->metadata = $metadata;
         $this->rating = $rating;

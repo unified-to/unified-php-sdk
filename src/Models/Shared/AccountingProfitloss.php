@@ -110,6 +110,16 @@ class AccountingProfitloss
     public ?float $incomeTotalAmount = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingProfitloss1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingProfitloss1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -175,6 +185,7 @@ class AccountingProfitloss
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingProfitlossSection>  $incomeSections
      * @param  ?float  $incomeTotalAmount
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingProfitloss1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?float  $netIncomeAmount
@@ -183,7 +194,7 @@ class AccountingProfitloss
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $categoryIds = null, ?array $costOfGoodsSoldSections = null, ?float $costOfGoodsSoldTotalAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?array $expensesSections = null, ?float $expensesTotalAmount = null, ?string $id = null, ?array $incomeSections = null, ?float $incomeTotalAmount = null, ?array $metadata = null, ?string $name = null, ?float $netIncomeAmount = null, ?array $raw = null, ?\DateTime $startAt = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $categoryIds = null, ?array $costOfGoodsSoldSections = null, ?float $costOfGoodsSoldTotalAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?array $expensesSections = null, ?float $expensesTotalAmount = null, ?string $id = null, ?array $incomeSections = null, ?float $incomeTotalAmount = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?float $netIncomeAmount = null, ?array $raw = null, ?\DateTime $startAt = null, ?\DateTime $updatedAt = null)
     {
         $this->categoryIds = $categoryIds;
         $this->costOfGoodsSoldSections = $costOfGoodsSoldSections;
@@ -196,6 +207,7 @@ class AccountingProfitloss
         $this->id = $id;
         $this->incomeSections = $incomeSections;
         $this->incomeTotalAmount = $incomeTotalAmount;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->netIncomeAmount = $netIncomeAmount;

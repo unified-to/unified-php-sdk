@@ -33,4 +33,5 @@ enum CreateAnalyticsVisitorQueryParamFields: string
     case TotalEvents = 'total_events';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

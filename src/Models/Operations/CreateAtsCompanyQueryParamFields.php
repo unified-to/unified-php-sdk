@@ -24,4 +24,5 @@ enum CreateAtsCompanyQueryParamFields: string
     case Fees = 'fees';
     case LogoUrl = 'logo_url';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

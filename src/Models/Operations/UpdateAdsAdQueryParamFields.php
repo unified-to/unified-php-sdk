@@ -43,5 +43,6 @@ enum UpdateAdsAdQueryParamFields: string
     case AdStrength = 'ad_strength';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case EffectiveStatus = 'effective_status';
 }

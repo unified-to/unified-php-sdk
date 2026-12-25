@@ -17,3 +17,4 @@
 | `HasChildren` | has_children  |
 | `Metadata`    | metadata      |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |

@@ -20,4 +20,5 @@ enum GetCommerceInventoryQueryParamFields: string
     case Available = 'available';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

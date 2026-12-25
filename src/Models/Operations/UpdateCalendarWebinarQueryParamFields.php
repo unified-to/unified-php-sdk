@@ -46,4 +46,5 @@ enum UpdateCalendarWebinarQueryParamFields: string
     case HasRecording = 'has_recording';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -38,4 +38,5 @@ enum ListAnalyticsEventsQueryParamFields: string
     case UtmTerm = 'utm_term';
     case UtmContent = 'utm_content';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

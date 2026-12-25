@@ -65,6 +65,16 @@ class CalendarBot
     public ?\DateTime $joinAt = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarBot1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarBot1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      *
      * @var ?\Unified\Unified_to\Models\Shared\PropertyCalendarBotMeetingMetadata $meetingMetadata
      */
@@ -173,6 +183,7 @@ class CalendarBot
      * @param  ?string  $eventId
      * @param  ?string  $id
      * @param  ?\DateTime  $joinAt
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarBot1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyCalendarBotMeetingMetadata  $meetingMetadata
      * @param  ?string  $meetingUrl
      * @param  ?string  $name
@@ -186,7 +197,7 @@ class CalendarBot
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?PropertyCalendarBotAutomaticLeave $automaticLeave = null, ?\DateTime $createdAt = null, ?\DateTime $endedAt = null, ?string $eventId = null, ?string $id = null, ?\DateTime $joinAt = null, ?PropertyCalendarBotMeetingMetadata $meetingMetadata = null, ?string $meetingUrl = null, ?string $name = null, ?array $participants = null, ?array $raw = null, ?PropertyCalendarBotRecordingConfig $recordingConfig = null, ?string $recordingId = null, ?\DateTime $startedAt = null, ?CalendarBotStatus $status = null, ?array $statusChanges = null, ?\DateTime $updatedAt = null)
+    public function __construct(?PropertyCalendarBotAutomaticLeave $automaticLeave = null, ?\DateTime $createdAt = null, ?\DateTime $endedAt = null, ?string $eventId = null, ?string $id = null, ?\DateTime $joinAt = null, array|string|float|bool|\stdClass|null $mapped = null, ?PropertyCalendarBotMeetingMetadata $meetingMetadata = null, ?string $meetingUrl = null, ?string $name = null, ?array $participants = null, ?array $raw = null, ?PropertyCalendarBotRecordingConfig $recordingConfig = null, ?string $recordingId = null, ?\DateTime $startedAt = null, ?CalendarBotStatus $status = null, ?array $statusChanges = null, ?\DateTime $updatedAt = null)
     {
         $this->automaticLeave = $automaticLeave;
         $this->createdAt = $createdAt;
@@ -194,6 +205,7 @@ class CalendarBot
         $this->eventId = $eventId;
         $this->id = $id;
         $this->joinAt = $joinAt;
+        $this->mapped = $mapped;
         $this->meetingMetadata = $meetingMetadata;
         $this->meetingUrl = $meetingUrl;
         $this->name = $name;

@@ -17,3 +17,4 @@
 | `ExpiresAt`  | expires_at   |
 | `Metadata`   | metadata     |
 | `Raw`        | raw          |
+| `Mapped`     | mapped       |

@@ -52,4 +52,5 @@ enum UpdateComputeInstanceQueryParamFields: string
     case TerminatedAt = 'terminated_at';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

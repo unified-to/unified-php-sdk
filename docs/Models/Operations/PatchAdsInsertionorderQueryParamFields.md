@@ -21,3 +21,4 @@
 | `Reference`      | reference        |
 | `Metadata`       | metadata         |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |

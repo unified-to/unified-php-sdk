@@ -17,3 +17,4 @@
 | `Url`       | url         |
 | `Metadata`  | metadata    |
 | `Raw`       | raw         |
+| `Mapped`    | mapped      |

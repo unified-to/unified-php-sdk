@@ -16,3 +16,4 @@
 | `IsVisible`    | is_visible     |
 | `Metadata`     | metadata       |
 | `Raw`          | raw            |
+| `Mapped`       | mapped         |

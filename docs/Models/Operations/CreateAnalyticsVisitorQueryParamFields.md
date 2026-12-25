@@ -27,3 +27,4 @@
 | `TotalEvents`    | total_events     |
 | `Metadata`       | metadata         |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |

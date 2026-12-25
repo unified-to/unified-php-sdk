@@ -34,4 +34,5 @@ enum ListHrisPayrollsQueryParamFields: string
     case PayslipIds = 'payslip_ids';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -84,6 +84,16 @@ class AdsInsertionorder
     public ?PropertyAdsInsertionorderKpi $kpi = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsInsertionorder1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsInsertionorder1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AdsMetadata> $metadata
@@ -164,6 +174,7 @@ class AdsInsertionorder
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsInsertionorderFrequencyCap  $frequencyCap
      * @param  ?string  $id
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsInsertionorderKpi  $kpi
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsInsertionorder1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $organizationId
@@ -174,7 +185,7 @@ class AdsInsertionorder
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?PropertyAdsInsertionorderBidStrategy $bidStrategy = null, ?array $budgetSegments = null, ?AdsInsertionorderBudgetUnit $budgetUnit = null, ?string $campaignId = null, ?\DateTime $createdAt = null, ?PropertyAdsInsertionorderFrequencyCap $frequencyCap = null, ?string $id = null, ?PropertyAdsInsertionorderKpi $kpi = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?PropertyAdsInsertionorderPacing $pacing = null, ?array $raw = null, ?string $reference = null, ?AdsInsertionorderStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?PropertyAdsInsertionorderBidStrategy $bidStrategy = null, ?array $budgetSegments = null, ?AdsInsertionorderBudgetUnit $budgetUnit = null, ?string $campaignId = null, ?\DateTime $createdAt = null, ?PropertyAdsInsertionorderFrequencyCap $frequencyCap = null, ?string $id = null, ?PropertyAdsInsertionorderKpi $kpi = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?PropertyAdsInsertionorderPacing $pacing = null, ?array $raw = null, ?string $reference = null, ?AdsInsertionorderStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->bidStrategy = $bidStrategy;
         $this->budgetSegments = $budgetSegments;
@@ -184,6 +195,7 @@ class AdsInsertionorder
         $this->frequencyCap = $frequencyCap;
         $this->id = $id;
         $this->kpi = $kpi;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->organizationId = $organizationId;

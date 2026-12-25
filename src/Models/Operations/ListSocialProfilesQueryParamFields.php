@@ -31,4 +31,5 @@ enum ListSocialProfilesQueryParamFields: string
     case Platform = 'platform';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

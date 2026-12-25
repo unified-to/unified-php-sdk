@@ -82,6 +82,16 @@ class AccountingTaxrate
     public ?bool $isCompound = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingTaxrate1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingTaxrate1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -172,6 +182,7 @@ class AccountingTaxrate
      * @param  ?string  $id
      * @param  ?bool  $isActive
      * @param  ?bool  $isCompound
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingTaxrate1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $organizationId
@@ -183,7 +194,7 @@ class AccountingTaxrate
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $components = null, ?string $country = null, ?\DateTime $createdAt = null, ?string $description = null, ?float $effectiveRate = null, ?string $id = null, ?bool $isActive = null, ?bool $isCompound = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?float $rate = null, ?array $raw = null, ?string $region = null, ?float $totalRate = null, ?AccountingTaxrateType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $components = null, ?string $country = null, ?\DateTime $createdAt = null, ?string $description = null, ?float $effectiveRate = null, ?string $id = null, ?bool $isActive = null, ?bool $isCompound = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?float $rate = null, ?array $raw = null, ?string $region = null, ?float $totalRate = null, ?AccountingTaxrateType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->components = $components;
         $this->country = $country;
@@ -193,6 +204,7 @@ class AccountingTaxrate
         $this->id = $id;
         $this->isActive = $isActive;
         $this->isCompound = $isCompound;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->organizationId = $organizationId;

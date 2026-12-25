@@ -22,3 +22,4 @@
 | `ConversationIdentifier` | conversation_identifier  |
 | `Metadata`               | metadata                 |
 | `Raw`                    | raw                      |
+| `Mapped`                 | mapped                   |

@@ -19,3 +19,4 @@
 | `ExpiresAt`            | expires_at             |
 | `Notes`                | notes                  |
 | `Raw`                  | raw                    |
+| `Mapped`               | mapped                 |

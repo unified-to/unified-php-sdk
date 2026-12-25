@@ -17,3 +17,4 @@
 | `SubItems`          | sub_items           |
 | `Metadata`          | metadata            |
 | `Raw`               | raw                 |
+| `Mapped`            | mapped              |

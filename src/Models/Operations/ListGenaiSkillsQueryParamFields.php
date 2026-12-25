@@ -18,4 +18,5 @@ enum ListGenaiSkillsQueryParamFields: string
     case Description = 'description';
     case Version = 'version';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

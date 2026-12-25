@@ -77,6 +77,16 @@ class EnrichLocation
     public ?float $longitude = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\EnrichLocation1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\EnrichLocation1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * The raw data returned by the integration for this location
      *
      * @var ?array<string, mixed> $raw
@@ -113,12 +123,13 @@ class EnrichLocation
      * @param  ?string  $id
      * @param  ?float  $latitude
      * @param  ?float  $longitude
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\EnrichLocation1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<string, mixed>  $raw
      * @param  ?\Unified\Unified_to\Models\Shared\EnrichLocationType  $type
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?PropertyEnrichLocationAddress $address = null, ?float $confidence = null, ?\DateTime $createdAt = null, ?string $formattedAddress = null, ?string $id = null, ?float $latitude = null, ?float $longitude = null, ?array $raw = null, ?EnrichLocationType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?PropertyEnrichLocationAddress $address = null, ?float $confidence = null, ?\DateTime $createdAt = null, ?string $formattedAddress = null, ?string $id = null, ?float $latitude = null, ?float $longitude = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $raw = null, ?EnrichLocationType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->address = $address;
         $this->confidence = $confidence;
@@ -127,6 +138,7 @@ class EnrichLocation
         $this->id = $id;
         $this->latitude = $latitude;
         $this->longitude = $longitude;
+        $this->mapped = $mapped;
         $this->raw = $raw;
         $this->type = $type;
         $this->updatedAt = $updatedAt;

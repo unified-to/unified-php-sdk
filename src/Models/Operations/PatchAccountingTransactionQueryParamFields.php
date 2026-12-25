@@ -37,4 +37,5 @@ enum PatchAccountingTransactionQueryParamFields: string
     case Metadata = 'metadata';
     case ReconcileStatus = 'reconcile_status';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

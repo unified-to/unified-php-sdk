@@ -79,6 +79,16 @@ class AtsInterview
     public ?string $location = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsInterview1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsInterview1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * the URL of the virtual/video meeting (eg. Zoom, Google Meet, Microsoft Teams)
      *
      * @var ?string $meetingUrl
@@ -153,6 +163,7 @@ class AtsInterview
      * @param  ?string  $id
      * @param  ?string  $jobId
      * @param  ?string  $location
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsInterview1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $meetingUrl
      * @param  ?array<\Unified\Unified_to\Models\Shared\AtsMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
@@ -162,7 +173,7 @@ class AtsInterview
      * @param  ?array<string>  $userIds
      * @phpstan-pure
      */
-    public function __construct(?string $applicationId = null, ?string $candidateId = null, ?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $externalEventXref = null, ?string $id = null, ?string $jobId = null, ?string $location = null, ?string $meetingUrl = null, ?array $metadata = null, ?array $raw = null, ?\DateTime $startAt = null, ?AtsInterviewStatus $status = null, ?\DateTime $updatedAt = null, ?array $userIds = null)
+    public function __construct(?string $applicationId = null, ?string $candidateId = null, ?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $externalEventXref = null, ?string $id = null, ?string $jobId = null, ?string $location = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $meetingUrl = null, ?array $metadata = null, ?array $raw = null, ?\DateTime $startAt = null, ?AtsInterviewStatus $status = null, ?\DateTime $updatedAt = null, ?array $userIds = null)
     {
         $this->applicationId = $applicationId;
         $this->candidateId = $candidateId;
@@ -172,6 +183,7 @@ class AtsInterview
         $this->id = $id;
         $this->jobId = $jobId;
         $this->location = $location;
+        $this->mapped = $mapped;
         $this->meetingUrl = $meetingUrl;
         $this->metadata = $metadata;
         $this->raw = $raw;

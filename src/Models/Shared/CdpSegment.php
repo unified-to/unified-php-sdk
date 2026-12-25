@@ -67,6 +67,16 @@ class CdpSegment
     public ?bool $isActive = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpSegment1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpSegment1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CdpMetadata> $metadata
@@ -148,6 +158,7 @@ class CdpSegment
      * @param  ?string  $description
      * @param  ?string  $id
      * @param  ?bool  $isActive
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpSegment1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CdpMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -158,7 +169,7 @@ class CdpSegment
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?ComputeMode $computeMode = null, ?\DateTime $createdAt = null, ?string $definition = null, ?string $description = null, ?string $id = null, ?bool $isActive = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?float $size = null, ?string $slug = null, ?string $sourceId = null, ?CdpSegmentType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?ComputeMode $computeMode = null, ?\DateTime $createdAt = null, ?string $definition = null, ?string $description = null, ?string $id = null, ?bool $isActive = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?float $size = null, ?string $slug = null, ?string $sourceId = null, ?CdpSegmentType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->computeMode = $computeMode;
         $this->createdAt = $createdAt;
@@ -166,6 +177,7 @@ class CdpSegment
         $this->description = $description;
         $this->id = $id;
         $this->isActive = $isActive;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

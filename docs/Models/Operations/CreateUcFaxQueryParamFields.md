@@ -20,3 +20,4 @@
 | `ErrorMessage`  | error_message   |
 | `Metadata`      | metadata        |
 | `Raw`           | raw             |
+| `Mapped`        | mapped          |

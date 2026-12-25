@@ -14,4 +14,5 @@
 | `User`                | user                  |
 | `Metadata`            | metadata              |
 | `Raw`                 | raw                   |
+| `Mapped`              | mapped                |
 | `IsReplacingOriginal` | is_replacing_original |

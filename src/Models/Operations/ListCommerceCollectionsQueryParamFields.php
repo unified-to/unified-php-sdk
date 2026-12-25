@@ -28,4 +28,5 @@ enum ListCommerceCollectionsQueryParamFields: string
     case Metadata = 'metadata';
     case ItemMetadata = 'item_metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -73,6 +73,16 @@ class PerformanceReview
     public ?bool $isAcknowledged = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PerformanceReview1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PerformanceReview1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PerformanceMetadata> $metadata
@@ -191,6 +201,7 @@ class PerformanceReview
      * @param  ?string  $cycleId
      * @param  ?string  $id
      * @param  ?bool  $isAcknowledged
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PerformanceReview1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PerformanceMetadata>  $metadata
      * @param  ?array<\Unified\Unified_to\Models\Shared\PerformanceReviewQuestion>  $questions
      * @param  ?float  $rating
@@ -205,7 +216,7 @@ class PerformanceReview
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(string $userId, ?string $comment = null, ?\DateTime $completedAt = null, ?\DateTime $createdAt = null, ?string $cycleId = null, ?string $id = null, ?bool $isAcknowledged = null, ?array $metadata = null, ?array $questions = null, ?float $rating = null, ?string $ratingDescription = null, ?float $ratingMaximum = null, ?array $raw = null, ?string $reviewerUserId = null, ?PerformanceReviewStatus $status = null, ?\DateTime $submittedAt = null, ?string $templateIdentifier = null, ?PerformanceReviewType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(string $userId, ?string $comment = null, ?\DateTime $completedAt = null, ?\DateTime $createdAt = null, ?string $cycleId = null, ?string $id = null, ?bool $isAcknowledged = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $questions = null, ?float $rating = null, ?string $ratingDescription = null, ?float $ratingMaximum = null, ?array $raw = null, ?string $reviewerUserId = null, ?PerformanceReviewStatus $status = null, ?\DateTime $submittedAt = null, ?string $templateIdentifier = null, ?PerformanceReviewType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->userId = $userId;
         $this->comment = $comment;
@@ -214,6 +225,7 @@ class PerformanceReview
         $this->cycleId = $cycleId;
         $this->id = $id;
         $this->isAcknowledged = $isAcknowledged;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->questions = $questions;
         $this->rating = $rating;

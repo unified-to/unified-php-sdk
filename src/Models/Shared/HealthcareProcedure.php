@@ -87,6 +87,16 @@ class HealthcareProcedure
     public ?string $locationId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareProcedure1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareProcedure1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata> $metadata
@@ -190,6 +200,7 @@ class HealthcareProcedure
      * @param  ?\DateTime  $endAt
      * @param  ?string  $id
      * @param  ?string  $locationId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareProcedure1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $notes
@@ -202,7 +213,7 @@ class HealthcareProcedure
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $bodySites = null, ?array $codes = null, ?array $conditionIds = null, ?\DateTime $createdAt = null, ?string $encounterId = null, ?\DateTime $endAt = null, ?string $id = null, ?string $locationId = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $patientId = null, ?array $practitionerIds = null, ?array $raw = null, ?array $reasons = null, ?\DateTime $startAt = null, ?HealthcareProcedureStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $bodySites = null, ?array $codes = null, ?array $conditionIds = null, ?\DateTime $createdAt = null, ?string $encounterId = null, ?\DateTime $endAt = null, ?string $id = null, ?string $locationId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $patientId = null, ?array $practitionerIds = null, ?array $raw = null, ?array $reasons = null, ?\DateTime $startAt = null, ?HealthcareProcedureStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->bodySites = $bodySites;
         $this->codes = $codes;
@@ -212,6 +223,7 @@ class HealthcareProcedure
         $this->endAt = $endAt;
         $this->id = $id;
         $this->locationId = $locationId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->notes = $notes;

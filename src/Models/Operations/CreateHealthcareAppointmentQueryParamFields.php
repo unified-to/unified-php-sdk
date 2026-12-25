@@ -30,4 +30,5 @@ enum CreateHealthcareAppointmentQueryParamFields: string
     case MeetingUrl = 'meeting_url';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -12,3 +12,4 @@
 | `Description` | description   |
 | `IsActive`    | is_active     |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |

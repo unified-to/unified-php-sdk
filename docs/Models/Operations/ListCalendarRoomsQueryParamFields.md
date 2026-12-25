@@ -15,6 +15,7 @@
 | `Description` | description   |
 | `Email`       | email         |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |
 | `CalendarId`  | calendar_id   |
 | `Floor`       | floor         |
 | `Timezone`    | timezone      |

@@ -28,4 +28,5 @@ enum ListAccountingCashflowsQueryParamFields: string
     case FinancingSections = 'financing_sections';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -102,6 +102,16 @@ class LegalExpense
     public ?bool $isBilled = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LegalExpense1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LegalExpense1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * pointer to the Legal Matter this expense is recorded against
      *
      * @var ?string $matterId
@@ -196,6 +206,7 @@ class LegalExpense
      * @param  ?string  $invoiceId
      * @param  ?bool  $isBillable
      * @param  ?bool  $isBilled
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LegalExpense1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $matterId
      * @param  ?array<\Unified\Unified_to\Models\Shared\LegalMetadata>  $metadata
      * @param  ?float  $priceAmount
@@ -207,7 +218,7 @@ class LegalExpense
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?string $category = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $expenseCode = null, ?string $id = null, ?\DateTime $incurredAt = null, ?string $invoiceId = null, ?bool $isBillable = null, ?bool $isBilled = null, ?string $matterId = null, ?array $metadata = null, ?float $priceAmount = null, ?float $quantity = null, ?array $raw = null, ?float $totalAmount = null, ?LegalExpenseType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?string $category = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $expenseCode = null, ?string $id = null, ?\DateTime $incurredAt = null, ?string $invoiceId = null, ?bool $isBillable = null, ?bool $isBilled = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $matterId = null, ?array $metadata = null, ?float $priceAmount = null, ?float $quantity = null, ?array $raw = null, ?float $totalAmount = null, ?LegalExpenseType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->category = $category;
         $this->createdAt = $createdAt;
@@ -219,6 +230,7 @@ class LegalExpense
         $this->invoiceId = $invoiceId;
         $this->isBillable = $isBillable;
         $this->isBilled = $isBilled;
+        $this->mapped = $mapped;
         $this->matterId = $matterId;
         $this->metadata = $metadata;
         $this->priceAmount = $priceAmount;

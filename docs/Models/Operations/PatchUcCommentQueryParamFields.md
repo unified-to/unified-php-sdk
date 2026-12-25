@@ -13,3 +13,4 @@
 | `CallId`    | call_id     |
 | `Metadata`  | metadata    |
 | `Raw`       | raw         |
+| `Mapped`    | mapped      |

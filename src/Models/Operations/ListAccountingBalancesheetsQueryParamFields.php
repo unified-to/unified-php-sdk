@@ -24,4 +24,5 @@ enum ListAccountingBalancesheetsQueryParamFields: string
     case Equity = 'equity';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

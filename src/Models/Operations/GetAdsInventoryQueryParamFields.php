@@ -21,4 +21,5 @@ enum GetAdsInventoryQueryParamFields: string
     case Sizes = 'sizes';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

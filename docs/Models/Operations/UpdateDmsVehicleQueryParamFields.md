@@ -50,3 +50,4 @@
 | `Metadata`            | metadata              |
 | `VinDecoded`          | vin_decoded           |
 | `Raw`                 | raw                   |
+| `Mapped`              | mapped                |

@@ -16,4 +16,5 @@ enum ListAdsPromotedsQueryParamFields: string
     case Type = 'type';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

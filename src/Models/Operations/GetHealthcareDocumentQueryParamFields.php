@@ -28,6 +28,7 @@ enum GetHealthcareDocumentQueryParamFields: string
     case AuthoredAt = 'authored_at';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case IsDraft = 'is_draft';
     case IsAiGenerated = 'is_ai_generated';
     case Text = 'text';

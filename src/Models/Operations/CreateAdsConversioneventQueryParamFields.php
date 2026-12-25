@@ -47,4 +47,5 @@ enum CreateAdsConversioneventQueryParamFields: string
     case AdPersonalizationConsent = 'ad_personalization_consent';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

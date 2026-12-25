@@ -25,3 +25,4 @@
 | `LastUsedAt`   | last_used_at   |
 | `Metadata`     | metadata       |
 | `Raw`          | raw            |
+| `Mapped`       | mapped         |

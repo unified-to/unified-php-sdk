@@ -48,6 +48,16 @@ class PrintingFile
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PrintingFile1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PrintingFile1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PrintingMetadata> $metadata
@@ -144,6 +154,7 @@ class PrintingFile
      * @param  ?float  $dpi
      * @param  ?float  $height
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PrintingFile1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PrintingMetadata>  $metadata
      * @param  ?string  $mimeType
      * @param  ?string  $name
@@ -156,12 +167,13 @@ class PrintingFile
      * @param  ?float  $width
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?float $dpi = null, ?float $height = null, ?string $id = null, ?array $metadata = null, ?string $mimeType = null, ?string $name = null, ?string $previewUrl = null, ?array $raw = null, ?float $size = null, ?PrintingFileStatus $status = null, ?\DateTime $updatedAt = null, ?string $url = null, ?float $width = null)
+    public function __construct(?\DateTime $createdAt = null, ?float $dpi = null, ?float $height = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $mimeType = null, ?string $name = null, ?string $previewUrl = null, ?array $raw = null, ?float $size = null, ?PrintingFileStatus $status = null, ?\DateTime $updatedAt = null, ?string $url = null, ?float $width = null)
     {
         $this->createdAt = $createdAt;
         $this->dpi = $dpi;
         $this->height = $height;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->mimeType = $mimeType;
         $this->name = $name;

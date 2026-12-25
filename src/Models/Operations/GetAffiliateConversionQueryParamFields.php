@@ -35,4 +35,5 @@ enum GetAffiliateConversionQueryParamFields: string
     case DeliveredAt = 'delivered_at';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

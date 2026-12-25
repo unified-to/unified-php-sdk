@@ -17,4 +17,5 @@ enum CreateGenaiDecisionQueryParamFields: string
     case Answers = 'answers';
     case TokensUsed = 'tokens_used';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

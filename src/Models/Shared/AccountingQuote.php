@@ -156,6 +156,16 @@ class AccountingQuote
     public ?array $lineitems = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingQuote1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingQuote1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * internal note, not customer-visible
      *
      * @var ?string $memo
@@ -335,6 +345,7 @@ class AccountingQuote
      * @param  ?string  $invoiceId
      * @param  ?\DateTime  $issuedAt
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingLineitem>  $lineitems
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingQuote1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $memo
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $organizationId
@@ -355,7 +366,7 @@ class AccountingQuote
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $acceptedAt = null, ?array $categoryIds = null, ?string $contactId = null, ?array $contacts = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $currencyRate = null, ?string $customerMessage = null, ?\DateTime $declinedAt = null, ?float $discountAmount = null, ?\DateTime $expiresAt = null, ?string $groupId = null, ?string $id = null, ?string $invoiceId = null, ?\DateTime $issuedAt = null, ?array $lineitems = null, ?string $memo = null, ?array $metadata = null, ?string $organizationId = null, ?AccountingQuotePaymentTerms $paymentTerms = null, ?string $projectId = null, ?string $quoteNumber = null, ?array $raw = null, ?string $reference = null, ?\DateTime $sentAt = null, ?AccountingQuoteStatus $status = null, ?float $subTotalAmount = null, ?string $summary = null, ?float $taxAmount = null, ?TaxMode $taxMode = null, ?string $title = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?\DateTime $acceptedAt = null, ?array $categoryIds = null, ?string $contactId = null, ?array $contacts = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $currencyRate = null, ?string $customerMessage = null, ?\DateTime $declinedAt = null, ?float $discountAmount = null, ?\DateTime $expiresAt = null, ?string $groupId = null, ?string $id = null, ?string $invoiceId = null, ?\DateTime $issuedAt = null, ?array $lineitems = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $memo = null, ?array $metadata = null, ?string $organizationId = null, ?AccountingQuotePaymentTerms $paymentTerms = null, ?string $projectId = null, ?string $quoteNumber = null, ?array $raw = null, ?string $reference = null, ?\DateTime $sentAt = null, ?AccountingQuoteStatus $status = null, ?float $subTotalAmount = null, ?string $summary = null, ?float $taxAmount = null, ?TaxMode $taxMode = null, ?string $title = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->acceptedAt = $acceptedAt;
         $this->categoryIds = $categoryIds;
@@ -373,6 +384,7 @@ class AccountingQuote
         $this->invoiceId = $invoiceId;
         $this->issuedAt = $issuedAt;
         $this->lineitems = $lineitems;
+        $this->mapped = $mapped;
         $this->memo = $memo;
         $this->metadata = $metadata;
         $this->organizationId = $organizationId;

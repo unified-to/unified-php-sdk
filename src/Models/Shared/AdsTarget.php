@@ -44,6 +44,16 @@ class AdsTarget
     public ?bool $isActive = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsTarget1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsTarget1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AdsMetadata> $metadata
@@ -94,6 +104,7 @@ class AdsTarget
      * @param  ?float  $audienceCountMax
      * @param  ?float  $audienceCountMin
      * @param  ?bool  $isActive
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsTarget1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $parentId
@@ -101,12 +112,13 @@ class AdsTarget
      * @param  ?\Unified\Unified_to\Models\Shared\AdsTargetType  $type
      * @phpstan-pure
      */
-    public function __construct(string $id, ?float $audienceCountMax = null, ?float $audienceCountMin = null, ?bool $isActive = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?AdsTargetType $type = null)
+    public function __construct(string $id, ?float $audienceCountMax = null, ?float $audienceCountMin = null, ?bool $isActive = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?AdsTargetType $type = null)
     {
         $this->id = $id;
         $this->audienceCountMax = $audienceCountMax;
         $this->audienceCountMin = $audienceCountMin;
         $this->isActive = $isActive;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->parentId = $parentId;

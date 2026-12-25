@@ -129,6 +129,16 @@ class HrisBenefit
     public ?bool $isActive = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisBenefit1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisBenefit1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisMetadata> $metadata
@@ -209,6 +219,7 @@ class HrisBenefit
      * @param  ?\Unified\Unified_to\Models\Shared\HrisBenefitFrequency  $frequency
      * @param  ?string  $id
      * @param  ?bool  $isActive
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisBenefit1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -218,7 +229,7 @@ class HrisBenefit
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $code = null, ?string $companyId = null, ?CoverageLevel $coverageLevel = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?float $employerContributionAmount = null, ?EmployerContributionCategory $employerContributionCategory = null, ?float $employerContributionMaxAmount = null, ?EmployerContributionType $employerContributionType = null, ?HrisBenefitFrequency $frequency = null, ?string $id = null, ?bool $isActive = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?RetirementPlanType $retirementPlanType = null, ?Tax $tax = null, ?HrisBenefitType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $code = null, ?string $companyId = null, ?CoverageLevel $coverageLevel = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?float $employerContributionAmount = null, ?EmployerContributionCategory $employerContributionCategory = null, ?float $employerContributionMaxAmount = null, ?EmployerContributionType $employerContributionType = null, ?HrisBenefitFrequency $frequency = null, ?string $id = null, ?bool $isActive = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?RetirementPlanType $retirementPlanType = null, ?Tax $tax = null, ?HrisBenefitType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->code = $code;
         $this->companyId = $companyId;
@@ -233,6 +244,7 @@ class HrisBenefit
         $this->frequency = $frequency;
         $this->id = $id;
         $this->isActive = $isActive;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

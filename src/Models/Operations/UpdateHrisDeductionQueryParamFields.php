@@ -33,4 +33,5 @@ enum UpdateHrisDeductionQueryParamFields: string
     case LoanIdentifier = 'loan_identifier';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

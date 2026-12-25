@@ -130,6 +130,16 @@ class ClubsEvent
     public ?string $locationName = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ClubsEvent1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ClubsEvent1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\ClubsMetadata> $metadata
@@ -264,6 +274,7 @@ class ClubsEvent
      * @param  ?bool  $isHome
      * @param  ?string  $locationId
      * @param  ?string  $locationName
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ClubsEvent1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\ClubsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $opponentId
@@ -279,7 +290,7 @@ class ClubsEvent
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?float $awayScore = null, ?string $awayTeamName = null, ?\DateTime $createdAt = null, ?string $description = null, ?float $durationMinutes = null, ?\DateTime $endAt = null, ?string $groupId = null, ?float $homeScore = null, ?string $homeTeamName = null, ?string $id = null, ?bool $isHome = null, ?string $locationId = null, ?string $locationName = null, ?array $metadata = null, ?string $name = null, ?string $opponentId = null, ?string $opponentName = null, ?array $raw = null, ?float $scoreAgainst = null, ?float $scoreFor = null, ?\DateTime $startAt = null, ?ClubsEventStatus $status = null, ?string $timezone = null, ?ClubsEventType $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?float $awayScore = null, ?string $awayTeamName = null, ?\DateTime $createdAt = null, ?string $description = null, ?float $durationMinutes = null, ?\DateTime $endAt = null, ?string $groupId = null, ?float $homeScore = null, ?string $homeTeamName = null, ?string $id = null, ?bool $isHome = null, ?string $locationId = null, ?string $locationName = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $opponentId = null, ?string $opponentName = null, ?array $raw = null, ?float $scoreAgainst = null, ?float $scoreFor = null, ?\DateTime $startAt = null, ?ClubsEventStatus $status = null, ?string $timezone = null, ?ClubsEventType $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->awayScore = $awayScore;
         $this->awayTeamName = $awayTeamName;
@@ -294,6 +305,7 @@ class ClubsEvent
         $this->isHome = $isHome;
         $this->locationId = $locationId;
         $this->locationName = $locationName;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->opponentId = $opponentId;

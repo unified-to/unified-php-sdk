@@ -52,4 +52,5 @@ enum PatchDmsRepairorderQueryParamFields: string
     case Jobs = 'jobs';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

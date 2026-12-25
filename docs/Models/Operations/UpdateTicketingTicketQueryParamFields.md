@@ -25,3 +25,4 @@
 | `Metadata`       | metadata         |
 | `OriginalStatus` | original_status  |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |

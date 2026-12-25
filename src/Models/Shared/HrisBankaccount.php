@@ -125,6 +125,16 @@ class HrisBankaccount
     public ?bool $isPrimary = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisBankaccount1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisBankaccount1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisMetadata> $metadata
@@ -222,6 +232,7 @@ class HrisBankaccount
      * @param  ?string  $iban
      * @param  ?string  $id
      * @param  ?bool  $isPrimary
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisBankaccount1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?float  $priority
@@ -233,7 +244,7 @@ class HrisBankaccount
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?string $accountNumber = null, ?string $accountNumberLast4 = null, ?HrisBankaccountAccountType $accountType = null, ?string $bankName = null, ?string $bic = null, ?string $companyId = null, ?string $countryCode = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $holderName = null, ?string $iban = null, ?string $id = null, ?bool $isPrimary = null, ?array $metadata = null, ?string $name = null, ?float $priority = null, ?array $raw = null, ?string $routingNumber = null, ?float $splitAmount = null, ?SplitType $splitType = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?string $accountNumber = null, ?string $accountNumberLast4 = null, ?HrisBankaccountAccountType $accountType = null, ?string $bankName = null, ?string $bic = null, ?string $companyId = null, ?string $countryCode = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $holderName = null, ?string $iban = null, ?string $id = null, ?bool $isPrimary = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?float $priority = null, ?array $raw = null, ?string $routingNumber = null, ?float $splitAmount = null, ?SplitType $splitType = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->accountNumber = $accountNumber;
         $this->accountNumberLast4 = $accountNumberLast4;
@@ -248,6 +259,7 @@ class HrisBankaccount
         $this->iban = $iban;
         $this->id = $id;
         $this->isPrimary = $isPrimary;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->priority = $priority;

@@ -136,6 +136,16 @@ class HealthcarePractitioner
     public ?array $locationIds = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcarePractitioner1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcarePractitioner1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata> $metadata
@@ -226,6 +236,7 @@ class HealthcarePractitioner
      * @param  ?array<string>  $languages
      * @param  ?string  $lastName
      * @param  ?array<string>  $locationIds
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcarePractitioner1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareCode>  $qualifications
@@ -236,7 +247,7 @@ class HealthcarePractitioner
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $unifiedPersonIds = null, ?PropertyHealthcarePractitionerAddress $address = null, ?\DateTime $createdAt = null, ?array $emails = null, ?string $firstName = null, ?HealthcarePractitionerGender $gender = null, ?string $id = null, ?array $identifiers = null, ?string $imageUrl = null, ?bool $isActive = null, ?array $languages = null, ?string $lastName = null, ?array $locationIds = null, ?array $metadata = null, ?string $name = null, ?array $qualifications = null, ?array $raw = null, ?array $specialties = null, ?array $telephones = null, ?string $title = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $unifiedPersonIds = null, ?PropertyHealthcarePractitionerAddress $address = null, ?\DateTime $createdAt = null, ?array $emails = null, ?string $firstName = null, ?HealthcarePractitionerGender $gender = null, ?string $id = null, ?array $identifiers = null, ?string $imageUrl = null, ?bool $isActive = null, ?array $languages = null, ?string $lastName = null, ?array $locationIds = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $qualifications = null, ?array $raw = null, ?array $specialties = null, ?array $telephones = null, ?string $title = null, ?\DateTime $updatedAt = null)
     {
         $this->unifiedPersonIds = $unifiedPersonIds;
         $this->address = $address;
@@ -251,6 +262,7 @@ class HealthcarePractitioner
         $this->languages = $languages;
         $this->lastName = $lastName;
         $this->locationIds = $locationIds;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->qualifications = $qualifications;

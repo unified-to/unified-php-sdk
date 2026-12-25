@@ -20,3 +20,4 @@
 | `NextPaidAt`   | next_paid_at   |
 | `Metadata`     | metadata       |
 | `Raw`          | raw            |
+| `Mapped`       | mapped         |

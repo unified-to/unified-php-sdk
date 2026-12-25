@@ -30,4 +30,5 @@ enum GetPropertyBuildingQueryParamFields: string
     case WebUrl = 'web_url';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

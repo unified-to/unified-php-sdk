@@ -86,6 +86,16 @@ class AnalyticsEvent
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AnalyticsEvent1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AnalyticsEvent1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<string, \Unified\Unified_to\Models\Shared\PropertyAnalyticsEventMetadata> $metadata
@@ -247,6 +257,7 @@ class AnalyticsEvent
      * @param  ?string  $device
      * @param  ?\Unified\Unified_to\Models\Shared\EventType  $eventType
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AnalyticsEvent1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<string, \Unified\Unified_to\Models\Shared\PropertyAnalyticsEventMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $os
@@ -267,7 +278,7 @@ class AnalyticsEvent
      * @param  ?string  $visitorId
      * @phpstan-pure
      */
-    public function __construct(?string $browser = null, ?string $city = null, ?string $country = null, ?string $countryCode = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $device = null, ?EventType $eventType = null, ?string $id = null, ?array $metadata = null, ?string $name = null, ?string $os = null, ?string $pageReferrer = null, ?string $pageTitle = null, ?string $pageUrl = null, ?string $propertyId = null, ?array $raw = null, ?string $region = null, ?string $sessionId = null, ?\DateTime $updatedAt = null, ?string $utmCampaign = null, ?string $utmContent = null, ?string $utmMedium = null, ?string $utmSource = null, ?string $utmTerm = null, ?float $value = null, ?string $visitorId = null)
+    public function __construct(?string $browser = null, ?string $city = null, ?string $country = null, ?string $countryCode = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $device = null, ?EventType $eventType = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $os = null, ?string $pageReferrer = null, ?string $pageTitle = null, ?string $pageUrl = null, ?string $propertyId = null, ?array $raw = null, ?string $region = null, ?string $sessionId = null, ?\DateTime $updatedAt = null, ?string $utmCampaign = null, ?string $utmContent = null, ?string $utmMedium = null, ?string $utmSource = null, ?string $utmTerm = null, ?float $value = null, ?string $visitorId = null)
     {
         $this->browser = $browser;
         $this->city = $city;
@@ -278,6 +289,7 @@ class AnalyticsEvent
         $this->device = $device;
         $this->eventType = $eventType;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->os = $os;

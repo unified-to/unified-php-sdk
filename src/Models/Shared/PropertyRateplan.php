@@ -84,6 +84,16 @@ class PropertyRateplan
     public ?string $listingId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyRateplan1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyRateplan1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * maximum length of stay, in nights
      *
      * @var ?float $maxNights
@@ -185,6 +195,7 @@ class PropertyRateplan
      * @param  ?string  $id
      * @param  ?bool  $isActive
      * @param  ?string  $listingId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyRateplan1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $maxNights
      * @param  ?\Unified\Unified_to\Models\Shared\MealPlan  $mealPlan
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata>  $metadata
@@ -197,7 +208,7 @@ class PropertyRateplan
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $cancellationPolicy = null, ?string $code = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?bool $isActive = null, ?string $listingId = null, ?float $maxNights = null, ?MealPlan $mealPlan = null, ?array $metadata = null, ?float $minNights = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?float $startPriceAmount = null, ?string $unittypeId = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $cancellationPolicy = null, ?string $code = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?bool $isActive = null, ?string $listingId = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $maxNights = null, ?MealPlan $mealPlan = null, ?array $metadata = null, ?float $minNights = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?float $startPriceAmount = null, ?string $unittypeId = null, ?\DateTime $updatedAt = null)
     {
         $this->cancellationPolicy = $cancellationPolicy;
         $this->code = $code;
@@ -207,6 +218,7 @@ class PropertyRateplan
         $this->id = $id;
         $this->isActive = $isActive;
         $this->listingId = $listingId;
+        $this->mapped = $mapped;
         $this->maxNights = $maxNights;
         $this->mealPlan = $mealPlan;
         $this->metadata = $metadata;

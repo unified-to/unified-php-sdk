@@ -49,4 +49,5 @@ enum CreateAdsAssetQueryParamFields: string
     case IsOrganizationLevel = 'is_organization_level';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

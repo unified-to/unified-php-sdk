@@ -22,3 +22,4 @@
 | `Metadata`          | metadata            |
 | `ItemMetadata`      | item_metadata       |
 | `Raw`               | raw                 |
+| `Mapped`            | mapped              |

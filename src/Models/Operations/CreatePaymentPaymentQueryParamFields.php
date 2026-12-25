@@ -42,4 +42,5 @@ enum CreatePaymentPaymentQueryParamFields: string
     case NetAmount = 'net_amount';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

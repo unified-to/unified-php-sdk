@@ -49,3 +49,4 @@
 | `PrCount`              | pr_count               |
 | `Metadata`             | metadata               |
 | `Raw`                  | raw                    |
+| `Mapped`               | mapped                 |

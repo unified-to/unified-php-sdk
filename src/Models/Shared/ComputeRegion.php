@@ -58,6 +58,16 @@ class ComputeRegion
     public ?string $location = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeRegion1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeRegion1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata> $metadata
@@ -101,19 +111,21 @@ class ComputeRegion
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyComputeRegionGpuModels>  $gpuModels
      * @param  ?string  $id
      * @param  ?string  $location
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeRegion1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $country = null, ?\DateTime $createdAt = null, ?array $gpuModels = null, ?string $id = null, ?string $location = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $country = null, ?\DateTime $createdAt = null, ?array $gpuModels = null, ?string $id = null, ?string $location = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?\DateTime $updatedAt = null)
     {
         $this->country = $country;
         $this->createdAt = $createdAt;
         $this->gpuModels = $gpuModels;
         $this->id = $id;
         $this->location = $location;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

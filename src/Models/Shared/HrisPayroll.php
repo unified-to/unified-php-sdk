@@ -115,6 +115,16 @@ class HrisPayroll
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisPayroll1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisPayroll1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisMetadata> $metadata
@@ -229,6 +239,7 @@ class HrisPayroll
      * @param  ?float  $grossAmount
      * @param  ?string  $groupId
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisPayroll1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?float  $netAmount
      * @param  ?\DateTime  $paidAt
@@ -242,7 +253,7 @@ class HrisPayroll
      * @param  ?array<string>  $userIds
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $approvedAt = null, ?string $companyId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $deductionAmount = null, ?float $employeeTaxAmount = null, ?float $employerContributionAmount = null, ?float $employerTaxAmount = null, ?\DateTime $endAt = null, ?float $grossAmount = null, ?string $groupId = null, ?string $id = null, ?array $metadata = null, ?float $netAmount = null, ?\DateTime $paidAt = null, ?array $payslipIds = null, ?array $raw = null, ?\DateTime $startAt = null, ?HrisPayrollStatus $status = null, ?float $totalCostAmount = null, ?HrisPayrollType $type = null, ?\DateTime $updatedAt = null, ?array $userIds = null)
+    public function __construct(?\DateTime $approvedAt = null, ?string $companyId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $deductionAmount = null, ?float $employeeTaxAmount = null, ?float $employerContributionAmount = null, ?float $employerTaxAmount = null, ?\DateTime $endAt = null, ?float $grossAmount = null, ?string $groupId = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?float $netAmount = null, ?\DateTime $paidAt = null, ?array $payslipIds = null, ?array $raw = null, ?\DateTime $startAt = null, ?HrisPayrollStatus $status = null, ?float $totalCostAmount = null, ?HrisPayrollType $type = null, ?\DateTime $updatedAt = null, ?array $userIds = null)
     {
         $this->approvedAt = $approvedAt;
         $this->companyId = $companyId;
@@ -256,6 +267,7 @@ class HrisPayroll
         $this->grossAmount = $grossAmount;
         $this->groupId = $groupId;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->netAmount = $netAmount;
         $this->paidAt = $paidAt;

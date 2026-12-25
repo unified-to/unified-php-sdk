@@ -58,6 +58,16 @@ class RepoPullrequest
     public ?array $labels = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\RepoPullrequest1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\RepoPullrequest1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\RepoMetadata> $metadata
@@ -152,6 +162,7 @@ class RepoPullrequest
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $id
      * @param  ?array<string>  $labels
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\RepoPullrequest1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\RepoMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?array<string, mixed>  $raw
@@ -164,13 +175,14 @@ class RepoPullrequest
      * @param  ?array<string>  $userIds
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $closedAt = null, ?array $commitIds = null, ?\DateTime $createdAt = null, ?string $id = null, ?array $labels = null, ?array $metadata = null, ?string $notes = null, ?array $raw = null, ?string $repoId = null, ?string $sourceBranchId = null, ?RepoPullrequestStatus $status = null, ?string $targetBranchId = null, ?string $title = null, ?\DateTime $updatedAt = null, ?array $userIds = null)
+    public function __construct(?\DateTime $closedAt = null, ?array $commitIds = null, ?\DateTime $createdAt = null, ?string $id = null, ?array $labels = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $notes = null, ?array $raw = null, ?string $repoId = null, ?string $sourceBranchId = null, ?RepoPullrequestStatus $status = null, ?string $targetBranchId = null, ?string $title = null, ?\DateTime $updatedAt = null, ?array $userIds = null)
     {
         $this->closedAt = $closedAt;
         $this->commitIds = $commitIds;
         $this->createdAt = $createdAt;
         $this->id = $id;
         $this->labels = $labels;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->raw = $raw;

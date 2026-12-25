@@ -20,4 +20,5 @@ enum ListGenaiAgentsQueryParamFields: string
     case ModelId = 'model_id';
     case IsActive = 'is_active';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

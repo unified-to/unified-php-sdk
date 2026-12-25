@@ -20,5 +20,6 @@ enum UpdateMessagingEventQueryParamFields: string
     case User = 'user';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case IsReplacingOriginal = 'is_replacing_original';
 }

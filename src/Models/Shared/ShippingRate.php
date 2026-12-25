@@ -48,6 +48,16 @@ class ShippingRate
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingRate1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingRate1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\ShippingMetadata> $metadata
@@ -120,6 +130,7 @@ class ShippingRate
      * @param  ?string  $currency
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyShippingRateFromAddress  $fromAddress
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingRate1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\ShippingMetadata>  $metadata
      * @param  ?array<\Unified\Unified_to\Models\Shared\ShippingPackage>  $packages
      * @param  ?array<\Unified\Unified_to\Models\Shared\ShippingRateRate>  $rates
@@ -129,12 +140,13 @@ class ShippingRate
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyShippingRateToAddress  $toAddress
      * @phpstan-pure
      */
-    public function __construct(?string $carrierId = null, ?string $currency = null, ?PropertyShippingRateFromAddress $fromAddress = null, ?string $id = null, ?array $metadata = null, ?array $packages = null, ?array $rates = null, ?array $raw = null, ?\DateTime $shipByAt = null, ?string $shipmentId = null, ?PropertyShippingRateToAddress $toAddress = null)
+    public function __construct(?string $carrierId = null, ?string $currency = null, ?PropertyShippingRateFromAddress $fromAddress = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $packages = null, ?array $rates = null, ?array $raw = null, ?\DateTime $shipByAt = null, ?string $shipmentId = null, ?PropertyShippingRateToAddress $toAddress = null)
     {
         $this->carrierId = $carrierId;
         $this->currency = $currency;
         $this->fromAddress = $fromAddress;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->packages = $packages;
         $this->rates = $rates;

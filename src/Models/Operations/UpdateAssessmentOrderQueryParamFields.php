@@ -53,4 +53,5 @@ enum UpdateAssessmentOrderQueryParamFields: string
     case ResponseAttributes = 'response_attributes';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

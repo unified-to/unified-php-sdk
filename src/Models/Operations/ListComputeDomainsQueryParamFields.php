@@ -21,4 +21,5 @@ enum ListComputeDomainsQueryParamFields: string
     case RedirectUrl = 'redirect_url';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

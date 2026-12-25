@@ -21,3 +21,4 @@
 | `LineItems`     | line_items      |
 | `RateplanId`    | rateplan_id     |
 | `Raw`           | raw             |
+| `Mapped`        | mapped          |

@@ -111,6 +111,16 @@ class AccountingBankfeedtransaction
     public ?bool $isPending = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingBankfeedtransaction1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingBankfeedtransaction1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * counterparty as reported by the bank
      *
      * @var ?string $merchantName
@@ -206,6 +216,7 @@ class AccountingBankfeedtransaction
      * @param  ?string  $description
      * @param  ?string  $id
      * @param  ?bool  $isPending
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingBankfeedtransaction1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $merchantName
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $organizationId
@@ -217,7 +228,7 @@ class AccountingBankfeedtransaction
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $accountId = null, ?float $amount = null, ?string $bankCategory = null, ?string $bankfeedaccountId = null, ?array $categoryIds = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?bool $isPending = null, ?string $merchantName = null, ?array $metadata = null, ?string $organizationId = null, ?\DateTime $postedAt = null, ?array $raw = null, ?string $reference = null, ?\DateTime $transactionAt = null, ?AccountingBankfeedtransactionType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $accountId = null, ?float $amount = null, ?string $bankCategory = null, ?string $bankfeedaccountId = null, ?array $categoryIds = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?bool $isPending = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $merchantName = null, ?array $metadata = null, ?string $organizationId = null, ?\DateTime $postedAt = null, ?array $raw = null, ?string $reference = null, ?\DateTime $transactionAt = null, ?AccountingBankfeedtransactionType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->accountId = $accountId;
         $this->amount = $amount;
@@ -230,6 +241,7 @@ class AccountingBankfeedtransaction
         $this->description = $description;
         $this->id = $id;
         $this->isPending = $isPending;
+        $this->mapped = $mapped;
         $this->merchantName = $merchantName;
         $this->metadata = $metadata;
         $this->organizationId = $organizationId;

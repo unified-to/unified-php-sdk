@@ -28,4 +28,5 @@ enum CreateHrisJobQueryParamFields: string
     case Metadata = 'metadata';
     case JobLevel = 'job_level';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

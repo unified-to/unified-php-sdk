@@ -28,4 +28,5 @@ enum ListComputeDeploymentsQueryParamFields: string
     case Error = 'error';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

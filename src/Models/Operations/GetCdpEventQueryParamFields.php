@@ -22,4 +22,5 @@ enum GetCdpEventQueryParamFields: string
     case Source = 'source';
     case SourceId = 'source_id';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

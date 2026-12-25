@@ -52,6 +52,16 @@ class RepoRepository
     public ?bool $isPrivate = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\RepoRepository1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\RepoRepository1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\RepoMetadata> $metadata
@@ -111,6 +121,7 @@ class RepoRepository
      * @param  ?string  $description
      * @param  ?string  $id
      * @param  ?bool  $isPrivate
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\RepoRepository1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\RepoMetadata>  $metadata
      * @param  ?string  $orgId
      * @param  ?string  $owner
@@ -119,13 +130,14 @@ class RepoRepository
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(string $name, ?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?bool $isPrivate = null, ?array $metadata = null, ?string $orgId = null, ?string $owner = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
+    public function __construct(string $name, ?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?bool $isPrivate = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $orgId = null, ?string $owner = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
     {
         $this->name = $name;
         $this->createdAt = $createdAt;
         $this->description = $description;
         $this->id = $id;
         $this->isPrivate = $isPrivate;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->orgId = $orgId;
         $this->owner = $owner;

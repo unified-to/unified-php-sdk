@@ -27,4 +27,5 @@ enum PatchHrisTimeshiftQueryParamFields: string
     case IsApproved = 'is_approved';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

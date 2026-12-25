@@ -31,3 +31,4 @@
 | `Metadata`        | metadata          |
 | `ReconcileStatus` | reconcile_status  |
 | `Raw`             | raw               |
+| `Mapped`          | mapped            |

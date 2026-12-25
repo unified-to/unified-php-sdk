@@ -26,4 +26,5 @@ enum GetHrisPaycodeQueryParamFields: string
     case IsRetirementEligible = 'is_retirement_eligible';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

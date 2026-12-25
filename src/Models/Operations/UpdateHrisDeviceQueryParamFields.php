@@ -32,4 +32,5 @@ enum UpdateHrisDeviceQueryParamFields: string
     case IsMissing = 'is_missing';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

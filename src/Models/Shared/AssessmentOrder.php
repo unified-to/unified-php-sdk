@@ -90,6 +90,16 @@ class AssessmentOrder
     public ?string $jobId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AssessmentOrder1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AssessmentOrder1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AssessmentMetadata> $metadata
@@ -401,6 +411,7 @@ class AssessmentOrder
      * @param  ?string  $employeeId
      * @param  ?string  $id
      * @param  ?string  $jobId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AssessmentOrder1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AssessmentMetadata>  $metadata
      * @param  ?string  $packageId
      * @param  ?array<\Unified\Unified_to\Models\Shared\AssessmentParameterInput>  $parameters
@@ -436,7 +447,7 @@ class AssessmentOrder
      * @param  ?string  $webhookId
      * @phpstan-pure
      */
-    public function __construct(string $connectionId, string $workspaceId, ?string $applicationId = null, ?string $candidateId = null, ?string $companyId = null, ?\DateTime $createdAt = null, ?string $employeeId = null, ?string $id = null, ?string $jobId = null, ?array $metadata = null, ?string $packageId = null, ?array $parameters = null, ?array $profileAddresses = null, ?string $profileDateOfBirth = null, ?array $profileEmails = null, ?string $profileFirstName = null, ?ProfileGender $profileGender = null, ?string $profileIpAddress = null, ?string $profileLastName = null, ?string $profileName = null, ?string $profileNationalIdentifier = null, ?string $profileResumeUrl = null, ?array $profileSocialMediaUrls = null, ?array $profileTelephones = null, ?array $raw = null, ?string $reference = null, ?array $responseAttributes = null, ?\DateTime $responseCompletedAt = null, ?array $responseDetails = null, ?array $responseDownloadUrls = null, ?\DateTime $responseExpiresAt = null, ?\DateTime $responseIssuedAt = null, ?float $responseMaxScore = null, ?string $responseRedirectUrl = null, ?float $responseScore = null, ?string $responseSource = null, ?ResponseStatus $responseStatus = null, ?string $responseUrl = null, ?AssessmentOrderStatus $status = null, ?string $targetUrl = null, ?\DateTime $updatedAt = null, ?string $webhookId = null)
+    public function __construct(string $connectionId, string $workspaceId, ?string $applicationId = null, ?string $candidateId = null, ?string $companyId = null, ?\DateTime $createdAt = null, ?string $employeeId = null, ?string $id = null, ?string $jobId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $packageId = null, ?array $parameters = null, ?array $profileAddresses = null, ?string $profileDateOfBirth = null, ?array $profileEmails = null, ?string $profileFirstName = null, ?ProfileGender $profileGender = null, ?string $profileIpAddress = null, ?string $profileLastName = null, ?string $profileName = null, ?string $profileNationalIdentifier = null, ?string $profileResumeUrl = null, ?array $profileSocialMediaUrls = null, ?array $profileTelephones = null, ?array $raw = null, ?string $reference = null, ?array $responseAttributes = null, ?\DateTime $responseCompletedAt = null, ?array $responseDetails = null, ?array $responseDownloadUrls = null, ?\DateTime $responseExpiresAt = null, ?\DateTime $responseIssuedAt = null, ?float $responseMaxScore = null, ?string $responseRedirectUrl = null, ?float $responseScore = null, ?string $responseSource = null, ?ResponseStatus $responseStatus = null, ?string $responseUrl = null, ?AssessmentOrderStatus $status = null, ?string $targetUrl = null, ?\DateTime $updatedAt = null, ?string $webhookId = null)
     {
         $this->connectionId = $connectionId;
         $this->workspaceId = $workspaceId;
@@ -447,6 +458,7 @@ class AssessmentOrder
         $this->employeeId = $employeeId;
         $this->id = $id;
         $this->jobId = $jobId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->packageId = $packageId;
         $this->parameters = $parameters;

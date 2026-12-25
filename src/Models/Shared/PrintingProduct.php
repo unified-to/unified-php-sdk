@@ -83,6 +83,16 @@ class PrintingProduct
     public ?bool $isActive = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PrintingProduct1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PrintingProduct1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PrintingMetadata> $metadata
@@ -176,6 +186,7 @@ class PrintingProduct
      * @param  ?string  $id
      * @param  ?array<string>  $imageUrls
      * @param  ?bool  $isActive
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PrintingProduct1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PrintingMetadata>  $metadata
      * @param  ?string  $model
      * @param  ?string  $name
@@ -187,7 +198,7 @@ class PrintingProduct
      * @param  ?array<\Unified\Unified_to\Models\Shared\PrintingProductVariant>  $variants
      * @phpstan-pure
      */
-    public function __construct(?string $brand = null, ?string $category = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?array $imageUrls = null, ?bool $isActive = null, ?array $metadata = null, ?string $model = null, ?string $name = null, ?array $placements = null, ?float $productionDays = null, ?array $raw = null, ?array $techniques = null, ?\DateTime $updatedAt = null, ?array $variants = null)
+    public function __construct(?string $brand = null, ?string $category = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?array $imageUrls = null, ?bool $isActive = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $model = null, ?string $name = null, ?array $placements = null, ?float $productionDays = null, ?array $raw = null, ?array $techniques = null, ?\DateTime $updatedAt = null, ?array $variants = null)
     {
         $this->brand = $brand;
         $this->category = $category;
@@ -197,6 +208,7 @@ class PrintingProduct
         $this->id = $id;
         $this->imageUrls = $imageUrls;
         $this->isActive = $isActive;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->model = $model;
         $this->name = $name;

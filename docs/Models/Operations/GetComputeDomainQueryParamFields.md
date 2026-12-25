@@ -15,3 +15,4 @@
 | `RedirectUrl` | redirect_url  |
 | `Metadata`    | metadata      |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |

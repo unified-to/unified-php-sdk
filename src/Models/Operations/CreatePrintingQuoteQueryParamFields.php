@@ -26,4 +26,5 @@ enum CreatePrintingQuoteQueryParamFields: string
     case ShippingOptions = 'shipping_options';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

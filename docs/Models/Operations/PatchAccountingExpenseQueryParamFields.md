@@ -35,3 +35,4 @@
 | `ExchangeRate`     | exchange_rate      |
 | `Type`             | type               |
 | `Raw`              | raw                |
+| `Mapped`           | mapped             |

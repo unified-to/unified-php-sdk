@@ -117,6 +117,16 @@ class HrisTimeshift
     public ?string $locationId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisTimeshift1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisTimeshift1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisMetadata> $metadata
@@ -167,13 +177,14 @@ class HrisTimeshift
      * @param  ?string  $id
      * @param  ?bool  $isApproved
      * @param  ?string  $locationId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisTimeshift1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
      * @param  ?\DateTime  $startAt
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(string $employeeUserId, ?\DateTime $approvedAt = null, ?string $approverUserId = null, ?string $companyId = null, ?array $compensation = null, ?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $groupId = null, ?float $hours = null, ?string $id = null, ?bool $isApproved = null, ?string $locationId = null, ?array $metadata = null, ?array $raw = null, ?\DateTime $startAt = null, ?\DateTime $updatedAt = null)
+    public function __construct(string $employeeUserId, ?\DateTime $approvedAt = null, ?string $approverUserId = null, ?string $companyId = null, ?array $compensation = null, ?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $groupId = null, ?float $hours = null, ?string $id = null, ?bool $isApproved = null, ?string $locationId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $raw = null, ?\DateTime $startAt = null, ?\DateTime $updatedAt = null)
     {
         $this->employeeUserId = $employeeUserId;
         $this->approvedAt = $approvedAt;
@@ -187,6 +198,7 @@ class HrisTimeshift
         $this->id = $id;
         $this->isApproved = $isApproved;
         $this->locationId = $locationId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->raw = $raw;
         $this->startAt = $startAt;

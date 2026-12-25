@@ -19,4 +19,5 @@ enum GetTaskChangeQueryParamFields: string
     case Items = 'items';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

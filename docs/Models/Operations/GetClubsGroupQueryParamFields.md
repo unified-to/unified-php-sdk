@@ -28,3 +28,4 @@
 | `ActivityTypes`    | activity_types     |
 | `Metadata`         | metadata           |
 | `Raw`              | raw                |
+| `Mapped`           | mapped             |

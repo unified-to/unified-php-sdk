@@ -19,4 +19,5 @@ enum ListCommerceAvailabilitiesQueryParamFields: string
     case StaffUserId = 'staff_user_id';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

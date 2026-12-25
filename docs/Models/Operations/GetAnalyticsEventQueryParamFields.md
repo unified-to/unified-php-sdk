@@ -32,3 +32,4 @@
 | `UtmTerm`      | utm_term       |
 | `UtmContent`   | utm_content    |
 | `Raw`          | raw            |
+| `Mapped`       | mapped         |

@@ -24,3 +24,4 @@
 | `OriginalSubstatus` | original_substatus  |
 | `Summary`           | summary             |
 | `Raw`               | raw                 |
+| `Mapped`            | mapped              |

@@ -115,6 +115,16 @@ class ClubsMember
     public ?string $lastName = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ClubsMember1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ClubsMember1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * The member's membership status
      *
      * @var ?\Unified\Unified_to\Models\Shared\ClubsMemberMembershipStatus $membershipStatus
@@ -184,6 +194,7 @@ class ClubsMember
      * @param  ?bool  $isAdmin
      * @param  ?bool  $isOwner
      * @param  ?string  $lastName
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ClubsMember1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?\Unified\Unified_to\Models\Shared\ClubsMemberMembershipStatus  $membershipStatus
      * @param  ?array<\Unified\Unified_to\Models\Shared\ClubsMetadata>  $metadata
      * @param  ?string  $name
@@ -192,7 +203,7 @@ class ClubsMember
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?PropertyClubsMemberAddress $address = null, ?\DateTime $createdAt = null, ?\DateTime $dateOfBirth = null, ?array $emails = null, ?string $firstName = null, ?ClubsMemberGender $gender = null, ?string $groupId = null, ?string $id = null, ?bool $isAdmin = null, ?bool $isOwner = null, ?string $lastName = null, ?ClubsMemberMembershipStatus $membershipStatus = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?array $telephones = null, ?\DateTime $updatedAt = null)
+    public function __construct(?PropertyClubsMemberAddress $address = null, ?\DateTime $createdAt = null, ?\DateTime $dateOfBirth = null, ?array $emails = null, ?string $firstName = null, ?ClubsMemberGender $gender = null, ?string $groupId = null, ?string $id = null, ?bool $isAdmin = null, ?bool $isOwner = null, ?string $lastName = null, array|string|float|bool|\stdClass|null $mapped = null, ?ClubsMemberMembershipStatus $membershipStatus = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?array $telephones = null, ?\DateTime $updatedAt = null)
     {
         $this->address = $address;
         $this->createdAt = $createdAt;
@@ -205,6 +216,7 @@ class ClubsMember
         $this->isAdmin = $isAdmin;
         $this->isOwner = $isOwner;
         $this->lastName = $lastName;
+        $this->mapped = $mapped;
         $this->membershipStatus = $membershipStatus;
         $this->metadata = $metadata;
         $this->name = $name;

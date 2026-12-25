@@ -20,4 +20,5 @@ enum PatchLegalPracticeareaQueryParamFields: string
     case IsActive = 'is_active';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -33,3 +33,4 @@
 | `Metadata`          | metadata            |
 | `Items`             | items               |
 | `Raw`               | raw                 |
+| `Mapped`            | mapped              |

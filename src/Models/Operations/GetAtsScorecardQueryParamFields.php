@@ -24,4 +24,5 @@ enum GetAtsScorecardQueryParamFields: string
     case Questions = 'questions';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

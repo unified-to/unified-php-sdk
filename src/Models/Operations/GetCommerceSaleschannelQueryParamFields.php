@@ -20,4 +20,5 @@ enum GetCommerceSaleschannelQueryParamFields: string
     case Collections = 'collections';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

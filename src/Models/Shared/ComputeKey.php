@@ -57,6 +57,16 @@ class ComputeKey
     public ?string $instanceId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeKey1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeKey1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata> $metadata
@@ -155,6 +165,7 @@ class ComputeKey
      * @param  ?string  $fingerprint
      * @param  ?string  $id
      * @param  ?string  $instanceId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeKey1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $privateKey
@@ -167,13 +178,14 @@ class ComputeKey
      * @param  ?string  $username
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?\DateTime $expiresAt = null, ?string $fingerprint = null, ?string $id = null, ?string $instanceId = null, ?array $metadata = null, ?string $name = null, ?string $privateKey = null, ?string $publicKey = null, ?array $raw = null, ?string $registryUrl = null, ?string $secret = null, ?ComputeKeyType $type = null, ?\DateTime $updatedAt = null, ?string $username = null)
+    public function __construct(?\DateTime $createdAt = null, ?\DateTime $expiresAt = null, ?string $fingerprint = null, ?string $id = null, ?string $instanceId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $privateKey = null, ?string $publicKey = null, ?array $raw = null, ?string $registryUrl = null, ?string $secret = null, ?ComputeKeyType $type = null, ?\DateTime $updatedAt = null, ?string $username = null)
     {
         $this->createdAt = $createdAt;
         $this->expiresAt = $expiresAt;
         $this->fingerprint = $fingerprint;
         $this->id = $id;
         $this->instanceId = $instanceId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->privateKey = $privateKey;

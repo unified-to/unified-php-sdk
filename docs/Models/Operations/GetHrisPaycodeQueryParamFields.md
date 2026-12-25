@@ -20,3 +20,4 @@
 | `IsRetirementEligible` | is_retirement_eligible |
 | `Metadata`             | metadata               |
 | `Raw`                  | raw                    |
+| `Mapped`               | mapped                 |

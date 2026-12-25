@@ -96,6 +96,16 @@ class HealthcareLocation
     public ?float $longitude = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareLocation1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareLocation1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata> $metadata
@@ -171,6 +181,7 @@ class HealthcareLocation
      * @param  ?bool  $isActive
      * @param  ?float  $latitude
      * @param  ?float  $longitude
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareLocation1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $organizationName
@@ -180,7 +191,7 @@ class HealthcareLocation
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?PropertyHealthcareLocationAddress $address = null, ?\DateTime $createdAt = null, ?string $description = null, ?array $emails = null, ?string $id = null, ?array $identifiers = null, ?bool $isActive = null, ?float $latitude = null, ?float $longitude = null, ?array $metadata = null, ?string $name = null, ?string $organizationName = null, ?string $parentId = null, ?array $raw = null, ?array $telephones = null, ?\DateTime $updatedAt = null)
+    public function __construct(?PropertyHealthcareLocationAddress $address = null, ?\DateTime $createdAt = null, ?string $description = null, ?array $emails = null, ?string $id = null, ?array $identifiers = null, ?bool $isActive = null, ?float $latitude = null, ?float $longitude = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $organizationName = null, ?string $parentId = null, ?array $raw = null, ?array $telephones = null, ?\DateTime $updatedAt = null)
     {
         $this->address = $address;
         $this->createdAt = $createdAt;
@@ -191,6 +202,7 @@ class HealthcareLocation
         $this->isActive = $isActive;
         $this->latitude = $latitude;
         $this->longitude = $longitude;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->organizationName = $organizationName;

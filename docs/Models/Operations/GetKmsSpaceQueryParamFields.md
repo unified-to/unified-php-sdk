@@ -16,3 +16,4 @@
 | `ParentPageId` | parent_page_id |
 | `Metadata`     | metadata       |
 | `Raw`          | raw            |
+| `Mapped`       | mapped         |

@@ -17,3 +17,4 @@
 | `Students`    | students      |
 | `Metadata`    | metadata      |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |

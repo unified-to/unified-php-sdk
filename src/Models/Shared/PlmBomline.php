@@ -75,6 +75,16 @@ class PlmBomline
     public ?string $lineNumber = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PlmBomline1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PlmBomline1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      *
      * @var ?string $notes
      */
@@ -144,6 +154,7 @@ class PlmBomline
      * @param  ?\DateTime  $expiresAt
      * @param  ?string  $id
      * @param  ?string  $lineNumber
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PlmBomline1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $notes
      * @param  ?string  $parentPartId
      * @param  ?float  $quantity
@@ -153,7 +164,7 @@ class PlmBomline
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $childPartId = null, ?string $childRevision = null, ?\DateTime $createdAt = null, ?\DateTime $effectiveAt = null, ?\DateTime $expiresAt = null, ?string $id = null, ?string $lineNumber = null, ?string $notes = null, ?string $parentPartId = null, ?float $quantity = null, ?array $raw = null, ?array $referenceDesignators = null, ?string $unitOfMeasure = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $childPartId = null, ?string $childRevision = null, ?\DateTime $createdAt = null, ?\DateTime $effectiveAt = null, ?\DateTime $expiresAt = null, ?string $id = null, ?string $lineNumber = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $notes = null, ?string $parentPartId = null, ?float $quantity = null, ?array $raw = null, ?array $referenceDesignators = null, ?string $unitOfMeasure = null, ?\DateTime $updatedAt = null)
     {
         $this->childPartId = $childPartId;
         $this->childRevision = $childRevision;
@@ -162,6 +173,7 @@ class PlmBomline
         $this->expiresAt = $expiresAt;
         $this->id = $id;
         $this->lineNumber = $lineNumber;
+        $this->mapped = $mapped;
         $this->notes = $notes;
         $this->parentPartId = $parentPartId;
         $this->quantity = $quantity;

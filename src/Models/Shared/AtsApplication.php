@@ -75,6 +75,16 @@ class AtsApplication
     public ?string $jobId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsApplication1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsApplication1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AtsMetadata> $metadata
@@ -191,6 +201,7 @@ class AtsApplication
      * @param  ?\DateTime  $hiredAt
      * @param  ?string  $id
      * @param  ?string  $jobId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsApplication1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AtsMetadata>  $metadata
      * @param  ?array<\Unified\Unified_to\Models\Shared\AtsOffer>  $offers
      * @param  ?string  $originalStatus
@@ -205,7 +216,7 @@ class AtsApplication
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?array $answers = null, ?\DateTime $appliedAt = null, ?string $candidateId = null, ?\DateTime $createdAt = null, ?\DateTime $hiredAt = null, ?string $id = null, ?string $jobId = null, ?array $metadata = null, ?array $offers = null, ?string $originalStatus = null, ?string $originalSubstatus = null, ?array $raw = null, ?\DateTime $rejectedAt = null, ?string $rejectedReason = null, ?string $source = null, ?AtsApplicationStatus $status = null, ?string $summary = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?array $answers = null, ?\DateTime $appliedAt = null, ?string $candidateId = null, ?\DateTime $createdAt = null, ?\DateTime $hiredAt = null, ?string $id = null, ?string $jobId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $offers = null, ?string $originalStatus = null, ?string $originalSubstatus = null, ?array $raw = null, ?\DateTime $rejectedAt = null, ?string $rejectedReason = null, ?string $source = null, ?AtsApplicationStatus $status = null, ?string $summary = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->answers = $answers;
         $this->appliedAt = $appliedAt;
@@ -214,6 +225,7 @@ class AtsApplication
         $this->hiredAt = $hiredAt;
         $this->id = $id;
         $this->jobId = $jobId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->offers = $offers;
         $this->originalStatus = $originalStatus;

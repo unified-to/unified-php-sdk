@@ -84,6 +84,16 @@ class PropertyLease
     public ?bool $isMonthToMonth = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyLease1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyLease1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata> $metadata
@@ -213,6 +223,7 @@ class PropertyLease
      * @param  ?\DateTime  $endAt
      * @param  ?string  $id
      * @param  ?bool  $isMonthToMonth
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyLease1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata>  $metadata
      * @param  ?\DateTime  $moveInAt
      * @param  ?\DateTime  $moveOutAt
@@ -228,7 +239,7 @@ class PropertyLease
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?float $balanceAmount = null, ?string $buildingId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $depositAmount = null, ?\DateTime $endAt = null, ?string $id = null, ?bool $isMonthToMonth = null, ?array $metadata = null, ?\DateTime $moveInAt = null, ?\DateTime $moveOutAt = null, ?string $notes = null, ?\DateTime $noticeAt = null, ?array $raw = null, ?float $rentAmount = null, ?array $residentIds = null, ?\DateTime $signedAt = null, ?\DateTime $startAt = null, ?PropertyLeaseStatus $status = null, ?string $unitId = null, ?\DateTime $updatedAt = null)
+    public function __construct(?float $balanceAmount = null, ?string $buildingId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $depositAmount = null, ?\DateTime $endAt = null, ?string $id = null, ?bool $isMonthToMonth = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?\DateTime $moveInAt = null, ?\DateTime $moveOutAt = null, ?string $notes = null, ?\DateTime $noticeAt = null, ?array $raw = null, ?float $rentAmount = null, ?array $residentIds = null, ?\DateTime $signedAt = null, ?\DateTime $startAt = null, ?PropertyLeaseStatus $status = null, ?string $unitId = null, ?\DateTime $updatedAt = null)
     {
         $this->balanceAmount = $balanceAmount;
         $this->buildingId = $buildingId;
@@ -238,6 +249,7 @@ class PropertyLease
         $this->endAt = $endAt;
         $this->id = $id;
         $this->isMonthToMonth = $isMonthToMonth;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->moveInAt = $moveInAt;
         $this->moveOutAt = $moveOutAt;

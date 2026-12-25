@@ -26,6 +26,7 @@ enum ListUcCallsQueryParamFields: string
     case Type = 'type';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case ConversationIdentifier = 'conversation_identifier';
     case Status = 'status';
     case AnswerAt = 'answer_at';

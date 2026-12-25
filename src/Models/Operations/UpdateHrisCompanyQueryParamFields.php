@@ -19,4 +19,5 @@ enum UpdateHrisCompanyQueryParamFields: string
     case Address = 'address';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

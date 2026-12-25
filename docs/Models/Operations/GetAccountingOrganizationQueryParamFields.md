@@ -24,3 +24,4 @@
 | `Metadata`            | metadata              |
 | `RegistrationNumber`  | registration_number   |
 | `Raw`                 | raw                   |
+| `Mapped`              | mapped                |

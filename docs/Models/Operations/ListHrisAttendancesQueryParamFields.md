@@ -29,3 +29,4 @@
 | `ApprovedAt`         | approved_at          |
 | `Metadata`           | metadata             |
 | `Raw`                | raw                  |
+| `Mapped`             | mapped               |

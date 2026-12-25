@@ -168,6 +168,16 @@ class EnrichCompany
     public ?string $logoUrl = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\EnrichCompany1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\EnrichCompany1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * The NAICS code of the company
      *
      * @var ?float $naicsCode
@@ -323,6 +333,7 @@ class EnrichCompany
      * @param  ?\Unified\Unified_to\Models\Shared\LastFundingType  $lastFundingType
      * @param  ?string  $linkedinUrl
      * @param  ?string  $logoUrl
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\EnrichCompany1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $naicsCode
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -340,7 +351,7 @@ class EnrichCompany
      * @param  ?string  $youtubeUrl
      * @phpstan-pure
      */
-    public function __construct(?PropertyEnrichCompanyAddress $address = null, ?float $alexaRank = null, ?\DateTime $createdAt = null, ?string $crunchbaseUrl = null, ?string $description = null, ?string $domain = null, ?string $employees = null, ?string $exchange = null, ?string $facebookUrl = null, ?string $id = null, ?string $industry = null, ?string $instagramUrl = null, ?float $lastFundingAmount = null, ?\DateTime $lastFundingAt = null, ?LastFundingType $lastFundingType = null, ?string $linkedinUrl = null, ?string $logoUrl = null, ?float $naicsCode = null, ?string $name = null, ?array $raw = null, ?string $revenue = null, ?float $sicCode = null, ?string $stock = null, ?array $tags = null, ?array $telephones = null, ?float $totalFundingAmount = null, ?string $twitterHandle = null, ?string $twitterUrl = null, ?\DateTime $updatedAt = null, ?float $yearFounded = null, ?string $yelpUrl = null, ?string $youtubeUrl = null)
+    public function __construct(?PropertyEnrichCompanyAddress $address = null, ?float $alexaRank = null, ?\DateTime $createdAt = null, ?string $crunchbaseUrl = null, ?string $description = null, ?string $domain = null, ?string $employees = null, ?string $exchange = null, ?string $facebookUrl = null, ?string $id = null, ?string $industry = null, ?string $instagramUrl = null, ?float $lastFundingAmount = null, ?\DateTime $lastFundingAt = null, ?LastFundingType $lastFundingType = null, ?string $linkedinUrl = null, ?string $logoUrl = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $naicsCode = null, ?string $name = null, ?array $raw = null, ?string $revenue = null, ?float $sicCode = null, ?string $stock = null, ?array $tags = null, ?array $telephones = null, ?float $totalFundingAmount = null, ?string $twitterHandle = null, ?string $twitterUrl = null, ?\DateTime $updatedAt = null, ?float $yearFounded = null, ?string $yelpUrl = null, ?string $youtubeUrl = null)
     {
         $this->address = $address;
         $this->alexaRank = $alexaRank;
@@ -359,6 +370,7 @@ class EnrichCompany
         $this->lastFundingType = $lastFundingType;
         $this->linkedinUrl = $linkedinUrl;
         $this->logoUrl = $logoUrl;
+        $this->mapped = $mapped;
         $this->naicsCode = $naicsCode;
         $this->name = $name;
         $this->raw = $raw;

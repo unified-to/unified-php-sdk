@@ -18,3 +18,4 @@
 | `InstanceIds`      | instance_ids       |
 | `Metadata`         | metadata           |
 | `Raw`              | raw                |
+| `Mapped`           | mapped             |

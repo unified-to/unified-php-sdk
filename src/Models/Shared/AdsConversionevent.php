@@ -213,6 +213,16 @@ class AdsConversionevent
     public ?string $leadIdentifier = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsConversionevent1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsConversionevent1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AdsMetadata> $metadata
@@ -363,6 +373,7 @@ class AdsConversionevent
      * @param  ?string  $jobTitle
      * @param  ?string  $lastName
      * @param  ?string  $leadIdentifier
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsConversionevent1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?\DateTime  $occurredAt
@@ -379,7 +390,7 @@ class AdsConversionevent
      * @param  ?float  $valueAmount
      * @phpstan-pure
      */
-    public function __construct(?AdsConversioneventAdPersonalizationConsent $adPersonalizationConsent = null, ?AdsConversioneventAdUserDataConsent $adUserDataConsent = null, ?string $browserIdentifier = null, ?\DateTime $callStartedAt = null, ?AdsConversioneventCategory $category = null, ?string $clickIdentifier = null, ?ClickIdentifierType $clickIdentifierType = null, ?string $companyName = null, ?string $conversionId = null, ?string $country = null, ?\DateTime $createdAt = null, ?string $currency = null, ?array $emails = null, ?string $eventIdentifier = null, ?array $externalIdentifiers = null, ?string $firstName = null, ?string $id = null, ?string $ipAddress = null, ?array $items = null, ?string $jobTitle = null, ?string $lastName = null, ?string $leadIdentifier = null, ?array $metadata = null, ?string $name = null, ?\DateTime $occurredAt = null, ?string $orderIdentifier = null, ?string $organizationId = null, ?string $postalCode = null, ?array $raw = null, ?Source $source = null, ?string $sourceUrl = null, ?array $telephones = null, ?AdsConversioneventType $type = null, ?\DateTime $updatedAt = null, ?string $userAgent = null, ?float $valueAmount = null)
+    public function __construct(?AdsConversioneventAdPersonalizationConsent $adPersonalizationConsent = null, ?AdsConversioneventAdUserDataConsent $adUserDataConsent = null, ?string $browserIdentifier = null, ?\DateTime $callStartedAt = null, ?AdsConversioneventCategory $category = null, ?string $clickIdentifier = null, ?ClickIdentifierType $clickIdentifierType = null, ?string $companyName = null, ?string $conversionId = null, ?string $country = null, ?\DateTime $createdAt = null, ?string $currency = null, ?array $emails = null, ?string $eventIdentifier = null, ?array $externalIdentifiers = null, ?string $firstName = null, ?string $id = null, ?string $ipAddress = null, ?array $items = null, ?string $jobTitle = null, ?string $lastName = null, ?string $leadIdentifier = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?\DateTime $occurredAt = null, ?string $orderIdentifier = null, ?string $organizationId = null, ?string $postalCode = null, ?array $raw = null, ?Source $source = null, ?string $sourceUrl = null, ?array $telephones = null, ?AdsConversioneventType $type = null, ?\DateTime $updatedAt = null, ?string $userAgent = null, ?float $valueAmount = null)
     {
         $this->adPersonalizationConsent = $adPersonalizationConsent;
         $this->adUserDataConsent = $adUserDataConsent;
@@ -403,6 +414,7 @@ class AdsConversionevent
         $this->jobTitle = $jobTitle;
         $this->lastName = $lastName;
         $this->leadIdentifier = $leadIdentifier;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->occurredAt = $occurredAt;

@@ -94,6 +94,16 @@ class PropertyProspect
     public ?string $lastName = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyProspect1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyProspect1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * the maximum monthly rent
      *
      * @var ?float $maxRentAmount
@@ -217,6 +227,7 @@ class PropertyProspect
      * @param  ?string  $firstName
      * @param  ?string  $id
      * @param  ?string  $lastName
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyProspect1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $maxRentAmount
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata>  $metadata
      * @param  ?string  $name
@@ -231,7 +242,7 @@ class PropertyProspect
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?float $bedrooms = null, ?string $buildingId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $desiredMoveInAt = null, ?array $emails = null, ?string $firstName = null, ?string $id = null, ?string $lastName = null, ?float $maxRentAmount = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?array $raw = null, ?string $source = null, ?PropertyProspectStatus $status = null, ?array $telephones = null, ?array $unitIds = null, ?array $unittypeIds = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?float $bedrooms = null, ?string $buildingId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $desiredMoveInAt = null, ?array $emails = null, ?string $firstName = null, ?string $id = null, ?string $lastName = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $maxRentAmount = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?array $raw = null, ?string $source = null, ?PropertyProspectStatus $status = null, ?array $telephones = null, ?array $unitIds = null, ?array $unittypeIds = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->bedrooms = $bedrooms;
         $this->buildingId = $buildingId;
@@ -242,6 +253,7 @@ class PropertyProspect
         $this->firstName = $firstName;
         $this->id = $id;
         $this->lastName = $lastName;
+        $this->mapped = $mapped;
         $this->maxRentAmount = $maxRentAmount;
         $this->metadata = $metadata;
         $this->name = $name;

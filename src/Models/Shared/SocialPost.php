@@ -85,6 +85,16 @@ class SocialPost
     public ?string $language = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialPost1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialPost1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Media assets attached to the post
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\SocialMedia> $media
@@ -236,6 +246,7 @@ class SocialPost
      * @param  ?string  $id
      * @param  ?bool  $isAiGenerated
      * @param  ?string  $language
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialPost1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\SocialMedia>  $media
      * @param  ?array<\Unified\Unified_to\Models\Shared\SocialMetadata>  $metadata
      * @param  ?\Unified\Unified_to\Models\Shared\PropertySocialPostMetrics  $metrics
@@ -253,7 +264,7 @@ class SocialPost
      * @param  ?\Unified\Unified_to\Models\Shared\SocialPostVisibility  $visibility
      * @phpstan-pure
      */
-    public function __construct(?string $body = null, ?PropertySocialPostCallToAction $callToAction = null, ?\DateTime $createdAt = null, ?string $errorMessage = null, ?string $firstComment = null, ?string $id = null, ?bool $isAiGenerated = null, ?string $language = null, ?array $media = null, ?array $metadata = null, ?PropertySocialPostMetrics $metrics = null, ?string $parentId = null, ?Platform $platform = null, ?string $profileId = null, ?\DateTime $publishedAt = null, ?array $raw = null, ?\DateTime $scheduledAt = null, ?SocialPostStatus $status = null, ?string $title = null, ?SocialPostType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?SocialPostVisibility $visibility = null)
+    public function __construct(?string $body = null, ?PropertySocialPostCallToAction $callToAction = null, ?\DateTime $createdAt = null, ?string $errorMessage = null, ?string $firstComment = null, ?string $id = null, ?bool $isAiGenerated = null, ?string $language = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $media = null, ?array $metadata = null, ?PropertySocialPostMetrics $metrics = null, ?string $parentId = null, ?Platform $platform = null, ?string $profileId = null, ?\DateTime $publishedAt = null, ?array $raw = null, ?\DateTime $scheduledAt = null, ?SocialPostStatus $status = null, ?string $title = null, ?SocialPostType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?SocialPostVisibility $visibility = null)
     {
         $this->body = $body;
         $this->callToAction = $callToAction;
@@ -263,6 +274,7 @@ class SocialPost
         $this->id = $id;
         $this->isAiGenerated = $isAiGenerated;
         $this->language = $language;
+        $this->mapped = $mapped;
         $this->media = $media;
         $this->metadata = $metadata;
         $this->metrics = $metrics;

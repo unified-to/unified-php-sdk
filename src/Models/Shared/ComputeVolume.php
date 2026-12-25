@@ -49,6 +49,16 @@ class ComputeVolume
     public ?array $instanceIds = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeVolume1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeVolume1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Vendor labels, tags and metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata> $metadata
@@ -138,6 +148,7 @@ class ComputeVolume
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $id
      * @param  ?array<string>  $instanceIds
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeVolume1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -149,12 +160,13 @@ class ComputeVolume
      * @param  ?float  $usedMb
      * @phpstan-pure
      */
-    public function __construct(?string $availabilityZone = null, ?\DateTime $createdAt = null, ?string $id = null, ?array $instanceIds = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $regionId = null, ?float $sizeMb = null, ?ComputeVolumeStatus $status = null, ?ComputeVolumeType $type = null, ?\DateTime $updatedAt = null, ?float $usedMb = null)
+    public function __construct(?string $availabilityZone = null, ?\DateTime $createdAt = null, ?string $id = null, ?array $instanceIds = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $regionId = null, ?float $sizeMb = null, ?ComputeVolumeStatus $status = null, ?ComputeVolumeType $type = null, ?\DateTime $updatedAt = null, ?float $usedMb = null)
     {
         $this->availabilityZone = $availabilityZone;
         $this->createdAt = $createdAt;
         $this->id = $id;
         $this->instanceIds = $instanceIds;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

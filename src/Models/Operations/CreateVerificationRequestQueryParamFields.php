@@ -37,4 +37,5 @@ enum CreateVerificationRequestQueryParamFields: string
     case ResponseSource = 'response_source';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

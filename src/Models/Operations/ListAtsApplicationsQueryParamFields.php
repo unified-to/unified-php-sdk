@@ -30,4 +30,5 @@ enum ListAtsApplicationsQueryParamFields: string
     case OriginalSubstatus = 'original_substatus';
     case Summary = 'summary';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

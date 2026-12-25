@@ -31,4 +31,5 @@ enum GetAccountingBankfeedtransactionQueryParamFields: string
     case CategoryIds = 'category_ids';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

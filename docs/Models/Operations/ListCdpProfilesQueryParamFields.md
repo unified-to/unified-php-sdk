@@ -25,3 +25,4 @@
 | `Consent`     | consent       |
 | `SourceId`    | source_id     |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |

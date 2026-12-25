@@ -28,4 +28,5 @@ enum ListCalendarBotsQueryParamFields: string
     case Participants = 'participants';
     case RecordingId = 'recording_id';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

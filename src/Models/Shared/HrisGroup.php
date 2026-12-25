@@ -64,6 +64,16 @@ class HrisGroup
     public ?array $managerIds = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisGroup1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisGroup1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisMetadata> $metadata
@@ -154,6 +164,7 @@ class HrisGroup
      * @param  ?string  $id
      * @param  ?bool  $isActive
      * @param  ?array<string>  $managerIds
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisGroup1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?\DateTime  $nextPaidAt
@@ -165,7 +176,7 @@ class HrisGroup
      * @param  ?array<string>  $userIds
      * @phpstan-pure
      */
-    public function __construct(?string $companyId = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?bool $isActive = null, ?array $managerIds = null, ?array $metadata = null, ?string $name = null, ?\DateTime $nextPaidAt = null, ?string $parentId = null, ?HrisGroupPayFrequency $payFrequency = null, ?array $raw = null, ?HrisGroupType $type = null, ?\DateTime $updatedAt = null, ?array $userIds = null)
+    public function __construct(?string $companyId = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?bool $isActive = null, ?array $managerIds = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?\DateTime $nextPaidAt = null, ?string $parentId = null, ?HrisGroupPayFrequency $payFrequency = null, ?array $raw = null, ?HrisGroupType $type = null, ?\DateTime $updatedAt = null, ?array $userIds = null)
     {
         $this->companyId = $companyId;
         $this->createdAt = $createdAt;
@@ -173,6 +184,7 @@ class HrisGroup
         $this->id = $id;
         $this->isActive = $isActive;
         $this->managerIds = $managerIds;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->nextPaidAt = $nextPaidAt;

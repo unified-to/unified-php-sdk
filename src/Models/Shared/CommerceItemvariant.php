@@ -104,6 +104,16 @@ class CommerceItemvariant
     public ?float $length = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceItemvariant1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceItemvariant1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $media
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CommerceItemMedia> $media
@@ -267,6 +277,7 @@ class CommerceItemvariant
      * @param  ?bool  $isVisible
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceReference>  $items
      * @param  ?float  $length
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceItemvariant1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceItemMedia>  $media
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceMetadata>  $metadata
      * @param  ?string  $name
@@ -286,7 +297,7 @@ class CommerceItemvariant
      * @param  ?float  $width
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $availableAt = null, ?\DateTime $createdAt = null, ?string $description = null, ?float $height = null, ?string $id = null, ?string $inventoryId = null, ?bool $isActive = null, ?bool $isFeatured = null, ?bool $isVisible = null, ?array $items = null, ?float $length = null, ?array $media = null, ?array $metadata = null, ?string $name = null, ?array $options = null, ?array $prices = null, ?string $publicDescription = null, ?string $publicName = null, ?array $raw = null, ?bool $requiresShipping = null, ?SizeUnit $sizeUnit = null, ?string $sku = null, ?array $tags = null, ?float $totalStock = null, ?\DateTime $updatedAt = null, ?float $weight = null, ?CommerceItemvariantWeightUnit $weightUnit = null, ?float $width = null)
+    public function __construct(?\DateTime $availableAt = null, ?\DateTime $createdAt = null, ?string $description = null, ?float $height = null, ?string $id = null, ?string $inventoryId = null, ?bool $isActive = null, ?bool $isFeatured = null, ?bool $isVisible = null, ?array $items = null, ?float $length = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $media = null, ?array $metadata = null, ?string $name = null, ?array $options = null, ?array $prices = null, ?string $publicDescription = null, ?string $publicName = null, ?array $raw = null, ?bool $requiresShipping = null, ?SizeUnit $sizeUnit = null, ?string $sku = null, ?array $tags = null, ?float $totalStock = null, ?\DateTime $updatedAt = null, ?float $weight = null, ?CommerceItemvariantWeightUnit $weightUnit = null, ?float $width = null)
     {
         $this->availableAt = $availableAt;
         $this->createdAt = $createdAt;
@@ -299,6 +310,7 @@ class CommerceItemvariant
         $this->isVisible = $isVisible;
         $this->items = $items;
         $this->length = $length;
+        $this->mapped = $mapped;
         $this->media = $media;
         $this->metadata = $metadata;
         $this->name = $name;

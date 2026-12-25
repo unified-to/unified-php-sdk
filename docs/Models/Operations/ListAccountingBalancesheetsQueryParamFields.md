@@ -18,3 +18,4 @@
 | `Equity`          | equity            |
 | `Metadata`        | metadata          |
 | `Raw`             | raw               |
+| `Mapped`          | mapped            |

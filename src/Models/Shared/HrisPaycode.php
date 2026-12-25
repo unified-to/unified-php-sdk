@@ -98,6 +98,16 @@ class HrisPaycode
     public ?bool $isRetirementEligible = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisPaycode1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisPaycode1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisMetadata> $metadata
@@ -154,6 +164,7 @@ class HrisPaycode
      * @param  ?bool  $isEmployer
      * @param  ?bool  $isPreTax
      * @param  ?bool  $isRetirementEligible
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisPaycode1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -161,7 +172,7 @@ class HrisPaycode
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $code = null, ?string $companyId = null, ?\DateTime $createdAt = null, ?string $description = null, ?DetailType $detailType = null, ?string $id = null, ?bool $isActive = null, ?bool $isEmployer = null, ?bool $isPreTax = null, ?bool $isRetirementEligible = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?HrisPaycodeType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $code = null, ?string $companyId = null, ?\DateTime $createdAt = null, ?string $description = null, ?DetailType $detailType = null, ?string $id = null, ?bool $isActive = null, ?bool $isEmployer = null, ?bool $isPreTax = null, ?bool $isRetirementEligible = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?HrisPaycodeType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->code = $code;
         $this->companyId = $companyId;
@@ -173,6 +184,7 @@ class HrisPaycode
         $this->isEmployer = $isEmployer;
         $this->isPreTax = $isPreTax;
         $this->isRetirementEligible = $isRetirementEligible;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

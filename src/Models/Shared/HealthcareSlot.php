@@ -57,6 +57,16 @@ class HealthcareSlot
     public ?string $locationId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareSlot1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareSlot1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata> $metadata
@@ -138,6 +148,7 @@ class HealthcareSlot
      * @param  ?string  $id
      * @param  ?bool  $isOverbooked
      * @param  ?string  $locationId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareSlot1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?string  $practitionerId
@@ -148,13 +159,14 @@ class HealthcareSlot
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $id = null, ?bool $isOverbooked = null, ?string $locationId = null, ?array $metadata = null, ?string $notes = null, ?string $practitionerId = null, ?array $raw = null, ?array $serviceTypes = null, ?\DateTime $startAt = null, ?HealthcareSlotStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $id = null, ?bool $isOverbooked = null, ?string $locationId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $notes = null, ?string $practitionerId = null, ?array $raw = null, ?array $serviceTypes = null, ?\DateTime $startAt = null, ?HealthcareSlotStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->createdAt = $createdAt;
         $this->endAt = $endAt;
         $this->id = $id;
         $this->isOverbooked = $isOverbooked;
         $this->locationId = $locationId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->practitionerId = $practitionerId;

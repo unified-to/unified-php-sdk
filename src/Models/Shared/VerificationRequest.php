@@ -38,6 +38,16 @@ class VerificationRequest
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\VerificationRequest1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\VerificationRequest1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\VerificationMetadata> $metadata
@@ -254,6 +264,7 @@ class VerificationRequest
      * @param  ?string  $candidateId
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\VerificationRequest1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\VerificationMetadata>  $metadata
      * @param  ?string  $packageId
      * @param  ?array<\Unified\Unified_to\Models\Shared\VerificationParameterInput>  $parameters
@@ -279,11 +290,12 @@ class VerificationRequest
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $candidateId = null, ?\DateTime $createdAt = null, ?string $id = null, ?array $metadata = null, ?string $packageId = null, ?array $parameters = null, ?array $profileAddresses = null, ?string $profileDateOfBirth = null, ?array $profileEmails = null, ?VerificationRequestProfileGender $profileGender = null, ?string $profileIpAddress = null, ?string $profileName = null, ?string $profileNationalIdentifier = null, ?array $profileTelephones = null, ?array $raw = null, ?\DateTime $responseCompletedAt = null, ?array $responseDetails = null, ?array $responseDownloadUrls = null, ?\DateTime $responseExpiresAt = null, ?\DateTime $responseIssuedAt = null, ?string $responseRedirectUrl = null, ?float $responseScore = null, ?string $responseSource = null, ?VerificationRequestResponseStatus $responseStatus = null, ?string $targetUrl = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $candidateId = null, ?\DateTime $createdAt = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $packageId = null, ?array $parameters = null, ?array $profileAddresses = null, ?string $profileDateOfBirth = null, ?array $profileEmails = null, ?VerificationRequestProfileGender $profileGender = null, ?string $profileIpAddress = null, ?string $profileName = null, ?string $profileNationalIdentifier = null, ?array $profileTelephones = null, ?array $raw = null, ?\DateTime $responseCompletedAt = null, ?array $responseDetails = null, ?array $responseDownloadUrls = null, ?\DateTime $responseExpiresAt = null, ?\DateTime $responseIssuedAt = null, ?string $responseRedirectUrl = null, ?float $responseScore = null, ?string $responseSource = null, ?VerificationRequestResponseStatus $responseStatus = null, ?string $targetUrl = null, ?\DateTime $updatedAt = null)
     {
         $this->candidateId = $candidateId;
         $this->createdAt = $createdAt;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->packageId = $packageId;
         $this->parameters = $parameters;

@@ -36,4 +36,5 @@ enum ListLmsContentsQueryParamFields: string
     case PublishedAt = 'published_at';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

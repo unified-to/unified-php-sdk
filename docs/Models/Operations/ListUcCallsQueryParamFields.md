@@ -20,6 +20,7 @@
 | `Type`                   | type                     |
 | `Metadata`               | metadata                 |
 | `Raw`                    | raw                      |
+| `Mapped`                 | mapped                   |
 | `ConversationIdentifier` | conversation_identifier  |
 | `Status`                 | status                   |
 | `AnswerAt`               | answer_at                |

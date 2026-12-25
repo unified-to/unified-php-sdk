@@ -256,6 +256,16 @@ class ClubsActivity
     public ?string $mapSummaryPolyline = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ClubsActivity1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ClubsActivity1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * The activity's max heart rate, in beats per minute
      *
      * @var ?float $maxHeartrate
@@ -439,6 +449,7 @@ class ClubsActivity
      * @param  ?float  $kudosCount
      * @param  ?string  $mapPolyline
      * @param  ?string  $mapSummaryPolyline
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ClubsActivity1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $maxHeartrate
      * @param  ?float  $maxSpeed
      * @param  ?float  $maxWatts
@@ -458,7 +469,7 @@ class ClubsActivity
      * @param  ?float  $workoutType
      * @phpstan-pure
      */
-    public function __construct(?float $achievementCount = null, ?float $athleteCount = null, ?string $athleteId = null, ?string $athleteName = null, ?float $averageCadence = null, ?float $averageHeartrate = null, ?float $averageSpeed = null, ?float $averageWatts = null, ?float $calories = null, ?float $commentCount = null, ?\DateTime $createdAt = null, ?string $description = null, ?float $distance = null, ?float $elapsedTime = null, ?float $elevationHigh = null, ?float $elevationLow = null, ?string $groupId = null, ?bool $hasHeartrate = null, ?string $id = null, ?bool $isCommute = null, ?bool $isManual = null, ?bool $isPrivate = null, ?bool $isTrainer = null, ?float $kilojoules = null, ?float $kudosCount = null, ?string $mapPolyline = null, ?string $mapSummaryPolyline = null, ?float $maxHeartrate = null, ?float $maxSpeed = null, ?float $maxWatts = null, ?array $metadata = null, ?float $movingTime = null, ?string $name = null, ?float $photoCount = null, ?float $prCount = null, ?array $raw = null, ?\DateTime $startAt = null, ?float $sufferScore = null, ?string $timezone = null, ?float $totalElevationGain = null, ?ClubsActivityType $type = null, ?\DateTime $updatedAt = null, ?float $weightedAverageWatts = null, ?float $workoutType = null)
+    public function __construct(?float $achievementCount = null, ?float $athleteCount = null, ?string $athleteId = null, ?string $athleteName = null, ?float $averageCadence = null, ?float $averageHeartrate = null, ?float $averageSpeed = null, ?float $averageWatts = null, ?float $calories = null, ?float $commentCount = null, ?\DateTime $createdAt = null, ?string $description = null, ?float $distance = null, ?float $elapsedTime = null, ?float $elevationHigh = null, ?float $elevationLow = null, ?string $groupId = null, ?bool $hasHeartrate = null, ?string $id = null, ?bool $isCommute = null, ?bool $isManual = null, ?bool $isPrivate = null, ?bool $isTrainer = null, ?float $kilojoules = null, ?float $kudosCount = null, ?string $mapPolyline = null, ?string $mapSummaryPolyline = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $maxHeartrate = null, ?float $maxSpeed = null, ?float $maxWatts = null, ?array $metadata = null, ?float $movingTime = null, ?string $name = null, ?float $photoCount = null, ?float $prCount = null, ?array $raw = null, ?\DateTime $startAt = null, ?float $sufferScore = null, ?string $timezone = null, ?float $totalElevationGain = null, ?ClubsActivityType $type = null, ?\DateTime $updatedAt = null, ?float $weightedAverageWatts = null, ?float $workoutType = null)
     {
         $this->achievementCount = $achievementCount;
         $this->athleteCount = $athleteCount;
@@ -487,6 +498,7 @@ class ClubsActivity
         $this->kudosCount = $kudosCount;
         $this->mapPolyline = $mapPolyline;
         $this->mapSummaryPolyline = $mapSummaryPolyline;
+        $this->mapped = $mapped;
         $this->maxHeartrate = $maxHeartrate;
         $this->maxSpeed = $maxSpeed;
         $this->maxWatts = $maxWatts;

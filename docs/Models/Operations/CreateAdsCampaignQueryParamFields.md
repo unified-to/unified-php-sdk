@@ -37,3 +37,4 @@
 | `OptimizationScore`        | optimization_score         |
 | `Metadata`                 | metadata                   |
 | `Raw`                      | raw                        |
+| `Mapped`                   | mapped                     |

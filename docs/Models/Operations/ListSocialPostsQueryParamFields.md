@@ -28,3 +28,4 @@
 | `IsAiGenerated` | is_ai_generated |
 | `Metadata`      | metadata        |
 | `Raw`           | raw             |
+| `Mapped`        | mapped          |

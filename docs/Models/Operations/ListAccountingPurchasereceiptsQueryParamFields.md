@@ -11,6 +11,7 @@
 | `OrganizationId`  | organization_id   |
 | `Metadata`        | metadata          |
 | `Raw`             | raw               |
+| `Mapped`          | mapped            |
 | `ReceiptNumber`   | receipt_number    |
 | `ContactId`       | contact_id        |
 | `PurchaseorderId` | purchaseorder_id  |

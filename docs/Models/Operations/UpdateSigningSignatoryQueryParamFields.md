@@ -17,4 +17,5 @@
 | `SignedAt`      | signed_at       |
 | `DeclineReason` | decline_reason  |
 | `Raw`           | raw             |
+| `Mapped`        | mapped          |
 | `Metadata`      | metadata        |

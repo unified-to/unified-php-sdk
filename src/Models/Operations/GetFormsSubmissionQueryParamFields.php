@@ -20,4 +20,5 @@ enum GetFormsSubmissionQueryParamFields: string
     case Answers = 'answers';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

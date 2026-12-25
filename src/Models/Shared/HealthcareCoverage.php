@@ -77,6 +77,16 @@ class HealthcareCoverage
     public ?array $identifiers = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareCoverage1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareCoverage1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Member/subscriber number on the insurance card
      *
      * @var ?string $memberIdentifier
@@ -196,6 +206,7 @@ class HealthcareCoverage
      * @param  ?string  $groupName
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareIdentifier>  $identifiers
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareCoverage1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $memberIdentifier
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $patientId
@@ -210,7 +221,7 @@ class HealthcareCoverage
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $codes = null, ?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $groupIdentifier = null, ?string $groupName = null, ?string $id = null, ?array $identifiers = null, ?string $memberIdentifier = null, ?array $metadata = null, ?string $patientId = null, ?string $payerName = null, ?string $planName = null, ?float $priority = null, ?array $raw = null, ?Relationship $relationship = null, ?\DateTime $startAt = null, ?HealthcareCoverageStatus $status = null, ?string $subscriberName = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $codes = null, ?\DateTime $createdAt = null, ?\DateTime $endAt = null, ?string $groupIdentifier = null, ?string $groupName = null, ?string $id = null, ?array $identifiers = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $memberIdentifier = null, ?array $metadata = null, ?string $patientId = null, ?string $payerName = null, ?string $planName = null, ?float $priority = null, ?array $raw = null, ?Relationship $relationship = null, ?\DateTime $startAt = null, ?HealthcareCoverageStatus $status = null, ?string $subscriberName = null, ?\DateTime $updatedAt = null)
     {
         $this->codes = $codes;
         $this->createdAt = $createdAt;
@@ -219,6 +230,7 @@ class HealthcareCoverage
         $this->groupName = $groupName;
         $this->id = $id;
         $this->identifiers = $identifiers;
+        $this->mapped = $mapped;
         $this->memberIdentifier = $memberIdentifier;
         $this->metadata = $metadata;
         $this->patientId = $patientId;

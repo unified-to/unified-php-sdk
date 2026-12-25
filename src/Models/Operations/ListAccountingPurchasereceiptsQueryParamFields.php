@@ -17,6 +17,7 @@ enum ListAccountingPurchasereceiptsQueryParamFields: string
     case OrganizationId = 'organization_id';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case ReceiptNumber = 'receipt_number';
     case ContactId = 'contact_id';
     case PurchaseorderId = 'purchaseorder_id';

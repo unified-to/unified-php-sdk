@@ -100,6 +100,16 @@ class CommerceTable
     public ?string $locationId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceTable1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceTable1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CommerceMetadata> $metadata
@@ -186,6 +196,7 @@ class CommerceTable
      * @param  ?bool  $isActive
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyCommerceTableLayout  $layout
      * @param  ?string  $locationId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceTable1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $number
@@ -196,7 +207,7 @@ class CommerceTable
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?float $capacity = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $floorplanIdentifier = null, ?string $floorplanName = null, ?float $guestCount = null, ?string $id = null, ?bool $isActive = null, ?PropertyCommerceTableLayout $layout = null, ?string $locationId = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?\DateTime $occupiedAt = null, ?array $raw = null, ?array $salesorderIds = null, ?CommerceTableStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?float $capacity = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $floorplanIdentifier = null, ?string $floorplanName = null, ?float $guestCount = null, ?string $id = null, ?bool $isActive = null, ?PropertyCommerceTableLayout $layout = null, ?string $locationId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?\DateTime $occupiedAt = null, ?array $raw = null, ?array $salesorderIds = null, ?CommerceTableStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->capacity = $capacity;
         $this->createdAt = $createdAt;
@@ -208,6 +219,7 @@ class CommerceTable
         $this->isActive = $isActive;
         $this->layout = $layout;
         $this->locationId = $locationId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->number = $number;

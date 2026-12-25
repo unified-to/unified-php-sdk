@@ -84,6 +84,16 @@ class PropertyConversation
     public ?string $listingId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyConversation1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyConversation1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * the messages in this conversation, oldest first
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PropertyMessage> $messages
@@ -149,6 +159,7 @@ class PropertyConversation
      * @param  ?string  $id
      * @param  ?bool  $isUnread
      * @param  ?string  $listingId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyConversation1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMessage>  $messages
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
@@ -157,7 +168,7 @@ class PropertyConversation
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $guestEmail = null, ?string $guestId = null, ?string $guestName = null, ?string $guestPhone = null, ?string $id = null, ?bool $isUnread = null, ?string $listingId = null, ?array $messages = null, ?array $metadata = null, ?array $raw = null, ?string $reservationId = null, ?string $source = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $guestEmail = null, ?string $guestId = null, ?string $guestName = null, ?string $guestPhone = null, ?string $id = null, ?bool $isUnread = null, ?string $listingId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $messages = null, ?array $metadata = null, ?array $raw = null, ?string $reservationId = null, ?string $source = null, ?\DateTime $updatedAt = null)
     {
         $this->createdAt = $createdAt;
         $this->guestEmail = $guestEmail;
@@ -167,6 +178,7 @@ class PropertyConversation
         $this->id = $id;
         $this->isUnread = $isUnread;
         $this->listingId = $listingId;
+        $this->mapped = $mapped;
         $this->messages = $messages;
         $this->metadata = $metadata;
         $this->raw = $raw;

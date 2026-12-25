@@ -56,4 +56,5 @@ enum UpdateDmsVehicleQueryParamFields: string
     case Metadata = 'metadata';
     case VinDecoded = 'vin_decoded';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -22,4 +22,5 @@ enum ListPrintingTemplatesQueryParamFields: string
     case Placements = 'placements';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -20,4 +20,5 @@ enum GetComputeRegionQueryParamFields: string
     case GpuModels = 'gpu_models';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

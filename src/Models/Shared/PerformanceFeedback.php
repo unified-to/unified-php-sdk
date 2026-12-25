@@ -55,6 +55,16 @@ class PerformanceFeedback
     public ?bool $isVisible = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PerformanceFeedback1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PerformanceFeedback1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      *
      * @var ?string $message
      */
@@ -117,6 +127,7 @@ class PerformanceFeedback
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $id
      * @param  ?bool  $isVisible
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PerformanceFeedback1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $message
      * @param  ?array<\Unified\Unified_to\Models\Shared\PerformanceMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
@@ -125,13 +136,14 @@ class PerformanceFeedback
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(string $userId, ?string $authorUserId = null, ?\DateTime $createdAt = null, ?string $id = null, ?bool $isVisible = null, ?string $message = null, ?array $metadata = null, ?array $raw = null, ?array $tags = null, ?PerformanceFeedbackType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(string $userId, ?string $authorUserId = null, ?\DateTime $createdAt = null, ?string $id = null, ?bool $isVisible = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $message = null, ?array $metadata = null, ?array $raw = null, ?array $tags = null, ?PerformanceFeedbackType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->userId = $userId;
         $this->authorUserId = $authorUserId;
         $this->createdAt = $createdAt;
         $this->id = $id;
         $this->isVisible = $isVisible;
+        $this->mapped = $mapped;
         $this->message = $message;
         $this->metadata = $metadata;
         $this->raw = $raw;

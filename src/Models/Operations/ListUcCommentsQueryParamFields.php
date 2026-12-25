@@ -19,4 +19,5 @@ enum ListUcCommentsQueryParamFields: string
     case CallId = 'call_id';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

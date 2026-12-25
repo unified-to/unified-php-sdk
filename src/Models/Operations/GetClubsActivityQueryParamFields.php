@@ -55,4 +55,5 @@ enum GetClubsActivityQueryParamFields: string
     case PrCount = 'pr_count';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

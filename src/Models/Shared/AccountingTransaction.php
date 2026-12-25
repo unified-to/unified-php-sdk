@@ -93,6 +93,16 @@ class AccountingTransaction
     public ?array $lineitems = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingTransaction1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingTransaction1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      *
      * @var ?string $memo
      */
@@ -252,6 +262,7 @@ class AccountingTransaction
      * @param  ?float  $exchangeRate
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingTransactionLineItem>  $lineitems
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingTransaction1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $memo
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $organizationId
@@ -271,7 +282,7 @@ class AccountingTransaction
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $accountId = null, ?array $categoryIds = null, ?array $contacts = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $customerMessage = null, ?float $exchangeRate = null, ?string $id = null, ?array $lineitems = null, ?string $memo = null, ?array $metadata = null, ?string $organizationId = null, ?string $paymentMethod = null, ?string $paymentTerms = null, ?string $projectId = null, ?array $raw = null, ?ReconcileStatus $reconcileStatus = null, ?string $reference = null, ?string $splitAccountId = null, ?AccountingTransactionStatus $status = null, ?float $subTotalAmount = null, ?float $taxAmount = null, ?float $totalAmount = null, ?\DateTime $transactionAt = null, ?string $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $accountId = null, ?array $categoryIds = null, ?array $contacts = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $customerMessage = null, ?float $exchangeRate = null, ?string $id = null, ?array $lineitems = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $memo = null, ?array $metadata = null, ?string $organizationId = null, ?string $paymentMethod = null, ?string $paymentTerms = null, ?string $projectId = null, ?array $raw = null, ?ReconcileStatus $reconcileStatus = null, ?string $reference = null, ?string $splitAccountId = null, ?AccountingTransactionStatus $status = null, ?float $subTotalAmount = null, ?float $taxAmount = null, ?float $totalAmount = null, ?\DateTime $transactionAt = null, ?string $type = null, ?\DateTime $updatedAt = null)
     {
         $this->accountId = $accountId;
         $this->categoryIds = $categoryIds;
@@ -282,6 +293,7 @@ class AccountingTransaction
         $this->exchangeRate = $exchangeRate;
         $this->id = $id;
         $this->lineitems = $lineitems;
+        $this->mapped = $mapped;
         $this->memo = $memo;
         $this->metadata = $metadata;
         $this->organizationId = $organizationId;

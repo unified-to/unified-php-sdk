@@ -23,3 +23,4 @@
 | `Shipments`          | shipments            |
 | `Metadata`           | metadata             |
 | `Raw`                | raw                  |
+| `Mapped`             | mapped               |

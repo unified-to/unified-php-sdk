@@ -93,6 +93,16 @@ class AccountingJournal
     public ?array $lineitems = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingJournal1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingJournal1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -208,6 +218,7 @@ class AccountingJournal
      * @param  ?string  $id
      * @param  ?bool  $isInclusiveOfTax
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingJournalLineitem>  $lineitems
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingJournal1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $organizationId
      * @param  ?\DateTime  $postedAt
@@ -222,7 +233,7 @@ class AccountingJournal
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $attachments = null, ?array $categoryIds = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?float $exchangeRate = null, ?string $id = null, ?bool $isInclusiveOfTax = null, ?array $lineitems = null, ?array $metadata = null, ?string $organizationId = null, ?\DateTime $postedAt = null, ?string $projectId = null, ?array $raw = null, ?string $reference = null, ?string $source = null, ?AccountingJournalStatus $status = null, ?float $taxAmount = null, ?string $taxrateId = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $attachments = null, ?array $categoryIds = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?float $exchangeRate = null, ?string $id = null, ?bool $isInclusiveOfTax = null, ?array $lineitems = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $organizationId = null, ?\DateTime $postedAt = null, ?string $projectId = null, ?array $raw = null, ?string $reference = null, ?string $source = null, ?AccountingJournalStatus $status = null, ?float $taxAmount = null, ?string $taxrateId = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
     {
         $this->attachments = $attachments;
         $this->categoryIds = $categoryIds;
@@ -233,6 +244,7 @@ class AccountingJournal
         $this->id = $id;
         $this->isInclusiveOfTax = $isInclusiveOfTax;
         $this->lineitems = $lineitems;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->organizationId = $organizationId;
         $this->postedAt = $postedAt;

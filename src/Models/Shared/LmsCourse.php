@@ -110,6 +110,16 @@ class LmsCourse
     public ?array $languages = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsCourse1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsCourse1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $media
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\LmsMedia> $media
@@ -222,6 +232,7 @@ class LmsCourse
      * @param  ?bool  $isActive
      * @param  ?bool  $isPrivate
      * @param  ?array<string>  $languages
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsCourse1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\LmsMedia>  $media
      * @param  ?array<\Unified\Unified_to\Models\Shared\LmsMetadata>  $metadata
      * @param  ?string  $name
@@ -235,7 +246,7 @@ class LmsCourse
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $categories = null, ?array $contentIds = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?float $durationMinutes = null, ?string $id = null, ?array $instructors = null, ?bool $isActive = null, ?bool $isPrivate = null, ?array $languages = null, ?array $media = null, ?array $metadata = null, ?string $name = null, ?float $priceAmount = null, ?string $providerName = null, ?\DateTime $publishedAt = null, ?array $raw = null, ?array $skills = null, ?array $students = null, ?float $timeEstimateMinutes = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $categories = null, ?array $contentIds = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?float $durationMinutes = null, ?string $id = null, ?array $instructors = null, ?bool $isActive = null, ?bool $isPrivate = null, ?array $languages = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $media = null, ?array $metadata = null, ?string $name = null, ?float $priceAmount = null, ?string $providerName = null, ?\DateTime $publishedAt = null, ?array $raw = null, ?array $skills = null, ?array $students = null, ?float $timeEstimateMinutes = null, ?\DateTime $updatedAt = null)
     {
         $this->categories = $categories;
         $this->contentIds = $contentIds;
@@ -248,6 +259,7 @@ class LmsCourse
         $this->isActive = $isActive;
         $this->isPrivate = $isPrivate;
         $this->languages = $languages;
+        $this->mapped = $mapped;
         $this->media = $media;
         $this->metadata = $metadata;
         $this->name = $name;

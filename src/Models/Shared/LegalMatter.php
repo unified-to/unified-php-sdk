@@ -105,6 +105,16 @@ class LegalMatter
     public ?bool $isBillable = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LegalMatter1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LegalMatter1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\LegalMetadata> $metadata
@@ -255,6 +265,7 @@ class LegalMatter
      * @param  ?string  $description
      * @param  ?string  $id
      * @param  ?bool  $isBillable
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LegalMatter1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\LegalMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $number
@@ -272,7 +283,7 @@ class LegalMatter
      * @param  ?array<string>  $userIds
      * @phpstan-pure
      */
-    public function __construct(?BillingMethod $billingMethod = null, ?string $clientReference = null, ?\DateTime $closedAt = null, ?array $companyIds = null, ?array $contactIds = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?bool $isBillable = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?\DateTime $openedAt = null, ?string $originatingUserId = null, ?array $parties = null, ?\DateTime $pendingAt = null, ?string $practiceareaId = null, ?array $raw = null, ?string $stage = null, ?LegalMatterStatus $status = null, ?\DateTime $statuteOfLimitationsAt = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?array $userIds = null)
+    public function __construct(?BillingMethod $billingMethod = null, ?string $clientReference = null, ?\DateTime $closedAt = null, ?array $companyIds = null, ?array $contactIds = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?bool $isBillable = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?\DateTime $openedAt = null, ?string $originatingUserId = null, ?array $parties = null, ?\DateTime $pendingAt = null, ?string $practiceareaId = null, ?array $raw = null, ?string $stage = null, ?LegalMatterStatus $status = null, ?\DateTime $statuteOfLimitationsAt = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?array $userIds = null)
     {
         $this->billingMethod = $billingMethod;
         $this->clientReference = $clientReference;
@@ -284,6 +295,7 @@ class LegalMatter
         $this->description = $description;
         $this->id = $id;
         $this->isBillable = $isBillable;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->number = $number;

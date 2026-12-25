@@ -24,4 +24,5 @@ enum ListPropertyAvailabilitiesQueryParamFields: string
     case ReservationIds = 'reservation_ids';
     case RateplanId = 'rateplan_id';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

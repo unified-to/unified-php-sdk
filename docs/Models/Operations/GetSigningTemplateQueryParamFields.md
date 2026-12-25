@@ -13,4 +13,5 @@
 | `IsActive`    | is_active     |
 | `CreatorId`   | creator_id    |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |
 | `Metadata`    | metadata      |

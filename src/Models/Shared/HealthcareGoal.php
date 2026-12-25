@@ -69,6 +69,16 @@ class HealthcareGoal
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareGoal1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareGoal1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata> $metadata
@@ -159,6 +169,7 @@ class HealthcareGoal
      * @param  ?\DateTime  $createdAt
      * @param  ?\DateTime  $dueAt
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareGoal1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $notes
@@ -170,7 +181,7 @@ class HealthcareGoal
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?AchievementStatus $achievementStatus = null, ?array $codes = null, ?array $conditionIds = null, ?\DateTime $createdAt = null, ?\DateTime $dueAt = null, ?string $id = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $patientId = null, ?string $practitionerId = null, ?array $raw = null, ?\DateTime $startAt = null, ?HealthcareGoalStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?AchievementStatus $achievementStatus = null, ?array $codes = null, ?array $conditionIds = null, ?\DateTime $createdAt = null, ?\DateTime $dueAt = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $patientId = null, ?string $practitionerId = null, ?array $raw = null, ?\DateTime $startAt = null, ?HealthcareGoalStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->achievementStatus = $achievementStatus;
         $this->codes = $codes;
@@ -178,6 +189,7 @@ class HealthcareGoal
         $this->createdAt = $createdAt;
         $this->dueAt = $dueAt;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->notes = $notes;

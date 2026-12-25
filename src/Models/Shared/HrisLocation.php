@@ -96,6 +96,16 @@ class HrisLocation
     public ?string $languageLocale = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisLocation1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisLocation1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisMetadata> $metadata
@@ -170,6 +180,7 @@ class HrisLocation
      * @param  ?bool  $isActive
      * @param  ?bool  $isHq
      * @param  ?string  $languageLocale
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisLocation1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $parentId
@@ -179,7 +190,7 @@ class HrisLocation
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?PropertyHrisLocationAddress $address = null, ?string $companyId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $externalIdentifier = null, ?string $id = null, ?bool $isActive = null, ?bool $isHq = null, ?string $languageLocale = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?array $telephones = null, ?string $timezone = null, ?\DateTime $updatedAt = null)
+    public function __construct(?PropertyHrisLocationAddress $address = null, ?string $companyId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $externalIdentifier = null, ?string $id = null, ?bool $isActive = null, ?bool $isHq = null, ?string $languageLocale = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?array $telephones = null, ?string $timezone = null, ?\DateTime $updatedAt = null)
     {
         $this->address = $address;
         $this->companyId = $companyId;
@@ -191,6 +202,7 @@ class HrisLocation
         $this->isActive = $isActive;
         $this->isHq = $isHq;
         $this->languageLocale = $languageLocale;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->parentId = $parentId;

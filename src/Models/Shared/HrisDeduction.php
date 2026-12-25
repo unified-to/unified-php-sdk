@@ -130,6 +130,16 @@ class HrisDeduction
     public ?string $loanIdentifier = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisDeduction1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisDeduction1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * annual maximum employee amount (always money)
      *
      * @var ?float $maxAmount
@@ -225,6 +235,7 @@ class HrisDeduction
      * @param  ?string  $id
      * @param  ?bool  $isActive
      * @param  ?string  $loanIdentifier
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisDeduction1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $maxAmount
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?string  $notes
@@ -236,7 +247,7 @@ class HrisDeduction
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?float $amount = null, ?string $benefitId = null, ?string $companyId = null, ?HrisDeductionCoverageLevel $coverageLevel = null, ?\DateTime $createdAt = null, ?float $employerAmount = null, ?EmployerType $employerType = null, ?\DateTime $endAt = null, ?HrisDeductionFrequency $frequency = null, ?GarnishmentType $garnishmentType = null, ?string $id = null, ?bool $isActive = null, ?string $loanIdentifier = null, ?float $maxAmount = null, ?array $metadata = null, ?string $notes = null, ?string $paycodeId = null, ?array $raw = null, ?\DateTime $startAt = null, ?HrisDeductionType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?float $amount = null, ?string $benefitId = null, ?string $companyId = null, ?HrisDeductionCoverageLevel $coverageLevel = null, ?\DateTime $createdAt = null, ?float $employerAmount = null, ?EmployerType $employerType = null, ?\DateTime $endAt = null, ?HrisDeductionFrequency $frequency = null, ?GarnishmentType $garnishmentType = null, ?string $id = null, ?bool $isActive = null, ?string $loanIdentifier = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $maxAmount = null, ?array $metadata = null, ?string $notes = null, ?string $paycodeId = null, ?array $raw = null, ?\DateTime $startAt = null, ?HrisDeductionType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->amount = $amount;
         $this->benefitId = $benefitId;
@@ -251,6 +262,7 @@ class HrisDeduction
         $this->id = $id;
         $this->isActive = $isActive;
         $this->loanIdentifier = $loanIdentifier;
+        $this->mapped = $mapped;
         $this->maxAmount = $maxAmount;
         $this->metadata = $metadata;
         $this->notes = $notes;

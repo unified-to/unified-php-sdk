@@ -75,6 +75,16 @@ class AffiliateProgram
     public ?array $itemIds = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AffiliateProgram1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AffiliateProgram1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AffiliateMetadata> $metadata
@@ -166,6 +176,7 @@ class AffiliateProgram
      * @param  ?bool  $hasFreeSample
      * @param  ?string  $id
      * @param  ?array<string>  $itemIds
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AffiliateProgram1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AffiliateMetadata>  $metadata
      * @param  ?array<\Unified\Unified_to\Models\Shared\AffiliateMetric>  $metrics
      * @param  ?string  $name
@@ -177,7 +188,7 @@ class AffiliateProgram
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?float $commissionRate = null, ?\DateTime $createdAt = null, ?string $description = null, ?\DateTime $endAt = null, ?bool $hasFreeSample = null, ?string $id = null, ?array $itemIds = null, ?array $metadata = null, ?array $metrics = null, ?string $name = null, ?array $partnerIds = null, ?array $raw = null, ?\DateTime $startAt = null, ?AffiliateProgramStatus $status = null, ?AffiliateProgramType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?float $commissionRate = null, ?\DateTime $createdAt = null, ?string $description = null, ?\DateTime $endAt = null, ?bool $hasFreeSample = null, ?string $id = null, ?array $itemIds = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $metrics = null, ?string $name = null, ?array $partnerIds = null, ?array $raw = null, ?\DateTime $startAt = null, ?AffiliateProgramStatus $status = null, ?AffiliateProgramType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->commissionRate = $commissionRate;
         $this->createdAt = $createdAt;
@@ -186,6 +197,7 @@ class AffiliateProgram
         $this->hasFreeSample = $hasFreeSample;
         $this->id = $id;
         $this->itemIds = $itemIds;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->metrics = $metrics;
         $this->name = $name;

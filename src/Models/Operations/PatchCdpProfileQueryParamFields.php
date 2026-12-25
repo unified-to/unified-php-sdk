@@ -31,4 +31,5 @@ enum PatchCdpProfileQueryParamFields: string
     case Consent = 'consent';
     case SourceId = 'source_id';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

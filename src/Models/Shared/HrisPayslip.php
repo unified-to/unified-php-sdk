@@ -146,6 +146,16 @@ class HrisPayslip
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisPayslip1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisPayslip1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisMetadata> $metadata
@@ -278,6 +288,7 @@ class HrisPayslip
      * @param  ?string  $groupId
      * @param  ?float  $hours
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisPayslip1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?float  $netAmount
      * @param  ?float  $netYtdAmount
@@ -293,7 +304,7 @@ class HrisPayslip
      * @param  ?float  $ytdHours
      * @phpstan-pure
      */
-    public function __construct(?string $companyId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?PropertyHrisPayslipDeduction $deduction = null, ?float $deductionAmount = null, ?array $details = null, ?float $employeeTaxAmount = null, ?float $employerContributionAmount = null, ?float $employerTaxAmount = null, ?\DateTime $endAt = null, ?float $grossAmount = null, ?float $grossYtdAmount = null, ?string $groupId = null, ?float $hours = null, ?string $id = null, ?array $metadata = null, ?float $netAmount = null, ?float $netYtdAmount = null, ?\DateTime $paidAt = null, ?string $paymentReference = null, ?PaymentType $paymentType = null, ?string $payrollId = null, ?array $raw = null, ?\DateTime $startAt = null, ?HrisPayslipType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?float $ytdHours = null)
+    public function __construct(?string $companyId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?PropertyHrisPayslipDeduction $deduction = null, ?float $deductionAmount = null, ?array $details = null, ?float $employeeTaxAmount = null, ?float $employerContributionAmount = null, ?float $employerTaxAmount = null, ?\DateTime $endAt = null, ?float $grossAmount = null, ?float $grossYtdAmount = null, ?string $groupId = null, ?float $hours = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?float $netAmount = null, ?float $netYtdAmount = null, ?\DateTime $paidAt = null, ?string $paymentReference = null, ?PaymentType $paymentType = null, ?string $payrollId = null, ?array $raw = null, ?\DateTime $startAt = null, ?HrisPayslipType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?float $ytdHours = null)
     {
         $this->companyId = $companyId;
         $this->createdAt = $createdAt;
@@ -310,6 +321,7 @@ class HrisPayslip
         $this->groupId = $groupId;
         $this->hours = $hours;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->netAmount = $netAmount;
         $this->netYtdAmount = $netYtdAmount;

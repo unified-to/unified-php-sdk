@@ -36,3 +36,4 @@
 | `NetAmount`      | net_amount       |
 | `Metadata`       | metadata         |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |

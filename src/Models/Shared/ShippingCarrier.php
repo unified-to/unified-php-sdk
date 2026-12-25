@@ -57,6 +57,16 @@ class ShippingCarrier
     public ?string $logoUrl = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingCarrier1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingCarrier1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\ShippingMetadata> $metadata
@@ -109,6 +119,7 @@ class ShippingCarrier
      * @param  ?string  $id
      * @param  ?bool  $isActive
      * @param  ?string  $logoUrl
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingCarrier1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\ShippingMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -116,13 +127,14 @@ class ShippingCarrier
      * @param  ?string  $websiteUrl
      * @phpstan-pure
      */
-    public function __construct(?string $code = null, ?\DateTime $createdAt = null, ?string $id = null, ?bool $isActive = null, ?string $logoUrl = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $websiteUrl = null)
+    public function __construct(?string $code = null, ?\DateTime $createdAt = null, ?string $id = null, ?bool $isActive = null, ?string $logoUrl = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $websiteUrl = null)
     {
         $this->code = $code;
         $this->createdAt = $createdAt;
         $this->id = $id;
         $this->isActive = $isActive;
         $this->logoUrl = $logoUrl;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

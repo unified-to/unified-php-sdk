@@ -22,3 +22,4 @@
 | `Country`        | country          |
 | `Region`         | region           |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |

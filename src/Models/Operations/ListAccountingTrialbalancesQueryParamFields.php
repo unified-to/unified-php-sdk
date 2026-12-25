@@ -23,4 +23,5 @@ enum ListAccountingTrialbalancesQueryParamFields: string
     case SubItems = 'sub_items';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

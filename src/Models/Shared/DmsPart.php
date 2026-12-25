@@ -119,6 +119,16 @@ class DmsPart
     public ?string $manufacturerCode = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsPart1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsPart1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Maximum stocking level
      *
      * @var ?float $maxStockQuantity
@@ -257,6 +267,7 @@ class DmsPart
      * @param  ?\DateTime  $lastSoldAt
      * @param  ?float  $listPriceAmount
      * @param  ?string  $manufacturerCode
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsPart1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $maxStockQuantity
      * @param  ?array<\Unified\Unified_to\Models\Shared\DmsMetadata>  $metadata
      * @param  ?float  $minStockQuantity
@@ -273,7 +284,7 @@ class DmsPart
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $binLocations = null, ?string $category = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?bool $isActive = null, ?\DateTime $lastReceivedAt = null, ?\DateTime $lastSoldAt = null, ?float $listPriceAmount = null, ?string $manufacturerCode = null, ?float $maxStockQuantity = null, ?array $metadata = null, ?float $minStockQuantity = null, ?float $packQuantity = null, ?string $partNumber = null, ?float $quantityAvailable = null, ?float $quantityOnHand = null, ?float $quantityOnOrder = null, ?array $raw = null, ?string $sourceCode = null, ?string $supersededByPartNumber = null, ?string $supplierCode = null, ?float $tradePriceAmount = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $binLocations = null, ?string $category = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?bool $isActive = null, ?\DateTime $lastReceivedAt = null, ?\DateTime $lastSoldAt = null, ?float $listPriceAmount = null, ?string $manufacturerCode = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $maxStockQuantity = null, ?array $metadata = null, ?float $minStockQuantity = null, ?float $packQuantity = null, ?string $partNumber = null, ?float $quantityAvailable = null, ?float $quantityOnHand = null, ?float $quantityOnOrder = null, ?array $raw = null, ?string $sourceCode = null, ?string $supersededByPartNumber = null, ?string $supplierCode = null, ?float $tradePriceAmount = null, ?\DateTime $updatedAt = null)
     {
         $this->binLocations = $binLocations;
         $this->category = $category;
@@ -287,6 +298,7 @@ class DmsPart
         $this->lastSoldAt = $lastSoldAt;
         $this->listPriceAmount = $listPriceAmount;
         $this->manufacturerCode = $manufacturerCode;
+        $this->mapped = $mapped;
         $this->maxStockQuantity = $maxStockQuantity;
         $this->metadata = $metadata;
         $this->minStockQuantity = $minStockQuantity;

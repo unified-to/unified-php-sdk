@@ -19,3 +19,4 @@
 | `Messages`      | messages        |
 | `Metadata`      | metadata        |
 | `Raw`           | raw             |
+| `Mapped`        | mapped          |

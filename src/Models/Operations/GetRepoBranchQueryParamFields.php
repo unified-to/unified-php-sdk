@@ -18,4 +18,5 @@ enum GetRepoBranchQueryParamFields: string
     case RepoId = 'repo_id';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

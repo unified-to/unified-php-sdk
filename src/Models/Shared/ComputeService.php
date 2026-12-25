@@ -85,6 +85,16 @@ class ComputeService
     public ?float $instanceCount = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeService1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeService1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Autoscaling maximum
      *
      * @var ?float $maxInstanceCount
@@ -232,6 +242,7 @@ class ComputeService
      * @param  ?string  $id
      * @param  ?string  $image
      * @param  ?float  $instanceCount
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeService1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $maxInstanceCount
      * @param  ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata>  $metadata
      * @param  ?float  $minInstanceCount
@@ -249,7 +260,7 @@ class ComputeService
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?string $branch = null, ?string $buildCommand = null, ?\DateTime $createdAt = null, ?array $env = null, ?string $gputypeId = null, ?string $id = null, ?string $image = null, ?float $instanceCount = null, ?float $maxInstanceCount = null, ?array $metadata = null, ?float $minInstanceCount = null, ?string $name = null, ?string $projectIdentifier = null, ?array $raw = null, ?string $regionId = null, ?string $repoUrl = null, ?string $runtime = null, ?string $sku = null, ?string $startCommand = null, ?ComputeServiceStatus $status = null, ?ComputeServiceType $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?string $branch = null, ?string $buildCommand = null, ?\DateTime $createdAt = null, ?array $env = null, ?string $gputypeId = null, ?string $id = null, ?string $image = null, ?float $instanceCount = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $maxInstanceCount = null, ?array $metadata = null, ?float $minInstanceCount = null, ?string $name = null, ?string $projectIdentifier = null, ?array $raw = null, ?string $regionId = null, ?string $repoUrl = null, ?string $runtime = null, ?string $sku = null, ?string $startCommand = null, ?ComputeServiceStatus $status = null, ?ComputeServiceType $type = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->branch = $branch;
         $this->buildCommand = $buildCommand;
@@ -259,6 +270,7 @@ class ComputeService
         $this->id = $id;
         $this->image = $image;
         $this->instanceCount = $instanceCount;
+        $this->mapped = $mapped;
         $this->maxInstanceCount = $maxInstanceCount;
         $this->metadata = $metadata;
         $this->minInstanceCount = $minInstanceCount;

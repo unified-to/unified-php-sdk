@@ -24,3 +24,4 @@
 | `Milestones`  | milestones    |
 | `Metadata`    | metadata      |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |

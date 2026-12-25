@@ -26,4 +26,5 @@ enum ListShippingTrackingsQueryParamFields: string
     case CarrierStatusDescription = 'carrier_status_description';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

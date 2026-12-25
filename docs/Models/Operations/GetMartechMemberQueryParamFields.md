@@ -18,4 +18,5 @@
 | `Status`             | status               |
 | `Metadata`           | metadata             |
 | `Raw`                | raw                  |
+| `Mapped`             | mapped               |
 | `UnifiedPersonIds`   | __unified_person_ids |

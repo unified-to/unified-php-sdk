@@ -76,6 +76,16 @@ class ComputeUsage
     public ?string $instanceId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeUsage1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeUsage1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata> $metadata
@@ -140,6 +150,7 @@ class ComputeUsage
      * @param  ?\DateTime  $endAt
      * @param  ?string  $id
      * @param  ?string  $instanceId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeUsage1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata>  $metadata
      * @param  ?float  $quantity
      * @param  ?array<string, mixed>  $raw
@@ -148,7 +159,7 @@ class ComputeUsage
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?ComputeUsageCategory $category = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?string $id = null, ?string $instanceId = null, ?array $metadata = null, ?float $quantity = null, ?array $raw = null, ?\DateTime $startAt = null, ?ComputeUsageUnit $unit = null, ?\DateTime $updatedAt = null)
+    public function __construct(?ComputeUsageCategory $category = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $endAt = null, ?string $id = null, ?string $instanceId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?float $quantity = null, ?array $raw = null, ?\DateTime $startAt = null, ?ComputeUsageUnit $unit = null, ?\DateTime $updatedAt = null)
     {
         $this->category = $category;
         $this->costAmount = $costAmount;
@@ -157,6 +168,7 @@ class ComputeUsage
         $this->endAt = $endAt;
         $this->id = $id;
         $this->instanceId = $instanceId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->quantity = $quantity;
         $this->raw = $raw;

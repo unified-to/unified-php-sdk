@@ -89,6 +89,16 @@ class GenaiTask
     public ?float $linesDeleted = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiTask1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiTask1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * The conversation between the user and the coding agent.
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\GenaiContent> $messages
@@ -242,6 +252,7 @@ class GenaiTask
      * @param  ?string  $instructions
      * @param  ?float  $linesAdded
      * @param  ?float  $linesDeleted
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiTask1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\GenaiContent>  $messages
      * @param  ?string  $modelId
      * @param  ?string  $name
@@ -260,7 +271,7 @@ class GenaiTask
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?string $agentId = null, ?\DateTime $completedAt = null, ?\DateTime $createdAt = null, ?string $error = null, ?float $filesChanged = null, ?string $id = null, ?string $instructions = null, ?float $linesAdded = null, ?float $linesDeleted = null, ?array $messages = null, ?string $modelId = null, ?string $name = null, ?string $organizationId = null, ?string $pullrequestUrl = null, ?array $raw = null, ?string $repoUrl = null, ?string $sourceBranchIdentifier = null, ?\DateTime $startedAt = null, ?GenaiTaskStatus $status = null, ?string $summary = null, ?string $targetBranchIdentifier = null, ?float $tokensUsed = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?string $webUrl = null)
+    public function __construct(?string $agentId = null, ?\DateTime $completedAt = null, ?\DateTime $createdAt = null, ?string $error = null, ?float $filesChanged = null, ?string $id = null, ?string $instructions = null, ?float $linesAdded = null, ?float $linesDeleted = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $messages = null, ?string $modelId = null, ?string $name = null, ?string $organizationId = null, ?string $pullrequestUrl = null, ?array $raw = null, ?string $repoUrl = null, ?string $sourceBranchIdentifier = null, ?\DateTime $startedAt = null, ?GenaiTaskStatus $status = null, ?string $summary = null, ?string $targetBranchIdentifier = null, ?float $tokensUsed = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?string $webUrl = null)
     {
         $this->agentId = $agentId;
         $this->completedAt = $completedAt;
@@ -271,6 +282,7 @@ class GenaiTask
         $this->instructions = $instructions;
         $this->linesAdded = $linesAdded;
         $this->linesDeleted = $linesDeleted;
+        $this->mapped = $mapped;
         $this->messages = $messages;
         $this->modelId = $modelId;
         $this->name = $name;

@@ -116,6 +116,16 @@ class HrisTimeoff
     public ?bool $isPaid = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisTimeoff1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisTimeoff1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisMetadata> $metadata
@@ -201,6 +211,7 @@ class HrisTimeoff
      * @param  ?\DateTime  $endAt
      * @param  ?string  $id
      * @param  ?bool  $isPaid
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisTimeoff1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?string  $originalType
      * @param  ?array<string, mixed>  $raw
@@ -211,7 +222,7 @@ class HrisTimeoff
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(string $userId, ?\DateTime $approvedAt = null, ?string $approverUserId = null, ?array $attachments = null, ?string $comments = null, ?string $companyId = null, ?\DateTime $createdAt = null, ?float $duration = null, ?DurationType $durationType = null, ?\DateTime $endAt = null, ?string $id = null, ?bool $isPaid = null, ?array $metadata = null, ?string $originalType = null, ?array $raw = null, ?string $reason = null, ?\DateTime $startAt = null, ?HrisTimeoffStatus $status = null, ?HrisTimeoffType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(string $userId, ?\DateTime $approvedAt = null, ?string $approverUserId = null, ?array $attachments = null, ?string $comments = null, ?string $companyId = null, ?\DateTime $createdAt = null, ?float $duration = null, ?DurationType $durationType = null, ?\DateTime $endAt = null, ?string $id = null, ?bool $isPaid = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $originalType = null, ?array $raw = null, ?string $reason = null, ?\DateTime $startAt = null, ?HrisTimeoffStatus $status = null, ?HrisTimeoffType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->userId = $userId;
         $this->approvedAt = $approvedAt;
@@ -225,6 +236,7 @@ class HrisTimeoff
         $this->endAt = $endAt;
         $this->id = $id;
         $this->isPaid = $isPaid;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->originalType = $originalType;
         $this->raw = $raw;

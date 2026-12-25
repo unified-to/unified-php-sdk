@@ -123,6 +123,16 @@ class ComputeTemplate
     public ?\DateTime $lastUsedAt = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeTemplate1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeTemplate1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Default memory in MiB
      *
      * @var ?float $memoryMb
@@ -211,6 +221,7 @@ class ComputeTemplate
      * @param  ?string  $image
      * @param  ?bool  $isPublic
      * @param  ?\DateTime  $lastUsedAt
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeTemplate1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $memoryMb
      * @param  ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata>  $metadata
      * @param  ?string  $name
@@ -221,7 +232,7 @@ class ComputeTemplate
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $aliases = null, ?float $cpuCount = null, ?\DateTime $createdAt = null, ?float $diskMb = null, ?string $dockerfile = null, ?array $env = null, ?float $gpuCount = null, ?ComputeTemplateGpuModel $gpuModel = null, ?string $id = null, ?string $image = null, ?bool $isPublic = null, ?\DateTime $lastUsedAt = null, ?float $memoryMb = null, ?array $metadata = null, ?string $name = null, ?array $ports = null, ?array $raw = null, ?string $startCommand = null, ?ComputeTemplateStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $aliases = null, ?float $cpuCount = null, ?\DateTime $createdAt = null, ?float $diskMb = null, ?string $dockerfile = null, ?array $env = null, ?float $gpuCount = null, ?ComputeTemplateGpuModel $gpuModel = null, ?string $id = null, ?string $image = null, ?bool $isPublic = null, ?\DateTime $lastUsedAt = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $memoryMb = null, ?array $metadata = null, ?string $name = null, ?array $ports = null, ?array $raw = null, ?string $startCommand = null, ?ComputeTemplateStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->aliases = $aliases;
         $this->cpuCount = $cpuCount;
@@ -235,6 +246,7 @@ class ComputeTemplate
         $this->image = $image;
         $this->isPublic = $isPublic;
         $this->lastUsedAt = $lastUsedAt;
+        $this->mapped = $mapped;
         $this->memoryMb = $memoryMb;
         $this->metadata = $metadata;
         $this->name = $name;

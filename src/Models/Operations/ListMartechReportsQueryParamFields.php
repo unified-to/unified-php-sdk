@@ -40,4 +40,5 @@ enum ListMartechReportsQueryParamFields: string
     case HumanOpenRate = 'human_open_rate';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

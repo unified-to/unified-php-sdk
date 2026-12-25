@@ -16,3 +16,4 @@
 | `Media`     | media       |
 | `Metadata`  | metadata    |
 | `Raw`       | raw         |
+| `Mapped`    | mapped      |

@@ -30,5 +30,6 @@ enum PatchCrmContactQueryParamFields: string
     case Department = 'department';
     case ImageUrl = 'image_url';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case UnifiedPersonIds = '__unified_person_ids';
 }

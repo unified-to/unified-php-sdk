@@ -14,3 +14,4 @@
 | `GpuModels` | gpu_models  |
 | `Metadata`  | metadata    |
 | `Raw`       | raw         |
+| `Mapped`    | mapped      |

@@ -27,4 +27,5 @@ enum CreatePropertyQuoteQueryParamFields: string
     case LineItems = 'line_items';
     case RateplanId = 'rateplan_id';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

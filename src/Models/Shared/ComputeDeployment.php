@@ -94,6 +94,16 @@ class ComputeDeployment
     public ?string $image = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeDeployment1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeDeployment1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Vendor labels, tags and metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata> $metadata
@@ -179,6 +189,7 @@ class ComputeDeployment
      * @param  ?\DateTime  $finishedAt
      * @param  ?string  $id
      * @param  ?string  $image
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeDeployment1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
      * @param  ?string  $serviceId
@@ -189,7 +200,7 @@ class ComputeDeployment
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?string $branch = null, ?string $commitIdentifier = null, ?string $commitMessage = null, ?\DateTime $createdAt = null, ?Environment $environment = null, ?string $error = null, ?\DateTime $finishedAt = null, ?string $id = null, ?string $image = null, ?array $metadata = null, ?array $raw = null, ?string $serviceId = null, ?\DateTime $startedAt = null, ?ComputeDeploymentStatus $status = null, ?Trigger $trigger = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?string $branch = null, ?string $commitIdentifier = null, ?string $commitMessage = null, ?\DateTime $createdAt = null, ?Environment $environment = null, ?string $error = null, ?\DateTime $finishedAt = null, ?string $id = null, ?string $image = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $raw = null, ?string $serviceId = null, ?\DateTime $startedAt = null, ?ComputeDeploymentStatus $status = null, ?Trigger $trigger = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->branch = $branch;
         $this->commitIdentifier = $commitIdentifier;
@@ -200,6 +211,7 @@ class ComputeDeployment
         $this->finishedAt = $finishedAt;
         $this->id = $id;
         $this->image = $image;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->raw = $raw;
         $this->serviceId = $serviceId;

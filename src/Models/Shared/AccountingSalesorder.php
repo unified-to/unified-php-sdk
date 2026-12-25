@@ -164,6 +164,16 @@ class AccountingSalesorder
     public ?string $locationId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingSalesorder1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingSalesorder1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -348,6 +358,7 @@ class AccountingSalesorder
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingLineitem>  $lineitems
      * @param  ?string  $locationId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingSalesorder1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $orderNumber
      * @param  ?string  $organizationId
@@ -369,7 +380,7 @@ class AccountingSalesorder
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $accountId = null, ?float $balanceAmount = null, ?PropertyAccountingSalesorderBillingAddress $billingAddress = null, ?array $categoryIds = null, ?\DateTime $closedAt = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $deviceId = null, ?float $discountAmount = null, ?string $employeeUserId = null, ?array $fees = null, ?FulfillmentType $fulfillmentType = null, ?float $guestCount = null, ?string $id = null, ?array $lineitems = null, ?string $locationId = null, ?array $metadata = null, ?string $orderNumber = null, ?string $organizationId = null, ?float $paidAmount = null, ?array $payments = null, ?\DateTime $postedAt = null, ?array $raw = null, ?float $refundedAmount = null, ?string $salesChannel = null, ?float $serviceChargeAmount = null, ?PropertyAccountingSalesorderShippingAddress $shippingAddress = null, ?AccountingSalesorderStatus $status = null, ?string $subscriptionId = null, ?float $subtotalAmount = null, ?string $tableId = null, ?float $taxAmount = null, ?float $tipAmount = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $accountId = null, ?float $balanceAmount = null, ?PropertyAccountingSalesorderBillingAddress $billingAddress = null, ?array $categoryIds = null, ?\DateTime $closedAt = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $deviceId = null, ?float $discountAmount = null, ?string $employeeUserId = null, ?array $fees = null, ?FulfillmentType $fulfillmentType = null, ?float $guestCount = null, ?string $id = null, ?array $lineitems = null, ?string $locationId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $orderNumber = null, ?string $organizationId = null, ?float $paidAmount = null, ?array $payments = null, ?\DateTime $postedAt = null, ?array $raw = null, ?float $refundedAmount = null, ?string $salesChannel = null, ?float $serviceChargeAmount = null, ?PropertyAccountingSalesorderShippingAddress $shippingAddress = null, ?AccountingSalesorderStatus $status = null, ?string $subscriptionId = null, ?float $subtotalAmount = null, ?string $tableId = null, ?float $taxAmount = null, ?float $tipAmount = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
     {
         $this->accountId = $accountId;
         $this->balanceAmount = $balanceAmount;
@@ -388,6 +399,7 @@ class AccountingSalesorder
         $this->id = $id;
         $this->lineitems = $lineitems;
         $this->locationId = $locationId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->orderNumber = $orderNumber;
         $this->organizationId = $organizationId;

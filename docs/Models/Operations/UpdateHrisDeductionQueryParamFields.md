@@ -27,3 +27,4 @@
 | `LoanIdentifier`  | loan_identifier   |
 | `Metadata`        | metadata          |
 | `Raw`             | raw               |
+| `Mapped`          | mapped            |

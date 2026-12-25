@@ -28,4 +28,5 @@ enum GetAccountingTaxrateQueryParamFields: string
     case Country = 'country';
     case Region = 'region';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

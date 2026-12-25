@@ -22,3 +22,4 @@
 | `CompanyId`          | company_id           |
 | `Metadata`           | metadata             |
 | `Raw`                | raw                  |
+| `Mapped`             | mapped               |

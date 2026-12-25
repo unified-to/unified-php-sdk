@@ -26,4 +26,5 @@ enum ListHealthcareEncountersQueryParamFields: string
     case EndAt = 'end_at';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -28,3 +28,4 @@
 | `Env`               | env                 |
 | `Metadata`          | metadata            |
 | `Raw`               | raw                 |
+| `Mapped`            | mapped              |

@@ -29,4 +29,5 @@ enum ListPropertyReviewsQueryParamFields: string
     case IsPublic = 'is_public';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

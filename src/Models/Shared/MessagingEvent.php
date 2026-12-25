@@ -56,6 +56,16 @@ class MessagingEvent
     public ?bool $isReplacingOriginal = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MessagingEvent1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MessagingEvent1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      *
      * @var ?\Unified\Unified_to\Models\Shared\PropertyMessagingEventMessage $message
      */
@@ -108,6 +118,7 @@ class MessagingEvent
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $id
      * @param  ?bool  $isReplacingOriginal
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MessagingEvent1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyMessagingEventMessage  $message
      * @param  ?array<\Unified\Unified_to\Models\Shared\MessagingMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
@@ -115,13 +126,14 @@ class MessagingEvent
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyMessagingEventUser  $user
      * @phpstan-pure
      */
-    public function __construct(?PropertyMessagingEventButton $button = null, ?PropertyMessagingEventChannel $channel = null, ?\DateTime $createdAt = null, ?string $id = null, ?bool $isReplacingOriginal = null, ?PropertyMessagingEventMessage $message = null, ?array $metadata = null, ?array $raw = null, ?MessagingEventType $type = null, ?PropertyMessagingEventUser $user = null)
+    public function __construct(?PropertyMessagingEventButton $button = null, ?PropertyMessagingEventChannel $channel = null, ?\DateTime $createdAt = null, ?string $id = null, ?bool $isReplacingOriginal = null, array|string|float|bool|\stdClass|null $mapped = null, ?PropertyMessagingEventMessage $message = null, ?array $metadata = null, ?array $raw = null, ?MessagingEventType $type = null, ?PropertyMessagingEventUser $user = null)
     {
         $this->button = $button;
         $this->channel = $channel;
         $this->createdAt = $createdAt;
         $this->id = $id;
         $this->isReplacingOriginal = $isReplacingOriginal;
+        $this->mapped = $mapped;
         $this->message = $message;
         $this->metadata = $metadata;
         $this->raw = $raw;

@@ -33,5 +33,6 @@ enum GetCommerceLocationQueryParamFields: string
     case Media = 'media';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case Categories = 'categories';
 }

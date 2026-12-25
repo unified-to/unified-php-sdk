@@ -20,3 +20,4 @@
 | `ServiceCode`       | service_code        |
 | `Metadata`          | metadata            |
 | `Raw`               | raw                 |
+| `Mapped`            | mapped              |

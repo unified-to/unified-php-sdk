@@ -28,4 +28,5 @@ enum GetComputeGputypeQueryParamFields: string
     case Availability = 'availability';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

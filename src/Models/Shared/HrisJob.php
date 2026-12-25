@@ -111,6 +111,16 @@ class HrisJob
     public ?array $locations = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisJob1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisJob1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisMetadata> $metadata
@@ -179,6 +189,7 @@ class HrisJob
      * @param  ?bool  $isActive
      * @param  ?string  $jobLevel
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisLocation>  $locations
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisJob1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $parentId
@@ -187,7 +198,7 @@ class HrisJob
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisEmployee>  $users
      * @phpstan-pure
      */
-    public function __construct(?string $code = null, ?string $companyId = null, ?array $compensation = null, ?\DateTime $createdAt = null, ?string $description = null, ?HrisJobEmploymentType $employmentType = null, ?array $groups = null, ?string $id = null, ?bool $isActive = null, ?string $jobLevel = null, ?array $locations = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?array $users = null)
+    public function __construct(?string $code = null, ?string $companyId = null, ?array $compensation = null, ?\DateTime $createdAt = null, ?string $description = null, ?HrisJobEmploymentType $employmentType = null, ?array $groups = null, ?string $id = null, ?bool $isActive = null, ?string $jobLevel = null, ?array $locations = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?array $users = null)
     {
         $this->code = $code;
         $this->companyId = $companyId;
@@ -200,6 +211,7 @@ class HrisJob
         $this->isActive = $isActive;
         $this->jobLevel = $jobLevel;
         $this->locations = $locations;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->parentId = $parentId;

@@ -40,6 +40,16 @@ class CdpEvent
     public ?array $identifiers = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpEvent1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpEvent1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * The event payload/properties
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CdpMetadata> $metadata
@@ -118,6 +128,7 @@ class CdpEvent
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\CdpIdentifier>  $identifiers
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpEvent1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CdpMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?\DateTime  $occurredAt
@@ -128,11 +139,12 @@ class CdpEvent
      * @param  ?\Unified\Unified_to\Models\Shared\CdpEventType  $type
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $id = null, ?array $identifiers = null, ?array $metadata = null, ?string $name = null, ?\DateTime $occurredAt = null, ?string $profileId = null, ?array $raw = null, ?string $source = null, ?string $sourceId = null, ?CdpEventType $type = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $id = null, ?array $identifiers = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?\DateTime $occurredAt = null, ?string $profileId = null, ?array $raw = null, ?string $source = null, ?string $sourceId = null, ?CdpEventType $type = null)
     {
         $this->createdAt = $createdAt;
         $this->id = $id;
         $this->identifiers = $identifiers;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->occurredAt = $occurredAt;

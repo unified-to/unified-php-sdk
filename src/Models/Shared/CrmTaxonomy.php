@@ -27,6 +27,16 @@ class CrmTaxonomy
     public ?string $label = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CrmTaxonomy1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CrmTaxonomy1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CrmMetadata> $metadata
@@ -66,16 +76,18 @@ class CrmTaxonomy
     /**
      * @param  string  $id
      * @param  ?string  $label
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CrmTaxonomy1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CrmMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
      * @param  ?\Unified\Unified_to\Models\Shared\CrmTaxonomyType  $type
      * @phpstan-pure
      */
-    public function __construct(string $id, ?string $label = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?CrmTaxonomyType $type = null)
+    public function __construct(string $id, ?string $label = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?CrmTaxonomyType $type = null)
     {
         $this->id = $id;
         $this->label = $label;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

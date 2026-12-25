@@ -124,6 +124,16 @@ class CdpProfile
     public ?string $lastName = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpProfile1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpProfile1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * The traits/attributes of the profile
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CdpMetadata> $metadata
@@ -211,6 +221,7 @@ class CdpProfile
      * @param  ?array<\Unified\Unified_to\Models\Shared\CdpIdentifier>  $identifiers
      * @param  ?bool  $isAnonymous
      * @param  ?string  $lastName
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CdpProfile1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CdpMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -221,7 +232,7 @@ class CdpProfile
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?PropertyCdpProfileAddress $address = null, ?string $birthdate = null, ?string $company = null, ?array $consent = null, ?\DateTime $createdAt = null, ?string $email = null, ?string $firstName = null, ?CdpProfileGender $gender = null, ?string $id = null, ?array $identifiers = null, ?bool $isAnonymous = null, ?string $lastName = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?array $segments = null, ?string $sourceId = null, ?string $telephone = null, ?string $title = null, ?\DateTime $updatedAt = null)
+    public function __construct(?PropertyCdpProfileAddress $address = null, ?string $birthdate = null, ?string $company = null, ?array $consent = null, ?\DateTime $createdAt = null, ?string $email = null, ?string $firstName = null, ?CdpProfileGender $gender = null, ?string $id = null, ?array $identifiers = null, ?bool $isAnonymous = null, ?string $lastName = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?array $segments = null, ?string $sourceId = null, ?string $telephone = null, ?string $title = null, ?\DateTime $updatedAt = null)
     {
         $this->address = $address;
         $this->birthdate = $birthdate;
@@ -235,6 +246,7 @@ class CdpProfile
         $this->identifiers = $identifiers;
         $this->isAnonymous = $isAnonymous;
         $this->lastName = $lastName;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

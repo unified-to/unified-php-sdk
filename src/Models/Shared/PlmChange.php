@@ -93,6 +93,16 @@ class PlmChange
     public ?\DateTime $implementedAt = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PlmChange1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PlmChange1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PlmMetadata> $metadata
@@ -192,6 +202,7 @@ class PlmChange
      * @param  ?\DateTime  $expiresAt
      * @param  ?string  $id
      * @param  ?\DateTime  $implementedAt
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PlmChange1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PlmMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $number
@@ -204,7 +215,7 @@ class PlmChange
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?array $affectedItems = null, ?\DateTime $approvedAt = null, ?string $categoryId = null, ?\DateTime $createdAt = null, ?string $description = null, ?\DateTime $effectiveAt = null, ?\DateTime $expiresAt = null, ?string $id = null, ?\DateTime $implementedAt = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?string $priority = null, ?array $raw = null, ?PlmChangeStatus $status = null, ?PlmChangeType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null)
+    public function __construct(?array $affectedItems = null, ?\DateTime $approvedAt = null, ?string $categoryId = null, ?\DateTime $createdAt = null, ?string $description = null, ?\DateTime $effectiveAt = null, ?\DateTime $expiresAt = null, ?string $id = null, ?\DateTime $implementedAt = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?string $priority = null, ?array $raw = null, ?PlmChangeStatus $status = null, ?PlmChangeType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null)
     {
         $this->affectedItems = $affectedItems;
         $this->approvedAt = $approvedAt;
@@ -215,6 +226,7 @@ class PlmChange
         $this->expiresAt = $expiresAt;
         $this->id = $id;
         $this->implementedAt = $implementedAt;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->number = $number;

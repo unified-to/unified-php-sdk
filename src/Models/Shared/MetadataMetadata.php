@@ -64,6 +64,16 @@ class MetadataMetadata
     public ?bool $isRequired = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MetadataMetadata1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MetadataMetadata1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $objects
      *
      * @var ?array<string, string> $objects
@@ -125,6 +135,7 @@ class MetadataMetadata
      * @param  ?\Unified\Unified_to\Models\Shared\MetadataMetadataFormat  $format
      * @param  ?string  $id
      * @param  ?bool  $isRequired
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MetadataMetadata1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<string, string>  $objects
      * @param  ?array<string>  $options
      * @param  ?string  $originalFormat
@@ -133,7 +144,7 @@ class MetadataMetadata
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(string $name, string $objectType, ?\DateTime $createdAt = null, ?MetadataMetadataFormat $format = null, ?string $id = null, ?bool $isRequired = null, ?array $objects = null, ?array $options = null, ?string $originalFormat = null, ?array $raw = null, ?string $slug = null, ?\DateTime $updatedAt = null)
+    public function __construct(string $name, string $objectType, ?\DateTime $createdAt = null, ?MetadataMetadataFormat $format = null, ?string $id = null, ?bool $isRequired = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $objects = null, ?array $options = null, ?string $originalFormat = null, ?array $raw = null, ?string $slug = null, ?\DateTime $updatedAt = null)
     {
         $this->name = $name;
         $this->objectType = $objectType;
@@ -141,6 +152,7 @@ class MetadataMetadata
         $this->format = $format;
         $this->id = $id;
         $this->isRequired = $isRequired;
+        $this->mapped = $mapped;
         $this->objects = $objects;
         $this->options = $options;
         $this->originalFormat = $originalFormat;

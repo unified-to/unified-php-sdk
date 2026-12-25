@@ -21,4 +21,5 @@ enum ListShippingCarriersQueryParamFields: string
     case WebsiteUrl = 'website_url';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

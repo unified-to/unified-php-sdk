@@ -23,4 +23,5 @@ enum PatchMetadataMetadataQueryParamFields: string
     case Objects = 'objects';
     case IsRequired = 'is_required';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

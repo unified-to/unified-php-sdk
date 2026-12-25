@@ -29,3 +29,4 @@
 | `IsConversion`    | is_conversion     |
 | `Metadata`        | metadata          |
 | `Raw`             | raw               |
+| `Mapped`          | mapped            |

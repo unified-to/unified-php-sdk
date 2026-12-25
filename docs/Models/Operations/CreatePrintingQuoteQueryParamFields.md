@@ -20,3 +20,4 @@
 | `ShippingOptions` | shipping_options  |
 | `Metadata`        | metadata          |
 | `Raw`             | raw               |
+| `Mapped`          | mapped            |

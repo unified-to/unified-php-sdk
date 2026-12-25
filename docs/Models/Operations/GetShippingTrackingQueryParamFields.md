@@ -20,3 +20,4 @@
 | `CarrierStatusDescription` | carrier_status_description |
 | `Metadata`                 | metadata                   |
 | `Raw`                      | raw                        |
+| `Mapped`                   | mapped                     |

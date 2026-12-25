@@ -72,6 +72,16 @@ class PerformanceGoal
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PerformanceGoal1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PerformanceGoal1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PerformanceMetadata> $metadata
@@ -190,6 +200,7 @@ class PerformanceGoal
      * @param  ?string  $description
      * @param  ?\DateTime  $dueAt
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PerformanceGoal1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PerformanceMetadata>  $metadata
      * @param  ?array<\Unified\Unified_to\Models\Shared\PerformanceGoalMilestone>  $milestones
      * @param  ?string  $name
@@ -204,7 +215,7 @@ class PerformanceGoal
      * @param  ?float  $weight
      * @phpstan-pure
      */
-    public function __construct(?string $companyId = null, ?\DateTime $completedAt = null, ?\DateTime $createdAt = null, ?string $cycleId = null, ?string $description = null, ?\DateTime $dueAt = null, ?string $id = null, ?array $metadata = null, ?array $milestones = null, ?string $name = null, ?string $parentId = null, ?float $progress = null, ?array $raw = null, ?\DateTime $startAt = null, ?PerformanceGoalStatus $status = null, ?PerformanceGoalSchemasType $type = null, ?\DateTime $updatedAt = null, ?array $userIds = null, ?float $weight = null)
+    public function __construct(?string $companyId = null, ?\DateTime $completedAt = null, ?\DateTime $createdAt = null, ?string $cycleId = null, ?string $description = null, ?\DateTime $dueAt = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $milestones = null, ?string $name = null, ?string $parentId = null, ?float $progress = null, ?array $raw = null, ?\DateTime $startAt = null, ?PerformanceGoalStatus $status = null, ?PerformanceGoalSchemasType $type = null, ?\DateTime $updatedAt = null, ?array $userIds = null, ?float $weight = null)
     {
         $this->companyId = $companyId;
         $this->completedAt = $completedAt;
@@ -213,6 +224,7 @@ class PerformanceGoal
         $this->description = $description;
         $this->dueAt = $dueAt;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->milestones = $milestones;
         $this->name = $name;

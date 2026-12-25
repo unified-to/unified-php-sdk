@@ -28,4 +28,5 @@ enum CreateUcRecordingQueryParamFields: string
     case ConversationIdentifier = 'conversation_identifier';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

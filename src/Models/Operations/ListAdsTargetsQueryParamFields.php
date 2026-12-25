@@ -20,4 +20,5 @@ enum ListAdsTargetsQueryParamFields: string
     case AudienceCountMax = 'audience_count_max';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

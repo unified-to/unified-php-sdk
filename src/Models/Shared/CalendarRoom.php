@@ -105,6 +105,16 @@ class CalendarRoom
     public ?string $locationId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarRoom1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarRoom1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CalendarMetadata> $metadata
@@ -178,6 +188,7 @@ class CalendarRoom
      * @param  ?bool  $isActive
      * @param  ?bool  $isBookable
      * @param  ?string  $locationId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CalendarRoom1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CalendarMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -187,7 +198,7 @@ class CalendarRoom
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?string $calendarId = null, ?float $capacity = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $email = null, ?array $features = null, ?string $floor = null, ?string $id = null, ?bool $isActive = null, ?bool $isBookable = null, ?string $locationId = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $timezone = null, ?CalendarRoomType $type = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
+    public function __construct(?string $calendarId = null, ?float $capacity = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $email = null, ?array $features = null, ?string $floor = null, ?string $id = null, ?bool $isActive = null, ?bool $isBookable = null, ?string $locationId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?string $timezone = null, ?CalendarRoomType $type = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
     {
         $this->calendarId = $calendarId;
         $this->capacity = $capacity;
@@ -200,6 +211,7 @@ class CalendarRoom
         $this->isActive = $isActive;
         $this->isBookable = $isBookable;
         $this->locationId = $locationId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

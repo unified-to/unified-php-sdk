@@ -24,4 +24,5 @@ enum GetAtsDocumentQueryParamFields: string
     case UserId = 'user_id';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

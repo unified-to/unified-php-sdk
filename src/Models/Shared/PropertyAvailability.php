@@ -39,6 +39,16 @@ class PropertyAvailability
     public ?string $listingId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAvailability1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAvailability1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * maximum length of stay, in nights, for arrivals in this period
      *
      * @var ?float $maxNights
@@ -135,6 +145,7 @@ class PropertyAvailability
      * @param  ?string  $currency
      * @param  ?\DateTime  $endAt
      * @param  ?string  $listingId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAvailability1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $maxNights
      * @param  ?float  $minNights
      * @param  ?float  $priceAmount
@@ -147,11 +158,12 @@ class PropertyAvailability
      * @param  ?string  $unittypeId
      * @phpstan-pure
      */
-    public function __construct(?string $currency = null, ?\DateTime $endAt = null, ?string $listingId = null, ?float $maxNights = null, ?float $minNights = null, ?float $priceAmount = null, ?string $rateplanId = null, ?array $raw = null, ?array $reservationIds = null, ?\DateTime $startAt = null, ?PropertyAvailabilityStatus $status = null, ?float $unitsAvailable = null, ?string $unittypeId = null)
+    public function __construct(?string $currency = null, ?\DateTime $endAt = null, ?string $listingId = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $maxNights = null, ?float $minNights = null, ?float $priceAmount = null, ?string $rateplanId = null, ?array $raw = null, ?array $reservationIds = null, ?\DateTime $startAt = null, ?PropertyAvailabilityStatus $status = null, ?float $unitsAvailable = null, ?string $unittypeId = null)
     {
         $this->currency = $currency;
         $this->endAt = $endAt;
         $this->listingId = $listingId;
+        $this->mapped = $mapped;
         $this->maxNights = $maxNights;
         $this->minNights = $minNights;
         $this->priceAmount = $priceAmount;

@@ -213,6 +213,16 @@ class PropertyAdsReportMetricsAd
     public ?string $longHeadline = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsAd1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsAd1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AdsMetadata> $metadata
@@ -327,6 +337,7 @@ class PropertyAdsReportMetricsAd
      * @param  ?string  $id
      * @param  ?string  $logoCreativeId
      * @param  ?string  $longHeadline
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsAd1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $organizationId
@@ -339,7 +350,7 @@ class PropertyAdsReportMetricsAd
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $adCopy = null, ?PropertyAdsReportMetricsAdAdStrength $adStrength = null, ?PropertyAdsReportMetricsAdAdType $adType = null, ?string $advertiserName = null, ?PropertyAdsReportMetricsAdApprovalStatus $approvalStatus = null, ?array $assetIds = null, ?string $businessName = null, ?string $campaignId = null, ?\DateTime $createdAt = null, ?string $creativeAssetUrl = null, ?array $creativeIds = null, ?string $cta = null, ?string $description = null, ?array $descriptions = null, ?string $displayUrl = null, ?PropertyAdsReportMetricsAdEffectiveStatus $effectiveStatus = null, ?string $finalUrl = null, ?string $groupId = null, ?string $headline = null, ?array $headlines = null, ?string $id = null, ?string $logoCreativeId = null, ?string $longHeadline = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?string $path1 = null, ?string $path2 = null, ?array $policyIssues = null, ?array $promoted = null, ?array $raw = null, ?PropertyAdsReportMetricsAdStatus $status = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $adCopy = null, ?PropertyAdsReportMetricsAdAdStrength $adStrength = null, ?PropertyAdsReportMetricsAdAdType $adType = null, ?string $advertiserName = null, ?PropertyAdsReportMetricsAdApprovalStatus $approvalStatus = null, ?array $assetIds = null, ?string $businessName = null, ?string $campaignId = null, ?\DateTime $createdAt = null, ?string $creativeAssetUrl = null, ?array $creativeIds = null, ?string $cta = null, ?string $description = null, ?array $descriptions = null, ?string $displayUrl = null, ?PropertyAdsReportMetricsAdEffectiveStatus $effectiveStatus = null, ?string $finalUrl = null, ?string $groupId = null, ?string $headline = null, ?array $headlines = null, ?string $id = null, ?string $logoCreativeId = null, ?string $longHeadline = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?string $path1 = null, ?string $path2 = null, ?array $policyIssues = null, ?array $promoted = null, ?array $raw = null, ?PropertyAdsReportMetricsAdStatus $status = null, ?\DateTime $updatedAt = null)
     {
         $this->adCopy = $adCopy;
         $this->adStrength = $adStrength;
@@ -364,6 +375,7 @@ class PropertyAdsReportMetricsAd
         $this->id = $id;
         $this->logoCreativeId = $logoCreativeId;
         $this->longHeadline = $longHeadline;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->organizationId = $organizationId;

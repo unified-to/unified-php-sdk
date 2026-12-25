@@ -52,4 +52,5 @@ enum CreateDmsRepairorderQueryParamFields: string
     case Jobs = 'jobs';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

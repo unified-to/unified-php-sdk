@@ -22,3 +22,4 @@
 | `Metadata`       | metadata         |
 | `JobLevel`       | job_level        |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |

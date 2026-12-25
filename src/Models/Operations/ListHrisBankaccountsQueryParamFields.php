@@ -33,4 +33,5 @@ enum ListHrisBankaccountsQueryParamFields: string
     case HolderName = 'holder_name';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

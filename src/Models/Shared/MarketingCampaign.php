@@ -58,6 +58,16 @@ class MarketingCampaign
     public ?array $listIds = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MarketingCampaign1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MarketingCampaign1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\MarketingMetadata> $metadata
@@ -156,6 +166,7 @@ class MarketingCampaign
      * @param  ?string  $fromName
      * @param  ?string  $id
      * @param  ?array<string>  $listIds
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MarketingCampaign1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\MarketingMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $previewText
@@ -168,13 +179,14 @@ class MarketingCampaign
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $fromEmail = null, ?string $fromName = null, ?string $id = null, ?array $listIds = null, ?array $metadata = null, ?string $name = null, ?string $previewText = null, ?array $raw = null, ?string $replyToEmail = null, ?\DateTime $sendAt = null, ?MarketingCampaignStatus $status = null, ?string $subjectLine = null, ?string $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $fromEmail = null, ?string $fromName = null, ?string $id = null, ?array $listIds = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $previewText = null, ?array $raw = null, ?string $replyToEmail = null, ?\DateTime $sendAt = null, ?MarketingCampaignStatus $status = null, ?string $subjectLine = null, ?string $type = null, ?\DateTime $updatedAt = null)
     {
         $this->createdAt = $createdAt;
         $this->fromEmail = $fromEmail;
         $this->fromName = $fromName;
         $this->id = $id;
         $this->listIds = $listIds;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->previewText = $previewText;

@@ -31,4 +31,5 @@ enum GetDmsOpcodeQueryParamFields: string
     case Parts = 'parts';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

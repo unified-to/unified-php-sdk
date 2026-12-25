@@ -105,6 +105,16 @@ class MessagingMessage
     public ?bool $isUnread = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MessagingMessage1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MessagingMessage1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * for email systems, this field represents the CC value
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\MessagingMember> $mentionedMembers
@@ -232,6 +242,7 @@ class MessagingMessage
      * @param  ?array<\Unified\Unified_to\Models\Shared\MessagingMember>  $hiddenMembers
      * @param  ?string  $id
      * @param  ?bool  $isUnread
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MessagingMessage1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\MessagingMember>  $mentionedMembers
      * @param  ?string  $message
      * @param  ?string  $messageHtml
@@ -247,7 +258,7 @@ class MessagingMessage
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?array $attachments = null, ?PropertyMessagingMessageAuthorMember $authorMember = null, ?array $buttons = null, ?array $channels = null, ?\DateTime $createdAt = null, ?array $destinationMembers = null, ?bool $hasChildren = null, ?array $hiddenMembers = null, ?string $id = null, ?bool $isUnread = null, ?array $mentionedMembers = null, ?string $message = null, ?string $messageHtml = null, ?string $messageMarkdown = null, ?string $messageThreadIdentifier = null, ?array $metadata = null, ?string $parentId = null, ?array $raw = null, ?array $reactions = null, ?string $reference = null, ?string $subject = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
+    public function __construct(?array $attachments = null, ?PropertyMessagingMessageAuthorMember $authorMember = null, ?array $buttons = null, ?array $channels = null, ?\DateTime $createdAt = null, ?array $destinationMembers = null, ?bool $hasChildren = null, ?array $hiddenMembers = null, ?string $id = null, ?bool $isUnread = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $mentionedMembers = null, ?string $message = null, ?string $messageHtml = null, ?string $messageMarkdown = null, ?string $messageThreadIdentifier = null, ?array $metadata = null, ?string $parentId = null, ?array $raw = null, ?array $reactions = null, ?string $reference = null, ?string $subject = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
     {
         $this->attachments = $attachments;
         $this->authorMember = $authorMember;
@@ -259,6 +270,7 @@ class MessagingMessage
         $this->hiddenMembers = $hiddenMembers;
         $this->id = $id;
         $this->isUnread = $isUnread;
+        $this->mapped = $mapped;
         $this->mentionedMembers = $mentionedMembers;
         $this->message = $message;
         $this->messageHtml = $messageHtml;

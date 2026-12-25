@@ -20,4 +20,5 @@ enum ListGenaiModelsQueryParamFields: string
     case HasQuestions = 'has_questions';
     case HasVision = 'has_vision';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

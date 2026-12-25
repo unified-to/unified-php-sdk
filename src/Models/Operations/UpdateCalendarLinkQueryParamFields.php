@@ -23,4 +23,5 @@ enum UpdateCalendarLinkQueryParamFields: string
     case PriceCurrency = 'price_currency';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -18,4 +18,5 @@ enum PatchGenaiOrganizationQueryParamFields: string
     case Description = 'description';
     case IsActive = 'is_active';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -38,6 +38,16 @@ class GenaiConversation
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiConversation1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiConversation1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * The prompts and responses, oldest first. Tool calls and their results are left out.
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\GenaiContent> $messages
@@ -107,6 +117,7 @@ class GenaiConversation
      * @param  ?string  $agentId
      * @param  ?\DateTime  $createdAt
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiConversation1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\GenaiContent>  $messages
      * @param  ?array<\Unified\Unified_to\Models\Shared\GenaiMetadata>  $metadata
      * @param  ?string  $modelId
@@ -116,11 +127,12 @@ class GenaiConversation
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $agentId = null, ?\DateTime $createdAt = null, ?string $id = null, ?array $messages = null, ?array $metadata = null, ?string $modelId = null, ?string $name = null, ?array $raw = null, ?float $tokensUsed = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $agentId = null, ?\DateTime $createdAt = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $messages = null, ?array $metadata = null, ?string $modelId = null, ?string $name = null, ?array $raw = null, ?float $tokensUsed = null, ?\DateTime $updatedAt = null)
     {
         $this->agentId = $agentId;
         $this->createdAt = $createdAt;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->messages = $messages;
         $this->metadata = $metadata;
         $this->modelId = $modelId;

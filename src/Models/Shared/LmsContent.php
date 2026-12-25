@@ -130,6 +130,16 @@ class LmsContent
     public ?array $localizations = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsContent1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsContent1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $media
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\LmsMedia> $media
@@ -253,6 +263,7 @@ class LmsContent
      * @param  ?bool  $isActive
      * @param  ?array<string>  $languages
      * @param  ?array<\Unified\Unified_to\Models\Shared\LmsContentLocalization>  $localizations
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsContent1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\LmsMedia>  $media
      * @param  ?array<\Unified\Unified_to\Models\Shared\LmsMetadata>  $metadata
      * @param  ?string  $name
@@ -267,7 +278,7 @@ class LmsContent
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $categories = null, ?array $collectionIds = null, ?array $courseIds = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $difficulty = null, ?float $durationMinutes = null, ?string $externalReference = null, ?string $id = null, ?array $instructors = null, ?bool $isActive = null, ?array $languages = null, ?array $localizations = null, ?array $media = null, ?array $metadata = null, ?string $name = null, ?string $providerName = null, ?\DateTime $publishedAt = null, ?array $raw = null, ?string $shortDescription = null, ?array $skills = null, ?float $sortOrder = null, ?array $subjects = null, ?array $tags = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $categories = null, ?array $collectionIds = null, ?array $courseIds = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $difficulty = null, ?float $durationMinutes = null, ?string $externalReference = null, ?string $id = null, ?array $instructors = null, ?bool $isActive = null, ?array $languages = null, ?array $localizations = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $media = null, ?array $metadata = null, ?string $name = null, ?string $providerName = null, ?\DateTime $publishedAt = null, ?array $raw = null, ?string $shortDescription = null, ?array $skills = null, ?float $sortOrder = null, ?array $subjects = null, ?array $tags = null, ?\DateTime $updatedAt = null)
     {
         $this->categories = $categories;
         $this->collectionIds = $collectionIds;
@@ -282,6 +293,7 @@ class LmsContent
         $this->isActive = $isActive;
         $this->languages = $languages;
         $this->localizations = $localizations;
+        $this->mapped = $mapped;
         $this->media = $media;
         $this->metadata = $metadata;
         $this->name = $name;

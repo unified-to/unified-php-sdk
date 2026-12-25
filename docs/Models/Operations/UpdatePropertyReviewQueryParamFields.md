@@ -23,3 +23,4 @@
 | `IsPublic`        | is_public         |
 | `Metadata`        | metadata          |
 | `Raw`             | raw               |
+| `Mapped`          | mapped            |

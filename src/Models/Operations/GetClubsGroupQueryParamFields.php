@@ -34,4 +34,5 @@ enum GetClubsGroupQueryParamFields: string
     case ActivityTypes = 'activity_types';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

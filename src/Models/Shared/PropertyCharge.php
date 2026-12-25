@@ -93,6 +93,16 @@ class PropertyCharge
     public ?string $leaseId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyCharge1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyCharge1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata> $metadata
@@ -186,6 +196,7 @@ class PropertyCharge
      * @param  ?string  $id
      * @param  ?bool  $isRecurring
      * @param  ?string  $leaseId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyCharge1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?\DateTime  $postedAt
@@ -197,7 +208,7 @@ class PropertyCharge
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?float $balanceAmount = null, ?string $buildingId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?\DateTime $dueAt = null, ?string $id = null, ?bool $isRecurring = null, ?string $leaseId = null, ?array $metadata = null, ?string $name = null, ?\DateTime $postedAt = null, ?array $raw = null, ?string $residentId = null, ?float $totalAmount = null, ?PropertyChargeType $type = null, ?string $unitId = null, ?\DateTime $updatedAt = null)
+    public function __construct(?float $balanceAmount = null, ?string $buildingId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?\DateTime $dueAt = null, ?string $id = null, ?bool $isRecurring = null, ?string $leaseId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?\DateTime $postedAt = null, ?array $raw = null, ?string $residentId = null, ?float $totalAmount = null, ?PropertyChargeType $type = null, ?string $unitId = null, ?\DateTime $updatedAt = null)
     {
         $this->balanceAmount = $balanceAmount;
         $this->buildingId = $buildingId;
@@ -208,6 +219,7 @@ class PropertyCharge
         $this->id = $id;
         $this->isRecurring = $isRecurring;
         $this->leaseId = $leaseId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->postedAt = $postedAt;

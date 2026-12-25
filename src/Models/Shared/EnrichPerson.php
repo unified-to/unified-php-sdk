@@ -168,6 +168,16 @@ class EnrichPerson
     public ?string $linkedinUrl = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\EnrichPerson1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\EnrichPerson1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * The name of the person
      *
      * @var ?string $name
@@ -278,6 +288,7 @@ class EnrichPerson
      * @param  ?string  $imageUrl
      * @param  ?string  $lastName
      * @param  ?string  $linkedinUrl
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\EnrichPerson1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
      * @param  ?array<\Unified\Unified_to\Models\Shared\EnrichTelephone>  $telephones
@@ -290,7 +301,7 @@ class EnrichPerson
      * @param  ?array<\Unified\Unified_to\Models\Shared\EnrichPersonWorkHistory>  $workHistories
      * @phpstan-pure
      */
-    public function __construct(?array $unifiedPersonIds = null, ?PropertyEnrichPersonAddress $address = null, ?string $bio = null, ?string $birthdate = null, ?string $company = null, ?string $companyDomain = null, ?\DateTime $createdAt = null, ?array $emails = null, ?string $facebookUrl = null, ?string $firstName = null, ?EnrichPersonGender $gender = null, ?string $githubUrl = null, ?string $githubUsername = null, ?string $id = null, ?string $imageUrl = null, ?string $lastName = null, ?string $linkedinUrl = null, ?string $name = null, ?array $raw = null, ?array $telephones = null, ?string $timezone = null, ?string $title = null, ?string $twitterHandle = null, ?string $twitterUrl = null, ?\DateTime $updatedAt = null, ?float $utcOffset = null, ?array $workHistories = null)
+    public function __construct(?array $unifiedPersonIds = null, ?PropertyEnrichPersonAddress $address = null, ?string $bio = null, ?string $birthdate = null, ?string $company = null, ?string $companyDomain = null, ?\DateTime $createdAt = null, ?array $emails = null, ?string $facebookUrl = null, ?string $firstName = null, ?EnrichPersonGender $gender = null, ?string $githubUrl = null, ?string $githubUsername = null, ?string $id = null, ?string $imageUrl = null, ?string $lastName = null, ?string $linkedinUrl = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $name = null, ?array $raw = null, ?array $telephones = null, ?string $timezone = null, ?string $title = null, ?string $twitterHandle = null, ?string $twitterUrl = null, ?\DateTime $updatedAt = null, ?float $utcOffset = null, ?array $workHistories = null)
     {
         $this->unifiedPersonIds = $unifiedPersonIds;
         $this->address = $address;
@@ -309,6 +320,7 @@ class EnrichPerson
         $this->imageUrl = $imageUrl;
         $this->lastName = $lastName;
         $this->linkedinUrl = $linkedinUrl;
+        $this->mapped = $mapped;
         $this->name = $name;
         $this->raw = $raw;
         $this->telephones = $telephones;

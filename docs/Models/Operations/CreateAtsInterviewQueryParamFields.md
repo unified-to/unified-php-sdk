@@ -20,3 +20,4 @@
 | `ExternalEventXref` | external_event_xref |
 | `Metadata`          | metadata            |
 | `Raw`               | raw                 |
+| `Mapped`            | mapped              |

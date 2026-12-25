@@ -21,4 +21,5 @@ enum ListCrmPipelinesQueryParamFields: string
     case Stages = 'stages';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

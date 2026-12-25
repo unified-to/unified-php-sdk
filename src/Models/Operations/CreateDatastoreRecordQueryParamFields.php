@@ -20,4 +20,5 @@ enum CreateDatastoreRecordQueryParamFields: string
     case RowNumber = 'row_number';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

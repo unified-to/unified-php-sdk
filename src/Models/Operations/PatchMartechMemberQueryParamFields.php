@@ -24,5 +24,6 @@ enum PatchMartechMemberQueryParamFields: string
     case Status = 'status';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case UnifiedPersonIds = '__unified_person_ids';
 }

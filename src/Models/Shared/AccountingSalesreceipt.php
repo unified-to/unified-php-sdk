@@ -119,6 +119,16 @@ class AccountingSalesreceipt
     public ?array $lineitems = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingSalesreceipt1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingSalesreceipt1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -260,6 +270,7 @@ class AccountingSalesreceipt
      * @param  ?string  $id
      * @param  ?bool  $isInclusiveOfTax
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingLineitem>  $lineitems
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingSalesreceipt1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?string  $organizationId
@@ -277,7 +288,7 @@ class AccountingSalesreceipt
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $accountId = null, ?array $attachments = null, ?PropertyAccountingSalesreceiptBillingAddress $billingAddress = null, ?array $categoryIds = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $discountAmount = null, ?float $exchangeRate = null, ?string $id = null, ?bool $isInclusiveOfTax = null, ?array $lineitems = null, ?array $metadata = null, ?string $notes = null, ?string $organizationId = null, ?string $paymentMethod = null, ?\DateTime $postedAt = null, ?string $projectId = null, ?array $raw = null, ?string $receiptNumber = null, ?string $reference = null, ?PropertyAccountingSalesreceiptShippingAddress $shippingAddress = null, ?AccountingSalesreceiptStatus $status = null, ?float $subTotalAmount = null, ?float $taxAmount = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $accountId = null, ?array $attachments = null, ?PropertyAccountingSalesreceiptBillingAddress $billingAddress = null, ?array $categoryIds = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $discountAmount = null, ?float $exchangeRate = null, ?string $id = null, ?bool $isInclusiveOfTax = null, ?array $lineitems = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $notes = null, ?string $organizationId = null, ?string $paymentMethod = null, ?\DateTime $postedAt = null, ?string $projectId = null, ?array $raw = null, ?string $receiptNumber = null, ?string $reference = null, ?PropertyAccountingSalesreceiptShippingAddress $shippingAddress = null, ?AccountingSalesreceiptStatus $status = null, ?float $subTotalAmount = null, ?float $taxAmount = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
     {
         $this->accountId = $accountId;
         $this->attachments = $attachments;
@@ -291,6 +302,7 @@ class AccountingSalesreceipt
         $this->id = $id;
         $this->isInclusiveOfTax = $isInclusiveOfTax;
         $this->lineitems = $lineitems;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->organizationId = $organizationId;

@@ -25,3 +25,4 @@
 | `DoseUnit`       | dose_unit        |
 | `Metadata`       | metadata         |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |

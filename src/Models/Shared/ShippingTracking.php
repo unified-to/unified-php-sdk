@@ -85,6 +85,16 @@ class ShippingTracking
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingTracking1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingTracking1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\ShippingMetadata> $metadata
@@ -159,6 +169,7 @@ class ShippingTracking
      * @param  ?\DateTime  $estimatedDelivery
      * @param  ?array<\Unified\Unified_to\Models\Shared\ShippingTrackingEvent>  $events
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ShippingTracking1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\ShippingMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
      * @param  ?string  $shipmentId
@@ -168,7 +179,7 @@ class ShippingTracking
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $actualDeliveryAt = null, ?string $carrierId = null, ?string $carrierStatusCode = null, ?string $carrierStatusDescription = null, ?\DateTime $createdAt = null, ?\DateTime $estimatedDelivery = null, ?array $events = null, ?string $id = null, ?array $metadata = null, ?array $raw = null, ?string $shipmentId = null, ?ShippingTrackingStatus $status = null, ?string $statusDescription = null, ?string $trackingNumber = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $actualDeliveryAt = null, ?string $carrierId = null, ?string $carrierStatusCode = null, ?string $carrierStatusDescription = null, ?\DateTime $createdAt = null, ?\DateTime $estimatedDelivery = null, ?array $events = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $raw = null, ?string $shipmentId = null, ?ShippingTrackingStatus $status = null, ?string $statusDescription = null, ?string $trackingNumber = null, ?\DateTime $updatedAt = null)
     {
         $this->actualDeliveryAt = $actualDeliveryAt;
         $this->carrierId = $carrierId;
@@ -178,6 +189,7 @@ class ShippingTracking
         $this->estimatedDelivery = $estimatedDelivery;
         $this->events = $events;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->raw = $raw;
         $this->shipmentId = $shipmentId;

@@ -37,6 +37,16 @@ class AtsStatus
     public ?string $jobId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsStatus1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsStatus1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AtsMetadata> $metadata
@@ -77,17 +87,19 @@ class AtsStatus
      * @param  ?string  $description
      * @param  ?string  $id
      * @param  ?string  $jobId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsStatus1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AtsMetadata>  $metadata
      * @param  ?string  $originalStatus
      * @param  ?array<string, mixed>  $raw
      * @param  ?\Unified\Unified_to\Models\Shared\AtsStatusStatus  $status
      * @phpstan-pure
      */
-    public function __construct(?string $description = null, ?string $id = null, ?string $jobId = null, ?array $metadata = null, ?string $originalStatus = null, ?array $raw = null, ?AtsStatusStatus $status = null)
+    public function __construct(?string $description = null, ?string $id = null, ?string $jobId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $originalStatus = null, ?array $raw = null, ?AtsStatusStatus $status = null)
     {
         $this->description = $description;
         $this->id = $id;
         $this->jobId = $jobId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->originalStatus = $originalStatus;
         $this->raw = $raw;

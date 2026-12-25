@@ -22,4 +22,5 @@ enum PatchKmsSpaceQueryParamFields: string
     case ParentPageId = 'parent_page_id';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

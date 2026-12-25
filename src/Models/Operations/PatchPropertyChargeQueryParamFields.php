@@ -29,4 +29,5 @@ enum PatchPropertyChargeQueryParamFields: string
     case IsRecurring = 'is_recurring';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

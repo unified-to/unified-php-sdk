@@ -39,6 +39,16 @@ class CommerceAvailability
     public ?string $locationId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceAvailability1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceAvailability1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CommerceMetadata> $metadata
@@ -88,6 +98,7 @@ class CommerceAvailability
      * @param  ?\DateTime  $endAt
      * @param  ?string  $itemId
      * @param  ?string  $locationId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CommerceAvailability1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CommerceMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
      * @param  ?float  $size
@@ -95,11 +106,12 @@ class CommerceAvailability
      * @param  ?\DateTime  $startAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $endAt = null, ?string $itemId = null, ?string $locationId = null, ?array $metadata = null, ?array $raw = null, ?float $size = null, ?string $staffUserId = null, ?\DateTime $startAt = null)
+    public function __construct(?\DateTime $endAt = null, ?string $itemId = null, ?string $locationId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $raw = null, ?float $size = null, ?string $staffUserId = null, ?\DateTime $startAt = null)
     {
         $this->endAt = $endAt;
         $this->itemId = $itemId;
         $this->locationId = $locationId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->raw = $raw;
         $this->size = $size;

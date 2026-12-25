@@ -134,6 +134,16 @@ class AccountingContact
     public ?string $lastName = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingContact1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingContact1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -301,6 +311,7 @@ class AccountingContact
      * @param  ?bool  $isCustomer
      * @param  ?bool  $isSupplier
      * @param  ?string  $lastName
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingContact1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $notes
@@ -319,7 +330,7 @@ class AccountingContact
      * @param  ?string  $website
      * @phpstan-pure
      */
-    public function __construct(?array $unifiedPersonIds = null, ?array $associatedContacts = null, ?float $balanceAmount = null, ?PropertyAccountingContactBillingAddress $billingAddress = null, ?string $companyName = null, ?\DateTime $createdAt = null, ?array $emails = null, ?string $firstName = null, ?string $id = null, ?string $identification = null, ?bool $isActive = null, ?bool $isCustomer = null, ?bool $isSupplier = null, ?string $lastName = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $organizationId = null, ?array $paymentMethods = null, ?AccountingContactPaymentTerms $paymentTerms = null, ?string $paymenttermId = null, ?string $portalUrl = null, ?array $raw = null, ?string $registrationNumber = null, ?PropertyAccountingContactShippingAddress $shippingAddress = null, ?TaxExemption $taxExemption = null, ?string $taxNumber = null, ?array $telephones = null, ?\DateTime $updatedAt = null, ?string $website = null, ?string $currency = 'USD')
+    public function __construct(?array $unifiedPersonIds = null, ?array $associatedContacts = null, ?float $balanceAmount = null, ?PropertyAccountingContactBillingAddress $billingAddress = null, ?string $companyName = null, ?\DateTime $createdAt = null, ?array $emails = null, ?string $firstName = null, ?string $id = null, ?string $identification = null, ?bool $isActive = null, ?bool $isCustomer = null, ?bool $isSupplier = null, ?string $lastName = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $notes = null, ?string $organizationId = null, ?array $paymentMethods = null, ?AccountingContactPaymentTerms $paymentTerms = null, ?string $paymenttermId = null, ?string $portalUrl = null, ?array $raw = null, ?string $registrationNumber = null, ?PropertyAccountingContactShippingAddress $shippingAddress = null, ?TaxExemption $taxExemption = null, ?string $taxNumber = null, ?array $telephones = null, ?\DateTime $updatedAt = null, ?string $website = null, ?string $currency = 'USD')
     {
         $this->unifiedPersonIds = $unifiedPersonIds;
         $this->associatedContacts = $associatedContacts;
@@ -335,6 +346,7 @@ class AccountingContact
         $this->isCustomer = $isCustomer;
         $this->isSupplier = $isSupplier;
         $this->lastName = $lastName;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->notes = $notes;

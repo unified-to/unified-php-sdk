@@ -39,4 +39,5 @@ enum ListHrisPayslipsQueryParamFields: string
     case YtdHours = 'ytd_hours';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

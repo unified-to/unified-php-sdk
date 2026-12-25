@@ -29,4 +29,5 @@ enum GetMartechListQueryParamFields: string
     case SenderPhone = 'sender_phone';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

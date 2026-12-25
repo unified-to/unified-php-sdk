@@ -113,6 +113,16 @@ class HrisDevice
     public ?string $manufacturer = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisDevice1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisDevice1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HrisMetadata> $metadata
@@ -207,6 +217,7 @@ class HrisDevice
      * @param  ?bool  $isMissing
      * @param  ?string  $locationId
      * @param  ?string  $manufacturer
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HrisDevice1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HrisMetadata>  $metadata
      * @param  ?string  $model
      * @param  ?string  $name
@@ -218,7 +229,7 @@ class HrisDevice
      * @param  ?string  $version
      * @phpstan-pure
      */
-    public function __construct(?array $adminUserIds = null, ?string $assetTag = null, ?\DateTime $createdAt = null, ?bool $hasAntivirus = null, ?bool $hasFirewall = null, ?bool $hasHdEncrypted = null, ?bool $hasPasswordManager = null, ?bool $hasScreenlock = null, ?string $id = null, ?bool $isMissing = null, ?string $locationId = null, ?string $manufacturer = null, ?array $metadata = null, ?string $model = null, ?string $name = null, ?string $os = null, ?string $osVersion = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?array $userIds = null, ?string $version = null)
+    public function __construct(?array $adminUserIds = null, ?string $assetTag = null, ?\DateTime $createdAt = null, ?bool $hasAntivirus = null, ?bool $hasFirewall = null, ?bool $hasHdEncrypted = null, ?bool $hasPasswordManager = null, ?bool $hasScreenlock = null, ?string $id = null, ?bool $isMissing = null, ?string $locationId = null, ?string $manufacturer = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $model = null, ?string $name = null, ?string $os = null, ?string $osVersion = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?array $userIds = null, ?string $version = null)
     {
         $this->adminUserIds = $adminUserIds;
         $this->assetTag = $assetTag;
@@ -232,6 +243,7 @@ class HrisDevice
         $this->isMissing = $isMissing;
         $this->locationId = $locationId;
         $this->manufacturer = $manufacturer;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->model = $model;
         $this->name = $name;

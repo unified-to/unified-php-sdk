@@ -96,6 +96,16 @@ class PropertyBuilding
     public ?float $longitude = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyBuilding1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyBuilding1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata> $metadata
@@ -199,6 +209,7 @@ class PropertyBuilding
      * @param  ?bool  $isActive
      * @param  ?float  $latitude
      * @param  ?float  $longitude
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyBuilding1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<string, mixed>  $raw
@@ -211,7 +222,7 @@ class PropertyBuilding
      * @param  ?float  $yearBuilt
      * @phpstan-pure
      */
-    public function __construct(?PropertyPropertyBuildingAddress $address = null, ?\DateTime $createdAt = null, ?string $description = null, ?array $emails = null, ?string $id = null, ?array $imageUrls = null, ?bool $isActive = null, ?float $latitude = null, ?float $longitude = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?array $telephones = null, ?string $timezone = null, ?PropertyBuildingType $type = null, ?float $unitCount = null, ?\DateTime $updatedAt = null, ?string $webUrl = null, ?float $yearBuilt = null)
+    public function __construct(?PropertyPropertyBuildingAddress $address = null, ?\DateTime $createdAt = null, ?string $description = null, ?array $emails = null, ?string $id = null, ?array $imageUrls = null, ?bool $isActive = null, ?float $latitude = null, ?float $longitude = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?array $telephones = null, ?string $timezone = null, ?PropertyBuildingType $type = null, ?float $unitCount = null, ?\DateTime $updatedAt = null, ?string $webUrl = null, ?float $yearBuilt = null)
     {
         $this->address = $address;
         $this->createdAt = $createdAt;
@@ -222,6 +233,7 @@ class PropertyBuilding
         $this->isActive = $isActive;
         $this->latitude = $latitude;
         $this->longitude = $longitude;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->raw = $raw;

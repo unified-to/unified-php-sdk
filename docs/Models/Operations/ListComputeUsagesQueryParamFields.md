@@ -18,3 +18,4 @@
 | `Currency`   | currency     |
 | `Metadata`   | metadata     |
 | `Raw`        | raw          |
+| `Mapped`     | mapped       |

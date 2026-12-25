@@ -23,5 +23,6 @@ enum GetLmsInstructorQueryParamFields: string
     case ImageUrl = 'image_url';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case UnifiedPersonIds = '__unified_person_ids';
 }

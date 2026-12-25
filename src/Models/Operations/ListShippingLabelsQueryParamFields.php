@@ -26,4 +26,5 @@ enum ListShippingLabelsQueryParamFields: string
     case ServiceCode = 'service_code';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

@@ -94,6 +94,16 @@ class SocialProfile
     public ?string $location = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialProfile1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialProfile1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\SocialMetadata> $metadata
@@ -206,6 +216,7 @@ class SocialProfile
      * @param  ?bool  $isPrivate
      * @param  ?bool  $isVerified
      * @param  ?string  $location
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialProfile1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\SocialMetadata>  $metadata
      * @param  ?\Unified\Unified_to\Models\Shared\PropertySocialProfileMetrics  $metrics
      * @param  ?string  $name
@@ -219,7 +230,7 @@ class SocialProfile
      * @param  ?string  $websiteUrl
      * @phpstan-pure
      */
-    public function __construct(?PropertySocialProfileAddress $address = null, ?string $avatarUrl = null, ?string $category = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?bool $isPrivate = null, ?bool $isVerified = null, ?string $location = null, ?array $metadata = null, ?PropertySocialProfileMetrics $metrics = null, ?string $name = null, ?string $parentId = null, ?string $phone = null, ?SocialProfilePlatform $platform = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $username = null, ?string $websiteUrl = null)
+    public function __construct(?PropertySocialProfileAddress $address = null, ?string $avatarUrl = null, ?string $category = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?bool $isPrivate = null, ?bool $isVerified = null, ?string $location = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?PropertySocialProfileMetrics $metrics = null, ?string $name = null, ?string $parentId = null, ?string $phone = null, ?SocialProfilePlatform $platform = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $username = null, ?string $websiteUrl = null)
     {
         $this->address = $address;
         $this->avatarUrl = $avatarUrl;
@@ -230,6 +241,7 @@ class SocialProfile
         $this->isPrivate = $isPrivate;
         $this->isVerified = $isVerified;
         $this->location = $location;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->metrics = $metrics;
         $this->name = $name;

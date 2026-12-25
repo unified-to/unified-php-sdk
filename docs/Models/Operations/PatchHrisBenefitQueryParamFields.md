@@ -25,3 +25,4 @@
 | `EmployerContributionCategory`   | employer_contribution_category   |
 | `Metadata`                       | metadata                         |
 | `Raw`                            | raw                              |
+| `Mapped`                         | mapped                           |

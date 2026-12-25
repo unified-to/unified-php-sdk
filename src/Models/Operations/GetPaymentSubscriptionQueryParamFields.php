@@ -33,4 +33,5 @@ enum GetPaymentSubscriptionQueryParamFields: string
     case Lineitems = 'lineitems';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

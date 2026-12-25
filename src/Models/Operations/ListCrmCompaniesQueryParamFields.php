@@ -33,4 +33,5 @@ enum ListCrmCompaniesQueryParamFields: string
     case Domains = 'domains';
     case LogoUrl = 'logo_url';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

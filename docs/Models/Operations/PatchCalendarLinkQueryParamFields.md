@@ -17,3 +17,4 @@
 | `PriceCurrency` | price_currency  |
 | `Metadata`      | metadata        |
 | `Raw`           | raw             |
+| `Mapped`        | mapped          |

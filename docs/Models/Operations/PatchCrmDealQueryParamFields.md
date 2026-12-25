@@ -27,3 +27,4 @@
 | `Metadata`    | metadata      |
 | `VehicleIds`  | vehicle_ids   |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |

@@ -29,3 +29,4 @@
 | `AdPersonalizationConsent` | ad_personalization_consent |
 | `Metadata`                 | metadata                   |
 | `Raw`                      | raw                        |
+| `Mapped`                   | mapped                     |

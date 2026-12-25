@@ -105,6 +105,16 @@ class CrmDeal
     public ?string $lostReason = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CrmDeal1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CrmDeal1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\CrmMetadata> $metadata
@@ -229,6 +239,7 @@ class CrmDeal
      * @param  ?string  $description
      * @param  ?string  $id
      * @param  ?string  $lostReason
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\CrmDeal1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\CrmMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<\Unified\Unified_to\Models\Shared\CrmReference>  $pipelines
@@ -243,7 +254,7 @@ class CrmDeal
      * @param  ?string  $wonReason
      * @phpstan-pure
      */
-    public function __construct(?float $amount = null, ?\DateTime $closedAt = null, ?\DateTime $closingAt = null, ?array $companyIds = null, ?array $contactIds = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?string $lostReason = null, ?array $metadata = null, ?string $name = null, ?array $pipelines = null, ?float $probability = null, ?array $raw = null, ?string $source = null, ?array $stages = null, ?array $tags = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?array $vehicleIds = null, ?string $wonReason = null)
+    public function __construct(?float $amount = null, ?\DateTime $closedAt = null, ?\DateTime $closingAt = null, ?array $companyIds = null, ?array $contactIds = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?string $id = null, ?string $lostReason = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $pipelines = null, ?float $probability = null, ?array $raw = null, ?string $source = null, ?array $stages = null, ?array $tags = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?array $vehicleIds = null, ?string $wonReason = null)
     {
         $this->amount = $amount;
         $this->closedAt = $closedAt;
@@ -255,6 +266,7 @@ class CrmDeal
         $this->description = $description;
         $this->id = $id;
         $this->lostReason = $lostReason;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->pipelines = $pipelines;

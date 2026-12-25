@@ -106,6 +106,16 @@ class ComputeGputype
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeGputype1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeGputype1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * System memory in MiB
      *
      * @var ?float $memoryMb
@@ -182,6 +192,7 @@ class ComputeGputype
      * @param  ?float  $gpuMemoryMb
      * @param  ?\Unified\Unified_to\Models\Shared\GpuModel  $gpuModel
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\ComputeGputype1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $memoryMb
      * @param  ?array<\Unified\Unified_to\Models\Shared\ComputeMetadata>  $metadata
      * @param  ?string  $name
@@ -191,7 +202,7 @@ class ComputeGputype
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?Architecture $architecture = null, ?array $availability = null, ?float $cpuCount = null, ?\DateTime $createdAt = null, ?float $diskMb = null, ?float $gpuCount = null, ?GpuManufacturer $gpuManufacturer = null, ?float $gpuMemoryMb = null, ?GpuModel $gpuModel = null, ?string $id = null, ?float $memoryMb = null, ?array $metadata = null, ?string $name = null, ?array $prices = null, ?array $raw = null, ?string $sku = null, ?\DateTime $updatedAt = null)
+    public function __construct(?Architecture $architecture = null, ?array $availability = null, ?float $cpuCount = null, ?\DateTime $createdAt = null, ?float $diskMb = null, ?float $gpuCount = null, ?GpuManufacturer $gpuManufacturer = null, ?float $gpuMemoryMb = null, ?GpuModel $gpuModel = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $memoryMb = null, ?array $metadata = null, ?string $name = null, ?array $prices = null, ?array $raw = null, ?string $sku = null, ?\DateTime $updatedAt = null)
     {
         $this->architecture = $architecture;
         $this->availability = $availability;
@@ -203,6 +214,7 @@ class ComputeGputype
         $this->gpuMemoryMb = $gpuMemoryMb;
         $this->gpuModel = $gpuModel;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->memoryMb = $memoryMb;
         $this->metadata = $metadata;
         $this->name = $name;

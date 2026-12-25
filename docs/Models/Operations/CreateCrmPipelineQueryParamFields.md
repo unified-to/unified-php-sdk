@@ -15,3 +15,4 @@
 | `Stages`          | stages            |
 | `Metadata`        | metadata          |
 | `Raw`             | raw               |
+| `Mapped`          | mapped            |

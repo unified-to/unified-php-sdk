@@ -55,6 +55,16 @@ class TicketingNote
     public ?bool $isPrivate = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\TicketingNote1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\TicketingNote1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\TicketingMetadata> $metadata
@@ -107,6 +117,7 @@ class TicketingNote
      * @param  ?string  $description
      * @param  ?string  $id
      * @param  ?bool  $isPrivate
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\TicketingNote1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\TicketingMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
      * @param  ?string  $ticketId
@@ -114,13 +125,14 @@ class TicketingNote
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $customerId = null, ?string $description = null, ?string $id = null, ?bool $isPrivate = null, ?array $metadata = null, ?array $raw = null, ?string $ticketId = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $customerId = null, ?string $description = null, ?string $id = null, ?bool $isPrivate = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $raw = null, ?string $ticketId = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->createdAt = $createdAt;
         $this->customerId = $customerId;
         $this->description = $description;
         $this->id = $id;
         $this->isPrivate = $isPrivate;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->raw = $raw;
         $this->ticketId = $ticketId;

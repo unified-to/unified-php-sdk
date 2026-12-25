@@ -92,6 +92,16 @@ class AdsKeywordPatch
     public ?bool $isNegative = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsKeywordPatch1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsKeywordPatch1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      *
      * @var ?\Unified\Unified_to\Models\Shared\AdsKeywordPatchMatchType $matchType
      */
@@ -173,6 +183,7 @@ class AdsKeywordPatch
      * @param  ?string  $groupId
      * @param  ?string  $id
      * @param  ?bool  $isNegative
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsKeywordPatch1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?\Unified\Unified_to\Models\Shared\AdsKeywordPatchMatchType  $matchType
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?string  $organizationId
@@ -183,7 +194,7 @@ class AdsKeywordPatch
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?AdsKeywordPatchApprovalStatus $approvalStatus = null, ?float $bidAmount = null, ?string $campaignId = null, ?\DateTime $createdAt = null, ?AdsKeywordPatchEffectiveStatus $effectiveStatus = null, ?string $finalUrl = null, ?string $groupId = null, ?string $id = null, ?bool $isNegative = null, ?AdsKeywordPatchMatchType $matchType = null, ?array $metadata = null, ?string $organizationId = null, ?float $qualityScore = null, ?array $raw = null, ?AdsKeywordPatchStatus $status = null, ?string $text = null, ?\DateTime $updatedAt = null)
+    public function __construct(?AdsKeywordPatchApprovalStatus $approvalStatus = null, ?float $bidAmount = null, ?string $campaignId = null, ?\DateTime $createdAt = null, ?AdsKeywordPatchEffectiveStatus $effectiveStatus = null, ?string $finalUrl = null, ?string $groupId = null, ?string $id = null, ?bool $isNegative = null, array|string|float|bool|\stdClass|null $mapped = null, ?AdsKeywordPatchMatchType $matchType = null, ?array $metadata = null, ?string $organizationId = null, ?float $qualityScore = null, ?array $raw = null, ?AdsKeywordPatchStatus $status = null, ?string $text = null, ?\DateTime $updatedAt = null)
     {
         $this->approvalStatus = $approvalStatus;
         $this->bidAmount = $bidAmount;
@@ -194,6 +205,7 @@ class AdsKeywordPatch
         $this->groupId = $groupId;
         $this->id = $id;
         $this->isNegative = $isNegative;
+        $this->mapped = $mapped;
         $this->matchType = $matchType;
         $this->metadata = $metadata;
         $this->organizationId = $organizationId;

@@ -33,3 +33,4 @@
 | `YtdHours`                   | ytd_hours                    |
 | `Metadata`                   | metadata                     |
 | `Raw`                        | raw                          |
+| `Mapped`                     | mapped                       |

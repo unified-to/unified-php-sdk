@@ -148,6 +148,16 @@ class AdsAsset
     public ?string $language = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsAsset1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsAsset1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AdsMetadata> $metadata
@@ -369,6 +379,7 @@ class AdsAsset
      * @param  ?bool  $isOrganizationLevel
      * @param  ?bool  $isPromotionUpTo
      * @param  ?string  $language
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsAsset1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?string  $mimeType
      * @param  ?string  $name
@@ -394,7 +405,7 @@ class AdsAsset
      * @param  ?float  $width
      * @phpstan-pure
      */
-    public function __construct(?array $campaignIds = null, ?string $content = null, ?string $country = null, ?\DateTime $createdAt = null, ?string $currency = null, ?array $descriptions = null, ?\DateTime $endAt = null, ?float $fileSize = null, ?string $finalUrl = null, ?array $groupIds = null, ?float $height = null, ?string $id = null, ?bool $isOrganizationLevel = null, ?bool $isPromotionUpTo = null, ?string $language = null, ?array $metadata = null, ?string $mimeType = null, ?string $name = null, ?string $organizationId = null, ?array $priceOfferings = null, ?PriceQualifier $priceQualifier = null, ?PriceType $priceType = null, ?string $promotionCode = null, ?float $promotionDiscountAmount = null, ?float $promotionMinOrderAmount = null, ?string $promotionOccasion = null, ?float $promotionPercentOff = null, ?string $promotionTarget = null, ?array $raw = null, ?string $snippetHeader = null, ?array $snippetValues = null, ?\DateTime $startAt = null, ?string $telephone = null, ?string $text = null, ?AdsAssetType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?float $width = null)
+    public function __construct(?array $campaignIds = null, ?string $content = null, ?string $country = null, ?\DateTime $createdAt = null, ?string $currency = null, ?array $descriptions = null, ?\DateTime $endAt = null, ?float $fileSize = null, ?string $finalUrl = null, ?array $groupIds = null, ?float $height = null, ?string $id = null, ?bool $isOrganizationLevel = null, ?bool $isPromotionUpTo = null, ?string $language = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $mimeType = null, ?string $name = null, ?string $organizationId = null, ?array $priceOfferings = null, ?PriceQualifier $priceQualifier = null, ?PriceType $priceType = null, ?string $promotionCode = null, ?float $promotionDiscountAmount = null, ?float $promotionMinOrderAmount = null, ?string $promotionOccasion = null, ?float $promotionPercentOff = null, ?string $promotionTarget = null, ?array $raw = null, ?string $snippetHeader = null, ?array $snippetValues = null, ?\DateTime $startAt = null, ?string $telephone = null, ?string $text = null, ?AdsAssetType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?float $width = null)
     {
         $this->campaignIds = $campaignIds;
         $this->content = $content;
@@ -411,6 +422,7 @@ class AdsAsset
         $this->isOrganizationLevel = $isOrganizationLevel;
         $this->isPromotionUpTo = $isPromotionUpTo;
         $this->language = $language;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->mimeType = $mimeType;
         $this->name = $name;

@@ -143,6 +143,16 @@ class DmsVehiclesale
     public ?string $leadId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsVehiclesale1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsVehiclesale1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\DmsMetadata> $metadata
@@ -335,6 +345,7 @@ class DmsVehiclesale
      * @param  ?float  $frontGrossAmount
      * @param  ?string  $id
      * @param  ?string  $leadId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\DmsVehiclesale1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\DmsMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?string  $number
@@ -356,7 +367,7 @@ class DmsVehiclesale
      * @param  ?array<\Unified\Unified_to\Models\Shared\DmsVehiclesaleVehicle>  $vehicles
      * @phpstan-pure
      */
-    public function __construct(?float $backGrossAmount = null, ?array $companyIds = null, ?array $contactIds = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?float $downPaymentAmount = null, ?array $fees = null, ?PropertyDmsVehiclesaleFinance $finance = null, ?array $financeManagerUserIds = null, ?FinanceType $financeType = null, ?float $frontGrossAmount = null, ?string $id = null, ?string $leadId = null, ?array $metadata = null, ?string $notes = null, ?string $number = null, ?\DateTime $postedAt = null, ?array $products = null, ?array $raw = null, ?float $rebateAmount = null, ?string $salesManagerUserId = null, ?array $salespersonUserIds = null, ?\DateTime $soldAt = null, ?string $source = null, ?DmsVehiclesaleStatus $status = null, ?float $taxAmount = null, ?array $taxes = null, ?float $totalAmount = null, ?array $tradeIns = null, ?DmsVehiclesaleType $type = null, ?\DateTime $updatedAt = null, ?array $vehicles = null)
+    public function __construct(?float $backGrossAmount = null, ?array $companyIds = null, ?array $contactIds = null, ?\DateTime $createdAt = null, ?string $currency = null, ?\DateTime $deliveredAt = null, ?float $downPaymentAmount = null, ?array $fees = null, ?PropertyDmsVehiclesaleFinance $finance = null, ?array $financeManagerUserIds = null, ?FinanceType $financeType = null, ?float $frontGrossAmount = null, ?string $id = null, ?string $leadId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $notes = null, ?string $number = null, ?\DateTime $postedAt = null, ?array $products = null, ?array $raw = null, ?float $rebateAmount = null, ?string $salesManagerUserId = null, ?array $salespersonUserIds = null, ?\DateTime $soldAt = null, ?string $source = null, ?DmsVehiclesaleStatus $status = null, ?float $taxAmount = null, ?array $taxes = null, ?float $totalAmount = null, ?array $tradeIns = null, ?DmsVehiclesaleType $type = null, ?\DateTime $updatedAt = null, ?array $vehicles = null)
     {
         $this->backGrossAmount = $backGrossAmount;
         $this->companyIds = $companyIds;
@@ -372,6 +383,7 @@ class DmsVehiclesale
         $this->frontGrossAmount = $frontGrossAmount;
         $this->id = $id;
         $this->leadId = $leadId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->number = $number;

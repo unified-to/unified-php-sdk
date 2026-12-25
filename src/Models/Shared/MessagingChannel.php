@@ -61,6 +61,16 @@ class MessagingChannel
     public ?bool $isPrivate = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MessagingChannel1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MessagingChannel1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $members
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\MessagingMember> $members
@@ -130,6 +140,7 @@ class MessagingChannel
      * @param  ?string  $id
      * @param  ?bool  $isActive
      * @param  ?bool  $isPrivate
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\MessagingChannel1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\MessagingMember>  $members
      * @param  ?array<\Unified\Unified_to\Models\Shared\MessagingMetadata>  $metadata
      * @param  ?string  $name
@@ -139,7 +150,7 @@ class MessagingChannel
      * @param  ?string  $webUrl
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $description = null, ?bool $hasSubchannels = null, ?string $id = null, ?bool $isActive = null, ?bool $isPrivate = null, ?array $members = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $description = null, ?bool $hasSubchannels = null, ?string $id = null, ?bool $isActive = null, ?bool $isPrivate = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $members = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $webUrl = null)
     {
         $this->createdAt = $createdAt;
         $this->description = $description;
@@ -147,6 +158,7 @@ class MessagingChannel
         $this->id = $id;
         $this->isActive = $isActive;
         $this->isPrivate = $isPrivate;
+        $this->mapped = $mapped;
         $this->members = $members;
         $this->metadata = $metadata;
         $this->name = $name;

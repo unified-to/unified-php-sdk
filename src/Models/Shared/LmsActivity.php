@@ -79,6 +79,16 @@ class LmsActivity
     public ?bool $isCompleted = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsActivity1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsActivity1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\LmsMetadata> $metadata
@@ -142,6 +152,7 @@ class LmsActivity
      * @param  ?float  $durationMinutes
      * @param  ?string  $id
      * @param  ?bool  $isCompleted
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsActivity1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\LmsMetadata>  $metadata
      * @param  ?float  $progressPercentage
      * @param  ?array<string, mixed>  $raw
@@ -150,7 +161,7 @@ class LmsActivity
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $assignedGrade = null, ?\DateTime $completedAt = null, ?string $contentId = null, ?string $courseId = null, ?\DateTime $createdAt = null, ?float $durationMinutes = null, ?string $id = null, ?bool $isCompleted = null, ?array $metadata = null, ?float $progressPercentage = null, ?array $raw = null, ?\DateTime $startedAt = null, ?string $studentId = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $assignedGrade = null, ?\DateTime $completedAt = null, ?string $contentId = null, ?string $courseId = null, ?\DateTime $createdAt = null, ?float $durationMinutes = null, ?string $id = null, ?bool $isCompleted = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?float $progressPercentage = null, ?array $raw = null, ?\DateTime $startedAt = null, ?string $studentId = null, ?\DateTime $updatedAt = null)
     {
         $this->assignedGrade = $assignedGrade;
         $this->completedAt = $completedAt;
@@ -160,6 +171,7 @@ class LmsActivity
         $this->durationMinutes = $durationMinutes;
         $this->id = $id;
         $this->isCompleted = $isCompleted;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->progressPercentage = $progressPercentage;
         $this->raw = $raw;

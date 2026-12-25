@@ -122,6 +122,16 @@ class PropertyUnittype
     public ?string $listingId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyUnittype1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyUnittype1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * maximum length of stay, in nights
      *
      * @var ?float $maxNights
@@ -217,6 +227,7 @@ class PropertyUnittype
      * @param  ?string  $id
      * @param  ?array<string>  $imageUrls
      * @param  ?string  $listingId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyUnittype1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $maxNights
      * @param  ?float  $maxOccupancy
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata>  $metadata
@@ -228,7 +239,7 @@ class PropertyUnittype
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?array $amenities = null, ?float $bathrooms = null, ?float $bedrooms = null, ?float $beds = null, ?float $cleaningFeeAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?float $extraPersonFeeAmount = null, ?string $id = null, ?array $imageUrls = null, ?string $listingId = null, ?float $maxNights = null, ?float $maxOccupancy = null, ?array $metadata = null, ?float $minNights = null, ?string $name = null, ?array $raw = null, ?float $startPriceAmount = null, ?float $unitCount = null, ?\DateTime $updatedAt = null)
+    public function __construct(?array $amenities = null, ?float $bathrooms = null, ?float $bedrooms = null, ?float $beds = null, ?float $cleaningFeeAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $description = null, ?float $extraPersonFeeAmount = null, ?string $id = null, ?array $imageUrls = null, ?string $listingId = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $maxNights = null, ?float $maxOccupancy = null, ?array $metadata = null, ?float $minNights = null, ?string $name = null, ?array $raw = null, ?float $startPriceAmount = null, ?float $unitCount = null, ?\DateTime $updatedAt = null)
     {
         $this->amenities = $amenities;
         $this->bathrooms = $bathrooms;
@@ -242,6 +253,7 @@ class PropertyUnittype
         $this->id = $id;
         $this->imageUrls = $imageUrls;
         $this->listingId = $listingId;
+        $this->mapped = $mapped;
         $this->maxNights = $maxNights;
         $this->maxOccupancy = $maxOccupancy;
         $this->metadata = $metadata;

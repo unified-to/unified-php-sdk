@@ -46,4 +46,5 @@ enum PatchAccountingCreditmemoQueryParamFields: string
     case ServiceStartAt = 'service_start_at';
     case ServiceEndAt = 'service_end_at';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

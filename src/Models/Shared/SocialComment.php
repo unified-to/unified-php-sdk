@@ -102,6 +102,16 @@ class SocialComment
     public ?bool $isHidden = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialComment1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialComment1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      *
      * @var ?\Unified\Unified_to\Models\Shared\PropertySocialCommentMetrics $metrics
      */
@@ -167,6 +177,7 @@ class SocialComment
      * @param  ?bool  $isDeleted
      * @param  ?bool  $isFromProfile
      * @param  ?bool  $isHidden
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialComment1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?\Unified\Unified_to\Models\Shared\PropertySocialCommentMetrics  $metrics
      * @param  ?string  $parentId
      * @param  ?string  $postId
@@ -175,7 +186,7 @@ class SocialComment
      * @param  ?string  $url
      * @phpstan-pure
      */
-    public function __construct(?string $authorAvatarUrl = null, ?string $authorIdentifier = null, ?string $authorName = null, ?string $authorUsername = null, ?string $content = null, ?\DateTime $createdAt = null, ?string $id = null, ?bool $isDeleted = null, ?bool $isFromProfile = null, ?bool $isHidden = null, ?PropertySocialCommentMetrics $metrics = null, ?string $parentId = null, ?string $postId = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $url = null)
+    public function __construct(?string $authorAvatarUrl = null, ?string $authorIdentifier = null, ?string $authorName = null, ?string $authorUsername = null, ?string $content = null, ?\DateTime $createdAt = null, ?string $id = null, ?bool $isDeleted = null, ?bool $isFromProfile = null, ?bool $isHidden = null, array|string|float|bool|\stdClass|null $mapped = null, ?PropertySocialCommentMetrics $metrics = null, ?string $parentId = null, ?string $postId = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $url = null)
     {
         $this->authorAvatarUrl = $authorAvatarUrl;
         $this->authorIdentifier = $authorIdentifier;
@@ -187,6 +198,7 @@ class SocialComment
         $this->isDeleted = $isDeleted;
         $this->isFromProfile = $isFromProfile;
         $this->isHidden = $isHidden;
+        $this->mapped = $mapped;
         $this->metrics = $metrics;
         $this->parentId = $parentId;
         $this->postId = $postId;

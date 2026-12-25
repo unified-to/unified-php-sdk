@@ -40,3 +40,4 @@
 | `HasRecording`       | has_recording        |
 | `Metadata`           | metadata             |
 | `Raw`                | raw                  |
+| `Mapped`             | mapped               |

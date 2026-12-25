@@ -25,4 +25,5 @@ enum CreateGenaiPromptQueryParamFields: string
     case ParentId = 'parent_id';
     case HasThread = 'has_thread';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

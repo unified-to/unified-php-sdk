@@ -57,6 +57,16 @@ class PrintingQuote
     public ?array $lineitems = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PrintingQuote1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PrintingQuote1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PrintingMetadata> $metadata
@@ -156,6 +166,7 @@ class PrintingQuote
      * @param  ?float  $discountAmount
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\PrintingLineitem>  $lineitems
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PrintingQuote1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PrintingMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyPrintingQuoteShippingAddress  $shippingAddress
@@ -168,13 +179,14 @@ class PrintingQuote
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?string $currency = null, ?float $discountAmount = null, ?string $id = null, ?array $lineitems = null, ?array $metadata = null, ?array $raw = null, ?PropertyPrintingQuoteShippingAddress $shippingAddress = null, ?float $shippingAmount = null, ?string $shippingMethod = null, ?array $shippingOptions = null, ?float $subtotalAmount = null, ?float $taxAmount = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $createdAt = null, ?string $currency = null, ?float $discountAmount = null, ?string $id = null, ?array $lineitems = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $raw = null, ?PropertyPrintingQuoteShippingAddress $shippingAddress = null, ?float $shippingAmount = null, ?string $shippingMethod = null, ?array $shippingOptions = null, ?float $subtotalAmount = null, ?float $taxAmount = null, ?float $totalAmount = null, ?\DateTime $updatedAt = null)
     {
         $this->createdAt = $createdAt;
         $this->currency = $currency;
         $this->discountAmount = $discountAmount;
         $this->id = $id;
         $this->lineitems = $lineitems;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->raw = $raw;
         $this->shippingAddress = $shippingAddress;

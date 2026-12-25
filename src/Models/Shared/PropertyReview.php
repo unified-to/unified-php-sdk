@@ -85,6 +85,16 @@ class PropertyReview
     public ?string $listingId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyReview1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyReview1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata> $metadata
@@ -185,6 +195,7 @@ class PropertyReview
      * @param  ?string  $id
      * @param  ?bool  $isPublic
      * @param  ?string  $listingId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyReview1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyMetadata>  $metadata
      * @param  ?string  $privateFeedback
      * @param  ?float  $rating
@@ -197,7 +208,7 @@ class PropertyReview
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $authorName = null, ?array $categoryRatings = null, ?string $content = null, ?\DateTime $createdAt = null, ?string $guestId = null, ?string $id = null, ?bool $isPublic = null, ?string $listingId = null, ?array $metadata = null, ?string $privateFeedback = null, ?float $rating = null, ?array $raw = null, ?string $reservationId = null, ?\DateTime $respondedAt = null, ?string $response = null, ?string $source = null, ?string $title = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $authorName = null, ?array $categoryRatings = null, ?string $content = null, ?\DateTime $createdAt = null, ?string $guestId = null, ?string $id = null, ?bool $isPublic = null, ?string $listingId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $privateFeedback = null, ?float $rating = null, ?array $raw = null, ?string $reservationId = null, ?\DateTime $respondedAt = null, ?string $response = null, ?string $source = null, ?string $title = null, ?\DateTime $updatedAt = null)
     {
         $this->authorName = $authorName;
         $this->categoryRatings = $categoryRatings;
@@ -207,6 +218,7 @@ class PropertyReview
         $this->id = $id;
         $this->isPublic = $isPublic;
         $this->listingId = $listingId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->privateFeedback = $privateFeedback;
         $this->rating = $rating;

@@ -32,4 +32,5 @@ enum UpdateAccountingJournalQueryParamFields: string
     case IsInclusiveOfTax = 'is_inclusive_of_tax';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

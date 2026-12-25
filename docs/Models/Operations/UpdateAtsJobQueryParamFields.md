@@ -36,3 +36,4 @@
 | `Summary`                | summary                  |
 | `Fees`                   | fees                     |
 | `Raw`                    | raw                      |
+| `Mapped`                 | mapped                   |

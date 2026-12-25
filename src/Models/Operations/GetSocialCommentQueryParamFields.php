@@ -27,4 +27,5 @@ enum GetSocialCommentQueryParamFields: string
     case IsFromProfile = 'is_from_profile';
     case Metrics = 'metrics';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

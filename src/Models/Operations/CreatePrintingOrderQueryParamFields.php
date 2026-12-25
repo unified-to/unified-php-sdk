@@ -29,4 +29,5 @@ enum CreatePrintingOrderQueryParamFields: string
     case Shipments = 'shipments';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

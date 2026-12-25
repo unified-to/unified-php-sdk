@@ -197,6 +197,16 @@ class AccountingProject
     public ?string $managerUserId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingProject1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingProject1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata> $metadata
@@ -326,6 +336,7 @@ class AccountingProject
      * @param  ?bool  $isBillable
      * @param  ?string  $locationId
      * @param  ?string  $managerUserId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AccountingProject1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AccountingMetadata>  $metadata
      * @param  ?float  $minutesLogged
      * @param  ?float  $minutesToBeInvoiced
@@ -340,7 +351,7 @@ class AccountingProject
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?float $actualCostAmount = null, ?BillingType $billingType = null, ?array $categoryIds = null, ?string $code = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?float $creditNoteAmount = null, ?string $currency = null, ?float $depositAmount = null, ?float $depositAppliedAmount = null, ?string $description = null, ?\DateTime $dueAt = null, ?\DateTime $endedAt = null, ?float $estimateAmount = null, ?float $estimatedCostAmount = null, ?float $expenseAmount = null, ?string $id = null, ?float $invoicedAmount = null, ?bool $isActive = null, ?bool $isBillable = null, ?string $locationId = null, ?string $managerUserId = null, ?array $metadata = null, ?float $minutesLogged = null, ?float $minutesToBeInvoiced = null, ?string $name = null, ?string $organizationId = null, ?string $parentId = null, ?float $percentComplete = null, ?array $raw = null, ?\DateTime $startedAt = null, ?AccountingProjectStatus $status = null, ?float $toBeInvoicedAmount = null, ?\DateTime $updatedAt = null)
+    public function __construct(?float $actualCostAmount = null, ?BillingType $billingType = null, ?array $categoryIds = null, ?string $code = null, ?string $contactId = null, ?\DateTime $createdAt = null, ?float $creditNoteAmount = null, ?string $currency = null, ?float $depositAmount = null, ?float $depositAppliedAmount = null, ?string $description = null, ?\DateTime $dueAt = null, ?\DateTime $endedAt = null, ?float $estimateAmount = null, ?float $estimatedCostAmount = null, ?float $expenseAmount = null, ?string $id = null, ?float $invoicedAmount = null, ?bool $isActive = null, ?bool $isBillable = null, ?string $locationId = null, ?string $managerUserId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?float $minutesLogged = null, ?float $minutesToBeInvoiced = null, ?string $name = null, ?string $organizationId = null, ?string $parentId = null, ?float $percentComplete = null, ?array $raw = null, ?\DateTime $startedAt = null, ?AccountingProjectStatus $status = null, ?float $toBeInvoicedAmount = null, ?\DateTime $updatedAt = null)
     {
         $this->actualCostAmount = $actualCostAmount;
         $this->billingType = $billingType;
@@ -364,6 +375,7 @@ class AccountingProject
         $this->isBillable = $isBillable;
         $this->locationId = $locationId;
         $this->managerUserId = $managerUserId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->minutesLogged = $minutesLogged;
         $this->minutesToBeInvoiced = $minutesToBeInvoiced;

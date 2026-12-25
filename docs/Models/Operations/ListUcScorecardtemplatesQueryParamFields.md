@@ -14,3 +14,4 @@
 | `Questions`   | questions     |
 | `Metadata`    | metadata      |
 | `Raw`         | raw           |
+| `Mapped`      | mapped        |

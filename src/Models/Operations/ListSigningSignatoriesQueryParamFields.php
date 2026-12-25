@@ -23,5 +23,6 @@ enum ListSigningSignatoriesQueryParamFields: string
     case SignedAt = 'signed_at';
     case DeclineReason = 'decline_reason';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case Metadata = 'metadata';
 }

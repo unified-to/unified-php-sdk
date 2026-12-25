@@ -47,3 +47,4 @@
 | `ResponseAttributes`        | response_attributes         |
 | `Metadata`                  | metadata                    |
 | `Raw`                       | raw                         |
+| `Mapped`                    | mapped                      |

@@ -35,4 +35,5 @@ enum GetAnalyticsSessionQueryParamFields: string
     case IsConversion = 'is_conversion';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

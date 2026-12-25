@@ -14,3 +14,4 @@
 | `RowNumber`  | row_number   |
 | `Metadata`   | metadata     |
 | `Raw`        | raw          |
+| `Mapped`     | mapped       |

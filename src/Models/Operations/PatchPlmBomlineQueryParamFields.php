@@ -25,4 +25,5 @@ enum PatchPlmBomlineQueryParamFields: string
     case ExpiresAt = 'expires_at';
     case Notes = 'notes';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

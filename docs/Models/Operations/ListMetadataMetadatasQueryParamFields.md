@@ -17,3 +17,4 @@
 | `Objects`        | objects          |
 | `IsRequired`     | is_required      |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |

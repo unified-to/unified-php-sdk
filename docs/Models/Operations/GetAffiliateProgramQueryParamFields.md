@@ -21,3 +21,4 @@
 | `Metrics`        | metrics          |
 | `Metadata`       | metadata         |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |

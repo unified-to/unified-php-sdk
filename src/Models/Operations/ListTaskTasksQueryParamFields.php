@@ -40,4 +40,5 @@ enum ListTaskTasksQueryParamFields: string
     case StoryPoints = 'story_points';
     case OriginalStatus = 'original_status';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

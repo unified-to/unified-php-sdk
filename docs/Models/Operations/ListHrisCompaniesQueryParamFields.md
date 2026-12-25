@@ -13,3 +13,4 @@
 | `Address`   | address     |
 | `Metadata`  | metadata    |
 | `Raw`       | raw         |
+| `Mapped`    | mapped      |

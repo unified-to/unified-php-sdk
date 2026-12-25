@@ -28,4 +28,5 @@ enum GetAdsKeywordQueryParamFields: string
     case FinalUrl = 'final_url';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

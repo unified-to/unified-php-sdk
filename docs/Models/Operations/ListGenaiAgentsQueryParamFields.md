@@ -14,3 +14,4 @@
 | `ModelId`      | model_id       |
 | `IsActive`     | is_active      |
 | `Raw`          | raw            |
+| `Mapped`       | mapped         |

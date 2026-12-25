@@ -23,6 +23,7 @@ enum GetClubsMemberQueryParamFields: string
     case MembershipStatus = 'membership_status';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case Emails = 'emails';
     case Telephones = 'telephones';
     case Address = 'address';

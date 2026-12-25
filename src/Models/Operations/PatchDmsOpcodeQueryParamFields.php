@@ -31,4 +31,5 @@ enum PatchDmsOpcodeQueryParamFields: string
     case Parts = 'parts';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

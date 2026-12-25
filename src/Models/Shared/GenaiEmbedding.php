@@ -57,6 +57,16 @@ class GenaiEmbedding
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiEmbedding1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiEmbedding1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      *
      * @var ?float $maxTokens
      */
@@ -105,6 +115,7 @@ class GenaiEmbedding
      * @param  ?string  $embeddings
      * @param  ?\Unified\Unified_to\Models\Shared\EncodingFormat  $encodingFormat
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\GenaiEmbedding1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $maxTokens
      * @param  ?string  $modelId
      * @param  ?array<string, mixed>  $raw
@@ -112,13 +123,14 @@ class GenaiEmbedding
      * @param  ?string  $type
      * @phpstan-pure
      */
-    public function __construct(?array $content = null, ?float $dimension = null, ?string $embeddings = null, ?EncodingFormat $encodingFormat = null, ?string $id = null, ?float $maxTokens = null, ?string $modelId = null, ?array $raw = null, ?float $tokensUsed = null, ?string $type = null)
+    public function __construct(?array $content = null, ?float $dimension = null, ?string $embeddings = null, ?EncodingFormat $encodingFormat = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $maxTokens = null, ?string $modelId = null, ?array $raw = null, ?float $tokensUsed = null, ?string $type = null)
     {
         $this->content = $content;
         $this->dimension = $dimension;
         $this->embeddings = $embeddings;
         $this->encodingFormat = $encodingFormat;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->maxTokens = $maxTokens;
         $this->modelId = $modelId;
         $this->raw = $raw;

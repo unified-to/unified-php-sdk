@@ -22,3 +22,4 @@
 | `Variants`       | variants         |
 | `Metadata`       | metadata         |
 | `Raw`            | raw              |
+| `Mapped`         | mapped           |

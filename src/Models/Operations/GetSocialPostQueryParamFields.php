@@ -34,4 +34,5 @@ enum GetSocialPostQueryParamFields: string
     case IsAiGenerated = 'is_ai_generated';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

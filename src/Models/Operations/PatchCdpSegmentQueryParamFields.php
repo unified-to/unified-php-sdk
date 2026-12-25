@@ -25,4 +25,5 @@ enum PatchCdpSegmentQueryParamFields: string
     case SourceId = 'source_id';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

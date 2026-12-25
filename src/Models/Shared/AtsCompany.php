@@ -57,6 +57,16 @@ class AtsCompany
     public ?string $logoUrl = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsCompany1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsCompany1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AtsMetadata> $metadata
@@ -134,6 +144,7 @@ class AtsCompany
      * @param  ?array<\Unified\Unified_to\Models\Shared\AtsFee>  $fees
      * @param  ?string  $id
      * @param  ?string  $logoUrl
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsCompany1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AtsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $parentId
@@ -144,13 +155,14 @@ class AtsCompany
      * @param  ?string  $websiteUrl
      * @phpstan-pure
      */
-    public function __construct(?PropertyAtsCompanyAddress $address = null, ?\DateTime $createdAt = null, ?array $fees = null, ?string $id = null, ?string $logoUrl = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?string $phone = null, ?array $raw = null, ?array $recruiterIds = null, ?\DateTime $updatedAt = null, ?string $websiteUrl = null)
+    public function __construct(?PropertyAtsCompanyAddress $address = null, ?\DateTime $createdAt = null, ?array $fees = null, ?string $id = null, ?string $logoUrl = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $parentId = null, ?string $phone = null, ?array $raw = null, ?array $recruiterIds = null, ?\DateTime $updatedAt = null, ?string $websiteUrl = null)
     {
         $this->address = $address;
         $this->createdAt = $createdAt;
         $this->fees = $fees;
         $this->id = $id;
         $this->logoUrl = $logoUrl;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->parentId = $parentId;

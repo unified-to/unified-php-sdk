@@ -21,3 +21,4 @@
 | `IsFromProfile`    | is_from_profile    |
 | `Metrics`          | metrics            |
 | `Raw`              | raw                |
+| `Mapped`           | mapped             |

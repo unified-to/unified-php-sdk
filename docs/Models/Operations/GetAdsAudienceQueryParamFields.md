@@ -23,3 +23,4 @@
 | `Targeting`              | targeting                |
 | `Metadata`               | metadata                 |
 | `Raw`                    | raw                      |
+| `Mapped`                 | mapped                   |

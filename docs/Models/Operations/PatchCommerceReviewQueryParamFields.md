@@ -30,3 +30,4 @@
 | `Metadata`         | metadata           |
 | `Url`              | url                |
 | `Raw`              | raw                |
+| `Mapped`           | mapped             |

@@ -32,4 +32,5 @@ enum ListPropertyWorkordersQueryParamFields: string
     case CostAmount = 'cost_amount';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

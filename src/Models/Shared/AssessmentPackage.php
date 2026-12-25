@@ -104,6 +104,16 @@ class AssessmentPackage
     public ?array $integrationTypes = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AssessmentPackage1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AssessmentPackage1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Maximum possible score if this assessment returns a score
      *
      * @var ?float $maxScore
@@ -209,6 +219,7 @@ class AssessmentPackage
      * @param  ?string  $id
      * @param  ?string  $infoUrl
      * @param  ?array<string>  $integrationTypes
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AssessmentPackage1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?float  $maxScore
      * @param  ?array<\Unified\Unified_to\Models\Shared\AssessmentMetadata>  $metadata
      * @param  ?string  $name
@@ -221,7 +232,7 @@ class AssessmentPackage
      * @param  ?string  $workspaceId
      * @phpstan-pure
      */
-    public function __construct(AssessmentPackageType $type, ?array $aliases = null, ?string $connectionId = null, ?\DateTime $createdAt = null, ?string $description = null, ?bool $hasRedirectUrl = null, ?bool $hasTargetUrl = null, ?string $id = null, ?string $infoUrl = null, ?array $integrationTypes = null, ?float $maxScore = null, ?array $metadata = null, ?string $name = null, ?bool $needsIpAddress = null, ?array $parameters = null, ?array $raw = null, ?array $regions = null, ?array $tags = null, ?\DateTime $updatedAt = null, ?string $workspaceId = null)
+    public function __construct(AssessmentPackageType $type, ?array $aliases = null, ?string $connectionId = null, ?\DateTime $createdAt = null, ?string $description = null, ?bool $hasRedirectUrl = null, ?bool $hasTargetUrl = null, ?string $id = null, ?string $infoUrl = null, ?array $integrationTypes = null, array|string|float|bool|\stdClass|null $mapped = null, ?float $maxScore = null, ?array $metadata = null, ?string $name = null, ?bool $needsIpAddress = null, ?array $parameters = null, ?array $raw = null, ?array $regions = null, ?array $tags = null, ?\DateTime $updatedAt = null, ?string $workspaceId = null)
     {
         $this->type = $type;
         $this->aliases = $aliases;
@@ -233,6 +244,7 @@ class AssessmentPackage
         $this->id = $id;
         $this->infoUrl = $infoUrl;
         $this->integrationTypes = $integrationTypes;
+        $this->mapped = $mapped;
         $this->maxScore = $maxScore;
         $this->metadata = $metadata;
         $this->name = $name;

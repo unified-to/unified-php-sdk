@@ -25,3 +25,4 @@
 | `Parts`           | parts             |
 | `Metadata`        | metadata          |
 | `Raw`             | raw               |
+| `Mapped`          | mapped            |

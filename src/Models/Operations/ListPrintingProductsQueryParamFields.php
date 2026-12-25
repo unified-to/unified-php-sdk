@@ -28,4 +28,5 @@ enum ListPrintingProductsQueryParamFields: string
     case Variants = 'variants';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

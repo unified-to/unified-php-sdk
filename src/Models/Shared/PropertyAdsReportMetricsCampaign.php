@@ -172,6 +172,16 @@ class PropertyAdsReportMetricsCampaign
     public ?array $labels = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsCampaign1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsCampaign1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AdsMetadata> $metadata
@@ -317,6 +327,7 @@ class PropertyAdsReportMetricsCampaign
      * @param  ?string  $id
      * @param  ?\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsCampaignKpi  $kpi
      * @param  ?array<string>  $labels
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsCampaign1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?array<\Unified\Unified_to\Models\Shared\PropertyAdsReportMetricsCampaignNetworks>  $networks
@@ -333,7 +344,7 @@ class PropertyAdsReportMetricsCampaign
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsUrlParameter>  $urlCustomParameters
      * @phpstan-pure
      */
-    public function __construct(?PropertyAdsReportMetricsCampaignAdvertisingChannelType $advertisingChannelType = null, ?PropertyAdsReportMetricsCampaignBidStrategy $bidStrategy = null, ?float $budgetAmount = null, ?PropertyAdsReportMetricsCampaignBudgetPeriod $budgetPeriod = null, ?PropertyAdsReportMetricsCampaignBudgetUnit $budgetUnit = null, ?string $campaignBudgetIdentifier = null, ?string $category = null, ?\DateTime $createdAt = null, ?string $currency = null, ?PropertyAdsReportMetricsCampaignEffectiveStatus $effectiveStatus = null, ?\DateTime $endAt = null, ?string $finalUrlSuffix = null, ?PropertyAdsReportMetricsCampaignFrequencyCap $frequencyCap = null, ?PropertyAdsReportMetricsCampaignGoal $goal = null, ?bool $hasEuPoliticalAds = null, ?string $id = null, ?PropertyAdsReportMetricsCampaignKpi $kpi = null, ?array $labels = null, ?array $metadata = null, ?string $name = null, ?array $networks = null, ?float $optimizationScore = null, ?string $organizationId = null, ?float $plannedSpendAmount = null, ?array $raw = null, ?\DateTime $startAt = null, ?PropertyAdsReportMetricsCampaignStatus $status = null, ?PropertyAdsReportMetricsCampaignTargeting $targeting = null, ?float $totalSpendAmount = null, ?string $trackingUrlTemplate = null, ?\DateTime $updatedAt = null, ?array $urlCustomParameters = null)
+    public function __construct(?PropertyAdsReportMetricsCampaignAdvertisingChannelType $advertisingChannelType = null, ?PropertyAdsReportMetricsCampaignBidStrategy $bidStrategy = null, ?float $budgetAmount = null, ?PropertyAdsReportMetricsCampaignBudgetPeriod $budgetPeriod = null, ?PropertyAdsReportMetricsCampaignBudgetUnit $budgetUnit = null, ?string $campaignBudgetIdentifier = null, ?string $category = null, ?\DateTime $createdAt = null, ?string $currency = null, ?PropertyAdsReportMetricsCampaignEffectiveStatus $effectiveStatus = null, ?\DateTime $endAt = null, ?string $finalUrlSuffix = null, ?PropertyAdsReportMetricsCampaignFrequencyCap $frequencyCap = null, ?PropertyAdsReportMetricsCampaignGoal $goal = null, ?bool $hasEuPoliticalAds = null, ?string $id = null, ?PropertyAdsReportMetricsCampaignKpi $kpi = null, ?array $labels = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?array $networks = null, ?float $optimizationScore = null, ?string $organizationId = null, ?float $plannedSpendAmount = null, ?array $raw = null, ?\DateTime $startAt = null, ?PropertyAdsReportMetricsCampaignStatus $status = null, ?PropertyAdsReportMetricsCampaignTargeting $targeting = null, ?float $totalSpendAmount = null, ?string $trackingUrlTemplate = null, ?\DateTime $updatedAt = null, ?array $urlCustomParameters = null)
     {
         $this->advertisingChannelType = $advertisingChannelType;
         $this->bidStrategy = $bidStrategy;
@@ -353,6 +364,7 @@ class PropertyAdsReportMetricsCampaign
         $this->id = $id;
         $this->kpi = $kpi;
         $this->labels = $labels;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->networks = $networks;

@@ -28,4 +28,5 @@ enum CreateAccountingPurchaseorderQueryParamFields: string
     case Metadata = 'metadata';
     case Attachments = 'attachments';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

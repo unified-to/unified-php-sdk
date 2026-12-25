@@ -15,3 +15,4 @@
 | `Value`     | value       |
 | `Metadata`  | metadata    |
 | `Raw`       | raw         |
+| `Mapped`    | mapped      |

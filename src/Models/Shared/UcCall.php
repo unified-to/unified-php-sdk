@@ -130,6 +130,16 @@ class UcCall
     public ?bool $isPrivate = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\UcCall1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\UcCall1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\UcMetadata> $metadata
@@ -272,6 +282,7 @@ class UcCall
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\UcCallInstruction>  $instructions
      * @param  ?bool  $isPrivate
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\UcCall1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\UcMetadata>  $metadata
      * @param  ?string  $notes
      * @param  ?string  $parentId
@@ -288,7 +299,7 @@ class UcCall
      * @param  ?string  $userPhone
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $answerAt = null, ?string $contactId = null, ?array $contacts = null, ?string $conversationIdentifier = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $disposition = null, ?float $durationSeconds = null, ?\DateTime $endAt = null, ?string $id = null, ?array $instructions = null, ?bool $isPrivate = null, ?array $metadata = null, ?string $notes = null, ?string $parentId = null, ?string $queueIdentifier = null, ?array $raw = null, ?\DateTime $startAt = null, ?UcCallStatus $status = null, ?array $tags = null, ?PropertyUcCallTelephone $telephone = null, ?UcCallType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?string $userName = null, ?string $userPhone = null)
+    public function __construct(?\DateTime $answerAt = null, ?string $contactId = null, ?array $contacts = null, ?string $conversationIdentifier = null, ?float $costAmount = null, ?\DateTime $createdAt = null, ?string $currency = null, ?string $disposition = null, ?float $durationSeconds = null, ?\DateTime $endAt = null, ?string $id = null, ?array $instructions = null, ?bool $isPrivate = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $notes = null, ?string $parentId = null, ?string $queueIdentifier = null, ?array $raw = null, ?\DateTime $startAt = null, ?UcCallStatus $status = null, ?array $tags = null, ?PropertyUcCallTelephone $telephone = null, ?UcCallType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null, ?string $userName = null, ?string $userPhone = null)
     {
         $this->answerAt = $answerAt;
         $this->contactId = $contactId;
@@ -303,6 +314,7 @@ class UcCall
         $this->id = $id;
         $this->instructions = $instructions;
         $this->isPrivate = $isPrivate;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->notes = $notes;
         $this->parentId = $parentId;

@@ -23,4 +23,5 @@ enum PatchLmsClassQueryParamFields: string
     case Students = 'students';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

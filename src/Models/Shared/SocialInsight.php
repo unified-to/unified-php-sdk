@@ -39,6 +39,16 @@ class SocialInsight
     public ?string $id = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialInsight1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialInsight1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\SocialMetadata> $metadata
@@ -109,6 +119,7 @@ class SocialInsight
      * @param  ?\DateTime  $createdAt
      * @param  ?\DateTime  $date
      * @param  ?string  $id
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\SocialInsight1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\SocialMetadata>  $metadata
      * @param  ?\Unified\Unified_to\Models\Shared\Metric  $metric
      * @param  ?\Unified\Unified_to\Models\Shared\Period  $period
@@ -118,11 +129,12 @@ class SocialInsight
      * @param  ?float  $value
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $createdAt = null, ?\DateTime $date = null, ?string $id = null, ?array $metadata = null, ?Metric $metric = null, ?Period $period = null, ?string $postId = null, ?string $profileId = null, ?array $raw = null, ?float $value = null)
+    public function __construct(?\DateTime $createdAt = null, ?\DateTime $date = null, ?string $id = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?Metric $metric = null, ?Period $period = null, ?string $postId = null, ?string $profileId = null, ?array $raw = null, ?float $value = null)
     {
         $this->createdAt = $createdAt;
         $this->date = $date;
         $this->id = $id;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->metric = $metric;
         $this->period = $period;

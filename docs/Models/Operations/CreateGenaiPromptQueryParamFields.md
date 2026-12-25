@@ -19,3 +19,4 @@
 | `ParentId`              | parent_id               |
 | `HasThread`             | has_thread              |
 | `Raw`                   | raw                     |
+| `Mapped`                | mapped                  |

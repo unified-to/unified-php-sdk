@@ -20,5 +20,6 @@ enum CreateTicketingCustomerQueryParamFields: string
     case Tags = 'tags';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case UnifiedPersonIds = '__unified_person_ids';
 }

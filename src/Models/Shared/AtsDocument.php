@@ -81,6 +81,16 @@ class AtsDocument
     public ?string $jobId = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsDocument1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsDocument1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AtsMetadata> $metadata
@@ -137,6 +147,7 @@ class AtsDocument
      * @param  ?string  $filename
      * @param  ?string  $id
      * @param  ?string  $jobId
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AtsDocument1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AtsMetadata>  $metadata
      * @param  ?array<string, mixed>  $raw
      * @param  ?\Unified\Unified_to\Models\Shared\AtsDocumentType  $type
@@ -144,7 +155,7 @@ class AtsDocument
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?string $applicationId = null, ?string $candidateId = null, ?\DateTime $createdAt = null, ?string $documentData = null, ?string $documentUrl = null, ?string $filename = null, ?string $id = null, ?string $jobId = null, ?array $metadata = null, ?array $raw = null, ?AtsDocumentType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(?string $applicationId = null, ?string $candidateId = null, ?\DateTime $createdAt = null, ?string $documentData = null, ?string $documentUrl = null, ?string $filename = null, ?string $id = null, ?string $jobId = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?array $raw = null, ?AtsDocumentType $type = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->applicationId = $applicationId;
         $this->candidateId = $candidateId;
@@ -154,6 +165,7 @@ class AtsDocument
         $this->filename = $filename;
         $this->id = $id;
         $this->jobId = $jobId;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->raw = $raw;
         $this->type = $type;

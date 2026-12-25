@@ -11,3 +11,4 @@
 | `Answers`    | answers      |
 | `TokensUsed` | tokens_used  |
 | `Raw`        | raw          |
+| `Mapped`     | mapped       |

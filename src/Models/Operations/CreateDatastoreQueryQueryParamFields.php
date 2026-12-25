@@ -17,4 +17,5 @@ enum CreateDatastoreQueryQueryParamFields: string
     case Response = 'response';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

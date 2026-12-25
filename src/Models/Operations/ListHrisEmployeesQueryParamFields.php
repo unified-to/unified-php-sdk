@@ -69,5 +69,6 @@ enum ListHrisEmployeesQueryParamFields: string
     case Certifications = 'certifications';
     case Ethnicity = 'ethnicity';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case UnifiedPersonIds = '__unified_person_ids';
 }

@@ -103,6 +103,16 @@ class HealthcareDocument
     public ?bool $isDraft = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareDocument1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareDocument1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * Custom field values
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata> $metadata
@@ -207,6 +217,7 @@ class HealthcareDocument
      * @param  ?string  $id
      * @param  ?bool  $isAiGenerated
      * @param  ?bool  $isDraft
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\HealthcareDocument1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\HealthcareMetadata>  $metadata
      * @param  ?string  $mimeType
      * @param  ?string  $name
@@ -219,7 +230,7 @@ class HealthcareDocument
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?\DateTime $authoredAt = null, ?array $codes = null, ?\DateTime $createdAt = null, ?string $documentData = null, ?string $documentUrl = null, ?string $encounterId = null, ?string $filename = null, ?string $id = null, ?bool $isAiGenerated = null, ?bool $isDraft = null, ?array $metadata = null, ?string $mimeType = null, ?string $name = null, ?string $patientId = null, ?string $practitionerId = null, ?array $raw = null, ?HealthcareDocumentStatus $status = null, ?string $text = null, ?HealthcareDocumentType $type = null, ?\DateTime $updatedAt = null)
+    public function __construct(?\DateTime $authoredAt = null, ?array $codes = null, ?\DateTime $createdAt = null, ?string $documentData = null, ?string $documentUrl = null, ?string $encounterId = null, ?string $filename = null, ?string $id = null, ?bool $isAiGenerated = null, ?bool $isDraft = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $mimeType = null, ?string $name = null, ?string $patientId = null, ?string $practitionerId = null, ?array $raw = null, ?HealthcareDocumentStatus $status = null, ?string $text = null, ?HealthcareDocumentType $type = null, ?\DateTime $updatedAt = null)
     {
         $this->authoredAt = $authoredAt;
         $this->codes = $codes;
@@ -231,6 +242,7 @@ class HealthcareDocument
         $this->id = $id;
         $this->isAiGenerated = $isAiGenerated;
         $this->isDraft = $isDraft;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->mimeType = $mimeType;
         $this->name = $name;

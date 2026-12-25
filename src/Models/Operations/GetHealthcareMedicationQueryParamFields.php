@@ -31,4 +31,5 @@ enum GetHealthcareMedicationQueryParamFields: string
     case DoseUnit = 'dose_unit';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

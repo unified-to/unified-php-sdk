@@ -44,6 +44,7 @@ enum GetAdsGroupQueryParamFields: string
     case CreativeSelection = 'creative_selection';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
     case DeliveryType = 'delivery_type';
     case Priority = 'priority';
     case CostType = 'cost_type';

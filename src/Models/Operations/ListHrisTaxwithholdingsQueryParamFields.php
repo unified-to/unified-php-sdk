@@ -37,4 +37,5 @@ enum ListHrisTaxwithholdingsQueryParamFields: string
     case EffectiveAt = 'effective_at';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

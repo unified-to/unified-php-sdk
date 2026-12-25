@@ -22,4 +22,5 @@ enum ListGenaiMemoriesQueryParamFields: string
     case Description = 'description';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

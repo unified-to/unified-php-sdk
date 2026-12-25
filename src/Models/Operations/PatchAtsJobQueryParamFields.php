@@ -42,4 +42,5 @@ enum PatchAtsJobQueryParamFields: string
     case Summary = 'summary';
     case Fees = 'fees';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

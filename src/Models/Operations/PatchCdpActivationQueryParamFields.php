@@ -24,4 +24,5 @@ enum PatchCdpActivationQueryParamFields: string
     case IsEnabled = 'is_enabled';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

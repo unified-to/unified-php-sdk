@@ -31,4 +31,5 @@ enum UpdateHrisBenefitQueryParamFields: string
     case EmployerContributionCategory = 'employer_contribution_category';
     case Metadata = 'metadata';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }

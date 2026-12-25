@@ -114,6 +114,16 @@ class QmsIssue
     public ?string $lifecycleState = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\QmsIssue1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\QmsIssue1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\QmsMetadata> $metadata
@@ -269,6 +279,7 @@ class QmsIssue
      * @param  ?array<string>  $fileIds
      * @param  ?string  $id
      * @param  ?string  $lifecycleState
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\QmsIssue1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\QmsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $number
@@ -287,7 +298,7 @@ class QmsIssue
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(?array $actionIds = null, ?array $affectedItems = null, ?array $changeIds = null, ?\DateTime $closedAt = null, ?\DateTime $createdAt = null, ?string $description = null, ?Disposition $disposition = null, ?\DateTime $dueAt = null, ?array $fileIds = null, ?string $id = null, ?string $lifecycleState = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?\DateTime $openedAt = null, ?string $originalDisposition = null, ?string $originalType = null, ?array $raw = null, ?string $reporterUserId = null, ?Severity $severity = null, ?QmsIssueSource $source = null, ?QmsIssueStatus $status = null, ?string $supplierName = null, ?QmsIssueType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null)
+    public function __construct(?array $actionIds = null, ?array $affectedItems = null, ?array $changeIds = null, ?\DateTime $closedAt = null, ?\DateTime $createdAt = null, ?string $description = null, ?Disposition $disposition = null, ?\DateTime $dueAt = null, ?array $fileIds = null, ?string $id = null, ?string $lifecycleState = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $number = null, ?\DateTime $openedAt = null, ?string $originalDisposition = null, ?string $originalType = null, ?array $raw = null, ?string $reporterUserId = null, ?Severity $severity = null, ?QmsIssueSource $source = null, ?QmsIssueStatus $status = null, ?string $supplierName = null, ?QmsIssueType $type = null, ?\DateTime $updatedAt = null, ?string $url = null, ?string $userId = null)
     {
         $this->actionIds = $actionIds;
         $this->affectedItems = $affectedItems;
@@ -300,6 +311,7 @@ class QmsIssue
         $this->fileIds = $fileIds;
         $this->id = $id;
         $this->lifecycleState = $lifecycleState;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->number = $number;

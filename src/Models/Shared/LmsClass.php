@@ -66,6 +66,16 @@ class LmsClass
     public ?array $languages = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsClass1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsClass1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $media
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\LmsMedia> $media
@@ -129,6 +139,7 @@ class LmsClass
      * @param  ?string  $id
      * @param  ?array<\Unified\Unified_to\Models\Shared\LmsReference>  $instructors
      * @param  ?array<string>  $languages
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\LmsClass1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\LmsMedia>  $media
      * @param  ?array<\Unified\Unified_to\Models\Shared\LmsMetadata>  $metadata
      * @param  ?string  $name
@@ -137,7 +148,7 @@ class LmsClass
      * @param  ?\DateTime  $updatedAt
      * @phpstan-pure
      */
-    public function __construct(?string $courseId = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?array $instructors = null, ?array $languages = null, ?array $media = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?array $students = null, ?\DateTime $updatedAt = null)
+    public function __construct(?string $courseId = null, ?\DateTime $createdAt = null, ?string $description = null, ?string $id = null, ?array $instructors = null, ?array $languages = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $media = null, ?array $metadata = null, ?string $name = null, ?array $raw = null, ?array $students = null, ?\DateTime $updatedAt = null)
     {
         $this->courseId = $courseId;
         $this->createdAt = $createdAt;
@@ -145,6 +156,7 @@ class LmsClass
         $this->id = $id;
         $this->instructors = $instructors;
         $this->languages = $languages;
+        $this->mapped = $mapped;
         $this->media = $media;
         $this->metadata = $metadata;
         $this->name = $name;

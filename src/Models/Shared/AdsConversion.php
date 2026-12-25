@@ -73,6 +73,16 @@ class AdsConversion
     public ?bool $isPrimary = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsConversion1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsConversion1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      * $metadata
      *
      * @var ?array<\Unified\Unified_to\Models\Shared\AdsMetadata> $metadata
@@ -181,6 +191,7 @@ class AdsConversion
      * @param  ?float  $defaultValueAmount
      * @param  ?string  $id
      * @param  ?bool  $isPrimary
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\AdsConversion1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsMetadata>  $metadata
      * @param  ?string  $name
      * @param  ?string  $organizationId
@@ -194,7 +205,7 @@ class AdsConversion
      * @param  ?array<\Unified\Unified_to\Models\Shared\AdsConversionUrlRule>  $urlRules
      * @phpstan-pure
      */
-    public function __construct(?AdsConversionCategory $category = null, ?CountType $countType = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $defaultValueAmount = null, ?string $id = null, ?bool $isPrimary = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?float $postClickWindowDays = null, ?float $postViewWindowDays = null, ?string $promotedId = null, ?array $raw = null, ?AdsConversionStatus $status = null, ?AdsConversionType $type = null, ?\DateTime $updatedAt = null, ?array $urlRules = null)
+    public function __construct(?AdsConversionCategory $category = null, ?CountType $countType = null, ?\DateTime $createdAt = null, ?string $currency = null, ?float $defaultValueAmount = null, ?string $id = null, ?bool $isPrimary = null, array|string|float|bool|\stdClass|null $mapped = null, ?array $metadata = null, ?string $name = null, ?string $organizationId = null, ?float $postClickWindowDays = null, ?float $postViewWindowDays = null, ?string $promotedId = null, ?array $raw = null, ?AdsConversionStatus $status = null, ?AdsConversionType $type = null, ?\DateTime $updatedAt = null, ?array $urlRules = null)
     {
         $this->category = $category;
         $this->countType = $countType;
@@ -203,6 +214,7 @@ class AdsConversion
         $this->defaultValueAmount = $defaultValueAmount;
         $this->id = $id;
         $this->isPrimary = $isPrimary;
+        $this->mapped = $mapped;
         $this->metadata = $metadata;
         $this->name = $name;
         $this->organizationId = $organizationId;

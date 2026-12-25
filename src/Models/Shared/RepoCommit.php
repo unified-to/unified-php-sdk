@@ -70,6 +70,16 @@ class RepoCommit
     public ?float $linesDeleted = null;
 
     /**
+     * Values from this connection's saved field mappings, keyed by the mapping's name
+     *
+     * @var array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\RepoCommit1|string|float|bool>|\stdClass|null $mapped
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('mapped')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\RepoCommit1|string|float|bool>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public array|string|float|bool|\stdClass|null $mapped = null;
+
+    /**
      *
      * @var ?string $message
      */
@@ -133,6 +143,7 @@ class RepoCommit
      * @param  ?float  $linesAdded
      * @param  ?float  $linesChanged
      * @param  ?float  $linesDeleted
+     * @param  array<string, mixed>|string|float|bool|array<\Unified\Unified_to\Models\Shared\RepoCommit1|string|float|bool>|\stdClass|null  $mapped
      * @param  ?string  $message
      * @param  ?array<\Unified\Unified_to\Models\Shared\RepoMetadata>  $metadata
      * @param  ?array<string>  $pullrequestIds
@@ -141,7 +152,7 @@ class RepoCommit
      * @param  ?string  $userId
      * @phpstan-pure
      */
-    public function __construct(string $repoId, ?string $branchId = null, ?\DateTime $createdAt = null, ?string $id = null, ?float $linesAdded = null, ?float $linesChanged = null, ?float $linesDeleted = null, ?string $message = null, ?array $metadata = null, ?array $pullrequestIds = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $userId = null)
+    public function __construct(string $repoId, ?string $branchId = null, ?\DateTime $createdAt = null, ?string $id = null, ?float $linesAdded = null, ?float $linesChanged = null, ?float $linesDeleted = null, array|string|float|bool|\stdClass|null $mapped = null, ?string $message = null, ?array $metadata = null, ?array $pullrequestIds = null, ?array $raw = null, ?\DateTime $updatedAt = null, ?string $userId = null)
     {
         $this->repoId = $repoId;
         $this->branchId = $branchId;
@@ -150,6 +161,7 @@ class RepoCommit
         $this->linesAdded = $linesAdded;
         $this->linesChanged = $linesChanged;
         $this->linesDeleted = $linesDeleted;
+        $this->mapped = $mapped;
         $this->message = $message;
         $this->metadata = $metadata;
         $this->pullrequestIds = $pullrequestIds;

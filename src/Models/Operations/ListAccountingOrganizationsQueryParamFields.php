@@ -30,4 +30,5 @@ enum ListAccountingOrganizationsQueryParamFields: string
     case Metadata = 'metadata';
     case RegistrationNumber = 'registration_number';
     case Raw = 'raw';
+    case Mapped = 'mapped';
 }
