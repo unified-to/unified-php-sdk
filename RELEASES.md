@@ -4817,3 +4817,13 @@ Based on:
 - [php v1.8.6] .
 ### Releases
 - [Composer v1.8.6] https://packagist.org/packages/unified/unified-to#v1.8.6 - .
+
+## 2026-12-26 00:23:35
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.8 (2.973.9) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [php v1.8.7] .
+### Releases
+- [Composer v1.8.7] https://packagist.org/packages/unified/unified-to#v1.8.7 - .

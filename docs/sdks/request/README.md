@@ -37,7 +37,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateVerificationRequestRequest(
     verificationRequest: new Shared\VerificationRequest(
         createdAt: Utils\Utils::parseDateTime('2023-11-20T08:17:29.950Z'),
-        id: '54c4c741-00b7-44fd-ac10-9a45b4f08f17',
+        id: '0105c1d6-5175-476c-af03-86e9c1eba211',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -47,7 +47,7 @@ $request = new Operations\CreateVerificationRequestRequest(
         responseDownloadUrls: [],
         responseSource: 'Centralized value-added infrastructure',
         responseStatus: Shared\VerificationRequestResponseStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-29T13:02:25.151Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-29T13:50:17.712Z'),
     ),
     connectionId: '<id>',
 );
@@ -204,7 +204,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchVerificationRequestRequest(
     verificationRequest: new Shared\VerificationRequest(
         createdAt: Utils\Utils::parseDateTime('2023-11-20T08:17:29.950Z'),
-        id: '5bb2e72f-15eb-4ef3-8f50-c4f6dd45910c',
+        id: 'b8739597-e346-422e-8be7-7502ac92f146',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -214,7 +214,7 @@ $request = new Operations\PatchVerificationRequestRequest(
         responseDownloadUrls: [],
         responseSource: 'Centralized value-added infrastructure',
         responseStatus: Shared\VerificationRequestResponseStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-29T13:02:25.152Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-29T13:50:17.712Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -322,7 +322,7 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateVerificationRequestRequest(
     verificationRequest: new Shared\VerificationRequest(
         createdAt: Utils\Utils::parseDateTime('2023-11-20T08:17:29.950Z'),
-        id: '5bb2e72f-15eb-4ef3-8f50-c4f6dd45910c',
+        id: 'b8739597-e346-422e-8be7-7502ac92f146',
         metadata: [],
         parameters: [],
         profileAddresses: [],
@@ -332,7 +332,7 @@ $request = new Operations\UpdateVerificationRequestRequest(
         responseDownloadUrls: [],
         responseSource: 'Centralized value-added infrastructure',
         responseStatus: Shared\VerificationRequestResponseStatus::Pending,
-        updatedAt: Utils\Utils::parseDateTime('2023-12-29T13:02:25.152Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-12-29T13:50:17.712Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

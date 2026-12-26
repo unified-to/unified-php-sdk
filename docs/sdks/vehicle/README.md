@@ -43,7 +43,7 @@ $request = new Operations\CreateDmsVehicleRequest(
         description: '2023 Citroën Silverado',
         exteriorColor: 'lavender',
         fuelType: Shared\FuelType::Lpg,
-        id: '1b5b8872-e143-45a2-9080-a0eafc37a620',
+        id: 'e93c37b1-b854-48c4-aeb0-9a53a94175f5',
         imageUrls: [
             'https://picsum.photos/seed/ltdtOU/497/577',
         ],
@@ -75,7 +75,7 @@ $request = new Operations\CreateDmsVehicleRequest(
         stockNumber: 'N12500',
         transmission: 'Automatic',
         type: Shared\DmsVehicleType::Truck,
-        updatedAt: Utils\Utils::parseDateTime('2023-01-21T12:58:10.711Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-01-21T20:38:41.242Z'),
         vin: 'C29ZDU474DDR70955',
         vinDecoded: new Shared\PropertyDmsVehicleVinDecoded(
             bodyStyle: 'Pickup',
@@ -251,7 +251,7 @@ $request = new Operations\PatchDmsVehicleRequest(
         description: '2023 Citroën Silverado',
         exteriorColor: 'lavender',
         fuelType: Shared\FuelType::Lpg,
-        id: 'dc2190eb-a535-4ef9-8ca2-9d433cfa57a0',
+        id: '954f86ea-0fa9-4a60-a96d-dc1fc9198cd1',
         imageUrls: [
             'https://picsum.photos/seed/ltdtOU/497/577',
         ],
@@ -283,7 +283,7 @@ $request = new Operations\PatchDmsVehicleRequest(
         stockNumber: 'N12500',
         transmission: 'Automatic',
         type: Shared\DmsVehicleType::Truck,
-        updatedAt: Utils\Utils::parseDateTime('2023-01-21T12:58:10.717Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-01-21T20:38:41.248Z'),
         vin: 'C29ZDU474DDR70955',
         vinDecoded: new Shared\PropertyDmsVehicleVinDecoded(
             bodyStyle: 'Pickup',
@@ -359,7 +359,7 @@ $request = new Operations\UpdateDmsVehicleRequest(
         description: '2023 Citroën Silverado',
         exteriorColor: 'lavender',
         fuelType: Shared\FuelType::Lpg,
-        id: 'dc2190eb-a535-4ef9-8ca2-9d433cfa57a0',
+        id: '954f86ea-0fa9-4a60-a96d-dc1fc9198cd1',
         imageUrls: [
             'https://picsum.photos/seed/ltdtOU/497/577',
         ],
@@ -391,7 +391,7 @@ $request = new Operations\UpdateDmsVehicleRequest(
         stockNumber: 'N12500',
         transmission: 'Automatic',
         type: Shared\DmsVehicleType::Truck,
-        updatedAt: Utils\Utils::parseDateTime('2023-01-21T12:58:10.717Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-01-21T20:38:41.248Z'),
         vin: 'C29ZDU474DDR70955',
         vinDecoded: new Shared\PropertyDmsVehicleVinDecoded(
             bodyStyle: 'Pickup',

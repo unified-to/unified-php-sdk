@@ -7,11 +7,13 @@
 * [createUnifiedConnection](#createunifiedconnection) - Create connection
 * [createUnifiedConnectionReauth](#createunifiedconnectionreauth) - Create a re-authorization token for a connection
 * [createUnifiedEnvironment](#createunifiedenvironment) - Create new environments
+* [createUnifiedFieldmapping](#createunifiedfieldmapping) - Create field mappings for an integration and object
 * [createUnifiedSecretsmanager](#createunifiedsecretsmanager) - Create secrets manager
 * [createUnifiedWebhook](#createunifiedwebhook) - Create webhook subscription
 * [createUnifiedWorkspaceintegration](#createunifiedworkspaceintegration) - Create workspace integration
 * [getUnifiedApicall](#getunifiedapicall) - Retrieve specific API Call by its ID
 * [getUnifiedConnection](#getunifiedconnection) - Retrieve connection
+* [getUnifiedFieldmapping](#getunifiedfieldmapping) - Retrieve field mappings
 * [getUnifiedIntegrationAuth](#getunifiedintegrationauth) - Authorize or re-authorize a connection
 * [getUnifiedIssue](#getunifiedissue) - Retrieve support issue
 * [getUnifiedPerson](#getunifiedperson) - Retrieve a person by ID
@@ -22,6 +24,7 @@
 * [listUnifiedApicallusages](#listunifiedapicallusages) - Returns API call usage
 * [listUnifiedConnections](#listunifiedconnections) - List all connections
 * [listUnifiedEnvironments](#listunifiedenvironments) - Returns all environments
+* [listUnifiedFieldmappings](#listunifiedfieldmappings) - List field mappings
 * [listUnifiedIntegrationWorkspaces](#listunifiedintegrationworkspaces) - Returns all activated integrations in a workspace
 * [listUnifiedIntegrations](#listunifiedintegrations) - Returns all integrations
 * [listUnifiedIssues](#listunifiedissues) - List support issues
@@ -33,6 +36,7 @@
 * [listUnifiedWebhooks](#listunifiedwebhooks) - Returns all registered webhooks
 * [listUnifiedWorkspaceintegrations](#listunifiedworkspaceintegrations) - List workspace integrations
 * [patchUnifiedConnection](#patchunifiedconnection) - Update connection
+* [patchUnifiedFieldmapping](#patchunifiedfieldmapping) - Update field mappings
 * [patchUnifiedSecretsmanager](#patchunifiedsecretsmanager) - Update secrets manager
 * [patchUnifiedWebhook](#patchunifiedwebhook) - Update webhook subscription
 * [patchUnifiedWebhookResume](#patchunifiedwebhookresume) - Resume an unhealthy webhook subscription
@@ -40,11 +44,13 @@
 * [patchUnifiedWorkspaceintegration](#patchunifiedworkspaceintegration) - Update workspace integration
 * [removeUnifiedConnection](#removeunifiedconnection) - Remove connection
 * [removeUnifiedEnvironment](#removeunifiedenvironment) - Remove an environment
+* [removeUnifiedFieldmapping](#removeunifiedfieldmapping) - Remove field mappings
 * [removeUnifiedPerson](#removeunifiedperson) - Erase email addresses from the unified persons
 * [removeUnifiedSecretsmanager](#removeunifiedsecretsmanager) - Remove secrets manager
 * [removeUnifiedWebhook](#removeunifiedwebhook) - Remove webhook subscription
 * [removeUnifiedWorkspaceintegration](#removeunifiedworkspaceintegration) - Remove workspace integration
 * [updateUnifiedConnection](#updateunifiedconnection) - Update connection
+* [updateUnifiedFieldmapping](#updateunifiedfieldmapping) - Update field mappings
 * [updateUnifiedSecretsmanager](#updateunifiedsecretsmanager) - Update secrets manager
 * [updateUnifiedWebhook](#updateunifiedwebhook) - Update webhook subscription
 * [updateUnifiedWebhookResume](#updateunifiedwebhookresume) - Resume an unhealthy webhook subscription
@@ -195,6 +201,63 @@ if ($response->environments !== null) {
 ### Response
 
 **[?Operations\CreateUnifiedEnvironmentResponse](../../Models/Operations/CreateUnifiedEnvironmentResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## createUnifiedFieldmapping
+
+Create field mappings for an integration and object
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="createUnifiedFieldmapping" method="post" path="/unified/fieldmapping" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Shared;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Shared\Fieldmapping(
+    integrationType: '<value>',
+    mappings: [
+        new Shared\FieldmappingMapping(
+            name: '<value>',
+            source: '<value>',
+        ),
+    ],
+    objectType: Shared\FieldmappingObjectType::HrisEmployee,
+);
+
+$response = $sdk->unified->createUnifiedFieldmapping(
+    request: $request
+);
+
+if ($response->fieldmapping !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                  | Type                                                       | Required                                                   | Description                                                |
+| ---------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- |
+| `$request`                                                 | [Shared\Fieldmapping](../../Models/Shared/Fieldmapping.md) | :heavy_check_mark:                                         | The request object to use for the request.                 |
+
+### Response
+
+**[?Operations\CreateUnifiedFieldmappingResponse](../../Models/Operations/CreateUnifiedFieldmappingResponse.md)**
 
 ### Errors
 
@@ -456,6 +519,56 @@ if ($response->connection !== null) {
 ### Response
 
 **[?Operations\GetUnifiedConnectionResponse](../../Models/Operations/GetUnifiedConnectionResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## getUnifiedFieldmapping
+
+Retrieve field mappings
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="getUnifiedFieldmapping" method="get" path="/unified/fieldmapping/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\GetUnifiedFieldmappingRequest(
+    id: '<id>',
+);
+
+$response = $sdk->unified->getUnifiedFieldmapping(
+    request: $request
+);
+
+if ($response->fieldmapping !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                           | [Operations\GetUnifiedFieldmappingRequest](../../Models/Operations/GetUnifiedFieldmappingRequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+
+### Response
+
+**[?Operations\GetUnifiedFieldmappingResponse](../../Models/Operations/GetUnifiedFieldmappingResponse.md)**
 
 ### Errors
 
@@ -943,6 +1056,53 @@ if ($response->environments !== null) {
 ### Response
 
 **[?Operations\ListUnifiedEnvironmentsResponse](../../Models/Operations/ListUnifiedEnvironmentsResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## listUnifiedFieldmappings
+
+List field mappings
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="listUnifiedFieldmappings" method="get" path="/unified/fieldmapping" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+
+
+$response = $sdk->unified->listUnifiedFieldmappings(
+    request: $request
+);
+
+if ($response->fieldmappings !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                                | Type                                                                                                     | Required                                                                                                 | Description                                                                                              |
+| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                               | [Operations\ListUnifiedFieldmappingsRequest](../../Models/Operations/ListUnifiedFieldmappingsRequest.md) | :heavy_check_mark:                                                                                       | The request object to use for the request.                                                               |
+
+### Response
+
+**[?Operations\ListUnifiedFieldmappingsResponse](../../Models/Operations/ListUnifiedFieldmappingsResponse.md)**
 
 ### Errors
 
@@ -1483,6 +1643,62 @@ if ($response->connection !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## patchUnifiedFieldmapping
+
+Update field mappings
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="patchUnifiedFieldmapping" method="patch" path="/unified/fieldmapping/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\PatchUnifiedFieldmappingRequest(
+    fieldmapping: new Shared\Fieldmapping(
+        integrationType: '<value>',
+        mappings: [],
+        objectType: Shared\FieldmappingObjectType::FormsForm,
+    ),
+    id: '<id>',
+);
+
+$response = $sdk->unified->patchUnifiedFieldmapping(
+    request: $request
+);
+
+if ($response->fieldmapping !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                                | Type                                                                                                     | Required                                                                                                 | Description                                                                                              |
+| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                               | [Operations\PatchUnifiedFieldmappingRequest](../../Models/Operations/PatchUnifiedFieldmappingRequest.md) | :heavy_check_mark:                                                                                       | The request object to use for the request.                                                               |
+
+### Response
+
+**[?Operations\PatchUnifiedFieldmappingResponse](../../Models/Operations/PatchUnifiedFieldmappingResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## patchUnifiedSecretsmanager
 
 Update secrets manager
@@ -1850,6 +2066,56 @@ if ($response->environments !== null) {
 | ------------------- | ------------------- | ------------------- |
 | Errors\SDKException | 4XX, 5XX            | \*/\*               |
 
+## removeUnifiedFieldmapping
+
+Remove field mappings
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="removeUnifiedFieldmapping" method="delete" path="/unified/fieldmapping/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\RemoveUnifiedFieldmappingRequest(
+    id: '<id>',
+);
+
+$response = $sdk->unified->removeUnifiedFieldmapping(
+    request: $request
+);
+
+if ($response->statusCode === 200) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                                  | Type                                                                                                       | Required                                                                                                   | Description                                                                                                |
+| ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                                 | [Operations\RemoveUnifiedFieldmappingRequest](../../Models/Operations/RemoveUnifiedFieldmappingRequest.md) | :heavy_check_mark:                                                                                         | The request object to use for the request.                                                                 |
+
+### Response
+
+**[?Operations\RemoveUnifiedFieldmappingResponse](../../Models/Operations/RemoveUnifiedFieldmappingResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
 ## removeUnifiedPerson
 
 Erase email addresses from the unified persons
@@ -2102,6 +2368,62 @@ if ($response->connection !== null) {
 ### Response
 
 **[?Operations\UpdateUnifiedConnectionResponse](../../Models/Operations/UpdateUnifiedConnectionResponse.md)**
+
+### Errors
+
+| Error Type          | Status Code         | Content Type        |
+| ------------------- | ------------------- | ------------------- |
+| Errors\SDKException | 4XX, 5XX            | \*/\*               |
+
+## updateUnifiedFieldmapping
+
+Update field mappings
+
+### Example Usage
+
+<!-- UsageSnippet language="php" operationID="updateUnifiedFieldmapping" method="put" path="/unified/fieldmapping/{id}" -->
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Unified\Unified_to;
+use Unified\Unified_to\Models\Operations;
+use Unified\Unified_to\Models\Shared;
+
+$sdk = Unified_to\UnifiedTo::builder()
+    ->setSecurity(
+        '<YOUR_API_KEY_HERE>'
+    )
+    ->build();
+
+$request = new Operations\UpdateUnifiedFieldmappingRequest(
+    fieldmapping: new Shared\Fieldmapping(
+        integrationType: '<value>',
+        mappings: [],
+        objectType: Shared\FieldmappingObjectType::GenaiEmbedding,
+    ),
+    id: '<id>',
+);
+
+$response = $sdk->unified->updateUnifiedFieldmapping(
+    request: $request
+);
+
+if ($response->fieldmapping !== null) {
+    // handle response
+}
+```
+
+### Parameters
+
+| Parameter                                                                                                  | Type                                                                                                       | Required                                                                                                   | Description                                                                                                |
+| ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `$request`                                                                                                 | [Operations\UpdateUnifiedFieldmappingRequest](../../Models/Operations/UpdateUnifiedFieldmappingRequest.md) | :heavy_check_mark:                                                                                         | The request object to use for the request.                                                                 |
+
+### Response
+
+**[?Operations\UpdateUnifiedFieldmappingResponse](../../Models/Operations/UpdateUnifiedFieldmappingResponse.md)**
 
 ### Errors
 
