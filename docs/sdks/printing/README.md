@@ -47,7 +47,7 @@ $request = new Operations\CreatePrintingFileRequest(
         createdAt: Utils\Utils::parseDateTime('2020-10-22T04:25:39.825Z'),
         dpi: 300,
         height: 5400,
-        id: '886081fe-21d6-44b1-b3e6-efbc3d909f45',
+        id: 'bcfc0d5b-586f-4510-addd-d6a641d7b188',
         metadata: [],
         mimeType: 'image/jpeg',
         name: 'blond-ecliptic.jpg',
@@ -114,7 +114,7 @@ $request = new Operations\CreatePrintingOrderRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-14T11:16:15.147Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '66314022-665f-4b2d-8bf0-1e2b97f3f478',
+        id: 'e298a748-9e95-4cdd-99e7-a7723200f5b6',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -164,7 +164,7 @@ $request = new Operations\CreatePrintingOrderRequest(
         subtotalAmount: 62.78,
         taxAmount: 5.02,
         totalAmount: 72.49,
-        updatedAt: Utils\Utils::parseDateTime('2025-02-10T05:40:53.421Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-02-10T17:52:37.415Z'),
     ),
     connectionId: '<id>',
 );
@@ -222,7 +222,7 @@ $request = new Operations\CreatePrintingQuoteRequest(
         createdAt: Utils\Utils::parseDateTime('2019-01-02T03:42:06.944Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: 'cc6546eb-f1ef-4624-acc2-9e82873481a9',
+        id: 'b241bd08-fdef-4411-998f-f20388431908',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -752,7 +752,7 @@ $request = new Operations\PatchPrintingOrderRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-14T11:16:15.147Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '0c3b9085-7e25-481e-a91f-0ddabce40d84',
+        id: 'cea46df8-3f3e-489f-afa7-bbcdea8fe4b9',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -802,7 +802,7 @@ $request = new Operations\PatchPrintingOrderRequest(
         subtotalAmount: 62.78,
         taxAmount: 5.02,
         totalAmount: 72.49,
-        updatedAt: Utils\Utils::parseDateTime('2025-02-10T05:40:53.429Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-02-10T17:52:37.423Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -912,7 +912,7 @@ $request = new Operations\UpdatePrintingOrderRequest(
         createdAt: Utils\Utils::parseDateTime('2022-03-14T11:16:15.147Z'),
         currency: 'USD',
         discountAmount: 0,
-        id: '0c3b9085-7e25-481e-a91f-0ddabce40d84',
+        id: 'cea46df8-3f3e-489f-afa7-bbcdea8fe4b9',
         lineitems: [
             new Shared\PrintingLineitem(
                 files: [
@@ -962,7 +962,7 @@ $request = new Operations\UpdatePrintingOrderRequest(
         subtotalAmount: 62.78,
         taxAmount: 5.02,
         totalAmount: 72.49,
-        updatedAt: Utils\Utils::parseDateTime('2025-02-10T05:40:53.429Z'),
+        updatedAt: Utils\Utils::parseDateTime('2025-02-10T17:52:37.423Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

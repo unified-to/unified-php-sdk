@@ -43,7 +43,7 @@ $request = new Operations\CreateLmsContentRequest(
         description: 'Adflicto despecto suppellex socius cresco.',
         difficulty: 'Beginner',
         durationMinutes: 19,
-        id: 'd6429405-e56c-4af4-979a-ed95fa0d1295',
+        id: 'c083e746-3b06-47e2-9716-bbb361322d95',
         instructors: [],
         isActive: true,
         languages: [
@@ -103,7 +103,7 @@ $request = new Operations\CreateLmsContentRequest(
         metadata: [],
         name: 'laboriosam',
         providerName: 'Mraz - Keeling',
-        publishedAt: Utils\Utils::parseDateTime('2022-09-23T17:41:58.723Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-09-23T23:55:32.190Z'),
         shortDescription: 'Videlicet pauci.',
         skills: [
             'soleo',
@@ -118,7 +118,7 @@ $request = new Operations\CreateLmsContentRequest(
         tags: [
             'audio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-10-25T14:18:37.903Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-25T20:49:10.300Z'),
     ),
     connectionId: '<id>',
 );
@@ -281,7 +281,7 @@ $request = new Operations\PatchLmsContentRequest(
         description: 'Adflicto despecto suppellex socius cresco.',
         difficulty: 'Beginner',
         durationMinutes: 19,
-        id: '0bda5c6a-86e1-42f5-a238-b0feab13b1ab',
+        id: '6b014934-ef3a-44af-80a3-7f52494f7218',
         instructors: [],
         isActive: true,
         languages: [
@@ -341,7 +341,7 @@ $request = new Operations\PatchLmsContentRequest(
         metadata: [],
         name: 'laboriosam',
         providerName: 'Mraz - Keeling',
-        publishedAt: Utils\Utils::parseDateTime('2022-09-23T17:41:58.726Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-09-23T23:55:32.194Z'),
         shortDescription: 'Videlicet pauci.',
         skills: [
             'soleo',
@@ -356,7 +356,7 @@ $request = new Operations\PatchLmsContentRequest(
         tags: [
             'audio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-10-25T14:18:37.906Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-25T20:49:10.305Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -470,7 +470,7 @@ $request = new Operations\UpdateLmsContentRequest(
         description: 'Adflicto despecto suppellex socius cresco.',
         difficulty: 'Beginner',
         durationMinutes: 19,
-        id: '0bda5c6a-86e1-42f5-a238-b0feab13b1ab',
+        id: '6b014934-ef3a-44af-80a3-7f52494f7218',
         instructors: [],
         isActive: true,
         languages: [
@@ -530,7 +530,7 @@ $request = new Operations\UpdateLmsContentRequest(
         metadata: [],
         name: 'laboriosam',
         providerName: 'Mraz - Keeling',
-        publishedAt: Utils\Utils::parseDateTime('2022-09-23T17:41:58.726Z'),
+        publishedAt: Utils\Utils::parseDateTime('2022-09-23T23:55:32.194Z'),
         shortDescription: 'Videlicet pauci.',
         skills: [
             'soleo',
@@ -545,7 +545,7 @@ $request = new Operations\UpdateLmsContentRequest(
         tags: [
             'audio',
         ],
-        updatedAt: Utils\Utils::parseDateTime('2022-10-25T14:18:37.906Z'),
+        updatedAt: Utils\Utils::parseDateTime('2022-10-25T20:49:10.305Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

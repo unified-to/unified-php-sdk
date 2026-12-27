@@ -69,7 +69,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: '6ef5668e-8dcc-4679-b275-3cfc91640c04',
+        id: '6f10630f-6ba2-40a4-bf3b-b03356ebf9b6',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -89,7 +89,7 @@ $request = new Operations\CreateHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-23T16:40:04.373Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-24T11:28:29.591Z'),
     ),
     connectionId: '<id>',
 );
@@ -478,7 +478,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: '1fd8143f-3ca9-4878-a909-9f579b784877',
+        id: 'c3202a8e-cfbd-471d-a0b9-0eb9291535f2',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -498,7 +498,7 @@ $request = new Operations\PatchHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-23T16:40:04.386Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-24T11:28:29.604Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -584,7 +584,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
         ],
         firstName: 'Monroe',
         gender: Shared\HealthcarePatientGender::Female,
-        id: '1fd8143f-3ca9-4878-a909-9f579b784877',
+        id: 'c3202a8e-cfbd-471d-a0b9-0eb9291535f2',
         identifiers: [
             new Shared\HealthcareIdentifier(
                 type: Shared\HealthcareIdentifierType::Mrn,
@@ -604,7 +604,7 @@ $request = new Operations\UpdateHealthcarePatientRequest(
                 type: Shared\HealthcareTelephoneType::Mobile,
             ),
         ],
-        updatedAt: Utils\Utils::parseDateTime('2026-08-23T16:40:04.386Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-08-24T11:28:29.604Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

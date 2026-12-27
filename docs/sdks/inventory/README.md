@@ -39,9 +39,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\CreateCommerceInventoryRequest(
     commerceInventory: new Shared\CommerceInventory(
         available: 337,
-        id: '74b0499d-91ab-4397-889b-7391c1b5bbc5',
+        id: '17e57859-e177-4b78-aa49-8829a1c1e842',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2026-01-12T11:47:00.343Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-01-13T03:55:29.151Z'),
     ),
     connectionId: '<id>',
 );
@@ -299,9 +299,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\PatchCommerceInventoryRequest(
     commerceInventory: new Shared\CommerceInventory(
         available: 337,
-        id: 'c4e75f51-5dca-4e0a-b00a-eaa754d41435',
+        id: 'f39780e6-b474-4060-a2d0-3dea60aa0b59',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2026-01-12T11:47:00.346Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-01-13T03:55:29.154Z'),
     ),
     connectionId: '<id>',
     id: '<id>',
@@ -409,9 +409,9 @@ $sdk = Unified_to\UnifiedTo::builder()
 $request = new Operations\UpdateCommerceInventoryRequest(
     commerceInventory: new Shared\CommerceInventory(
         available: 337,
-        id: 'c4e75f51-5dca-4e0a-b00a-eaa754d41435',
+        id: 'f39780e6-b474-4060-a2d0-3dea60aa0b59',
         metadata: [],
-        updatedAt: Utils\Utils::parseDateTime('2026-01-12T11:47:00.346Z'),
+        updatedAt: Utils\Utils::parseDateTime('2026-01-13T03:55:29.154Z'),
     ),
     connectionId: '<id>',
     id: '<id>',

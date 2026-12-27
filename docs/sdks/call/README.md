@@ -35,16 +35,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\CreateUcCallRequest(
     ucCall: new Shared\UcCall(
-        answerAt: Utils\Utils::parseDateTime('2025-06-21T10:06:14.893Z'),
+        answerAt: Utils\Utils::parseDateTime('2025-06-21T21:53:48.867Z'),
         contacts: [],
-        conversationIdentifier: '6714f871-d5eb-4ba8-bddc-d9cfd1a51066',
+        conversationIdentifier: 'ad7586d3-86d7-4eb8-bb7f-a47a5b1cb3c7',
         costAmount: 2.7016,
         createdAt: Utils\Utils::parseDateTime('2023-04-22T19:05:34.882Z'),
         currency: 'USD',
         disposition: 'CALLBACK',
         durationSeconds: 2132,
-        endAt: Utils\Utils::parseDateTime('2024-06-19T20:49:06.013Z'),
-        id: '6714f871-d5eb-4ba8-bddc-d9cfd1a51066',
+        endAt: Utils\Utils::parseDateTime('2024-06-20T03:08:37.271Z'),
+        id: 'ad7586d3-86d7-4eb8-bb7f-a47a5b1cb3c7',
         isPrivate: false,
         metadata: [
             new Shared\UcMetadata(
@@ -52,7 +52,7 @@ $request = new Operations\CreateUcCallRequest(
 
                 ],
                 format: Shared\UcMetadataFormat::Text,
-                id: 'c73560a3-13aa-4f17-a8fc-8aa9c536cf96',
+                id: 'e9c5c7cd-00d4-41c6-99dd-cd6790e587a9',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'curo',
@@ -60,7 +60,7 @@ $request = new Operations\CreateUcCallRequest(
         ],
         notes: 'Torrens est arbor audentia laboriosam.',
         queueIdentifier: 'YvIYeD8s',
-        startAt: Utils\Utils::parseDateTime('2023-12-29T17:25:56.043Z'),
+        startAt: Utils\Utils::parseDateTime('2023-12-29T21:10:30.197Z'),
         status: Shared\UcCallStatus::InProgress,
         tags: [
             'ratione',
@@ -70,7 +70,7 @@ $request = new Operations\CreateUcCallRequest(
             type: Shared\PropertyUcCallTelephoneType::Mobile,
         ),
         type: Shared\UcCallType::Inbound,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-08T15:32:44.812Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-08T17:09:16.118Z'),
         userPhone: '1-894-431-7163 x39343',
     ),
     connectionId: '<id>',
@@ -227,16 +227,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\PatchUcCallRequest(
     ucCall: new Shared\UcCall(
-        answerAt: Utils\Utils::parseDateTime('2025-06-21T10:06:14.903Z'),
+        answerAt: Utils\Utils::parseDateTime('2025-06-21T21:53:48.877Z'),
         contacts: [],
-        conversationIdentifier: 'e3333606-fb24-4022-97dc-248d8036f86e',
+        conversationIdentifier: 'b6397ea3-caf5-42b4-a059-7c362cf93d65',
         costAmount: 2.7016,
         createdAt: Utils\Utils::parseDateTime('2023-04-22T19:05:34.882Z'),
         currency: 'USD',
         disposition: 'CALLBACK',
         durationSeconds: 2132,
-        endAt: Utils\Utils::parseDateTime('2024-06-19T20:49:06.018Z'),
-        id: 'e3333606-fb24-4022-97dc-248d8036f86e',
+        endAt: Utils\Utils::parseDateTime('2024-06-20T03:08:37.277Z'),
+        id: 'b6397ea3-caf5-42b4-a059-7c362cf93d65',
         isPrivate: false,
         metadata: [
             new Shared\UcMetadata(
@@ -244,7 +244,7 @@ $request = new Operations\PatchUcCallRequest(
 
                 ],
                 format: Shared\UcMetadataFormat::Text,
-                id: '652a9f81-a2c1-4112-aba3-3dbfa8e4b374',
+                id: 'dbd840c8-d4a7-4741-b8a4-8fcc3e58a97c',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'curo',
@@ -252,7 +252,7 @@ $request = new Operations\PatchUcCallRequest(
         ],
         notes: 'Torrens est arbor audentia laboriosam.',
         queueIdentifier: 'YvIYeD8s',
-        startAt: Utils\Utils::parseDateTime('2023-12-29T17:25:56.046Z'),
+        startAt: Utils\Utils::parseDateTime('2023-12-29T21:10:30.200Z'),
         status: Shared\UcCallStatus::InProgress,
         tags: [
             'ratione',
@@ -262,7 +262,7 @@ $request = new Operations\PatchUcCallRequest(
             type: Shared\PropertyUcCallTelephoneType::Mobile,
         ),
         type: Shared\UcCallType::Inbound,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-08T15:32:44.813Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-08T17:09:16.120Z'),
         userPhone: '1-894-431-7163 x39343',
     ),
     connectionId: '<id>',
@@ -319,16 +319,16 @@ $sdk = Unified_to\UnifiedTo::builder()
 
 $request = new Operations\UpdateUcCallRequest(
     ucCall: new Shared\UcCall(
-        answerAt: Utils\Utils::parseDateTime('2025-06-21T10:06:14.903Z'),
+        answerAt: Utils\Utils::parseDateTime('2025-06-21T21:53:48.877Z'),
         contacts: [],
-        conversationIdentifier: 'e3333606-fb24-4022-97dc-248d8036f86e',
+        conversationIdentifier: 'b6397ea3-caf5-42b4-a059-7c362cf93d65',
         costAmount: 2.7016,
         createdAt: Utils\Utils::parseDateTime('2023-04-22T19:05:34.882Z'),
         currency: 'USD',
         disposition: 'CALLBACK',
         durationSeconds: 2132,
-        endAt: Utils\Utils::parseDateTime('2024-06-19T20:49:06.018Z'),
-        id: 'e3333606-fb24-4022-97dc-248d8036f86e',
+        endAt: Utils\Utils::parseDateTime('2024-06-20T03:08:37.277Z'),
+        id: 'b6397ea3-caf5-42b4-a059-7c362cf93d65',
         isPrivate: false,
         metadata: [
             new Shared\UcMetadata(
@@ -336,7 +336,7 @@ $request = new Operations\UpdateUcCallRequest(
 
                 ],
                 format: Shared\UcMetadataFormat::Text,
-                id: '652a9f81-a2c1-4112-aba3-3dbfa8e4b374',
+                id: 'dbd840c8-d4a7-4741-b8a4-8fcc3e58a97c',
                 namespace: 'custom',
                 slug: 'custom_field',
                 value: 'curo',
@@ -344,7 +344,7 @@ $request = new Operations\UpdateUcCallRequest(
         ],
         notes: 'Torrens est arbor audentia laboriosam.',
         queueIdentifier: 'YvIYeD8s',
-        startAt: Utils\Utils::parseDateTime('2023-12-29T17:25:56.046Z'),
+        startAt: Utils\Utils::parseDateTime('2023-12-29T21:10:30.200Z'),
         status: Shared\UcCallStatus::InProgress,
         tags: [
             'ratione',
@@ -354,7 +354,7 @@ $request = new Operations\UpdateUcCallRequest(
             type: Shared\PropertyUcCallTelephoneType::Mobile,
         ),
         type: Shared\UcCallType::Inbound,
-        updatedAt: Utils\Utils::parseDateTime('2023-08-08T15:32:44.813Z'),
+        updatedAt: Utils\Utils::parseDateTime('2023-08-08T17:09:16.120Z'),
         userPhone: '1-894-431-7163 x39343',
     ),
     connectionId: '<id>',
